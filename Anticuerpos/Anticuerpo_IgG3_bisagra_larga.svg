@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Anticuerpo IgG3 con bisagra larga">
+  <!-- Hyper-elongated IgG3 Hinge with multiple disulfide bridges -->
+  <g id="igg3-long-hinge">
+    <line x1="74" y1="70" x2="74" y2="102" stroke="#1F4E87" stroke-width="2.6" stroke-linecap="round" />
+    <line x1="86" y1="70" x2="86" y2="102" stroke="#1F4E87" stroke-width="2.6" stroke-linecap="round" />
+    <g stroke="#64748B" stroke-width="1.5" stroke-linecap="round">
+      <line x1="74" y1="74" x2="86" y2="74" />
+      <line x1="74" y1="80" x2="86" y2="80" />
+      <line x1="74" y1="86" x2="86" y2="86" />
+      <line x1="74" y1="92" x2="86" y2="92" />
+      <line x1="74" y1="98" x2="86" y2="98" />
+    </g>
+    <path d="M 74 71 L 67 62" fill="none" stroke="#1F4E87" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M 86 71 L 93 62" fill="none" stroke="#1F4E87" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+  <!-- Fc Stem -->
+  <g id="fc-stem" stroke="#1B4373" stroke-width="1.2">
+    <rect x="69.5" y="102" width="8.5" height="20" rx="3" fill="#3B78BF" />
+    <rect x="69.5" y="124" width="8.5" height="21" rx="3" fill="#2C62A3" />
+    <rect x="82" y="102" width="8.5" height="20" rx="3" fill="#3B78BF" />
+    <rect x="82" y="124" width="8.5" height="21" rx="3" fill="#2C62A3" />
+  </g>
+  <!-- Left Fab -->
+  <g id="fab-left" transform="rotate(-42 68 64)">
+    <line x1="59" y1="54" x2="65" y2="54" stroke="#64748B" stroke-width="1.5" />
+    <rect x="64" y="36" width="8.5" height="22" rx="3" fill="#3B78BF" stroke="#1B4373" stroke-width="1.2" />
+    <rect x="64" y="12" width="8.5" height="22" rx="3" fill="#73B3F2" stroke="#285F9C" stroke-width="1.2" />
+    <rect x="52" y="36" width="8.5" height="22" rx="3" fill="#37A0B8" stroke="#165C6E" stroke-width="1.2" />
+    <rect x="52" y="12" width="8.5" height="22" rx="3" fill="#7CD8EB" stroke="#22758A" stroke-width="1.2" />
+  </g>
+  <!-- Right Fab -->
+  <g id="fab-right" transform="rotate(42 92 64)">
+    <line x1="95" y1="54" x2="101" y2="54" stroke="#64748B" stroke-width="1.5" />
+    <rect x="87.5" y="36" width="8.5" height="22" rx="3" fill="#3B78BF" stroke="#1B4373" stroke-width="1.2" />
+    <rect x="87.5" y="12" width="8.5" height="22" rx="3" fill="#73B3F2" stroke="#285F9C" stroke-width="1.2" />
+    <rect x="99.5" y="36" width="8.5" height="22" rx="3" fill="#37A0B8" stroke="#165C6E" stroke-width="1.2" />
+    <rect x="99.5" y="12" width="8.5" height="22" rx="3" fill="#7CD8EB" stroke="#22758A" stroke-width="1.2" />
+  </g>
+</svg>

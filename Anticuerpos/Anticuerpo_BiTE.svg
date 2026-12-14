@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Anticuerpo BiTE (Bispecific T-cell Engager)">
+  <!-- Central Flexible Peptide Linker Joining Both scFvs -->
+  <path id="central-linker" d="M 65 80 C 73 72, 87 88, 95 80" fill="none" stroke="#475569" stroke-width="3.4" stroke-linecap="round" />
+  <!-- Left scFv (Anti-Tumor Antigen: Coral + Amber) -->
+  <g id="scfv-tumor">
+    <path d="M 27 52 C 35 38, 51 38, 58 52" fill="none" stroke="#64748B" stroke-width="2.4" stroke-linecap="round" />
+    <rect x="16" y="52" width="22" height="56" rx="11" fill="#E36852" stroke="#8F2E1E" stroke-width="1.5" />
+    <line x1="21.5" y1="60" x2="21.5" y2="98" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.4" />
+    <rect x="44" y="52" width="22" height="56" rx="11" fill="#F0A83C" stroke="#945E0C" stroke-width="1.5" />
+    <line x1="49.5" y1="60" x2="49.5" y2="98" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.4" />
+  </g>
+  <!-- Right scFv (Anti-CD3 T-cell Engager: Blue + Teal) -->
+  <g id="scfv-cd3">
+    <path d="M 102 108 C 110 122, 126 122, 133 108" fill="none" stroke="#64748B" stroke-width="2.4" stroke-linecap="round" />
+    <rect x="94" y="52" width="22" height="56" rx="11" fill="#3E82C6" stroke="#1E4B7A" stroke-width="1.5" />
+    <line x1="99.5" y1="60" x2="99.5" y2="98" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.4" />
+    <rect x="122" y="52" width="22" height="56" rx="11" fill="#35A6B8" stroke="#165C6B" stroke-width="1.5" />
+    <line x1="127.5" y1="60" x2="127.5" y2="98" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.4" />
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Anticuerpo marcado con fluoróforo">
+  <defs>
+    <radialGradient id="ab-fitc-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#86EFAC" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#86EFAC" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <!-- IgG Antibody -->
+  <g id="antibody-core">
+    <g stroke="#64748B" stroke-width="1.6" stroke-linecap="round">
+      <line x1="72" y1="74" x2="88" y2="74" />
+      <line x1="72" y1="79" x2="88" y2="79" />
+    </g>
+    <path d="M 73 74 L 68 64" fill="none" stroke="#1E4B7A" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M 87 74 L 92 64" fill="none" stroke="#1E4B7A" stroke-width="2.4" stroke-linecap="round" />
+    <g stroke="#1E4B7A" stroke-width="1.2">
+      <rect x="68" y="78" width="9" height="22" rx="3" fill="#3E82C6" />
+      <rect x="68" y="102" width="9" height="22" rx="3" fill="#2C65A1" />
+      <rect x="83" y="78" width="9" height="22" rx="3" fill="#3E82C6" />
+      <rect x="83" y="102" width="9" height="22" rx="3" fill="#2C65A1" />
+    </g>
+    <g transform="rotate(-38 71 68)">
+      <line x1="62" y1="58" x2="68" y2="58" stroke="#64748B" stroke-width="1.5" />
+      <rect x="67" y="40" width="9" height="23" rx="3" fill="#3E82C6" stroke="#1E4B7A" stroke-width="1.2" />
+      <rect x="67" y="14" width="9" height="23" rx="3" fill="#7AC0F7" stroke="#286099" stroke-width="1.2" />
+      <rect x="54" y="40" width="9" height="23" rx="3" fill="#46A6C2" stroke="#185C70" stroke-width="1.2" />
+      <rect x="54" y="14" width="9" height="23" rx="3" fill="#8BE0F2" stroke="#23758C" stroke-width="1.2" />
+    </g>
+    <g transform="rotate(38 89 68)">
+      <line x1="92" y1="58" x2="98" y2="58" stroke="#64748B" stroke-width="1.5" />
+      <rect x="84" y="40" width="9" height="23" rx="3" fill="#3E82C6" stroke="#1E4B7A" stroke-width="1.2" />
+      <rect x="84" y="14" width="9" height="23" rx="3" fill="#7AC0F7" stroke="#286099" stroke-width="1.2" />
+      <rect x="97" y="40" width="9" height="23" rx="3" fill="#46A6C2" stroke="#185C70" stroke-width="1.2" />
+      <rect x="97" y="14" width="9" height="23" rx="3" fill="#8BE0F2" stroke="#23758C" stroke-width="1.2" />
+    </g>
+  </g>
+  <!-- Conjugated Radiant Green Fluorophore Star at Fc Base -->
+  <g id="fluorophore-tag">
+    <circle cx="80" cy="134" r="22" fill="url(#ab-fitc-glow)" />
+    <polygon points="80,118 84,128 95,127 87,135 91,146 80,140 69,146 73,135 65,127 76,128"
+             fill="#22C55E" stroke="#146E36" stroke-width="1.3" stroke-linejoin="round" />
+    <circle cx="80" cy="134" r="4" fill="#DCFCE7" />
+  </g>
+</svg>

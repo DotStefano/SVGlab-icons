@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Anticuerpo IgD">
+  <!-- Single characteristic IgD hinge disulfide bond + long flexible hinge -->
+  <g id="igd-hinge" fill="none" stroke-linecap="round">
+    <line x1="74" y1="92" x2="86" y2="92" stroke="#64748B" stroke-width="1.6" />
+    <path d="M 73 98 C 72 86, 69 78, 63 70" stroke="#1E6B63" stroke-width="2.6" />
+    <path d="M 87 98 C 88 86, 91 78, 97 70" stroke="#1E6B63" stroke-width="2.6" />
+    <!-- O-linked glycan beads along extended IgD hinge -->
+    <circle cx="67" cy="80" r="2.2" fill="#F2B441" stroke="#8F5C0A" stroke-width="0.8" />
+    <circle cx="93" cy="80" r="2.2" fill="#F2B441" stroke="#8F5C0A" stroke-width="0.8" />
+  </g>
+  <!-- Fc Heavy Chain Stem (Teal) -->
+  <g id="fc-stem" stroke="#1B5E57" stroke-width="1.2">
+    <rect x="69" y="96" width="8.5" height="21" rx="3" fill="#3AA69B" />
+    <rect x="69" y="120" width="8.5" height="22" rx="3" fill="#2B8A80" />
+    <rect x="82.5" y="96" width="8.5" height="21" rx="3" fill="#3AA69B" />
+    <rect x="82.5" y="120" width="8.5" height="22" rx="3" fill="#2B8A80" />
+  </g>
+  <!-- Left Fab Arm (elevated by long IgD hinge) -->
+  <g id="fab-left" transform="rotate(-44 65 72)">
+    <line x1="56" y1="62" x2="62" y2="62" stroke="#64748B" stroke-width="1.5" />
+    <rect x="61" y="44" width="8.5" height="22" rx="3" fill="#3AA69B" stroke="#1B5E57" stroke-width="1.2" />
+    <rect x="61" y="19" width="8.5" height="22" rx="3" fill="#70D6CB" stroke="#247A71" stroke-width="1.2" />
+    <rect x="49" y="44" width="8.5" height="22" rx="3" fill="#4DB374" stroke="#216E3F" stroke-width="1.2" />
+    <rect x="49" y="19" width="8.5" height="22" rx="3" fill="#89E0A9" stroke="#2C824E" stroke-width="1.2" />
+  </g>
+  <!-- Right Fab Arm -->
+  <g id="fab-right" transform="rotate(44 95 72)">
+    <line x1="98" y1="62" x2="104" y2="62" stroke="#64748B" stroke-width="1.5" />
+    <rect x="90.5" y="44" width="8.5" height="22" rx="3" fill="#3AA69B" stroke="#1B5E57" stroke-width="1.2" />
+    <rect x="90.5" y="19" width="8.5" height="22" rx="3" fill="#70D6CB" stroke="#247A71" stroke-width="1.2" />
+    <rect x="102.5" y="44" width="8.5" height="22" rx="3" fill="#4DB374" stroke="#216E3F" stroke-width="1.2" />
+    <rect x="102.5" y="19" width="8.5" height="22" rx="3" fill="#89E0A9" stroke="#2C824E" stroke-width="1.2" />
+  </g>
+</svg>

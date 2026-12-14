@@ -1,9 +1,9 @@
 # SVGlab-icons
 
-**Open-source collection of 99 editable scientific SVG icons** (BioRender-inspired) organized in flat, top-level category folders (`Categoria/Nombre_del_icono.svg`) for biology, immunology, molecular genetics, membranes, receptors, anatomy, and laboratory workflows.
+**Open-source collection of 111 editable scientific SVG icons** (BioRender-inspired) organized in flat, top-level category folders (`Categoria/Nombre_del_icono.svg`) for biology, immunology, molecular genetics, membranes, receptors, anatomy, and laboratory workflows.
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2563eb.svg)](https://creativecommons.org/licenses/by/4.0/)
-![Icons: 99 SVG](https://img.shields.io/badge/Icons-99_SVG-10b981.svg)
+![Icons: 111 SVG](https://img.shields.io/badge/Icons-111_SVG-10b981.svg)
 ![Format: Editable Vector](https://img.shields.io/badge/Format-Editable_SVG-8b5cf6.svg)
 
 **[Browse the Live Interactive Catalog (GitHub Pages)](https://dotstefano.github.io/SVGlab-icons/)** — search, filter by category, toggle backgrounds, copy SVG code, or export to `.svg` / `.png` (1024 px).
@@ -22,14 +22,14 @@
 
 ---
 
-## Repository Structure (99 SVG Icons)
+## Repository Structure (111 SVG Icons)
 
 ```text
 SVGlab-icons/
 ├── Celulas/             (45 icons — T/B/CAR-T/NK/DC/macrophages/granulocytes + diapedesis & crawling poses)
 ├── Receptores/          (8 icons  — GPCR, TLR, TNF, CAR-T, PD-1/PD-L1, MHC-I, MHC-II)
 ├── Membranas/           (3 icons  — Phospholipid bilayer, liposome/vesicle, MAC pore)
-├── Anticuerpos/         (7 icons  — IgG, IgM pentamer, dimeric IgA, IgE, VHH nanobody)
+├── Anticuerpos/         (19 icons — IgG, IgG3, IgD, IgM, IgA, IgE, VHH, Bispecific, ADC, Fab, F(ab')2, Fc, scFv, BiTE, FITC, HRP)
 ├── Organulos/           (4 icons  — Mitochondrion, nucleus, Golgi, ribosome)
 ├── Moleculas/           (6 icons  — DNA helix, mRNA, plasmid, CRISPR-Cas9, cytokines, cytokine storm)
 ├── Microorganismos/     (3 icons  — Bacillus bacterium, enveloped virus, T4 bacteriophage)

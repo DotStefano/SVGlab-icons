@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Anticuerpo conjugado a enzima HRP">
+  <defs>
+    <radialGradient id="ab-hrp-enz" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFE699" />
+      <stop offset="55%" stop-color="#F2B038" />
+      <stop offset="100%" stop-color="#BD7711" />
+    </radialGradient>
+  </defs>
+  <!-- IgG Antibody -->
+  <g id="antibody-core">
+    <g stroke="#64748B" stroke-width="1.6" stroke-linecap="round">
+      <line x1="72" y1="74" x2="88" y2="74" />
+      <line x1="72" y1="79" x2="88" y2="79" />
+    </g>
+    <path d="M 73 74 L 68 64" fill="none" stroke="#4D2D75" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M 87 74 L 92 64" fill="none" stroke="#4D2D75" stroke-width="2.4" stroke-linecap="round" />
+    <g stroke="#4D2D75" stroke-width="1.2">
+      <rect x="68" y="78" width="9" height="21" rx="3" fill="#825AB0" />
+      <rect x="68" y="101" width="9" height="21" rx="3" fill="#6F479E" />
+      <rect x="83" y="78" width="9" height="21" rx="3" fill="#825AB0" />
+      <rect x="83" y="101" width="9" height="21" rx="3" fill="#6F479E" />
+    </g>
+    <g transform="rotate(-38 71 68)">
+      <line x1="62" y1="58" x2="68" y2="58" stroke="#64748B" stroke-width="1.5" />
+      <rect x="67" y="40" width="9" height="23" rx="3" fill="#825AB0" stroke="#4D2D75" stroke-width="1.2" />
+      <rect x="67" y="14" width="9" height="23" rx="3" fill="#B296E6" stroke="#644699" stroke-width="1.2" />
+      <rect x="54" y="40" width="9" height="23" rx="3" fill="#B53E88" stroke="#782056" stroke-width="1.2" />
+      <rect x="54" y="14" width="9" height="23" rx="3" fill="#E86EB8" stroke="#993472" stroke-width="1.2" />
+    </g>
+    <g transform="rotate(38 89 68)">
+      <line x1="92" y1="58" x2="98" y2="58" stroke="#64748B" stroke-width="1.5" />
+      <rect x="84" y="40" width="9" height="23" rx="3" fill="#825AB0" stroke="#4D2D75" stroke-width="1.2" />
+      <rect x="84" y="14" width="9" height="23" rx="3" fill="#B296E6" stroke="#644699" stroke-width="1.2" />
+      <rect x="97" y="40" width="9" height="23" rx="3" fill="#B53E88" stroke="#782056" stroke-width="1.2" />
+      <rect x="97" y="14" width="9" height="23" rx="3" fill="#E86EB8" stroke="#993472" stroke-width="1.2" />
+    </g>
+  </g>
+  <!-- Conjugated Globular HRP Enzyme with Active-Site Cleft -->
+  <g id="hrp-enzyme">
+    <line x1="80" y1="120" x2="80" y2="127" stroke="#475569" stroke-width="2" />
+    <path d="M 94 134 C 94 143, 88 149, 80 149 C 71 149, 64 143, 64 134 C 64 125, 71 119, 80 119 C 86 119, 91 122, 93 127 L 84 133 L 94 134 Z"
+          fill="url(#ab-hrp-enz)" stroke="#8F550A" stroke-width="1.5" stroke-linejoin="round" />
+    <circle cx="74" cy="129" r="2.6" fill="#FFFFFF" opacity="0.5" />
+  </g>
+</svg>
