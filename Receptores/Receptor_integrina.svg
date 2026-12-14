@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Receptor integrina α/β">
+  <rect x="14" y="108" width="132" height="20" rx="6" fill="#FFF3D6" stroke="#E0B253" stroke-width="1.4" />
+  <!-- Alpha Subunit (Coral, left) -->
+  <g id="alpha-subunit" stroke="#8F2E1E" stroke-width="1.4">
+    <path d="M 62 140 L 62 62 C 62 46, 70 36, 77 36 L 77 52 C 73 54, 71 60, 71 68 L 71 140 Z" fill="#E36D56" stroke-linejoin="round" />
+    <circle cx="71" cy="36" r="15" fill="#F28E77" />
+  </g>
+  <!-- Beta Subunit (Blue, right) -->
+  <g id="beta-subunit" stroke="#1B4878" stroke-width="1.4">
+    <path d="M 98 140 L 98 62 C 98 46, 90 36, 83 36 L 83 52 C 87 54, 89 60, 89 68 L 89 140 Z" fill="#4689CC" stroke-linejoin="round" />
+    <circle cx="89" cy="36" r="15" fill="#75B5F0" />
+  </g>
+  <!-- ECM RGD Binding Peptide -->
+  <path d="M 46 20 Q 80 30 114 20" fill="none" stroke="#52A675" stroke-width="4" stroke-linecap="round" />
+</svg>

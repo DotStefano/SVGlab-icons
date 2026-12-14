@@ -1,9 +1,9 @@
 # SVGlab-icons
 
-**Open-source collection of 111 editable scientific SVG icons** (BioRender-inspired) organized in flat, top-level category folders (`Categoria/Nombre_del_icono.svg`) for biology, immunology, molecular genetics, membranes, receptors, anatomy, and laboratory workflows.
+**Open-source collection of 151 editable scientific SVG icons** (BioRender-inspired) organized in flat, top-level category folders (`Categoria/Nombre_del_icono.svg`) for biology, immunology, neuroscience, molecular genetics, membranes, receptors, anatomy, model organisms, and laboratory workflows.
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2563eb.svg)](https://creativecommons.org/licenses/by/4.0/)
-![Icons: 111 SVG](https://img.shields.io/badge/Icons-111_SVG-10b981.svg)
+![Icons: 151 SVG](https://img.shields.io/badge/Icons-151_SVG-10b981.svg)
 ![Format: Editable Vector](https://img.shields.io/badge/Format-Editable_SVG-8b5cf6.svg)
 
 **[Browse the Live Interactive Catalog (GitHub Pages)](https://dotstefano.github.io/SVGlab-icons/)** — search, filter by category, toggle backgrounds, copy SVG code, or export to `.svg` / `.png` (1024 px).
@@ -22,20 +22,20 @@
 
 ---
 
-## Repository Structure (111 SVG Icons)
+## Repository Structure (151 SVG Icons)
 
 ```text
 SVGlab-icons/
-├── Celulas/             (45 icons — T/B/CAR-T/NK/DC/macrophages/granulocytes + diapedesis & crawling poses)
-├── Receptores/          (8 icons  — GPCR, TLR, TNF, CAR-T, PD-1/PD-L1, MHC-I, MHC-II)
-├── Membranas/           (3 icons  — Phospholipid bilayer, liposome/vesicle, MAC pore)
+├── Celulas/             (53 icons — Immune cells, diapedesis/crawling poses, neuron, astrocyte, microglia, epithelial, fibroblast, endothelial, RBCs, platelets)
+├── Receptores/          (14 icons — EGFR/RTK, Notch, ion channel, integrin, insulin, JAK-STAT, GPCR, TLR, TNF, CAR-T, PD-1/PD-L1, MHC-I, MHC-II)
+├── Membranas/           (8 icons  — Lipid raft, exosome, micelle, mRNA-LNP, clathrin endocytosis, phospholipid bilayer, liposome, MAC pore)
 ├── Anticuerpos/         (19 icons — IgG, IgG3, IgD, IgM, IgA, IgE, VHH, Bispecific, ADC, Fab, F(ab')2, Fc, scFv, BiTE, FITC, HRP)
-├── Organulos/           (4 icons  — Mitochondrion, nucleus, Golgi, ribosome)
-├── Moleculas/           (6 icons  — DNA helix, mRNA, plasmid, CRISPR-Cas9, cytokines, cytokine storm)
-├── Microorganismos/     (3 icons  — Bacillus bacterium, enveloped virus, T4 bacteriophage)
+├── Organulos/           (9 icons  — Mitochondrion, nucleus, Golgi, ribosome, rough ER, lysosome, chloroplast, centrosome, microtubule)
+├── Moleculas/           (11 icons — DNA helix, mRNA, siRNA, plasmid, CRISPR-Cas9, chromosome, nucleosome, enzyme-substrate, drug capsule, cytokines, cytokine storm)
+├── Microorganismos/     (7 icons  — Bacillus, streptococcus, spirochete, budding yeast, enveloped virus, icosahedral AAV, T4 bacteriophage)
 ├── Procesos_inmunes/    (6 icons  — Immunological synapse, phagocytosis, NETosis, mast degranulation, immune complex, tumor lysis)
-├── Organos_y_Modelos/   (10 icons — Lab mouse, brain, heart, liver, lungs, blood vessel, lymph node, spleen, thymus)
-├── Laboratorio/         (7 icons  — Eppendorf tube, micropipette, Petri dish, 96-well plate, microscope, Erlenmeyer, mRNA vaccine)
+├── Organos_y_Modelos/   (14 icons — Lab mouse, zebrafish, 3D organoid, brain, heart, liver, lungs, kidney, intestine, blood vessel, lymph node, spleen, thymus)
+├── Laboratorio/         (10 icons — Eppendorf, Falcon 15 mL, micropipette, Petri dish, 96-well plate, microscope, benchtop centrifuge, electrophoresis gel, Erlenmeyer, mRNA vaccine)
 ├── index.html           (Interactive offline/GitHub Pages catalog)
 ├── LICENSE              (CC BY 4.0)
 └── README.md

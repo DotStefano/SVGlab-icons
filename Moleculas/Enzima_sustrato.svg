@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Complejo enzima-sustrato">
+  <defs>
+    <radialGradient id="v-enz-b" cx="35%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#C7B8FA" /><stop offset="55%" stop-color="#7D62D1" /><stop offset="100%" stop-color="#4A3299" />
+    </radialGradient>
+    <radialGradient id="v-sub-b" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFE699" /><stop offset="55%" stop-color="#F2B038" /><stop offset="100%" stop-color="#BA7211" />
+    </radialGradient>
+  </defs>
+  <!-- Globular Enzyme with Active-Site Pocket -->
+  <path id="enzyme-body" d="M 76 26 C 102 26, 122 40, 127 62 L 94 70 C 86 72, 86 88, 94 90 L 127 98 C 122 120, 102 134, 76 134 C 44 134, 22 110, 22 80 C 22 50, 44 26, 76 26 Z"
+        fill="url(#v-enz-b)" stroke="#38237D" stroke-width="2" stroke-linejoin="round" />
+  <path d="M 38 56 C 45 40, 63 34, 84 35" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.42" />
+  <!-- Complementary Substrate Fitting Into Active Site -->
+  <path id="substrate" d="M 102 72 L 136 64 C 143 66, 146 73, 146 80 C 146 87, 143 94, 136 96 L 102 88 C 97 86, 97 74, 102 72 Z"
+        fill="url(#v-sub-b)" stroke="#8F550A" stroke-width="1.8" stroke-linejoin="round" />
+  <line x1="112" y1="74" x2="132" y2="70" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.5" />
+</svg>

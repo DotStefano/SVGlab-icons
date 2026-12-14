@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Espiroqueta">
+  <g transform="rotate(-32 80 80)" fill="none" stroke-linecap="round">
+    <path d="M 16 80 C 24 54, 38 54, 46 80 C 54 106, 68 106, 76 80 C 84 54, 98 54, 106 80 C 114 106, 128 106, 136 80 C 141 64, 146 64, 150 72"
+          stroke="#8A2452" stroke-width="12" />
+    <path d="M 16 80 C 24 54, 38 54, 46 80 C 54 106, 68 106, 76 80 C 84 54, 98 54, 106 80 C 114 106, 128 106, 136 80 C 141 64, 146 64, 150 72"
+          stroke="#E5689C" stroke-width="8" />
+    <path d="M 16 80 C 24 54, 38 54, 46 80 C 54 106, 68 106, 76 80 C 84 54, 98 54, 106 80 C 114 106, 128 106, 136 80 C 141 64, 146 64, 150 72"
+          stroke="#FFC7DF" stroke-width="2.2" opacity="0.6" />
+  </g>
+</svg>

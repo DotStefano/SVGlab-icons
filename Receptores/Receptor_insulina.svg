@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Receptor de insulina">
+  <rect x="14" y="84" width="132" height="20" rx="6" fill="#FFF3D6" stroke="#E0B253" stroke-width="1.4" />
+  <!-- Beta Transmembrane & Kinase Subunits -->
+  <g stroke="#1C4675" stroke-width="1.4">
+    <rect x="61" y="54" width="9" height="62" rx="4.5" fill="#3B78BF" />
+    <rect x="90" y="54" width="9" height="62" rx="4.5" fill="#3B78BF" />
+    <rect x="55" y="114" width="21" height="26" rx="8" fill="#2A5E9E" />
+    <rect x="84" y="114" width="21" height="26" rx="8" fill="#2A5E9E" />
+  </g>
+  <!-- Extracellular Alpha Subunits Forming Binding Arch -->
+  <g stroke="#294885" stroke-width="1.4">
+    <path d="M 45 52 C 44 30, 62 20, 79 26 L 76 42 C 66 39, 59 45, 59 54 Z" fill="#78A8EB" stroke-linejoin="round" />
+    <path d="M 115 52 C 116 30, 98 20, 81 26 L 84 42 C 94 39, 101 45, 101 54 Z" fill="#78A8EB" stroke-linejoin="round" />
+  </g>
+  <!-- Disulfide Bridges -->
+  <line x1="76" y1="33" x2="84" y2="33" stroke="#64748B" stroke-width="1.8" />
+  <!-- Bound Insulin Hormone -->
+  <circle cx="80" cy="48" r="8.5" fill="#F4B942" stroke="#8F5C0A" stroke-width="1.4" />
+</svg>

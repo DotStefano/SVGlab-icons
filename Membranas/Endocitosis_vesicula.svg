@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Endocitosis mediada por clatrina">
+  <!-- Clathrin Coat Cage Under Pit -->
+  <path id="clathrin-coat" d="M 48 64 C 41 88, 56 122, 80 122 C 104 122, 119 88, 112 64"
+        fill="none" stroke="#785AC4" stroke-width="6" stroke-dasharray="7 5" stroke-linecap="round" />
+  <!-- Invaginating Plasma Membrane -->
+  <path id="invaginating-membrane"
+        d="M 12 46 L 50 46 C 60 46, 62 56, 56 66 C 48 80, 56 112, 80 112 C 104 112, 112 80, 104 66 C 98 56, 100 46, 110 46 L 148 46"
+        fill="none" stroke="#C98A28" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 12 46 L 50 46 C 60 46, 62 56, 56 66 C 48 80, 56 112, 80 112 C 104 112, 112 80, 104 66 C 98 56, 100 46, 110 46 L 148 46"
+        fill="none" stroke="#FFE499" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Cargo Molecules Entering Pit -->
+  <g id="endocytic-cargo">
+    <circle cx="80" cy="30" r="6" fill="#46A6C9" stroke="#185C75" stroke-width="1.3" />
+    <circle cx="72" cy="78" r="5.5" fill="#E56B5B" stroke="#8F281B" stroke-width="1.2" />
+    <circle cx="89" cy="84" r="5.5" fill="#46A6C9" stroke="#185C75" stroke-width="1.2" />
+    <circle cx="78" cy="96" r="5" fill="#43B076" stroke="#1B663E" stroke-width="1.2" />
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Receptor tirosina quinasa (EGFR / RTK)">
+  <defs>
+    <linearGradient id="v-egf-r" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7EE0EC" /><stop offset="100%" stop-color="#227E91" />
+    </linearGradient>
+    <radialGradient id="v-egf-l" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFC2AD" /><stop offset="100%" stop-color="#D94B38" />
+    </radialGradient>
+  </defs>
+  <!-- Membrane strip -->
+  <rect x="14" y="72" width="132" height="20" rx="6" fill="#FFF3D6" stroke="#E0B253" stroke-width="1.4" />
+  <!-- Left & Right EGFR Monomers -->
+  <g id="egfr-dimer" stroke="#145363" stroke-width="1.4">
+    <!-- Stalks -->
+    <rect x="61" y="54" width="9" height="54" rx="4.5" fill="url(#v-egf-r)" />
+    <rect x="90" y="54" width="9" height="54" rx="4.5" fill="url(#v-egf-r)" />
+    <!-- Extracellular Clamshell Binding Domains -->
+    <path d="M 46 30 C 46 20, 74 20, 74 32 C 74 44, 68 56, 61 56 C 51 56, 46 44, 46 30 Z" fill="url(#v-egf-r)" />
+    <path d="M 114 30 C 114 20, 86 20, 86 32 C 86 44, 92 56, 99 56 C 109 56, 114 44, 114 30 Z" fill="url(#v-egf-r)" />
+    <!-- Intracellular Kinase Domains -->
+    <ellipse cx="64" cy="118" rx="14" ry="16" fill="#3B82C4" stroke="#1C4978" />
+    <ellipse cx="96" cy="118" rx="14" ry="16" fill="#3B82C4" stroke="#1C4978" />
+  </g>
+  <!-- Bound EGF Ligands -->
+  <circle cx="80" cy="31" r="9" fill="url(#v-egf-l)" stroke="#8F281B" stroke-width="1.4" />
+  <!-- Autophosphorylation Tails & Golden Phosphate Beads -->
+  <g id="phospho-sites">
+    <path d="M 60 134 C 58 142, 48 144, 42 141" fill="none" stroke="#1C4978" stroke-width="2" stroke-linecap="round" />
+    <path d="M 100 134 C 102 142, 112 144, 118 141" fill="none" stroke="#1C4978" stroke-width="2" stroke-linecap="round" />
+    <circle cx="44" cy="141" r="4.2" fill="#F4B942" stroke="#8F5C0A" stroke-width="1.1" />
+    <circle cx="116" cy="141" r="4.2" fill="#F4B942" stroke="#8F5C0A" stroke-width="1.1" />
+    <circle cx="54" cy="139" r="3.6" fill="#F4B942" stroke="#8F5C0A" stroke-width="1" />
+    <circle cx="106" cy="139" r="3.6" fill="#F4B942" stroke="#8F5C0A" stroke-width="1" />
+  </g>
+</svg>

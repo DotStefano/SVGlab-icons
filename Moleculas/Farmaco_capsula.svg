@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Fármaco cápsula y molécula pequeña">
+  <defs>
+    <linearGradient id="v-cap-r" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9E8A" /><stop offset="55%" stop-color="#E35946" /><stop offset="100%" stop-color="#A82C1E" />
+    </linearGradient>
+    <linearGradient id="v-cap-w" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" /><stop offset="65%" stop-color="#E2ECF5" /><stop offset="100%" stop-color="#BDCEE0" />
+    </linearGradient>
+  </defs>
+  <!-- Tilted Pharmaceutical Capsule -->
+  <g id="capsule" transform="rotate(-38 68 82)">
+    <path d="M 46 82 L 46 46 C 46 33, 90 33, 90 46 L 90 82 Z" fill="url(#v-cap-r)" stroke="#8A2418" stroke-width="1.8" />
+    <path d="M 46 82 L 46 118 C 46 131, 90 131, 90 118 L 90 82 Z" fill="url(#v-cap-w)" stroke="#4C6782" stroke-width="1.8" />
+    <line x1="55" y1="45" x2="55" y2="115" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.55" />
+  </g>
+  <!-- Small-Molecule Aromatic Ring Structure Floating Right -->
+  <g id="small-molecule" fill="none" stroke="#2D6EB0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="124,84 140,93 140,111 124,120 108,111 108,93" fill="#E6F4FF" />
+    <circle cx="124" cy="102" r="8" stroke="#4D94D6" stroke-width="1.8" />
+    <line x1="124" y1="84" x2="124" y2="71" />
+    <circle cx="124" cy="68" r="3.6" fill="#E35946" stroke="#8A2418" stroke-width="1.2" />
+    <line x1="140" y1="111" x2="150" y2="117" />
+    <circle cx="151" cy="118" r="3.2" fill="#43B076" stroke="#1B663E" stroke-width="1.2" />
+  </g>
+</svg>

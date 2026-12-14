@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="ARN de interferencia (siRNA)">
+  <g transform="rotate(-16 80 80)">
+    <!-- Base-pair rungs -->
+    <g stroke="#64748B" stroke-width="2.6" stroke-linecap="round">
+      <line x1="36" y1="68" x2="36" y2="92" /><line x1="48" y1="68" x2="48" y2="92" /><line x1="60" y1="68" x2="60" y2="92" />
+      <line x1="72" y1="68" x2="72" y2="92" /><line x1="84" y1="68" x2="84" y2="92" /><line x1="96" y1="68" x2="96" y2="92" />
+      <line x1="108" y1="68" x2="108" y2="92" /><line x1="120" y1="68" x2="120" y2="92" />
+    </g>
+    <!-- 3' Overhang ticks (2 nt on each end) -->
+    <g stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round">
+      <line x1="132" y1="68" x2="132" y2="77" /><line x1="142" y1="68" x2="142" y2="77" />
+      <line x1="24" y1="92" x2="24" y2="83" /><line x1="14" y1="92" x2="14" y2="83" />
+    </g>
+    <!-- Sense Strand (Teal, top with right 3' overhang) -->
+    <line x1="32" y1="67" x2="146" y2="67" stroke="#165C6B" stroke-width="8.5" stroke-linecap="round" />
+    <line x1="32" y1="67" x2="146" y2="67" stroke="#48C2D4" stroke-width="5.2" stroke-linecap="round" />
+    <!-- Antisense Guide Strand (Coral, bottom with left 3' overhang) -->
+    <line x1="10" y1="93" x2="124" y2="93" stroke="#8F2E1E" stroke-width="8.5" stroke-linecap="round" />
+    <line x1="10" y1="93" x2="124" y2="93" stroke="#F07D65" stroke-width="5.2" stroke-linecap="round" />
+  </g>
+</svg>

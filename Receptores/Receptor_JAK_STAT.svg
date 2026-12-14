@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Receptor de citoquinas JAK-STAT">
+  <rect x="14" y="74" width="132" height="20" rx="6" fill="#FFF3D6" stroke="#E0B253" stroke-width="1.4" />
+  <!-- Paired Cytokine Receptor Chains -->
+  <g stroke="#3F2B8A" stroke-width="1.4">
+    <path d="M 60 34 C 54 34, 54 58, 63 62 L 63 130 C 63 135, 71 135, 71 130 L 71 58 C 71 42, 66 34, 60 34 Z" fill="#8C73E3" />
+    <path d="M 100 34 C 106 34, 106 58, 97 62 L 97 130 C 97 135, 89 135, 89 130 L 89 58 C 89 42, 94 34, 100 34 Z" fill="#8C73E3" />
+  </g>
+  <!-- Cytokine Ligand -->
+  <circle cx="80" cy="36" r="11" fill="#46C1D4" stroke="#165C6E" stroke-width="1.5" />
+  <circle cx="76.5" cy="32.5" r="3" fill="#FFFFFF" opacity="0.5" />
+  <!-- Associated JAK Kinases -->
+  <ellipse cx="52" cy="112" rx="12" ry="10" fill="#F4B942" stroke="#8F5C0A" stroke-width="1.4" />
+  <ellipse cx="108" cy="112" rx="12" ry="10" fill="#F4B942" stroke="#8F5C0A" stroke-width="1.4" />
+  <!-- STAT Dimer Recruited Below -->
+  <rect x="57" y="136" width="21" height="12" rx="6" fill="#43B076" stroke="#1B663E" stroke-width="1.2" />
+  <rect x="82" y="136" width="21" height="12" rx="6" fill="#43B076" stroke="#1B663E" stroke-width="1.2" />
+</svg>

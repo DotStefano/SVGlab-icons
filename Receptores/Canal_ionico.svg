@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Canal iónico transmembrana">
+  <defs>
+    <linearGradient id="v-ion-p" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A89BF5" /><stop offset="55%" stop-color="#6A56C4" /><stop offset="100%" stop-color="#422F91" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="58" width="136" height="44" rx="7" fill="#FFF3D6" stroke="#E0B253" stroke-width="1.5" />
+  <!-- Inner Pore -->
+  <rect x="72" y="42" width="16" height="76" rx="6" fill="#2A1D66" opacity="0.82" />
+  <!-- Left & Right Subunit Staves -->
+  <g stroke="#34227A" stroke-width="1.5">
+    <path d="M 52 44 C 52 36, 73 36, 73 45 L 73 115 C 73 124, 52 124, 52 116 C 48 94, 48 66, 52 44 Z" fill="url(#v-ion-p)" />
+    <path d="M 108 44 C 108 36, 87 36, 87 45 L 87 115 C 87 124, 108 124, 108 116 C 112 94, 112 66, 108 44 Z" fill="url(#v-ion-p)" />
+  </g>
+  <line x1="57" y1="48" x2="57" y2="112" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.4" />
+  <!-- Flowing Ions & Flux Arrow -->
+  <g id="ions">
+    <line x1="80" y1="16" x2="80" y2="142" stroke="#35B89E" stroke-width="2.2" stroke-dasharray="4 3" stroke-linecap="round" />
+    <polyline points="75,137 80,144 85,137" fill="none" stroke="#1E7D6A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="80" cy="24" r="4.5" fill="#63E0B8" stroke="#196E54" stroke-width="1.2" />
+    <circle cx="80" cy="70" r="4" fill="#63E0B8" stroke="#196E54" stroke-width="1.2" />
+    <circle cx="80" cy="96" r="4" fill="#63E0B8" stroke="#196E54" stroke-width="1.2" />
+    <circle cx="80" cy="128" r="4.5" fill="#63E0B8" stroke="#196E54" stroke-width="1.2" />
+  </g>
+</svg>

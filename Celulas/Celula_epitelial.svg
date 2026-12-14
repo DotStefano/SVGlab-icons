@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Célula epitelial columnar">
+  <defs>
+    <linearGradient id="v-epi-b" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFEAD9" /><stop offset="55%" stop-color="#F7C5A6" /><stop offset="100%" stop-color="#E09A74" />
+    </linearGradient>
+    <radialGradient id="v-epi-n" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#B09CF5" /><stop offset="60%" stop-color="#7059C4" /><stop offset="100%" stop-color="#453091" />
+    </radialGradient>
+  </defs>
+  <!-- Columnar Body with Apical Microvilli Brush Border -->
+  <path id="epithelial-body"
+    d="M 48 48 C 48 34, 55 34, 55 48 C 55 52, 60 52, 60 48 C 60 32, 67 32, 67 48 C 67 52, 72 52, 72 48
+       C 72 32, 79 32, 79 48 C 79 52, 84 52, 84 48 C 84 32, 91 32, 91 48 C 91 52, 96 52, 96 48
+       C 96 32, 103 32, 103 48 C 103 52, 107 52, 108 48 C 108 35, 114 35, 114 49
+       L 114 128 C 114 136, 106 140, 81 140 C 56 140, 48 136, 48 128 Z"
+    fill="url(#v-epi-b)" stroke="#B06843" stroke-width="1.6" stroke-linejoin="round" />
+  <!-- Gloss highlight -->
+  <line x1="55" y1="60" x2="55" y2="126" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.5" />
+  <!-- Basal Oval Nucleus -->
+  <ellipse id="nucleus" cx="81" cy="108" rx="18" ry="22" fill="url(#v-epi-n)" stroke="#352278" stroke-width="1.4" />
+  <circle cx="76" cy="101" r="4" fill="#E3DBFF" opacity="0.4" />
+</svg>

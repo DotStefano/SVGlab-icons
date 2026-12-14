@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Eritrocitos">
+  <defs>
+    <radialGradient id="sp-rbc-top" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#E83B3E" />
+      <stop offset="55%" stop-color="#C71E23" />
+      <stop offset="100%" stop-color="#9E1115" />
+    </radialGradient>
+    <radialGradient id="sp-rbc-dimple" cx="65%" cy="65%" r="65%">
+      <stop offset="0%" stop-color="#BF1B20" />
+      <stop offset="65%" stop-color="#9E1216" />
+      <stop offset="100%" stop-color="#7D0A0D" />
+    </radialGradient>
+  </defs>
+  <!-- RBC 1 (top-right, front-facing) -->
+  <g id="rbc-1" transform="translate(101 51)">
+    <circle cx="0" cy="0" r="30" fill="url(#sp-rbc-top)" />
+    <circle cx="0" cy="0" r="18" fill="url(#sp-rbc-dimple)" />
+    <path d="M -22 -12 C -16 -24, -1 -28, 12 -24 C 0 -23, -13 -17, -20 -6 Z" fill="#FF9E9E" opacity="0.42" />
+    <path d="M -11 6 C -5 14, 7 15, 13 8 C 6 11, -3 11, -11 6 Z" fill="#FF9E9E" opacity="0.28" />
+  </g>
+  <!-- RBC 2 (mid-left, tilted 3D) -->
+  <g id="rbc-2" transform="translate(47 93) rotate(24)">
+    <ellipse cx="0" cy="4" rx="30" ry="18" fill="#8C0D11" />
+    <ellipse cx="0" cy="0" rx="30" ry="17" fill="url(#sp-rbc-top)" />
+    <ellipse cx="0" cy="0" rx="18" ry="9.5" fill="url(#sp-rbc-dimple)" />
+    <path d="M -23 -6 C -15 -14, 2 -15, 16 -11 C 3 -11, -12 -9, -21 -2 Z" fill="#FF9E9E" opacity="0.42" />
+  </g>
+  <!-- RBC 3 (bottom-right, tilted opposite) -->
+  <g id="rbc-3" transform="translate(105 113) rotate(-26)">
+    <ellipse cx="0" cy="4" rx="31" ry="18.5" fill="#8C0D11" />
+    <ellipse cx="0" cy="0" rx="31" ry="17.5" fill="url(#sp-rbc-top)" />
+    <ellipse cx="0" cy="0" rx="18.5" ry="9.5" fill="url(#sp-rbc-dimple)" />
+    <path d="M -24 -6 C -15 -14, 2 -15, 17 -11 C 3 -11, -12 -9, -22 -2 Z" fill="#FF9E9E" opacity="0.42" />
+  </g>
+</svg>

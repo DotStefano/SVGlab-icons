@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Centrífuga de mesa">
+  <defs>
+    <linearGradient id="v-cen-b" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" /><stop offset="60%" stop-color="#E1ECF5" /><stop offset="100%" stop-color="#B8CCE0" />
+    </linearGradient>
+    <linearGradient id="v-cen-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6EB5F2" /><stop offset="100%" stop-color="#2D6CB0" />
+    </linearGradient>
+  </defs>
+  <!-- Rubber Feet -->
+  <rect x="34" y="130" width="16" height="7" rx="3" fill="#334155" />
+  <rect x="110" y="130" width="16" height="7" rx="3" fill="#334155" />
+  <!-- Domed Hinged Lid -->
+  <path d="M 32 66 C 36 42, 54 34, 80 34 C 106 34, 124 42, 128 66 Z" fill="url(#v-cen-l)" stroke="#1B4675" stroke-width="1.9" />
+  <path d="M 48 48 C 60 40, 82 38, 102 43" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.45" />
+  <!-- Main Housing -->
+  <path d="M 24 68 C 24 62, 29 60, 36 60 L 124 60 C 131 60, 136 62, 136 68 L 138 124 C 138 130, 133 133, 126 133 L 34 133 C 27 133, 22 130, 22 124 Z"
+        fill="url(#v-cen-b)" stroke="#486480" stroke-width="2" />
+  <!-- Front Sloped Control Panel -->
+  <rect x="36" y="80" width="88" height="38" rx="6" fill="#2B3F54" stroke="#1E2D3D" stroke-width="1.5" />
+  <!-- Digital LCD Screen -->
+  <rect x="44" y="88" width="42" height="22" rx="3" fill="#162330" stroke="#4D6C8A" stroke-width="1.2" />
+  <line x1="50" y1="96" x2="78" y2="96" stroke="#63E6BE" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="50" y1="103" x2="68" y2="103" stroke="#7CC0F7" stroke-width="2" stroke-linecap="round" />
+  <!-- Start / Lid Buttons -->
+  <circle cx="101" cy="99" r="7" fill="#38B27A" stroke="#186340" stroke-width="1.2" />
+  <circle cx="115" cy="99" r="5" fill="#5EA8EB" stroke="#1E4B7A" stroke-width="1.2" />
+</svg>
