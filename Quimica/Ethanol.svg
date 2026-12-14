@@ -5,7 +5,7 @@
   </defs>
   <polyline points="26,64 62,40 98,64 130,44" stroke="#1E293B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="26" cy="64" r="5" fill="#475569"/><circle cx="62" cy="40" r="5" fill="#475569"/><circle cx="98" cy="64" r="5" fill="#475569"/>
-  <text x="24" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#334155" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">H₃C</text>
-  <text x="134" y="46" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#DC2626" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">OH</text>
+  <text x="24" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true">H₃C</text><text x="24" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#334155">H₃C</text>
+  <text x="134" y="46" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true">OH</text><text x="134" y="46" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#DC2626">OH</text>
   <text x="80" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#334155">Ethanol (C₂H₅OH)</text>
 </svg>

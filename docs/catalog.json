@@ -1,0 +1,10406 @@
+{
+ "categories": [
+  {
+   "slug": "Templates",
+   "label": "📐 Templates (16:9)",
+   "readme": "📐 Editable 16:9 Diagram Templates"
+  },
+  {
+   "slug": "Celulas",
+   "label": "Células",
+   "readme": "🧫 Cells"
+  },
+  {
+   "slug": "Proteinas",
+   "label": "Proteínas",
+   "readme": "🧬 Proteins"
+  },
+  {
+   "slug": "Receptores",
+   "label": "Receptores",
+   "readme": "📡 Receptors"
+  },
+  {
+   "slug": "Anticuerpos",
+   "label": "Anticuerpos",
+   "readme": "🛡️ Antibodies"
+  },
+  {
+   "slug": "Acidos_Nucleicos",
+   "label": "Ácidos nucleicos",
+   "readme": "🧬 Nucleic Acids"
+  },
+  {
+   "slug": "Membranas",
+   "label": "Membranas",
+   "readme": "🫧 Membranes"
+  },
+  {
+   "slug": "Organulos",
+   "label": "Orgánulos y Estructuras",
+   "readme": "🔬 Organelles & Structures"
+  },
+  {
+   "slug": "Epitelios",
+   "label": "Epitelios y Barreras",
+   "readme": "🧱 Epithelium & Barriers"
+  },
+  {
+   "slug": "Lipidos_y_Carbohidratos",
+   "label": "Lípidos y Carbohidratos",
+   "readme": "🧪 Lipids & Carbohydrates"
+  },
+  {
+   "slug": "Moleculas",
+   "label": "Moléculas",
+   "readme": "⚛️ Molecules"
+  },
+  {
+   "slug": "Quimica",
+   "label": "Química",
+   "readme": "⚗️ Chemistry"
+  },
+  {
+   "slug": "Procesos_inmunes",
+   "label": "Procesos inmunes",
+   "readme": "⚔️ Immune Processes"
+  },
+  {
+   "slug": "Microorganismos",
+   "label": "Microorganismos",
+   "readme": "🦠 Microorganisms"
+  },
+  {
+   "slug": "Especies_y_Modelos",
+   "label": "Especies y Modelos",
+   "readme": "🐁 Species & Models"
+  },
+  {
+   "slug": "Anatomia_Humana",
+   "label": "Anatomía humana",
+   "readme": "🫀 Human Anatomy"
+  },
+  {
+   "slug": "Organos_y_Modelos",
+   "label": "Órganos y Modelos",
+   "readme": "🧠 Organs & Models"
+  },
+  {
+   "slug": "Laboratorio",
+   "label": "Laboratorio",
+   "readme": "🔬 Laboratory"
+  },
+  {
+   "slug": "Graficos_y_Simbolos",
+   "label": "Gráficos y Símbolos",
+   "readme": "📊 Graphs & Symbols"
+  },
+  {
+   "slug": "Flechas_y_Vias",
+   "label": "Flechas y Vías",
+   "readme": "➡️ Arrows & Pathways"
+  },
+  {
+   "slug": "Botanica_y_Agricultura",
+   "label": "Botánica y Agricultura",
+   "readme": "🌱 Botany & Agriculture"
+  },
+  {
+   "slug": "Biomoji",
+   "label": "Biomoji",
+   "readme": "😊 Biomoji"
+  }
+ ],
+ "icons": {
+  "Acidos_Nucleicos/ADN_circular_mitocondrial.svg": {
+   "title": "ADN circular mitocondrial",
+   "tags": [
+    "adn",
+    "circular",
+    "mitocondrial",
+    "nucleicos",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/ADN_lineal_segmento.svg": {
+   "title": "ADN lineal segmento",
+   "tags": [
+    "adn",
+    "lineal",
+    "nucleicos",
+    "segmento",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/ADN_monocatenario_ssDNA.svg": {
+   "title": "ADN monocatenario ssDNA",
+   "tags": [
+    "adn",
+    "monocatenario",
+    "nucleicos",
+    "ssdna",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/ADN_superenrollado.svg": {
+   "title": "ADN superenrollado",
+   "tags": [
+    "adn",
+    "nucleicos",
+    "superenrollado",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/ARN_circular_circRNA.svg": {
+   "title": "ARN circular circRNA",
+   "tags": [
+    "arn",
+    "circrna",
+    "circular",
+    "nucleicos",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/ARN_horquilla_miRNA.svg": {
+   "title": "ARN horquilla miRNA",
+   "tags": [
+    "arn",
+    "horquilla",
+    "mirna",
+    "nucleicos",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/ARN_transferencia_tRNA.svg": {
+   "title": "ARN transferencia tRNA",
+   "tags": [
+    "arn",
+    "nucleicos",
+    "transferencia",
+    "trna",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/ARNm_cap_poliA.svg": {
+   "title": "ARNm cap poliA",
+   "tags": [
+    "arnm",
+    "cap",
+    "nucleicos",
+    "polia",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/Acetilacion_histonas.svg": {
+   "title": "Acetilacion histonas",
+   "tags": [
+    "acetilacion",
+    "histonas",
+    "nucleicos",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/Antibody_RNA_Binding.svg": {
+   "title": "Antibody RNA Binding",
+   "tags": [
+    "antibody",
+    "rna",
+    "binding",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/CRISPR_Cas9.svg": {
+   "title": "CRISPR Cas9",
+   "tags": [
+    "crispr",
+    "cas9",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/CRISPR_Cas9_2.svg": {
+   "title": "CRISPR Cas9 2",
+   "tags": [
+    "crispr",
+    "cas9",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/Chromosome1.svg": {
+   "title": "Chromosome1",
+   "tags": [
+    "chromosome1",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/Chromosome2.svg": {
+   "title": "Chromosome2",
+   "tags": [
+    "chromosome2",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/Chromosome3.svg": {
+   "title": "Chromosome3",
+   "tags": [
+    "chromosome3",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/Cromosoma_telomeros.svg": {
+   "title": "Cromosoma telomeros",
+   "tags": [
+    "cromosoma",
+    "nucleicos",
+    "telomeros",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA1.svg": {
+   "title": "DNA1",
+   "tags": [
+    "dna1",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA1_1.svg": {
+   "title": "DNA1 1",
+   "tags": [
+    "dna1",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA1_2.svg": {
+   "title": "DNA1 2",
+   "tags": [
+    "dna1",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA1_3.svg": {
+   "title": "DNA1 3",
+   "tags": [
+    "dna1",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA1_Segment.svg": {
+   "title": "DNA1 Segment",
+   "tags": [
+    "dna1",
+    "segment",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA2.svg": {
+   "title": "DNA2",
+   "tags": [
+    "dna2",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA2_1.svg": {
+   "title": "DNA2 1",
+   "tags": [
+    "dna2",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA2_2.svg": {
+   "title": "DNA2 2",
+   "tags": [
+    "dna2",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA2_3.svg": {
+   "title": "DNA2 3",
+   "tags": [
+    "dna2",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA2_Segment.svg": {
+   "title": "DNA2 Segment",
+   "tags": [
+    "dna2",
+    "segment",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA3_1.svg": {
+   "title": "DNA3 1",
+   "tags": [
+    "dna3",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA3_2.svg": {
+   "title": "DNA3 2",
+   "tags": [
+    "dna3",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA3_3.svg": {
+   "title": "DNA3 3",
+   "tags": [
+    "dna3",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA3_Segment.svg": {
+   "title": "DNA3 Segment",
+   "tags": [
+    "dna3",
+    "segment",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_AForm_Compact.svg": {
+   "title": "DNA AForm Compact",
+   "tags": [
+    "dna",
+    "aform",
+    "compact",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_BForm_Horizontal_Wide.svg": {
+   "title": "DNA BForm Horizontal Wide",
+   "tags": [
+    "dna",
+    "bform",
+    "horizontal",
+    "wide",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_BForm_Vertical_3D.svg": {
+   "title": "DNA BForm Vertical 3D",
+   "tags": [
+    "dna",
+    "bform",
+    "vertical",
+    "3d",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_Chromatin_Beads_on_String.svg": {
+   "title": "DNA Chromatin Beads on String",
+   "tags": [
+    "dna",
+    "chromatin",
+    "beads",
+    "on",
+    "string",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_Circular_Relaxed_Plasmid.svg": {
+   "title": "DNA Circular Relaxed Plasmid",
+   "tags": [
+    "dna",
+    "circular",
+    "relaxed",
+    "plasmid",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_Curved_Arc_Path.svg": {
+   "title": "DNA Curved Arc Path",
+   "tags": [
+    "dna",
+    "curved",
+    "arc",
+    "path",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_Diagonal_Icon_Minimal.svg": {
+   "title": "DNA Diagonal Icon Minimal",
+   "tags": [
+    "dna",
+    "diagonal",
+    "icon",
+    "minimal",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_Double_Strand_Break.svg": {
+   "title": "DNA Double Strand Break",
+   "tags": [
+    "dna",
+    "double",
+    "strand",
+    "break",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_G_Quadruplex.svg": {
+   "title": "DNA G Quadruplex",
+   "tags": [
+    "dna",
+    "quadruplex",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_Hairpin.svg": {
+   "title": "DNA Hairpin",
+   "tags": [
+    "dna",
+    "hairpin",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_Histone1.svg": {
+   "title": "DNA Histone1",
+   "tags": [
+    "dna",
+    "histone1",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_Histone2.svg": {
+   "title": "DNA Histone2",
+   "tags": [
+    "dna",
+    "histone2",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_Holliday_Junction.svg": {
+   "title": "DNA Holliday Junction",
+   "tags": [
+    "dna",
+    "holliday",
+    "junction",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_Ladder_Flat_2D.svg": {
+   "title": "DNA Ladder Flat 2D",
+   "tags": [
+    "dna",
+    "ladder",
+    "flat",
+    "2d",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_Replication_Fork.svg": {
+   "title": "DNA Replication Fork",
+   "tags": [
+    "dna",
+    "replication",
+    "fork",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_Single_Stranded_ssDNA.svg": {
+   "title": "DNA Single Stranded ssDNA",
+   "tags": [
+    "dna",
+    "single",
+    "stranded",
+    "ssdna",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_Supercoiled_Plectonemic.svg": {
+   "title": "DNA Supercoiled Plectonemic",
+   "tags": [
+    "dna",
+    "supercoiled",
+    "plectonemic",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_Transcription_Bubble.svg": {
+   "title": "DNA Transcription Bubble",
+   "tags": [
+    "dna",
+    "transcription",
+    "bubble",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/DNA_ZForm_LeftHanded.svg": {
+   "title": "DNA ZForm LeftHanded",
+   "tags": [
+    "dna",
+    "zform",
+    "lefthanded",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/Dano_ADN_rotura_doble_hebra.svg": {
+   "title": "Dano ADN rotura doble hebra",
+   "tags": [
+    "adn",
+    "dano",
+    "doble",
+    "hebra",
+    "nucleicos",
+    "rotura",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/Fibra_cromatina_collar_perlas.svg": {
+   "title": "Fibra cromatina collar perlas",
+   "tags": [
+    "collar",
+    "cromatina",
+    "fibra",
+    "nucleicos",
+    "perlas",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/Gen_promotor_exones_intrones.svg": {
+   "title": "Gen promotor exones intrones",
+   "tags": [
+    "exones",
+    "gen",
+    "intrones",
+    "nucleicos",
+    "promotor",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/Guia_ARN_gRNA_CRISPR.svg": {
+   "title": "Guia ARN gRNA CRISPR",
+   "tags": [
+    "arn",
+    "crispr",
+    "grna",
+    "guia",
+    "nucleicos",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/Horquilla_replicacion_ADN.svg": {
+   "title": "Horquilla replicacion ADN",
+   "tags": [
+    "adn",
+    "horquilla",
+    "nucleicos",
+    "replicacion",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/Lecturas_secuenciacion_NGS.svg": {
+   "title": "Lecturas secuenciacion NGS",
+   "tags": [
+    "lecturas",
+    "ngs",
+    "nucleicos",
+    "secuenciacion",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/Metilacion_ADN.svg": {
+   "title": "Metilacion ADN",
+   "tags": [
+    "adn",
+    "metilacion",
+    "nucleicos",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/Nucleotido_estructura.svg": {
+   "title": "Nucleotido estructura",
+   "tags": [
+    "estructura",
+    "nucleicos",
+    "nucleotido",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/PCR_amplificacion_primers.svg": {
+   "title": "PCR amplificacion primers",
+   "tags": [
+    "amplificacion",
+    "nucleicos",
+    "pcr",
+    "primers",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/Par_bases_complementarias.svg": {
+   "title": "Par bases complementarias",
+   "tags": [
+    "bases",
+    "complementarias",
+    "nucleicos",
+    "par",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/Plasmid_Map_1.svg": {
+   "title": "Plasmid Map 1",
+   "tags": [
+    "plasmid",
+    "map",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/Plasmid_Map_2.svg": {
+   "title": "Plasmid Map 2",
+   "tags": [
+    "plasmid",
+    "map",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/Plasmid_Map_3.svg": {
+   "title": "Plasmid Map 3",
+   "tags": [
+    "plasmid",
+    "map",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/Plasmid_Map_4.svg": {
+   "title": "Plasmid Map 4",
+   "tags": [
+    "plasmid",
+    "map",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/Plasmid_Map_5.svg": {
+   "title": "Plasmid Map 5",
+   "tags": [
+    "plasmid",
+    "map",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/Plasmid_Recombinant_1_1.svg": {
+   "title": "Plasmid Recombinant 1 1",
+   "tags": [
+    "plasmid",
+    "recombinant",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/Plasmid_Recombinant_1_2.svg": {
+   "title": "Plasmid Recombinant 1 2",
+   "tags": [
+    "plasmid",
+    "recombinant",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/Plasmido_inserto_clonacion.svg": {
+   "title": "Plasmido inserto clonacion",
+   "tags": [
+    "clonacion",
+    "inserto",
+    "nucleicos",
+    "plasmido",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/Polirribosoma_traduccion.svg": {
+   "title": "Polirribosoma traduccion",
+   "tags": [
+    "nucleicos",
+    "polirribosoma",
+    "traduccion",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/RNA1.svg": {
+   "title": "RNA1",
+   "tags": [
+    "rna1",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/RNA_Sequencing.svg": {
+   "title": "RNA Sequencing",
+   "tags": [
+    "rna",
+    "sequencing",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/Sonda_fluorescente_hibridacion.svg": {
+   "title": "Sonda fluorescente hibridacion",
+   "tags": [
+    "fluorescente",
+    "hibridacion",
+    "nucleicos",
+    "sonda",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/Splicing_alternativo.svg": {
+   "title": "Splicing alternativo",
+   "tags": [
+    "alternativo",
+    "nucleicos",
+    "splicing",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/Vector_viral_genoma_ssRNA.svg": {
+   "title": "Vector viral genoma ssRNA",
+   "tags": [
+    "genoma",
+    "nucleicos",
+    "ssrna",
+    "vector",
+    "viral",
+    "ácidos"
+   ]
+  },
+  "Acidos_Nucleicos/gRNA1.svg": {
+   "title": "gRNA1",
+   "tags": [
+    "grna1",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Acidos_Nucleicos/gRNA2.svg": {
+   "title": "gRNA2",
+   "tags": [
+    "grna2",
+    "ácidos",
+    "nucleicos"
+   ]
+  },
+  "Anatomia_Humana/Alveolo_pulmonar_capilar.svg": {
+   "title": "Alveolo pulmonar capilar",
+   "tags": [
+    "alveolo",
+    "anatomía",
+    "capilar",
+    "humana",
+    "pulmonar"
+   ]
+  },
+  "Anatomia_Humana/Articulacion_rodilla_sinovial.svg": {
+   "title": "Articulacion rodilla sinovial",
+   "tags": [
+    "anatomía",
+    "articulacion",
+    "humana",
+    "rodilla",
+    "sinovial"
+   ]
+  },
+  "Anatomia_Humana/Blood_Capillaries_Cancer.svg": {
+   "title": "Blood Capillaries Cancer",
+   "tags": [
+    "blood",
+    "capillaries",
+    "cancer",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Blood_Capillaries_Normal.svg": {
+   "title": "Blood Capillaries Normal",
+   "tags": [
+    "blood",
+    "capillaries",
+    "normal",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Blood_Components_Centrifuged.svg": {
+   "title": "Blood Components Centrifuged",
+   "tags": [
+    "blood",
+    "components",
+    "centrifuged",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Blood_Heart_Chambers_Flow.svg": {
+   "title": "Blood Heart Chambers Flow",
+   "tags": [
+    "blood",
+    "heart",
+    "chambers",
+    "flow",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Blood_Vessel_Artery_Vein_Capillary.svg": {
+   "title": "Blood Vessel Artery Vein Capillary",
+   "tags": [
+    "blood",
+    "vessel",
+    "artery",
+    "vein",
+    "capillary",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Blood_Vessel_Atherosclerosis.svg": {
+   "title": "Blood Vessel Atherosclerosis",
+   "tags": [
+    "blood",
+    "vessel",
+    "atherosclerosis",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Blood_Vessel_Diagram1.svg": {
+   "title": "Blood Vessel Diagram1",
+   "tags": [
+    "blood",
+    "vessel",
+    "diagram1",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Bone_Long_Femur_Cutaway.svg": {
+   "title": "Bone Long Femur Cutaway",
+   "tags": [
+    "bone",
+    "long",
+    "femur",
+    "cutaway",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Bone_Microstructure_Osteon.svg": {
+   "title": "Bone Microstructure Osteon",
+   "tags": [
+    "bone",
+    "microstructure",
+    "osteon",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Bone_Remodeling_Cells.svg": {
+   "title": "Bone Remodeling Cells",
+   "tags": [
+    "bone",
+    "remodeling",
+    "cells",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Bone_Ribcage_Sternum.svg": {
+   "title": "Bone Ribcage Sternum",
+   "tags": [
+    "bone",
+    "ribcage",
+    "sternum",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Bone_Skull_Lateral.svg": {
+   "title": "Bone Skull Lateral",
+   "tags": [
+    "bone",
+    "skull",
+    "lateral",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Bone_Synovial_Joint_Knee.svg": {
+   "title": "Bone Synovial Joint Knee",
+   "tags": [
+    "bone",
+    "synovial",
+    "joint",
+    "knee",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Bone_Vertebral_Column.svg": {
+   "title": "Bone Vertebral Column",
+   "tags": [
+    "bone",
+    "vertebral",
+    "column",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Cabeza_humana_perfil_cerebro.svg": {
+   "title": "Cabeza humana perfil cerebro",
+   "tags": [
+    "anatomía",
+    "cabeza",
+    "cerebro",
+    "humana",
+    "perfil"
+   ]
+  },
+  "Anatomia_Humana/Capilar_intercambio_tisular.svg": {
+   "title": "Capilar intercambio tisular",
+   "tags": [
+    "anatomía",
+    "capilar",
+    "humana",
+    "intercambio",
+    "tisular"
+   ]
+  },
+  "Anatomia_Humana/Cerebro_corte_sagital.svg": {
+   "title": "Cerebro corte sagital",
+   "tags": [
+    "anatomía",
+    "cerebro",
+    "corte",
+    "humana",
+    "sagital"
+   ]
+  },
+  "Anatomia_Humana/Circulatory_Arterial_System_Full.svg": {
+   "title": "Circulatory Arterial System Full",
+   "tags": [
+    "circulatory",
+    "arterial",
+    "system",
+    "full",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Circulatory_Double_Loop_Diagram.svg": {
+   "title": "Circulatory Double Loop Diagram",
+   "tags": [
+    "circulatory",
+    "double",
+    "loop",
+    "diagram",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Circulatory_System_Human_Full.svg": {
+   "title": "Circulatory System Human Full",
+   "tags": [
+    "circulatory",
+    "system",
+    "human",
+    "full",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Circulatory_Venous_System_Full.svg": {
+   "title": "Circulatory Venous System Full",
+   "tags": [
+    "circulatory",
+    "venous",
+    "system",
+    "full",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Colon_intestino_grueso.svg": {
+   "title": "Colon intestino grueso",
+   "tags": [
+    "anatomía",
+    "colon",
+    "grueso",
+    "humana",
+    "intestino"
+   ]
+  },
+  "Anatomia_Humana/Diente_anatomico_corte.svg": {
+   "title": "Diente anatomico corte",
+   "tags": [
+    "anatomico",
+    "anatomía",
+    "corte",
+    "diente",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Estomago.svg": {
+   "title": "Estomago",
+   "tags": [
+    "anatomía",
+    "estomago",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Hueso_largo_medula_osea.svg": {
+   "title": "Hueso largo medula osea",
+   "tags": [
+    "anatomía",
+    "hueso",
+    "humana",
+    "largo",
+    "medula",
+    "osea"
+   ]
+  },
+  "Anatomia_Humana/Lymph_Node_CrossSection.svg": {
+   "title": "Lymph Node CrossSection",
+   "tags": [
+    "lymph",
+    "node",
+    "crosssection",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Lymphatic_Drainage_Capillary_Bed.svg": {
+   "title": "Lymphatic Drainage Capillary Bed",
+   "tags": [
+    "lymphatic",
+    "drainage",
+    "capillary",
+    "bed",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Lymphatic_Peyers_Patch.svg": {
+   "title": "Lymphatic Peyers Patch",
+   "tags": [
+    "lymphatic",
+    "peyers",
+    "patch",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Lymphatic_System_Human_Full.svg": {
+   "title": "Lymphatic System Human Full",
+   "tags": [
+    "lymphatic",
+    "system",
+    "human",
+    "full",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Lymphatic_Thymus.svg": {
+   "title": "Lymphatic Thymus",
+   "tags": [
+    "lymphatic",
+    "thymus",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Lymphatic_Upper_Torso_Detailed.svg": {
+   "title": "Lymphatic Upper Torso Detailed",
+   "tags": [
+    "lymphatic",
+    "upper",
+    "torso",
+    "detailed",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Lymphatic_Vessel_Valve.svg": {
+   "title": "Lymphatic Vessel Valve",
+   "tags": [
+    "lymphatic",
+    "vessel",
+    "valve",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Medula_espinal_corte.svg": {
+   "title": "Medula espinal corte",
+   "tags": [
+    "anatomía",
+    "corte",
+    "espinal",
+    "humana",
+    "medula"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Female_Front.svg": {
+   "title": "Model Human Female Front",
+   "tags": [
+    "model",
+    "human",
+    "female",
+    "front",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Female_Profile_Side_Full.svg": {
+   "title": "Model Human Female Profile Side Full",
+   "tags": [
+    "model",
+    "human",
+    "female",
+    "profile",
+    "side",
+    "full",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Full_Body_Organs.svg": {
+   "title": "Model Human Full Body Organs",
+   "tags": [
+    "model",
+    "human",
+    "full",
+    "body",
+    "organs",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Head_Brain_Lateral_Overlay.svg": {
+   "title": "Model Human Head Brain Lateral Overlay",
+   "tags": [
+    "model",
+    "human",
+    "head",
+    "brain",
+    "lateral",
+    "overlay",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Head_Female_Profile.svg": {
+   "title": "Model Human Head Female Profile",
+   "tags": [
+    "model",
+    "human",
+    "head",
+    "female",
+    "profile",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Head_Male_Profile.svg": {
+   "title": "Model Human Head Male Profile",
+   "tags": [
+    "model",
+    "human",
+    "head",
+    "male",
+    "profile",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Head_Profile_Blank.svg": {
+   "title": "Model Human Head Profile Blank",
+   "tags": [
+    "model",
+    "human",
+    "head",
+    "profile",
+    "blank",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Head_Salivary_Glands.svg": {
+   "title": "Model Human Head Salivary Glands",
+   "tags": [
+    "model",
+    "human",
+    "head",
+    "salivary",
+    "glands",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Pair_Front_Male_Female.svg": {
+   "title": "Model Human Pair Front Male Female",
+   "tags": [
+    "model",
+    "human",
+    "pair",
+    "front",
+    "male",
+    "female",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Pair_Side_Male_Female.svg": {
+   "title": "Model Human Pair Side Male Female",
+   "tags": [
+    "model",
+    "human",
+    "pair",
+    "side",
+    "male",
+    "female",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Profile_Side_Full.svg": {
+   "title": "Model Human Profile Side Full",
+   "tags": [
+    "model",
+    "human",
+    "profile",
+    "side",
+    "full",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Silhouette_Front.svg": {
+   "title": "Model Human Silhouette Front",
+   "tags": [
+    "model",
+    "human",
+    "silhouette",
+    "front",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Torso_Female_Front.svg": {
+   "title": "Model Human Torso Female Front",
+   "tags": [
+    "model",
+    "human",
+    "torso",
+    "female",
+    "front",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Torso_Female_Side.svg": {
+   "title": "Model Human Torso Female Side",
+   "tags": [
+    "model",
+    "human",
+    "torso",
+    "female",
+    "side",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Torso_Internal.svg": {
+   "title": "Model Human Torso Internal",
+   "tags": [
+    "model",
+    "human",
+    "torso",
+    "internal",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Torso_Male_Front.svg": {
+   "title": "Model Human Torso Male Front",
+   "tags": [
+    "model",
+    "human",
+    "torso",
+    "male",
+    "front",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Model_Human_Torso_Male_Side.svg": {
+   "title": "Model Human Torso Male Side",
+   "tags": [
+    "model",
+    "human",
+    "torso",
+    "male",
+    "side",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Musculo_esqueletico_tendon.svg": {
+   "title": "Musculo esqueletico tendon",
+   "tags": [
+    "anatomía",
+    "esqueletico",
+    "humana",
+    "musculo",
+    "tendon"
+   ]
+  },
+  "Anatomia_Humana/Nefrona_glomerulo.svg": {
+   "title": "Nefrona glomerulo",
+   "tags": [
+    "anatomía",
+    "glomerulo",
+    "humana",
+    "nefrona"
+   ]
+  },
+  "Anatomia_Humana/Oido_interno_coclea.svg": {
+   "title": "Oido interno coclea",
+   "tags": [
+    "anatomía",
+    "coclea",
+    "humana",
+    "interno",
+    "oido"
+   ]
+  },
+  "Anatomia_Humana/Ojo_anatomico_corte.svg": {
+   "title": "Ojo anatomico corte",
+   "tags": [
+    "anatomico",
+    "anatomía",
+    "corte",
+    "humana",
+    "ojo"
+   ]
+  },
+  "Anatomia_Humana/Organ_Bladder_Urinary.svg": {
+   "title": "Organ Bladder Urinary",
+   "tags": [
+    "organ",
+    "bladder",
+    "urinary",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Brain_Coronal.svg": {
+   "title": "Organ Brain Coronal",
+   "tags": [
+    "organ",
+    "brain",
+    "coronal",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Brain_Lateral.svg": {
+   "title": "Organ Brain Lateral",
+   "tags": [
+    "organ",
+    "brain",
+    "lateral",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Colon_Detailed.svg": {
+   "title": "Organ Colon Detailed",
+   "tags": [
+    "organ",
+    "colon",
+    "detailed",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Ear_Anatomy.svg": {
+   "title": "Organ Ear Anatomy",
+   "tags": [
+    "organ",
+    "ear",
+    "anatomy",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Esophagus_Stomach_Duodenum.svg": {
+   "title": "Organ Esophagus Stomach Duodenum",
+   "tags": [
+    "organ",
+    "esophagus",
+    "stomach",
+    "duodenum",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Eye_CrossSection.svg": {
+   "title": "Organ Eye CrossSection",
+   "tags": [
+    "organ",
+    "eye",
+    "crosssection",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Gallbladder_Bile_Ducts.svg": {
+   "title": "Organ Gallbladder Bile Ducts",
+   "tags": [
+    "organ",
+    "gallbladder",
+    "bile",
+    "ducts",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Heart_Anatomy.svg": {
+   "title": "Organ Heart Anatomy",
+   "tags": [
+    "organ",
+    "heart",
+    "anatomy",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Intestines.svg": {
+   "title": "Organ Intestines",
+   "tags": [
+    "organ",
+    "intestines",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Kidney_CrossSection.svg": {
+   "title": "Organ Kidney CrossSection",
+   "tags": [
+    "organ",
+    "kidney",
+    "crosssection",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Liver_Gallbladder.svg": {
+   "title": "Organ Liver Gallbladder",
+   "tags": [
+    "organ",
+    "liver",
+    "gallbladder",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Lungs_Trachea.svg": {
+   "title": "Organ Lungs Trachea",
+   "tags": [
+    "organ",
+    "lungs",
+    "trachea",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Mouth_Tongue_Pharynx.svg": {
+   "title": "Organ Mouth Tongue Pharynx",
+   "tags": [
+    "organ",
+    "mouth",
+    "tongue",
+    "pharynx",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Pancreas.svg": {
+   "title": "Organ Pancreas",
+   "tags": [
+    "organ",
+    "pancreas",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Respiratory_Bust_Lungs_Trachea.svg": {
+   "title": "Organ Respiratory Bust Lungs Trachea",
+   "tags": [
+    "organ",
+    "respiratory",
+    "bust",
+    "lungs",
+    "trachea",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Skin_CrossSection.svg": {
+   "title": "Organ Skin CrossSection",
+   "tags": [
+    "organ",
+    "skin",
+    "crosssection",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Spleen.svg": {
+   "title": "Organ Spleen",
+   "tags": [
+    "organ",
+    "spleen",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Stomach.svg": {
+   "title": "Organ Stomach",
+   "tags": [
+    "organ",
+    "stomach",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Thyroid_Gland.svg": {
+   "title": "Organ Thyroid Gland",
+   "tags": [
+    "organ",
+    "thyroid",
+    "gland",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Tooth_CrossSection.svg": {
+   "title": "Organ Tooth CrossSection",
+   "tags": [
+    "organ",
+    "tooth",
+    "crosssection",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Urinary_System_Full.svg": {
+   "title": "Organ Urinary System Full",
+   "tags": [
+    "organ",
+    "urinary",
+    "system",
+    "full",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Organ_Uterus_Ovaries.svg": {
+   "title": "Organ Uterus Ovaries",
+   "tags": [
+    "organ",
+    "uterus",
+    "ovaries",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Pancreas.svg": {
+   "title": "Pancreas",
+   "tags": [
+    "anatomía",
+    "humana",
+    "pancreas"
+   ]
+  },
+  "Anatomia_Humana/Piel_capas_corte.svg": {
+   "title": "Piel capas corte",
+   "tags": [
+    "anatomía",
+    "capas",
+    "corte",
+    "humana",
+    "piel"
+   ]
+  },
+  "Anatomia_Humana/Placenta_cordon_umbilical.svg": {
+   "title": "Placenta cordon umbilical",
+   "tags": [
+    "anatomía",
+    "cordon",
+    "humana",
+    "placenta",
+    "umbilical"
+   ]
+  },
+  "Anatomia_Humana/Silueta_humana_cuerpo_completo.svg": {
+   "title": "Silueta humana cuerpo completo",
+   "tags": [
+    "anatomía",
+    "completo",
+    "cuerpo",
+    "humana",
+    "silueta"
+   ]
+  },
+  "Anatomia_Humana/Sistema_linfatico_humano.svg": {
+   "title": "Sistema linfatico humano",
+   "tags": [
+    "anatomía",
+    "humana",
+    "humano",
+    "linfatico",
+    "sistema"
+   ]
+  },
+  "Anatomia_Humana/Skeletal_System_Human_Full.svg": {
+   "title": "Skeletal System Human Full",
+   "tags": [
+    "skeletal",
+    "system",
+    "human",
+    "full",
+    "anatomía",
+    "humana"
+   ]
+  },
+  "Anatomia_Humana/Tiroides.svg": {
+   "title": "Tiroides",
+   "tags": [
+    "anatomía",
+    "humana",
+    "tiroides"
+   ]
+  },
+  "Anatomia_Humana/Torso_humano_organos.svg": {
+   "title": "Torso humano organos",
+   "tags": [
+    "anatomía",
+    "humana",
+    "humano",
+    "organos",
+    "torso"
+   ]
+  },
+  "Anatomia_Humana/Utero_ovarios.svg": {
+   "title": "Utero ovarios",
+   "tags": [
+    "anatomía",
+    "humana",
+    "ovarios",
+    "utero"
+   ]
+  },
+  "Anatomia_Humana/Vejiga_urinaria.svg": {
+   "title": "Vejiga urinaria",
+   "tags": [
+    "anatomía",
+    "humana",
+    "urinaria",
+    "vejiga"
+   ]
+  },
+  "Anatomia_Humana/Vesicula_biliar_conductos.svg": {
+   "title": "Vesicula biliar conductos",
+   "tags": [
+    "anatomía",
+    "biliar",
+    "conductos",
+    "humana",
+    "vesicula"
+   ]
+  },
+  "Anticuerpos/Antibody.svg": {
+   "title": "Antibody",
+   "tags": [
+    "antibody",
+    "anticuerpos"
+   ]
+  },
+  "Anticuerpos/Antibody_and_Receptor.svg": {
+   "title": "Antibody and Receptor",
+   "tags": [
+    "antibody",
+    "and",
+    "receptor",
+    "anticuerpos"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_BiTE.svg": {
+   "title": "Anticuerpo BiTE (Bispecific T-cell Engager)",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "bispecific",
+    "bite",
+    "cell",
+    "engager",
+    "t"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_IgA_dimerico.svg": {
+   "title": "Anticuerpo IgA dimérico secretor",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "dimerico",
+    "dimérico",
+    "iga",
+    "secretor"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_IgA_monomero.svg": {
+   "title": "Anticuerpo IgA monomérico",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "iga",
+    "monomero",
+    "monomérico"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_IgD.svg": {
+   "title": "Anticuerpo IgD",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "igd"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_IgE.svg": {
+   "title": "Anticuerpo IgE",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "ige"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_IgG.svg": {
+   "title": "Anticuerpo IgG",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "igg"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_IgG3_bisagra_larga.svg": {
+   "title": "Anticuerpo IgG3 con bisagra larga",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "bisagra",
+    "con",
+    "igg3",
+    "larga"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_IgG_purpura.svg": {
+   "title": "Anticuerpo IgG",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "igg",
+    "purpura"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_IgM_azul.svg": {
+   "title": "Anticuerpo IgM pentamérico",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "azul",
+    "igm",
+    "pentamérico"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_IgM_pentamero.svg": {
+   "title": "Anticuerpo IgM pentamérico",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "igm",
+    "pentamero",
+    "pentamérico"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_biespecifico.svg": {
+   "title": "Anticuerpo biespecífico",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "biespecifico",
+    "biespecífico"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_conjugado_ADC.svg": {
+   "title": "Anticuerpo conjugado a fármaco (ADC)",
+   "tags": [
+    "a",
+    "adc",
+    "anticuerpo",
+    "anticuerpos",
+    "conjugado",
+    "fármaco"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_enzima_HRP.svg": {
+   "title": "Anticuerpo conjugado a enzima HRP",
+   "tags": [
+    "a",
+    "anticuerpo",
+    "anticuerpos",
+    "conjugado",
+    "enzima",
+    "hrp"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_fluoroforo_APC_violeta.svg": {
+   "title": "Anticuerpo fluoroforo APC violeta",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "apc",
+    "fluoroforo",
+    "violeta"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_fluoroforo_Alexa488_verde.svg": {
+   "title": "Anticuerpo fluoroforo Alexa488 verde",
+   "tags": [
+    "alexa488",
+    "anticuerpo",
+    "anticuerpos",
+    "fluoroforo",
+    "verde"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_fluoroforo_FITC.svg": {
+   "title": "Anticuerpo marcado con fluoróforo",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "con",
+    "fitc",
+    "fluoroforo",
+    "fluoróforo",
+    "marcado"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_fluoroforo_PE_rojo.svg": {
+   "title": "Anticuerpo fluoroforo PE rojo",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "fluoroforo",
+    "pe",
+    "rojo"
+   ]
+  },
+  "Anticuerpos/Anticuerpo_secundario_fluorescente.svg": {
+   "title": "Anticuerpo secundario fluorescente",
+   "tags": [
+    "anticuerpo",
+    "anticuerpos",
+    "fluorescente",
+    "secundario"
+   ]
+  },
+  "Anticuerpos/Fragmento_Fab.svg": {
+   "title": "Fragmento Fab",
+   "tags": [
+    "anticuerpos",
+    "fab",
+    "fragmento"
+   ]
+  },
+  "Anticuerpos/Fragmento_Fab2.svg": {
+   "title": "Fragmento F(ab')2",
+   "tags": [
+    "2",
+    "ab'",
+    "anticuerpos",
+    "f",
+    "fab2",
+    "fragmento"
+   ]
+  },
+  "Anticuerpos/Fragmento_Fc.svg": {
+   "title": "Fragmento Fc",
+   "tags": [
+    "anticuerpos",
+    "fc",
+    "fragmento"
+   ]
+  },
+  "Anticuerpos/Fragmento_scFv.svg": {
+   "title": "Fragmento scFv",
+   "tags": [
+    "anticuerpos",
+    "fragmento",
+    "scfv"
+   ]
+  },
+  "Anticuerpos/Nanocuerpo_VHH.svg": {
+   "title": "Nanocuerpo VHH",
+   "tags": [
+    "anticuerpos",
+    "nanocuerpo",
+    "vhh"
+   ]
+  },
+  "Biomoji/Biomoji_ADN_sonriente.svg": {
+   "title": "Biomoji ADN sonriente",
+   "tags": [
+    "adn",
+    "biomoji",
+    "sonriente"
+   ]
+  },
+  "Biomoji/Biomoji_anticuerpo_superheroe.svg": {
+   "title": "Biomoji anticuerpo superheroe",
+   "tags": [
+    "anticuerpo",
+    "biomoji",
+    "superheroe"
+   ]
+  },
+  "Biomoji/Biomoji_bacteria_simpatica.svg": {
+   "title": "Biomoji bacteria simpatica",
+   "tags": [
+    "bacteria",
+    "biomoji",
+    "simpatica"
+   ]
+  },
+  "Biomoji/Biomoji_celula_dormida.svg": {
+   "title": "Biomoji celula dormida",
+   "tags": [
+    "biomoji",
+    "celula",
+    "dormida"
+   ]
+  },
+  "Biomoji/Biomoji_celula_estresada.svg": {
+   "title": "Biomoji celula estresada",
+   "tags": [
+    "biomoji",
+    "celula",
+    "estresada"
+   ]
+  },
+  "Biomoji/Biomoji_celula_feliz.svg": {
+   "title": "Biomoji celula feliz",
+   "tags": [
+    "biomoji",
+    "celula",
+    "feliz"
+   ]
+  },
+  "Biomoji/Biomoji_celula_sorprendida.svg": {
+   "title": "Biomoji celula sorprendida",
+   "tags": [
+    "biomoji",
+    "celula",
+    "sorprendida"
+   ]
+  },
+  "Biomoji/Biomoji_cerebro_idea.svg": {
+   "title": "Biomoji cerebro idea",
+   "tags": [
+    "biomoji",
+    "cerebro",
+    "idea"
+   ]
+  },
+  "Biomoji/Biomoji_corazon_sano.svg": {
+   "title": "Biomoji corazon sano",
+   "tags": [
+    "biomoji",
+    "corazon",
+    "sano"
+   ]
+  },
+  "Biomoji/Biomoji_macrofago_hambriento.svg": {
+   "title": "Biomoji macrofago hambriento",
+   "tags": [
+    "biomoji",
+    "hambriento",
+    "macrofago"
+   ]
+  },
+  "Biomoji/Biomoji_matraz_eureka.svg": {
+   "title": "Biomoji matraz eureka",
+   "tags": [
+    "biomoji",
+    "eureka",
+    "matraz"
+   ]
+  },
+  "Biomoji/Biomoji_mitocondria_energia.svg": {
+   "title": "Biomoji mitocondria energia",
+   "tags": [
+    "biomoji",
+    "energia",
+    "mitocondria"
+   ]
+  },
+  "Biomoji/Biomoji_raton_cientifico.svg": {
+   "title": "Biomoji raton cientifico",
+   "tags": [
+    "biomoji",
+    "cientifico",
+    "raton"
+   ]
+  },
+  "Biomoji/Biomoji_virus_travieso.svg": {
+   "title": "Biomoji virus travieso",
+   "tags": [
+    "biomoji",
+    "travieso",
+    "virus"
+   ]
+  },
+  "Botanica_y_Agricultura/Abeja_polinizador.svg": {
+   "title": "Abeja polinizador",
+   "tags": [
+    "abeja",
+    "agricultura",
+    "botánica",
+    "polinizador",
+    "y"
+   ]
+  },
+  "Botanica_y_Agricultura/Corte_hoja_mesofilo.svg": {
+   "title": "Corte hoja mesofilo",
+   "tags": [
+    "agricultura",
+    "botánica",
+    "corte",
+    "hoja",
+    "mesofilo",
+    "y"
+   ]
+  },
+  "Botanica_y_Agricultura/Espiga_trigo_cereal.svg": {
+   "title": "Espiga trigo cereal",
+   "tags": [
+    "agricultura",
+    "botánica",
+    "cereal",
+    "espiga",
+    "trigo",
+    "y"
+   ]
+  },
+  "Botanica_y_Agricultura/Flor_anatomia_polinizacion.svg": {
+   "title": "Flor anatomia polinizacion",
+   "tags": [
+    "agricultura",
+    "anatomia",
+    "botánica",
+    "flor",
+    "polinizacion",
+    "y"
+   ]
+  },
+  "Botanica_y_Agricultura/Gota_agua_riego.svg": {
+   "title": "Gota agua riego",
+   "tags": [
+    "agricultura",
+    "agua",
+    "botánica",
+    "gota",
+    "riego",
+    "y"
+   ]
+  },
+  "Botanica_y_Agricultura/Hoja_vegetal_nervaduras.svg": {
+   "title": "Hoja vegetal nervaduras",
+   "tags": [
+    "agricultura",
+    "botánica",
+    "hoja",
+    "nervaduras",
+    "vegetal",
+    "y"
+   ]
+  },
+  "Botanica_y_Agricultura/Invernadero_agricola.svg": {
+   "title": "Invernadero agricola",
+   "tags": [
+    "agricola",
+    "agricultura",
+    "botánica",
+    "invernadero",
+    "y"
+   ]
+  },
+  "Botanica_y_Agricultura/Mazorca_maiz_Zea_mays.svg": {
+   "title": "Mazorca maiz Zea mays",
+   "tags": [
+    "agricultura",
+    "botánica",
+    "maiz",
+    "mays",
+    "mazorca",
+    "y",
+    "zea"
+   ]
+  },
+  "Botanica_y_Agricultura/Perfil_suelo_rizosfera.svg": {
+   "title": "Perfil suelo rizosfera",
+   "tags": [
+    "agricultura",
+    "botánica",
+    "perfil",
+    "rizosfera",
+    "suelo",
+    "y"
+   ]
+  },
+  "Botanica_y_Agricultura/Planta_Arabidopsis_roseta.svg": {
+   "title": "Planta Arabidopsis roseta",
+   "tags": [
+    "agricultura",
+    "arabidopsis",
+    "botánica",
+    "planta",
+    "roseta",
+    "y"
+   ]
+  },
+  "Botanica_y_Agricultura/Planta_en_maceta_experimento.svg": {
+   "title": "Planta en maceta experimento",
+   "tags": [
+    "agricultura",
+    "botánica",
+    "en",
+    "experimento",
+    "maceta",
+    "planta",
+    "y"
+   ]
+  },
+  "Botanica_y_Agricultura/Raiz_sistema_radicular.svg": {
+   "title": "Raiz sistema radicular",
+   "tags": [
+    "agricultura",
+    "botánica",
+    "radicular",
+    "raiz",
+    "sistema",
+    "y"
+   ]
+  },
+  "Botanica_y_Agricultura/Semilla_germinacion_plantula.svg": {
+   "title": "Semilla germinacion plantula",
+   "tags": [
+    "agricultura",
+    "botánica",
+    "germinacion",
+    "plantula",
+    "semilla",
+    "y"
+   ]
+  },
+  "Botanica_y_Agricultura/Sol_fotosintesis_luz.svg": {
+   "title": "Sol fotosintesis luz",
+   "tags": [
+    "agricultura",
+    "botánica",
+    "fotosintesis",
+    "luz",
+    "sol",
+    "y"
+   ]
+  },
+  "Celulas/Adipocito_blanco.svg": {
+   "title": "Adipocito blanco",
+   "tags": [
+    "adipocito",
+    "blanco",
+    "células"
+   ]
+  },
+  "Celulas/Adipocito_pardo.svg": {
+   "title": "Adipocito pardo",
+   "tags": [
+    "adipocito",
+    "células",
+    "pardo"
+   ]
+  },
+  "Celulas/Animal_Cell_Drawing.svg": {
+   "title": "Animal Cell Drawing",
+   "tags": [
+    "animal",
+    "cell",
+    "drawing",
+    "células"
+   ]
+  },
+  "Celulas/Astrocito.svg": {
+   "title": "Astrocito",
+   "tags": [
+    "astrocito",
+    "células"
+   ]
+  },
+  "Celulas/Basofilo.svg": {
+   "title": "Basófilo",
+   "tags": [
+    "basofilo",
+    "basófilo",
+    "células"
+   ]
+  },
+  "Celulas/Blastocisto.svg": {
+   "title": "Blastocisto",
+   "tags": [
+    "blastocisto",
+    "células"
+   ]
+  },
+  "Celulas/Cardiomiocito.svg": {
+   "title": "Cardiomiocito",
+   "tags": [
+    "cardiomiocito",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Activated_Fibroblast.svg": {
+   "title": "Cell Activated Fibroblast",
+   "tags": [
+    "cell",
+    "activated",
+    "fibroblast",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Almond.svg": {
+   "title": "Cell Almond",
+   "tags": [
+    "cell",
+    "almond",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Asymmetrical1.svg": {
+   "title": "Cell Asymmetrical1",
+   "tags": [
+    "cell",
+    "asymmetrical1",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Asymmetrical2.svg": {
+   "title": "Cell Asymmetrical2",
+   "tags": [
+    "cell",
+    "asymmetrical2",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Asymmetrical3.svg": {
+   "title": "Cell Asymmetrical3",
+   "tags": [
+    "cell",
+    "asymmetrical3",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Asymmetrical4.svg": {
+   "title": "Cell Asymmetrical4",
+   "tags": [
+    "cell",
+    "asymmetrical4",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Asymmetrical5.svg": {
+   "title": "Cell Asymmetrical5",
+   "tags": [
+    "cell",
+    "asymmetrical5",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Asymmetrical_Hard_Edge.svg": {
+   "title": "Cell Asymmetrical Hard Edge",
+   "tags": [
+    "cell",
+    "asymmetrical",
+    "hard",
+    "edge",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Basophil.svg": {
+   "title": "Cell Basophil",
+   "tags": [
+    "cell",
+    "basophil",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Cilia1.svg": {
+   "title": "Cell Cilia1",
+   "tags": [
+    "cell",
+    "cilia1",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Cilia2.svg": {
+   "title": "Cell Cilia2",
+   "tags": [
+    "cell",
+    "cilia2",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Circle.svg": {
+   "title": "Cell Circle",
+   "tags": [
+    "cell",
+    "circle",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Circle2.svg": {
+   "title": "Cell Circle2",
+   "tags": [
+    "cell",
+    "circle2",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Dendritic1.svg": {
+   "title": "Cell Dendritic1",
+   "tags": [
+    "cell",
+    "dendritic1",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Dendritic2.svg": {
+   "title": "Cell Dendritic2",
+   "tags": [
+    "cell",
+    "dendritic2",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Dendritic3.svg": {
+   "title": "Cell Dendritic3",
+   "tags": [
+    "cell",
+    "dendritic3",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Dendritic_Immature.svg": {
+   "title": "Cell Dendritic Immature",
+   "tags": [
+    "cell",
+    "dendritic",
+    "immature",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Ellipse1.svg": {
+   "title": "Cell Ellipse1",
+   "tags": [
+    "cell",
+    "ellipse1",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Ellipse2.svg": {
+   "title": "Cell Ellipse2",
+   "tags": [
+    "cell",
+    "ellipse2",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Endothelium1.svg": {
+   "title": "Cell Endothelium1",
+   "tags": [
+    "cell",
+    "endothelium1",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Endothelium2.svg": {
+   "title": "Cell Endothelium2",
+   "tags": [
+    "cell",
+    "endothelium2",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Endothelium_Blood_Vessel.svg": {
+   "title": "Cell Endothelium Blood Vessel",
+   "tags": [
+    "cell",
+    "endothelium",
+    "blood",
+    "vessel",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Eosinophil.svg": {
+   "title": "Cell Eosinophil",
+   "tags": [
+    "cell",
+    "eosinophil",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Fibroblast.svg": {
+   "title": "Cell Fibroblast",
+   "tags": [
+    "cell",
+    "fibroblast",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Long_Branches.svg": {
+   "title": "Cell Long Branches",
+   "tags": [
+    "cell",
+    "long",
+    "branches",
+    "células"
+   ]
+  },
+  "Celulas/Cell_MDSC.svg": {
+   "title": "Cell MDSC",
+   "tags": [
+    "cell",
+    "mdsc",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Macrophage.svg": {
+   "title": "Cell Macrophage",
+   "tags": [
+    "cell",
+    "macrophage",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Macrophage_Short_Branches.svg": {
+   "title": "Cell Macrophage Short Branches",
+   "tags": [
+    "cell",
+    "macrophage",
+    "short",
+    "branches",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Medium_Branches.svg": {
+   "title": "Cell Medium Branches",
+   "tags": [
+    "cell",
+    "medium",
+    "branches",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Microglia.svg": {
+   "title": "Cell Microglia",
+   "tags": [
+    "cell",
+    "microglia",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Muscle_Cardiac.svg": {
+   "title": "Cell Muscle Cardiac",
+   "tags": [
+    "cell",
+    "muscle",
+    "cardiac",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Muscle_Striated.svg": {
+   "title": "Cell Muscle Striated",
+   "tags": [
+    "cell",
+    "muscle",
+    "striated",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Myoblast.svg": {
+   "title": "Cell Myoblast",
+   "tags": [
+    "cell",
+    "myoblast",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Neuron1.svg": {
+   "title": "Cell Neuron1",
+   "tags": [
+    "cell",
+    "neuron1",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Neuron2.svg": {
+   "title": "Cell Neuron2",
+   "tags": [
+    "cell",
+    "neuron2",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Neuron3.svg": {
+   "title": "Cell Neuron3",
+   "tags": [
+    "cell",
+    "neuron3",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Neuron4.svg": {
+   "title": "Cell Neuron4",
+   "tags": [
+    "cell",
+    "neuron4",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Neuron5.svg": {
+   "title": "Cell Neuron5",
+   "tags": [
+    "cell",
+    "neuron5",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Neuron_Developing.svg": {
+   "title": "Cell Neuron Developing",
+   "tags": [
+    "cell",
+    "neuron",
+    "developing",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Neutrophil.svg": {
+   "title": "Cell Neutrophil",
+   "tags": [
+    "cell",
+    "neutrophil",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Oligodendrocyte.svg": {
+   "title": "Cell Oligodendrocyte",
+   "tags": [
+    "cell",
+    "oligodendrocyte",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Osteoclast.svg": {
+   "title": "Cell Osteoclast",
+   "tags": [
+    "cell",
+    "osteoclast",
+    "células"
+   ]
+  },
+  "Celulas/Cell_PMN_MDSC.svg": {
+   "title": "Cell PMN MDSC",
+   "tags": [
+    "cell",
+    "pmn",
+    "mdsc",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Red_Blood_Cell1.svg": {
+   "title": "Cell Red Blood Cell1",
+   "tags": [
+    "cell",
+    "red",
+    "blood",
+    "cell1",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Red_Blood_Cell2.svg": {
+   "title": "Cell Red Blood Cell2",
+   "tags": [
+    "cell",
+    "red",
+    "blood",
+    "cell2",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Round_Rectangle1.svg": {
+   "title": "Cell Round Rectangle1",
+   "tags": [
+    "cell",
+    "round",
+    "rectangle1",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Round_Rectangle2.svg": {
+   "title": "Cell Round Rectangle2",
+   "tags": [
+    "cell",
+    "round",
+    "rectangle2",
+    "células"
+   ]
+  },
+  "Celulas/Cell_Round_Rectangle3.svg": {
+   "title": "Cell Round Rectangle3",
+   "tags": [
+    "cell",
+    "round",
+    "rectangle3",
+    "células"
+   ]
+  },
+  "Celulas/Celula_CAR_T.svg": {
+   "title": "Célula CAR-T",
+   "tags": [
+    "car",
+    "celula",
+    "célula",
+    "células",
+    "t"
+   ]
+  },
+  "Celulas/Celula_NK.svg": {
+   "title": "Célula Natural Killer (NK)",
+   "tags": [
+    "celula",
+    "célula",
+    "células",
+    "killer",
+    "natural",
+    "nk"
+   ]
+  },
+  "Celulas/Celula_NK_25D.svg": {
+   "title": "Célula Natural Killer (NK)",
+   "tags": [
+    "25d",
+    "celula",
+    "célula",
+    "células",
+    "killer",
+    "natural",
+    "nk"
+   ]
+  },
+  "Celulas/Celula_NK_editable.svg": {
+   "title": "Célula NK (editable)",
+   "tags": [
+    "celula",
+    "célula",
+    "células",
+    "editable",
+    "nk"
+   ]
+  },
+  "Celulas/Celula_Purkinje.svg": {
+   "title": "Celula Purkinje",
+   "tags": [
+    "celula",
+    "células",
+    "purkinje"
+   ]
+  },
+  "Celulas/Celula_T_reguladora_Treg.svg": {
+   "title": "Célula T reguladora (Treg)",
+   "tags": [
+    "celula",
+    "célula",
+    "células",
+    "reguladora",
+    "t",
+    "treg"
+   ]
+  },
+  "Celulas/Celula_acinar_pancreatica.svg": {
+   "title": "Celula acinar pancreatica",
+   "tags": [
+    "acinar",
+    "celula",
+    "células",
+    "pancreatica"
+   ]
+  },
+  "Celulas/Celula_adherente_migrando.svg": {
+   "title": "Celula adherente migrando",
+   "tags": [
+    "adherente",
+    "celula",
+    "células",
+    "migrando"
+   ]
+  },
+  "Celulas/Celula_apoptotica.svg": {
+   "title": "Celula apoptotica",
+   "tags": [
+    "apoptotica",
+    "celula",
+    "células"
+   ]
+  },
+  "Celulas/Celula_caliciforme.svg": {
+   "title": "Celula caliciforme",
+   "tags": [
+    "caliciforme",
+    "celula",
+    "células"
+   ]
+  },
+  "Celulas/Celula_dendritica.svg": {
+   "title": "Célula dendrítica",
+   "tags": [
+    "celula",
+    "célula",
+    "células",
+    "dendritica",
+    "dendrítica"
+   ]
+  },
+  "Celulas/Celula_dendritica_25D.svg": {
+   "title": "Célula dendrítica",
+   "tags": [
+    "25d",
+    "celula",
+    "célula",
+    "células",
+    "dendritica",
+    "dendrítica"
+   ]
+  },
+  "Celulas/Celula_dendritica_diapedesis.svg": {
+   "title": "Célula dendrítica en diapédesis (editable)",
+   "tags": [
+    "celula",
+    "célula",
+    "células",
+    "dendritica",
+    "dendrítica",
+    "diapedesis",
+    "diapédesis",
+    "editable",
+    "en"
+   ]
+  },
+  "Celulas/Celula_dendritica_editable.svg": {
+   "title": "Célula dendrítica (editable)",
+   "tags": [
+    "celula",
+    "célula",
+    "células",
+    "dendritica",
+    "dendrítica",
+    "editable"
+   ]
+  },
+  "Celulas/Celula_endotelial.svg": {
+   "title": "Célula endotelial",
+   "tags": [
+    "celula",
+    "célula",
+    "células",
+    "endotelial"
+   ]
+  },
+  "Celulas/Celula_epitelial.svg": {
+   "title": "Célula epitelial columnar",
+   "tags": [
+    "celula",
+    "columnar",
+    "célula",
+    "células",
+    "epitelial"
+   ]
+  },
+  "Celulas/Celula_epitelial_escamosa.svg": {
+   "title": "Celula epitelial escamosa",
+   "tags": [
+    "celula",
+    "células",
+    "epitelial",
+    "escamosa"
+   ]
+  },
+  "Celulas/Celula_eucariota.svg": {
+   "title": "Célula eucariota",
+   "tags": [
+    "celula",
+    "célula",
+    "células",
+    "eucariota"
+   ]
+  },
+  "Celulas/Celula_madre_hematopoyetica.svg": {
+   "title": "Célula madre hematopoyética (HSC)",
+   "tags": [
+    "celula",
+    "célula",
+    "células",
+    "hematopoyetica",
+    "hematopoyética",
+    "hsc",
+    "madre"
+   ]
+  },
+  "Celulas/Celula_musculo_liso.svg": {
+   "title": "Celula musculo liso",
+   "tags": [
+    "celula",
+    "células",
+    "liso",
+    "musculo"
+   ]
+  },
+  "Celulas/Celula_necrotica.svg": {
+   "title": "Celula necrotica",
+   "tags": [
+    "celula",
+    "células",
+    "necrotica"
+   ]
+  },
+  "Celulas/Celula_plasmatica.svg": {
+   "title": "Célula plasmática",
+   "tags": [
+    "celula",
+    "célula",
+    "células",
+    "plasmatica",
+    "plasmática"
+   ]
+  },
+  "Celulas/Celula_tumoral.svg": {
+   "title": "Celula tumoral",
+   "tags": [
+    "celula",
+    "células",
+    "tumoral"
+   ]
+  },
+  "Celulas/Celula_vegetal.svg": {
+   "title": "Celula vegetal",
+   "tags": [
+    "celula",
+    "células",
+    "vegetal"
+   ]
+  },
+  "Celulas/Embrion_morula.svg": {
+   "title": "Embrion morula",
+   "tags": [
+    "células",
+    "embrion",
+    "morula"
+   ]
+  },
+  "Celulas/Eosinofilo.svg": {
+   "title": "Eosinófilo",
+   "tags": [
+    "células",
+    "eosinofilo",
+    "eosinófilo"
+   ]
+  },
+  "Celulas/Eosinofilo_25D.svg": {
+   "title": "Eosinófilo",
+   "tags": [
+    "25d",
+    "células",
+    "eosinofilo",
+    "eosinófilo"
+   ]
+  },
+  "Celulas/Eritrocitos.svg": {
+   "title": "Eritrocitos",
+   "tags": [
+    "células",
+    "eritrocitos"
+   ]
+  },
+  "Celulas/Esferoide_tumoral.svg": {
+   "title": "Esferoide tumoral",
+   "tags": [
+    "células",
+    "esferoide",
+    "tumoral"
+   ]
+  },
+  "Celulas/Espermatozoide.svg": {
+   "title": "Espermatozoide",
+   "tags": [
+    "células",
+    "espermatozoide"
+   ]
+  },
+  "Celulas/Estoma_celulas_guarda.svg": {
+   "title": "Estoma celulas guarda",
+   "tags": [
+    "celulas",
+    "células",
+    "estoma",
+    "guarda"
+   ]
+  },
+  "Celulas/Fibra_muscular_esqueletica.svg": {
+   "title": "Fibra muscular esqueletica",
+   "tags": [
+    "células",
+    "esqueletica",
+    "fibra",
+    "muscular"
+   ]
+  },
+  "Celulas/Fibroblasto.svg": {
+   "title": "Fibroblasto",
+   "tags": [
+    "células",
+    "fibroblasto"
+   ]
+  },
+  "Celulas/Hepatocito.svg": {
+   "title": "Hepatocito",
+   "tags": [
+    "células",
+    "hepatocito"
+   ]
+  },
+  "Celulas/Linfocito_B.svg": {
+   "title": "Linfocito B",
+   "tags": [
+    "b",
+    "células",
+    "linfocito"
+   ]
+  },
+  "Celulas/Linfocito_B_25D.svg": {
+   "title": "Linfocito B",
+   "tags": [
+    "25d",
+    "b",
+    "células",
+    "linfocito"
+   ]
+  },
+  "Celulas/Linfocito_B_con_anticuerpos.svg": {
+   "title": "Linfocito B con anticuerpos",
+   "tags": [
+    "anticuerpos",
+    "b",
+    "con",
+    "células",
+    "linfocito"
+   ]
+  },
+  "Celulas/Linfocito_B_diapedesis.svg": {
+   "title": "Linfocito B en diapédesis (editable)",
+   "tags": [
+    "b",
+    "células",
+    "diapedesis",
+    "diapédesis",
+    "editable",
+    "en",
+    "linfocito"
+   ]
+  },
+  "Celulas/Linfocito_B_editable.svg": {
+   "title": "Linfocito B (editable)",
+   "tags": [
+    "b",
+    "células",
+    "editable",
+    "linfocito"
+   ]
+  },
+  "Celulas/Linfocito_B_migrando.svg": {
+   "title": "Linfocito B migrando (editable)",
+   "tags": [
+    "b",
+    "células",
+    "editable",
+    "linfocito",
+    "migrando"
+   ]
+  },
+  "Celulas/Linfocito_T.svg": {
+   "title": "Linfocito T",
+   "tags": [
+    "células",
+    "linfocito",
+    "t"
+   ]
+  },
+  "Celulas/Linfocito_T_25D.svg": {
+   "title": "Linfocito T",
+   "tags": [
+    "25d",
+    "células",
+    "linfocito",
+    "t"
+   ]
+  },
+  "Celulas/Linfocito_T_citotoxico_CD8.svg": {
+   "title": "Linfocito T citotóxico CD8+",
+   "tags": [
+    "cd8",
+    "cd8+",
+    "citotoxico",
+    "citotóxico",
+    "células",
+    "linfocito",
+    "t"
+   ]
+  },
+  "Celulas/Linfocito_T_diapedesis.svg": {
+   "title": "Linfocito T en diapédesis (editable)",
+   "tags": [
+    "células",
+    "diapedesis",
+    "diapédesis",
+    "editable",
+    "en",
+    "linfocito",
+    "t"
+   ]
+  },
+  "Celulas/Linfocito_T_editable.svg": {
+   "title": "Linfocito T (editable)",
+   "tags": [
+    "células",
+    "editable",
+    "linfocito",
+    "t"
+   ]
+  },
+  "Celulas/Linfocito_T_migrando.svg": {
+   "title": "Linfocito T migrando (editable)",
+   "tags": [
+    "células",
+    "editable",
+    "linfocito",
+    "migrando",
+    "t"
+   ]
+  },
+  "Celulas/Linfocito_diapedesis.svg": {
+   "title": "Linfocito en diapédesis (editable)",
+   "tags": [
+    "células",
+    "diapedesis",
+    "diapédesis",
+    "editable",
+    "en",
+    "linfocito"
+   ]
+  },
+  "Celulas/Linfocito_editable.svg": {
+   "title": "Linfocito (editable)",
+   "tags": [
+    "células",
+    "editable",
+    "linfocito"
+   ]
+  },
+  "Celulas/Macrofago_25D.svg": {
+   "title": "Macrófago",
+   "tags": [
+    "25d",
+    "células",
+    "macrofago",
+    "macrófago"
+   ]
+  },
+  "Celulas/Macrofago_activado.svg": {
+   "title": "Macrófago activado",
+   "tags": [
+    "activado",
+    "células",
+    "macrofago",
+    "macrófago"
+   ]
+  },
+  "Celulas/Macrofago_activado_editable.svg": {
+   "title": "Macrófago activado (editable)",
+   "tags": [
+    "activado",
+    "células",
+    "editable",
+    "macrofago",
+    "macrófago"
+   ]
+  },
+  "Celulas/Macrofago_diapedesis.svg": {
+   "title": "Macrófago en diapédesis (editable)",
+   "tags": [
+    "células",
+    "diapedesis",
+    "diapédesis",
+    "editable",
+    "en",
+    "macrofago",
+    "macrófago"
+   ]
+  },
+  "Celulas/Macrofago_editable.svg": {
+   "title": "Macrófago (editable)",
+   "tags": [
+    "células",
+    "editable",
+    "macrofago",
+    "macrófago"
+   ]
+  },
+  "Celulas/Macrofago_reposo.svg": {
+   "title": "Macrófago en reposo",
+   "tags": [
+    "células",
+    "en",
+    "macrofago",
+    "macrófago",
+    "reposo"
+   ]
+  },
+  "Celulas/Mastocito_basofilo_25D.svg": {
+   "title": "Mastocito / Basófilo",
+   "tags": [
+    "/",
+    "25d",
+    "basofilo",
+    "basófilo",
+    "células",
+    "mastocito"
+   ]
+  },
+  "Celulas/Mastocito_desgranulando.svg": {
+   "title": "Mastocito desgranulando",
+   "tags": [
+    "células",
+    "desgranulando",
+    "mastocito"
+   ]
+  },
+  "Celulas/Microglia.svg": {
+   "title": "Microglía ramificada",
+   "tags": [
+    "células",
+    "microglia",
+    "microglía",
+    "ramificada"
+   ]
+  },
+  "Celulas/Mitosis_anafase.svg": {
+   "title": "Mitosis anafase",
+   "tags": [
+    "anafase",
+    "células",
+    "mitosis"
+   ]
+  },
+  "Celulas/Mitosis_metafase.svg": {
+   "title": "Mitosis metafase",
+   "tags": [
+    "células",
+    "metafase",
+    "mitosis"
+   ]
+  },
+  "Celulas/Mitosis_profase.svg": {
+   "title": "Mitosis profase",
+   "tags": [
+    "células",
+    "mitosis",
+    "profase"
+   ]
+  },
+  "Celulas/Mitosis_telofase_citocinesis.svg": {
+   "title": "Mitosis telofase citocinesis",
+   "tags": [
+    "citocinesis",
+    "células",
+    "mitosis",
+    "telofase"
+   ]
+  },
+  "Celulas/Monocito.svg": {
+   "title": "Monocito",
+   "tags": [
+    "células",
+    "monocito"
+   ]
+  },
+  "Celulas/Monocito_25D.svg": {
+   "title": "Monocito",
+   "tags": [
+    "25d",
+    "células",
+    "monocito"
+   ]
+  },
+  "Celulas/Monocito_editable.svg": {
+   "title": "Monocito (editable)",
+   "tags": [
+    "células",
+    "editable",
+    "monocito"
+   ]
+  },
+  "Celulas/Neurona.svg": {
+   "title": "Neurona multipolar",
+   "tags": [
+    "células",
+    "multipolar",
+    "neurona"
+   ]
+  },
+  "Celulas/Neurona_piramidal.svg": {
+   "title": "Neurona piramidal",
+   "tags": [
+    "células",
+    "neurona",
+    "piramidal"
+   ]
+  },
+  "Celulas/Neutrofilo.svg": {
+   "title": "Neutrófilo",
+   "tags": [
+    "células",
+    "neutrofilo",
+    "neutrófilo"
+   ]
+  },
+  "Celulas/Neutrofilo_25D.svg": {
+   "title": "Neutrófilo",
+   "tags": [
+    "25d",
+    "células",
+    "neutrofilo",
+    "neutrófilo"
+   ]
+  },
+  "Celulas/Neutrofilo_diapedesis.svg": {
+   "title": "Neutrófilo en diapédesis (editable)",
+   "tags": [
+    "células",
+    "diapedesis",
+    "diapédesis",
+    "editable",
+    "en",
+    "neutrofilo",
+    "neutrófilo"
+   ]
+  },
+  "Celulas/Neutrofilo_editable.svg": {
+   "title": "Neutrófilo (editable)",
+   "tags": [
+    "células",
+    "editable",
+    "neutrofilo",
+    "neutrófilo"
+   ]
+  },
+  "Celulas/Neutrofilo_migrando.svg": {
+   "title": "Neutrófilo migrando (editable)",
+   "tags": [
+    "células",
+    "editable",
+    "migrando",
+    "neutrofilo",
+    "neutrófilo"
+   ]
+  },
+  "Celulas/Oligodendrocito.svg": {
+   "title": "Oligodendrocito",
+   "tags": [
+    "células",
+    "oligodendrocito"
+   ]
+  },
+  "Celulas/Osteocito.svg": {
+   "title": "Osteocito",
+   "tags": [
+    "células",
+    "osteocito"
+   ]
+  },
+  "Celulas/Ovocito.svg": {
+   "title": "Ovocito",
+   "tags": [
+    "células",
+    "ovocito"
+   ]
+  },
+  "Celulas/Plant_Cell_Drawing.svg": {
+   "title": "Plant Cell Drawing",
+   "tags": [
+    "plant",
+    "cell",
+    "drawing",
+    "células"
+   ]
+  },
+  "Celulas/Plaquetas.svg": {
+   "title": "Plaquetas",
+   "tags": [
+    "células",
+    "plaquetas"
+   ]
+  },
+  "Epitelios/Acino_glandular_exocrino.svg": {
+   "title": "Acino glandular exocrino",
+   "tags": [
+    "acino",
+    "barreras",
+    "epitelios",
+    "exocrino",
+    "glandular",
+    "y"
+   ]
+  },
+  "Epitelios/Barrera_epitelial_danada_permeable.svg": {
+   "title": "Barrera epitelial danada permeable",
+   "tags": [
+    "barrera",
+    "barreras",
+    "danada",
+    "epitelial",
+    "epitelios",
+    "permeable",
+    "y"
+   ]
+  },
+  "Epitelios/Barrera_hematoencefalica_BBB.svg": {
+   "title": "Barrera hematoencefalica BBB",
+   "tags": [
+    "barrera",
+    "barreras",
+    "bbb",
+    "epitelios",
+    "hematoencefalica",
+    "y"
+   ]
+  },
+  "Epitelios/Capa_moco_microbiota_intestinal.svg": {
+   "title": "Capa moco microbiota intestinal",
+   "tags": [
+    "barreras",
+    "capa",
+    "epitelios",
+    "intestinal",
+    "microbiota",
+    "moco",
+    "y"
+   ]
+  },
+  "Epitelios/Endotelio_vascular_diapedesis.svg": {
+   "title": "Endotelio vascular diapedesis",
+   "tags": [
+    "barreras",
+    "diapedesis",
+    "endotelio",
+    "epitelios",
+    "vascular",
+    "y"
+   ]
+  },
+  "Epitelios/Epitelio_columnar_simple.svg": {
+   "title": "Epitelio columnar simple",
+   "tags": [
+    "barreras",
+    "columnar",
+    "epitelio",
+    "epitelios",
+    "simple",
+    "y"
+   ]
+  },
+  "Epitelios/Epitelio_cuboidal_simple.svg": {
+   "title": "Epitelio cuboidal simple",
+   "tags": [
+    "barreras",
+    "cuboidal",
+    "epitelio",
+    "epitelios",
+    "simple",
+    "y"
+   ]
+  },
+  "Epitelios/Epitelio_escamoso_simple.svg": {
+   "title": "Epitelio escamoso simple",
+   "tags": [
+    "barreras",
+    "epitelio",
+    "epitelios",
+    "escamoso",
+    "simple",
+    "y"
+   ]
+  },
+  "Epitelios/Epitelio_estratificado_escamoso.svg": {
+   "title": "Epitelio estratificado escamoso",
+   "tags": [
+    "barreras",
+    "epitelio",
+    "epitelios",
+    "escamoso",
+    "estratificado",
+    "y"
+   ]
+  },
+  "Epitelios/Epitelio_respiratorio_ciliado.svg": {
+   "title": "Epitelio respiratorio ciliado",
+   "tags": [
+    "barreras",
+    "ciliado",
+    "epitelio",
+    "epitelios",
+    "respiratorio",
+    "y"
+   ]
+  },
+  "Epitelios/Epitelio_transicional_urotelio.svg": {
+   "title": "Epitelio transicional urotelio",
+   "tags": [
+    "barreras",
+    "epitelio",
+    "epitelios",
+    "transicional",
+    "urotelio",
+    "y"
+   ]
+  },
+  "Epitelios/Epitelio_tumoral_invasion.svg": {
+   "title": "Epitelio tumoral invasion",
+   "tags": [
+    "barreras",
+    "epitelio",
+    "epitelios",
+    "invasion",
+    "tumoral",
+    "y"
+   ]
+  },
+  "Epitelios/Epithelium1_1.svg": {
+   "title": "Epithelium1 1",
+   "tags": [
+    "epithelium1",
+    "epitelios",
+    "barreras"
+   ]
+  },
+  "Epitelios/Epithelium1_2.svg": {
+   "title": "Epithelium1 2",
+   "tags": [
+    "epithelium1",
+    "epitelios",
+    "barreras"
+   ]
+  },
+  "Epitelios/Epithelium1_3.svg": {
+   "title": "Epithelium1 3",
+   "tags": [
+    "epithelium1",
+    "epitelios",
+    "barreras"
+   ]
+  },
+  "Epitelios/Epithelium1_Segment.svg": {
+   "title": "Epithelium1 Segment",
+   "tags": [
+    "epithelium1",
+    "segment",
+    "epitelios",
+    "barreras"
+   ]
+  },
+  "Epitelios/Membrana_basal_lamina.svg": {
+   "title": "Membrana basal lamina",
+   "tags": [
+    "barreras",
+    "basal",
+    "epitelios",
+    "lamina",
+    "membrana",
+    "y"
+   ]
+  },
+  "Epitelios/Vellosidad_intestinal_cripta.svg": {
+   "title": "Vellosidad intestinal cripta",
+   "tags": [
+    "barreras",
+    "cripta",
+    "epitelios",
+    "intestinal",
+    "vellosidad",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Adenovirus_vector.svg": {
+   "title": "Adenovirus vector",
+   "tags": [
+    "adenovirus",
+    "especies",
+    "modelos",
+    "vector",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Ameba_protozoo.svg": {
+   "title": "Ameba protozoo",
+   "tags": [
+    "ameba",
+    "especies",
+    "modelos",
+    "protozoo",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Bacteria_estafilococo_racimo.svg": {
+   "title": "Bacteria estafilococo racimo",
+   "tags": [
+    "bacteria",
+    "especies",
+    "estafilococo",
+    "modelos",
+    "racimo",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Bacteria_flagelada_E_coli.svg": {
+   "title": "Bacteria flagelada E coli",
+   "tags": [
+    "bacteria",
+    "coli",
+    "e",
+    "especies",
+    "flagelada",
+    "modelos",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Bacteria_vibrio_coma.svg": {
+   "title": "Bacteria vibrio coma",
+   "tags": [
+    "bacteria",
+    "coma",
+    "especies",
+    "modelos",
+    "vibrio",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Biofilm_bacteriano.svg": {
+   "title": "Biofilm bacteriano",
+   "tags": [
+    "bacteriano",
+    "biofilm",
+    "especies",
+    "modelos",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Cerdo_modelo_biomedico.svg": {
+   "title": "Cerdo modelo biomedico",
+   "tags": [
+    "biomedico",
+    "cerdo",
+    "especies",
+    "modelo",
+    "modelos",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Cianobacteria_filamento.svg": {
+   "title": "Cianobacteria filamento",
+   "tags": [
+    "cianobacteria",
+    "especies",
+    "filamento",
+    "modelos",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Conejo_laboratorio.svg": {
+   "title": "Conejo laboratorio",
+   "tags": [
+    "conejo",
+    "especies",
+    "laboratorio",
+    "modelos",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Coronavirus_SARS.svg": {
+   "title": "Coronavirus SARS",
+   "tags": [
+    "coronavirus",
+    "especies",
+    "modelos",
+    "sars",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Gusano_C_elegans.svg": {
+   "title": "Gusano C elegans",
+   "tags": [
+    "c",
+    "elegans",
+    "especies",
+    "gusano",
+    "modelos",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Hongo_hifas_esporas.svg": {
+   "title": "Hongo hifas esporas",
+   "tags": [
+    "especies",
+    "esporas",
+    "hifas",
+    "hongo",
+    "modelos",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Macaco_primate_modelo.svg": {
+   "title": "Macaco primate modelo",
+   "tags": [
+    "especies",
+    "macaco",
+    "modelo",
+    "modelos",
+    "primate",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Microalga_Chlamydomonas.svg": {
+   "title": "Microalga Chlamydomonas",
+   "tags": [
+    "chlamydomonas",
+    "especies",
+    "microalga",
+    "modelos",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Model_C_Elegans.svg": {
+   "title": "Model C Elegans",
+   "tags": [
+    "model",
+    "elegans",
+    "especies",
+    "modelos"
+   ]
+  },
+  "Especies_y_Modelos/Model_Drosophila.svg": {
+   "title": "Model Drosophila",
+   "tags": [
+    "model",
+    "drosophila",
+    "especies",
+    "modelos"
+   ]
+  },
+  "Especies_y_Modelos/Model_Mouse_Dorsal.svg": {
+   "title": "Model Mouse Dorsal",
+   "tags": [
+    "model",
+    "mouse",
+    "dorsal",
+    "especies",
+    "modelos"
+   ]
+  },
+  "Especies_y_Modelos/Model_Mouse_Female_Detailed.svg": {
+   "title": "Model Mouse Female Detailed",
+   "tags": [
+    "model",
+    "mouse",
+    "female",
+    "detailed",
+    "especies",
+    "modelos"
+   ]
+  },
+  "Especies_y_Modelos/Model_Mouse_Male_Detailed.svg": {
+   "title": "Model Mouse Male Detailed",
+   "tags": [
+    "model",
+    "mouse",
+    "male",
+    "detailed",
+    "especies",
+    "modelos"
+   ]
+  },
+  "Especies_y_Modelos/Model_Mouse_Pair_Male_Female.svg": {
+   "title": "Model Mouse Pair Male Female",
+   "tags": [
+    "model",
+    "mouse",
+    "pair",
+    "male",
+    "female",
+    "especies",
+    "modelos"
+   ]
+  },
+  "Especies_y_Modelos/Model_Mouse_Side.svg": {
+   "title": "Model Mouse Side",
+   "tags": [
+    "model",
+    "mouse",
+    "side",
+    "especies",
+    "modelos"
+   ]
+  },
+  "Especies_y_Modelos/Model_Rat_Side.svg": {
+   "title": "Model Rat Side",
+   "tags": [
+    "model",
+    "rat",
+    "side",
+    "especies",
+    "modelos"
+   ]
+  },
+  "Especies_y_Modelos/Model_Zebrafish.svg": {
+   "title": "Model Zebrafish",
+   "tags": [
+    "model",
+    "zebrafish",
+    "especies",
+    "modelos"
+   ]
+  },
+  "Especies_y_Modelos/Mosca_Drosophila.svg": {
+   "title": "Mosca Drosophila",
+   "tags": [
+    "drosophila",
+    "especies",
+    "modelos",
+    "mosca",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Mosquito_vector_Anopheles.svg": {
+   "title": "Mosquito vector Anopheles",
+   "tags": [
+    "anopheles",
+    "especies",
+    "modelos",
+    "mosquito",
+    "vector",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Parasito_Plasmodium_malaria.svg": {
+   "title": "Parasito Plasmodium malaria",
+   "tags": [
+    "especies",
+    "malaria",
+    "modelos",
+    "parasito",
+    "plasmodium",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Planaria_regeneracion.svg": {
+   "title": "Planaria regeneracion",
+   "tags": [
+    "especies",
+    "modelos",
+    "planaria",
+    "regeneracion",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Pollo_embrion_huevo.svg": {
+   "title": "Pollo embrion huevo",
+   "tags": [
+    "embrion",
+    "especies",
+    "huevo",
+    "modelos",
+    "pollo",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Rana_Xenopus.svg": {
+   "title": "Rana Xenopus",
+   "tags": [
+    "especies",
+    "modelos",
+    "rana",
+    "xenopus",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Rata_laboratorio.svg": {
+   "title": "Rata laboratorio",
+   "tags": [
+    "especies",
+    "laboratorio",
+    "modelos",
+    "rata",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Retrovirus_VIH_lentivirus.svg": {
+   "title": "Retrovirus VIH lentivirus",
+   "tags": [
+    "especies",
+    "lentivirus",
+    "modelos",
+    "retrovirus",
+    "vih",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Virus_filamento_Ebola.svg": {
+   "title": "Virus filamento Ebola",
+   "tags": [
+    "ebola",
+    "especies",
+    "filamento",
+    "modelos",
+    "virus",
+    "y"
+   ]
+  },
+  "Especies_y_Modelos/Virus_influenza_gripe.svg": {
+   "title": "Virus influenza gripe",
+   "tags": [
+    "especies",
+    "gripe",
+    "influenza",
+    "modelos",
+    "virus",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Caja_via_editable_azul.svg": {
+   "title": "Caja via editable azul",
+   "tags": [
+    "azul",
+    "caja",
+    "editable",
+    "flechas",
+    "via",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Caja_via_editable_coral.svg": {
+   "title": "Caja via editable coral",
+   "tags": [
+    "caja",
+    "coral",
+    "editable",
+    "flechas",
+    "via",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Cell_Culture_with_Timeline.svg": {
+   "title": "Cell Culture with Timeline",
+   "tags": [
+    "cell",
+    "culture",
+    "with",
+    "timeline",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Cell_Division_Cycle.svg": {
+   "title": "Cell Division Cycle",
+   "tags": [
+    "cell",
+    "division",
+    "cycle",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Ciclo_3_pasos_circular.svg": {
+   "title": "Ciclo 3 pasos circular",
+   "tags": [
+    "3",
+    "ciclo",
+    "circular",
+    "flechas",
+    "pasos",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Ciclo_celular_4_fases.svg": {
+   "title": "Ciclo celular 4 fases",
+   "tags": [
+    "4",
+    "celular",
+    "ciclo",
+    "fases",
+    "flechas",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Ciclo_feedback_2_flechas.svg": {
+   "title": "Ciclo feedback 2 flechas",
+   "tags": [
+    "2",
+    "ciclo",
+    "feedback",
+    "flechas",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Concentration_Gradient.svg": {
+   "title": "Concentration Gradient",
+   "tags": [
+    "concentration",
+    "gradient",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Conector_callout_zoom.svg": {
+   "title": "Conector callout zoom",
+   "tags": [
+    "callout",
+    "conector",
+    "flechas",
+    "vías",
+    "y",
+    "zoom"
+   ]
+  },
+  "Flechas_y_Vias/Corchete_agrupacion.svg": {
+   "title": "Corchete agrupacion",
+   "tags": [
+    "agrupacion",
+    "corchete",
+    "flechas",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Estrella_destello_activacion.svg": {
+   "title": "Estrella destello activacion",
+   "tags": [
+    "activacion",
+    "destello",
+    "estrella",
+    "flechas",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Flecha_activacion_recta.svg": {
+   "title": "Flecha activacion recta",
+   "tags": [
+    "activacion",
+    "flecha",
+    "flechas",
+    "recta",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Flecha_bifurcada_divergente.svg": {
+   "title": "Flecha bifurcada divergente",
+   "tags": [
+    "bifurcada",
+    "divergente",
+    "flecha",
+    "flechas",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Flecha_convergente.svg": {
+   "title": "Flecha convergente",
+   "tags": [
+    "convergente",
+    "flecha",
+    "flechas",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Flecha_curva_activacion.svg": {
+   "title": "Flecha curva activacion",
+   "tags": [
+    "activacion",
+    "curva",
+    "flecha",
+    "flechas",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Flecha_curva_inhibicion.svg": {
+   "title": "Flecha curva inhibicion",
+   "tags": [
+    "curva",
+    "flecha",
+    "flechas",
+    "inhibicion",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Flecha_discontinua_transporte.svg": {
+   "title": "Flecha discontinua transporte",
+   "tags": [
+    "discontinua",
+    "flecha",
+    "flechas",
+    "transporte",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Flecha_equilibrio_reversible.svg": {
+   "title": "Flecha equilibrio reversible",
+   "tags": [
+    "equilibrio",
+    "flecha",
+    "flechas",
+    "reversible",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Flecha_gradiente_concentracion.svg": {
+   "title": "Flecha gradiente concentracion",
+   "tags": [
+    "concentracion",
+    "flecha",
+    "flechas",
+    "gradiente",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Flecha_inhibicion_Tbar.svg": {
+   "title": "Flecha inhibicion Tbar",
+   "tags": [
+    "flecha",
+    "flechas",
+    "inhibicion",
+    "tbar",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Flecha_secrecion_multiple.svg": {
+   "title": "Flecha secrecion multiple",
+   "tags": [
+    "flecha",
+    "flechas",
+    "multiple",
+    "secrecion",
+    "vías",
+    "y"
+   ]
+  },
+  "Flechas_y_Vias/Gene_Expression.svg": {
+   "title": "Gene Expression",
+   "tags": [
+    "gene",
+    "expression",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Gradient_1.svg": {
+   "title": "Gradient 1",
+   "tags": [
+    "gradient",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Gradient_2.svg": {
+   "title": "Gradient 2",
+   "tags": [
+    "gradient",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line1.svg": {
+   "title": "Line1",
+   "tags": [
+    "line1",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line2.svg": {
+   "title": "Line2",
+   "tags": [
+    "line2",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line3.svg": {
+   "title": "Line3",
+   "tags": [
+    "line3",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Arrow1.svg": {
+   "title": "Line Arrow1",
+   "tags": [
+    "line",
+    "arrow1",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Arrow2.svg": {
+   "title": "Line Arrow2",
+   "tags": [
+    "line",
+    "arrow2",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Arrow3.svg": {
+   "title": "Line Arrow3",
+   "tags": [
+    "line",
+    "arrow3",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Arrow4.svg": {
+   "title": "Line Arrow4",
+   "tags": [
+    "line",
+    "arrow4",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Arrow5.svg": {
+   "title": "Line Arrow5",
+   "tags": [
+    "line",
+    "arrow5",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Arrow6.svg": {
+   "title": "Line Arrow6",
+   "tags": [
+    "line",
+    "arrow6",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Arrow7.svg": {
+   "title": "Line Arrow7",
+   "tags": [
+    "line",
+    "arrow7",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Arrow9.svg": {
+   "title": "Line Arrow9",
+   "tags": [
+    "line",
+    "arrow9",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Arrow_Dotted1.svg": {
+   "title": "Line Arrow Dotted1",
+   "tags": [
+    "line",
+    "arrow",
+    "dotted1",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Arrow_Dotted2.svg": {
+   "title": "Line Arrow Dotted2",
+   "tags": [
+    "line",
+    "arrow",
+    "dotted2",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Box.svg": {
+   "title": "Line Box",
+   "tags": [
+    "line",
+    "box",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Box_Dotted.svg": {
+   "title": "Line Box Dotted",
+   "tags": [
+    "line",
+    "box",
+    "dotted",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Dotted1.svg": {
+   "title": "Line Dotted1",
+   "tags": [
+    "line",
+    "dotted1",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Dotted2.svg": {
+   "title": "Line Dotted2",
+   "tags": [
+    "line",
+    "dotted2",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Line_Inhibitor.svg": {
+   "title": "Line Inhibitor",
+   "tags": [
+    "line",
+    "inhibitor",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Shape_Arrow.svg": {
+   "title": "Shape Arrow",
+   "tags": [
+    "shape",
+    "arrow",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Shape_Arrow_Gradient.svg": {
+   "title": "Shape Arrow Gradient",
+   "tags": [
+    "shape",
+    "arrow",
+    "gradient",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Shape_Inhibitor.svg": {
+   "title": "Shape Inhibitor",
+   "tags": [
+    "shape",
+    "inhibitor",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Timeline_Arrow_1.svg": {
+   "title": "Timeline Arrow 1",
+   "tags": [
+    "timeline",
+    "arrow",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Timeline_Arrow_2.svg": {
+   "title": "Timeline Arrow 2",
+   "tags": [
+    "timeline",
+    "arrow",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Timeline_Arrow_3.svg": {
+   "title": "Timeline Arrow 3",
+   "tags": [
+    "timeline",
+    "arrow",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Flechas_y_Vias/Timeline_Arrow_4.svg": {
+   "title": "Timeline Arrow 4",
+   "tags": [
+    "timeline",
+    "arrow",
+    "flechas",
+    "vías"
+   ]
+  },
+  "Graficos_y_Simbolos/AI_Connection_Example.svg": {
+   "title": "AI Connection Example",
+   "tags": [
+    "ai",
+    "connection",
+    "example",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/AI_Map_Example.svg": {
+   "title": "AI Map Example",
+   "tags": [
+    "ai",
+    "map",
+    "example",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/AI_or_Computation_Symbol.svg": {
+   "title": "AI or Computation Symbol",
+   "tags": [
+    "ai",
+    "or",
+    "computation",
+    "symbol",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Color_Templates.svg": {
+   "title": "Color Templates",
+   "tags": [
+    "color",
+    "templates",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Curva_dosis_respuesta_IC50.svg": {
+   "title": "Curva dosis respuesta IC50",
+   "tags": [
+    "curva",
+    "dosis",
+    "gráficos",
+    "ic50",
+    "respuesta",
+    "símbolos",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Curva_supervivencia_Kaplan_Meier.svg": {
+   "title": "Curva supervivencia Kaplan Meier",
+   "tags": [
+    "curva",
+    "gráficos",
+    "kaplan",
+    "meier",
+    "supervivencia",
+    "símbolos",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Diagrama_Venn_3_conjuntos.svg": {
+   "title": "Diagrama Venn 3 conjuntos",
+   "tags": [
+    "3",
+    "conjuntos",
+    "diagrama",
+    "gráficos",
+    "símbolos",
+    "venn",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Dot_plot_citometria_FACS.svg": {
+   "title": "Dot plot citometria FACS",
+   "tags": [
+    "citometria",
+    "dot",
+    "facs",
+    "gráficos",
+    "plot",
+    "símbolos",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Electrical_Diagram_Example.svg": {
+   "title": "Electrical Diagram Example",
+   "tags": [
+    "electrical",
+    "diagram",
+    "example",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Electrical_Diagram_Symbols1.svg": {
+   "title": "Electrical Diagram Symbols1",
+   "tags": [
+    "electrical",
+    "diagram",
+    "symbols1",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Electrical_Diagram_Symbols2.svg": {
+   "title": "Electrical Diagram Symbols2",
+   "tags": [
+    "electrical",
+    "diagram",
+    "symbols2",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Electrical_Diagram_Symbols3.svg": {
+   "title": "Electrical Diagram Symbols3",
+   "tags": [
+    "electrical",
+    "diagram",
+    "symbols3",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Electrical_Diagram_Symbols4.svg": {
+   "title": "Electrical Diagram Symbols4",
+   "tags": [
+    "electrical",
+    "diagram",
+    "symbols4",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Electrical_Diagram_Symbols5.svg": {
+   "title": "Electrical Diagram Symbols5",
+   "tags": [
+    "electrical",
+    "diagram",
+    "symbols5",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Electrical_Diagram_Symbols6.svg": {
+   "title": "Electrical Diagram Symbols6",
+   "tags": [
+    "electrical",
+    "diagram",
+    "symbols6",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Glyph_and_Text_Symbols.svg": {
+   "title": "Glyph and Text Symbols",
+   "tags": [
+    "glyph",
+    "and",
+    "text",
+    "symbols",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Grafico_barras_error.svg": {
+   "title": "Grafico barras error",
+   "tags": [
+    "barras",
+    "error",
+    "grafico",
+    "gráficos",
+    "símbolos",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Grafico_caja_boxplot.svg": {
+   "title": "Grafico caja boxplot",
+   "tags": [
+    "boxplot",
+    "caja",
+    "grafico",
+    "gráficos",
+    "símbolos",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Grafico_dispersion_scatter.svg": {
+   "title": "Grafico dispersion scatter",
+   "tags": [
+    "dispersion",
+    "grafico",
+    "gráficos",
+    "scatter",
+    "símbolos",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Grafico_tarta_pie.svg": {
+   "title": "Grafico tarta pie",
+   "tags": [
+    "grafico",
+    "gráficos",
+    "pie",
+    "símbolos",
+    "tarta",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Grafico_violin_plot.svg": {
+   "title": "Grafico violin plot",
+   "tags": [
+    "grafico",
+    "gráficos",
+    "plot",
+    "símbolos",
+    "violin",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Grafico_volcano_plot.svg": {
+   "title": "Grafico volcano plot",
+   "tags": [
+    "grafico",
+    "gráficos",
+    "plot",
+    "símbolos",
+    "volcano",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Heatmap_expresion_genica.svg": {
+   "title": "Heatmap expresion genica",
+   "tags": [
+    "expresion",
+    "genica",
+    "gráficos",
+    "heatmap",
+    "símbolos",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Icono_lupa_zoom.svg": {
+   "title": "Icono lupa zoom",
+   "tags": [
+    "gráficos",
+    "icono",
+    "lupa",
+    "símbolos",
+    "y",
+    "zoom"
+   ]
+  },
+  "Graficos_y_Simbolos/Icono_radiacion_rayo_UV.svg": {
+   "title": "Icono radiacion rayo UV",
+   "tags": [
+    "gráficos",
+    "icono",
+    "radiacion",
+    "rayo",
+    "símbolos",
+    "uv",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Icono_reloj_tiempo.svg": {
+   "title": "Icono reloj tiempo",
+   "tags": [
+    "gráficos",
+    "icono",
+    "reloj",
+    "símbolos",
+    "tiempo",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Icono_temperatura_termometro.svg": {
+   "title": "Icono temperatura termometro",
+   "tags": [
+    "gráficos",
+    "icono",
+    "símbolos",
+    "temperatura",
+    "termometro",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Lab_Color_Templates.svg": {
+   "title": "Lab Color Templates",
+   "tags": [
+    "lab",
+    "color",
+    "templates",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Lab_One_Column_Figure.svg": {
+   "title": "Lab One Column Figure",
+   "tags": [
+    "lab",
+    "one",
+    "column",
+    "figure",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Lab_Text_Symbols_and_Glyphs.svg": {
+   "title": "Lab Text Symbols and Glyphs",
+   "tags": [
+    "lab",
+    "text",
+    "symbols",
+    "and",
+    "glyphs",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Lab_Two_Column_Figure.svg": {
+   "title": "Lab Two Column Figure",
+   "tags": [
+    "lab",
+    "two",
+    "column",
+    "figure",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Line_Graph_Example.svg": {
+   "title": "Line Graph Example",
+   "tags": [
+    "line",
+    "graph",
+    "example",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Molecular_Assay_1.svg": {
+   "title": "Molecular Assay 1",
+   "tags": [
+    "molecular",
+    "assay",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Molecular_Assay_2_Western_Blot.svg": {
+   "title": "Molecular Assay 2 Western Blot",
+   "tags": [
+    "molecular",
+    "assay",
+    "western",
+    "blot",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Molecular_Assay_3.svg": {
+   "title": "Molecular Assay 3",
+   "tags": [
+    "molecular",
+    "assay",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Molecular_Assay_4.svg": {
+   "title": "Molecular Assay 4",
+   "tags": [
+    "molecular",
+    "assay",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Molecular_Assay_Stack.svg": {
+   "title": "Molecular Assay Stack",
+   "tags": [
+    "molecular",
+    "assay",
+    "stack",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/One_Column_Figure_Template.svg": {
+   "title": "One Column Figure Template",
+   "tags": [
+    "one",
+    "column",
+    "figure",
+    "template",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Scatterplot_Graph_Example.svg": {
+   "title": "Scatterplot Graph Example",
+   "tags": [
+    "scatterplot",
+    "graph",
+    "example",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Circle.svg": {
+   "title": "Shape Circle",
+   "tags": [
+    "shape",
+    "circle",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Decagon.svg": {
+   "title": "Shape Decagon",
+   "tags": [
+    "shape",
+    "decagon",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Ellipse1.svg": {
+   "title": "Shape Ellipse1",
+   "tags": [
+    "shape",
+    "ellipse1",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Ellipse2.svg": {
+   "title": "Shape Ellipse2",
+   "tags": [
+    "shape",
+    "ellipse2",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Ellipse3.svg": {
+   "title": "Shape Ellipse3",
+   "tags": [
+    "shape",
+    "ellipse3",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Ellipse_Group.svg": {
+   "title": "Shape Ellipse Group",
+   "tags": [
+    "shape",
+    "ellipse",
+    "group",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Hexagon1.svg": {
+   "title": "Shape Hexagon1",
+   "tags": [
+    "shape",
+    "hexagon1",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Hexagon2.svg": {
+   "title": "Shape Hexagon2",
+   "tags": [
+    "shape",
+    "hexagon2",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Hexagon3.svg": {
+   "title": "Shape Hexagon3",
+   "tags": [
+    "shape",
+    "hexagon3",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Hexagon_Rounded.svg": {
+   "title": "Shape Hexagon Rounded",
+   "tags": [
+    "shape",
+    "hexagon",
+    "rounded",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Octagon.svg": {
+   "title": "Shape Octagon",
+   "tags": [
+    "shape",
+    "octagon",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Pentagon1.svg": {
+   "title": "Shape Pentagon1",
+   "tags": [
+    "shape",
+    "pentagon1",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Pentagon_Rounded1.svg": {
+   "title": "Shape Pentagon Rounded1",
+   "tags": [
+    "shape",
+    "pentagon",
+    "rounded1",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Rectangle.svg": {
+   "title": "Shape Rectangle",
+   "tags": [
+    "shape",
+    "rectangle",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Rectangle_Cut1.svg": {
+   "title": "Shape Rectangle Cut1",
+   "tags": [
+    "shape",
+    "rectangle",
+    "cut1",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Rectangle_Cut2.svg": {
+   "title": "Shape Rectangle Cut2",
+   "tags": [
+    "shape",
+    "rectangle",
+    "cut2",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Rectangle_Rounded1.svg": {
+   "title": "Shape Rectangle Rounded1",
+   "tags": [
+    "shape",
+    "rectangle",
+    "rounded1",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Rectangle_Rounded2.svg": {
+   "title": "Shape Rectangle Rounded2",
+   "tags": [
+    "shape",
+    "rectangle",
+    "rounded2",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Rectangle_Rounded3.svg": {
+   "title": "Shape Rectangle Rounded3",
+   "tags": [
+    "shape",
+    "rectangle",
+    "rounded3",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Rectangle_Rounded_Cut1.svg": {
+   "title": "Shape Rectangle Rounded Cut1",
+   "tags": [
+    "shape",
+    "rectangle",
+    "rounded",
+    "cut1",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Rectangle_Rounded_Cut2.svg": {
+   "title": "Shape Rectangle Rounded Cut2",
+   "tags": [
+    "shape",
+    "rectangle",
+    "rounded",
+    "cut2",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Square.svg": {
+   "title": "Shape Square",
+   "tags": [
+    "shape",
+    "square",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Triangle1.svg": {
+   "title": "Shape Triangle1",
+   "tags": [
+    "shape",
+    "triangle1",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Triangle2.svg": {
+   "title": "Shape Triangle2",
+   "tags": [
+    "shape",
+    "triangle2",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Triangle_Rounded.svg": {
+   "title": "Shape Triangle Rounded",
+   "tags": [
+    "shape",
+    "triangle",
+    "rounded",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Unique1.svg": {
+   "title": "Shape Unique1",
+   "tags": [
+    "shape",
+    "unique1",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Unique2.svg": {
+   "title": "Shape Unique2",
+   "tags": [
+    "shape",
+    "unique2",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Unique3.svg": {
+   "title": "Shape Unique3",
+   "tags": [
+    "shape",
+    "unique3",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Shape_Unique4.svg": {
+   "title": "Shape Unique4",
+   "tags": [
+    "shape",
+    "unique4",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Graficos_y_Simbolos/Simbolo_alerta_bioseguridad.svg": {
+   "title": "Simbolo alerta bioseguridad",
+   "tags": [
+    "alerta",
+    "bioseguridad",
+    "gráficos",
+    "simbolo",
+    "símbolos",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Simbolo_check_validado.svg": {
+   "title": "Simbolo check validado",
+   "tags": [
+    "check",
+    "gráficos",
+    "simbolo",
+    "símbolos",
+    "validado",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Simbolo_cruz_bloqueo.svg": {
+   "title": "Simbolo cruz bloqueo",
+   "tags": [
+    "bloqueo",
+    "cruz",
+    "gráficos",
+    "simbolo",
+    "símbolos",
+    "y"
+   ]
+  },
+  "Graficos_y_Simbolos/Two_Column_Figure_Template.svg": {
+   "title": "Two Column Figure Template",
+   "tags": [
+    "two",
+    "column",
+    "figure",
+    "template",
+    "gráficos",
+    "símbolos"
+   ]
+  },
+  "Laboratorio/12_Well_Plate.svg": {
+   "title": "12 Well Plate",
+   "tags": [
+    "12",
+    "well",
+    "plate",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/24_Well_Plate.svg": {
+   "title": "24 Well Plate",
+   "tags": [
+    "24",
+    "well",
+    "plate",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/384_Well_Plate.svg": {
+   "title": "384 Well Plate",
+   "tags": [
+    "384",
+    "well",
+    "plate",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/48_Well_Plate.svg": {
+   "title": "48 Well Plate",
+   "tags": [
+    "48",
+    "well",
+    "plate",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/48_Well_Plate_Labeled.svg": {
+   "title": "48 Well Plate Labeled",
+   "tags": [
+    "48",
+    "well",
+    "plate",
+    "labeled",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/48_Well_Plate_QPCR.svg": {
+   "title": "48 Well Plate QPCR",
+   "tags": [
+    "48",
+    "well",
+    "plate",
+    "qpcr",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/56_Well_Plate.svg": {
+   "title": "56 Well Plate",
+   "tags": [
+    "56",
+    "well",
+    "plate",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/6_Well_Plate.svg": {
+   "title": "6 Well Plate",
+   "tags": [
+    "well",
+    "plate",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Agitador_magnetico_calefactor.svg": {
+   "title": "Agitador magnetico calefactor",
+   "tags": [
+    "agitador",
+    "calefactor",
+    "laboratorio",
+    "magnetico"
+   ]
+  },
+  "Laboratorio/Agitador_orbital_shaker.svg": {
+   "title": "Agitador orbital shaker",
+   "tags": [
+    "agitador",
+    "laboratorio",
+    "orbital",
+    "shaker"
+   ]
+  },
+  "Laboratorio/Agitador_rodillos_roller.svg": {
+   "title": "Agitador rodillos roller",
+   "tags": [
+    "agitador",
+    "laboratorio",
+    "rodillos",
+    "roller"
+   ]
+  },
+  "Laboratorio/Agitador_vortex_tubos.svg": {
+   "title": "Agitador vortex tubos",
+   "tags": [
+    "agitador",
+    "laboratorio",
+    "tubos",
+    "vortex"
+   ]
+  },
+  "Laboratorio/Asa_siembra_microbiologia.svg": {
+   "title": "Asa siembra microbiologia",
+   "tags": [
+    "asa",
+    "laboratorio",
+    "microbiologia",
+    "siembra"
+   ]
+  },
+  "Laboratorio/Autoclave_esterilizador.svg": {
+   "title": "Autoclave esterilizador",
+   "tags": [
+    "autoclave",
+    "esterilizador",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Balanza_analitica.svg": {
+   "title": "Balanza analitica",
+   "tags": [
+    "analitica",
+    "balanza",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Bano_maria_termorregulado.svg": {
+   "title": "Bano maria termorregulado",
+   "tags": [
+    "bano",
+    "laboratorio",
+    "maria",
+    "termorregulado"
+   ]
+  },
+  "Laboratorio/Biorreactor_agitador.svg": {
+   "title": "Biorreactor agitador",
+   "tags": [
+    "agitador",
+    "biorreactor",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Bolsa_suero_intravenoso.svg": {
+   "title": "Bolsa suero intravenoso",
+   "tags": [
+    "bolsa",
+    "intravenoso",
+    "laboratorio",
+    "suero"
+   ]
+  },
+  "Laboratorio/Botella_medio_cultivo_DMEM.svg": {
+   "title": "Botella medio cultivo DMEM",
+   "tags": [
+    "botella",
+    "cultivo",
+    "dmem",
+    "laboratorio",
+    "medio"
+   ]
+  },
+  "Laboratorio/Cabina_bioseguridad.svg": {
+   "title": "Cabina bioseguridad",
+   "tags": [
+    "bioseguridad",
+    "cabina",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Cabina_flujo_laminar_horizontal.svg": {
+   "title": "Cabina flujo laminar horizontal",
+   "tags": [
+    "cabina",
+    "flujo",
+    "horizontal",
+    "laboratorio",
+    "laminar"
+   ]
+  },
+  "Laboratorio/Cage_Empty_1.svg": {
+   "title": "Cage Empty 1",
+   "tags": [
+    "cage",
+    "empty",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Cage_Empty_2.svg": {
+   "title": "Cage Empty 2",
+   "tags": [
+    "cage",
+    "empty",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Cage_Empty_3.svg": {
+   "title": "Cage Empty 3",
+   "tags": [
+    "cage",
+    "empty",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Cage_Empty_4.svg": {
+   "title": "Cage Empty 4",
+   "tags": [
+    "cage",
+    "empty",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Cage_with_Mouse.svg": {
+   "title": "Cage with Mouse",
+   "tags": [
+    "cage",
+    "with",
+    "mouse",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Cage_with_Mouse_Audio_Test_and_Microphone.svg": {
+   "title": "Cage with Mouse Audio Test and Microphone",
+   "tags": [
+    "cage",
+    "with",
+    "mouse",
+    "audio",
+    "test",
+    "and",
+    "microphone",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Cage_with_Mouse_and_Food.svg": {
+   "title": "Cage with Mouse and Food",
+   "tags": [
+    "cage",
+    "with",
+    "mouse",
+    "and",
+    "food",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Cage_with_Two_Floors.svg": {
+   "title": "Cage with Two Floors",
+   "tags": [
+    "cage",
+    "with",
+    "two",
+    "floors",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Caja_crioconservacion_81.svg": {
+   "title": "Caja crioconservacion 81",
+   "tags": [
+    "81",
+    "caja",
+    "crioconservacion",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Caja_puntas_pipeta.svg": {
+   "title": "Caja puntas pipeta",
+   "tags": [
+    "caja",
+    "laboratorio",
+    "pipeta",
+    "puntas"
+   ]
+  },
+  "Laboratorio/Camara_electroforesis_vertical_PAGE.svg": {
+   "title": "Cámara vertical SDS-PAGE (tapa verde)",
+   "tags": [
+    "cámara",
+    "laboratorio",
+    "sds-page",
+    "tapa",
+    "verde",
+    "vertical"
+   ]
+  },
+  "Laboratorio/Campana_extraccion_quimica.svg": {
+   "title": "Campana extraccion quimica",
+   "tags": [
+    "campana",
+    "extraccion",
+    "laboratorio",
+    "quimica"
+   ]
+  },
+  "Laboratorio/Centrifuga_mesa.svg": {
+   "title": "Centrífuga de mesa",
+   "tags": [
+    "centrifuga",
+    "centrífuga",
+    "de",
+    "laboratorio",
+    "mesa"
+   ]
+  },
+  "Laboratorio/Centrifuge.svg": {
+   "title": "Centrifuge",
+   "tags": [
+    "centrifuge",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Citometro_flujo.svg": {
+   "title": "Citometro flujo",
+   "tags": [
+    "citometro",
+    "flujo",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Columna_cromatografia.svg": {
+   "title": "Columna cromatografia",
+   "tags": [
+    "columna",
+    "cromatografia",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Columna_extraccion_ADN_spin.svg": {
+   "title": "Columna extraccion ADN spin",
+   "tags": [
+    "adn",
+    "columna",
+    "extraccion",
+    "laboratorio",
+    "spin"
+   ]
+  },
+  "Laboratorio/Columna_spin_en_tubo_abierto.svg": {
+   "title": "Columna spin de sílice en tubo abierto",
+   "tags": [
+    "abierto",
+    "columna",
+    "de",
+    "en",
+    "laboratorio",
+    "spin",
+    "sílice",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Computer_1.svg": {
+   "title": "Computer 1",
+   "tags": [
+    "computer",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Computer_2.svg": {
+   "title": "Computer 2",
+   "tags": [
+    "computer",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Criotubo_almacenamiento.svg": {
+   "title": "Criotubo almacenamiento",
+   "tags": [
+    "almacenamiento",
+    "criotubo",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Cubeta_hielo_tubos.svg": {
+   "title": "Cubeta hielo tubos",
+   "tags": [
+    "cubeta",
+    "hielo",
+    "laboratorio",
+    "tubos"
+   ]
+  },
+  "Laboratorio/Culture_Dish_1_1.svg": {
+   "title": "Culture Dish 1 1",
+   "tags": [
+    "culture",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Culture_Dish_1_2.svg": {
+   "title": "Culture Dish 1 2",
+   "tags": [
+    "culture",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Culture_Dish_1_3.svg": {
+   "title": "Culture Dish 1 3",
+   "tags": [
+    "culture",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Culture_Dish_2_1.svg": {
+   "title": "Culture Dish 2 1",
+   "tags": [
+    "culture",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Culture_Dish_2_2.svg": {
+   "title": "Culture Dish 2 2",
+   "tags": [
+    "culture",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Culture_Dish_3_1.svg": {
+   "title": "Culture Dish 3 1",
+   "tags": [
+    "culture",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Culture_Dish_3_2.svg": {
+   "title": "Culture Dish 3 2",
+   "tags": [
+    "culture",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Culture_Dish_4.svg": {
+   "title": "Culture Dish 4",
+   "tags": [
+    "culture",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Cuvette_1.svg": {
+   "title": "Cuvette 1",
+   "tags": [
+    "cuvette",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Cuvette_2.svg": {
+   "title": "Cuvette 2",
+   "tags": [
+    "cuvette",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Cuvette_3.svg": {
+   "title": "Cuvette 3",
+   "tags": [
+    "cuvette",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Diluciones_seriadas_microtubos.svg": {
+   "title": "Diluciones seriadas en microtubos",
+   "tags": [
+    "diluciones",
+    "en",
+    "laboratorio",
+    "microtubos",
+    "seriadas"
+   ]
+  },
+  "Laboratorio/Documentador_geles_ChemiDoc.svg": {
+   "title": "Documentador de geles / ChemiDoc",
+   "tags": [
+    "/",
+    "chemidoc",
+    "de",
+    "documentador",
+    "geles",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Electrode1.svg": {
+   "title": "Electrode1",
+   "tags": [
+    "electrode1",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Electrode2.svg": {
+   "title": "Electrode2",
+   "tags": [
+    "electrode2",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Electrode_for_Patch_Clamp.svg": {
+   "title": "Electrode for Patch Clamp",
+   "tags": [
+    "electrode",
+    "for",
+    "patch",
+    "clamp",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Electrode_or_Funnel.svg": {
+   "title": "Electrode or Funnel",
+   "tags": [
+    "electrode",
+    "or",
+    "funnel",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Eppendorf_Tube_1_1.svg": {
+   "title": "Eppendorf Tube 1 1",
+   "tags": [
+    "eppendorf",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Eppendorf_Tube_1_2.svg": {
+   "title": "Eppendorf Tube 1 2",
+   "tags": [
+    "eppendorf",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Eppendorf_Tube_2_1.svg": {
+   "title": "Eppendorf Tube 2 1",
+   "tags": [
+    "eppendorf",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Eppendorf_Tube_2_2.svg": {
+   "title": "Eppendorf Tube 2 2",
+   "tags": [
+    "eppendorf",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Eppendorf_Tube_3_1.svg": {
+   "title": "Eppendorf Tube 3 1",
+   "tags": [
+    "eppendorf",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Eppendorf_Tube_3_2.svg": {
+   "title": "Eppendorf Tube 3 2",
+   "tags": [
+    "eppendorf",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Eppendorf_Tube_4_1.svg": {
+   "title": "Eppendorf Tube 4 1",
+   "tags": [
+    "eppendorf",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Eppendorf_Tube_4_2.svg": {
+   "title": "Eppendorf Tube 4 2",
+   "tags": [
+    "eppendorf",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Eppendorf_Tube_4_3.svg": {
+   "title": "Eppendorf Tube 4 3",
+   "tags": [
+    "eppendorf",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Espectrofotometro_nanodrop.svg": {
+   "title": "Espectrofotometro nanodrop",
+   "tags": [
+    "espectrofotometro",
+    "laboratorio",
+    "nanodrop"
+   ]
+  },
+  "Laboratorio/Estufa_secado_laboratorio.svg": {
+   "title": "Estufa secado laboratorio",
+   "tags": [
+    "estufa",
+    "laboratorio",
+    "secado"
+   ]
+  },
+  "Laboratorio/Filtro_jeringa_esteril.svg": {
+   "title": "Filtro jeringa esteril",
+   "tags": [
+    "esteril",
+    "filtro",
+    "jeringa",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Frasco_cultivo_Tflask.svg": {
+   "title": "Frasco cultivo Tflask",
+   "tags": [
+    "cultivo",
+    "frasco",
+    "laboratorio",
+    "tflask"
+   ]
+  },
+  "Laboratorio/Frasco_reactivo_botella.svg": {
+   "title": "Frasco reactivo botella",
+   "tags": [
+    "botella",
+    "frasco",
+    "laboratorio",
+    "reactivo"
+   ]
+  },
+  "Laboratorio/Gel_SDS_PAGE_separacion_proteinas.svg": {
+   "title": "Gel SDS-PAGE limpio con escalera",
+   "tags": [
+    "con",
+    "escalera",
+    "gel",
+    "laboratorio",
+    "limpio",
+    "sds-page"
+   ]
+  },
+  "Laboratorio/Gel_electroforesis.svg": {
+   "title": "Gel de electroforesis",
+   "tags": [
+    "de",
+    "electroforesis",
+    "gel",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Gradilla_combinada_15_50ml.svg": {
+   "title": "Gradilla combinada 15 mL + 50 mL",
+   "tags": [
+    "+",
+    "15",
+    "50",
+    "combinada",
+    "gradilla",
+    "laboratorio",
+    "ml"
+   ]
+  },
+  "Laboratorio/Gradilla_tubos_15ml_con_tubos.svg": {
+   "title": "Gradilla para tubos 15 mL (con tubos)",
+   "tags": [
+    "15",
+    "con",
+    "gradilla",
+    "laboratorio",
+    "ml",
+    "para",
+    "tubos"
+   ]
+  },
+  "Laboratorio/Gradilla_tubos_15ml_vacia.svg": {
+   "title": "Gradilla para tubos 15 mL (vacía)",
+   "tags": [
+    "15",
+    "gradilla",
+    "laboratorio",
+    "ml",
+    "para",
+    "tubos",
+    "vacía"
+   ]
+  },
+  "Laboratorio/Gradilla_tubos_1_5ml_con_tubos.svg": {
+   "title": "Gradilla para tubos 1.5 mL (con tubos)",
+   "tags": [
+    "1.5",
+    "con",
+    "gradilla",
+    "laboratorio",
+    "ml",
+    "para",
+    "tubos"
+   ]
+  },
+  "Laboratorio/Gradilla_tubos_1_5ml_vacia.svg": {
+   "title": "Gradilla para tubos 1.5 mL (vacía)",
+   "tags": [
+    "1.5",
+    "gradilla",
+    "laboratorio",
+    "ml",
+    "para",
+    "tubos",
+    "vacía"
+   ]
+  },
+  "Laboratorio/Gradilla_tubos_2ml_con_tubos.svg": {
+   "title": "Gradilla para tubos 2.0 mL (con tubos)",
+   "tags": [
+    "2.0",
+    "con",
+    "gradilla",
+    "laboratorio",
+    "ml",
+    "para",
+    "tubos"
+   ]
+  },
+  "Laboratorio/Gradilla_tubos_2ml_vacia.svg": {
+   "title": "Gradilla para tubos 2.0 mL (vacía)",
+   "tags": [
+    "2.0",
+    "gradilla",
+    "laboratorio",
+    "ml",
+    "para",
+    "tubos",
+    "vacía"
+   ]
+  },
+  "Laboratorio/Gradilla_tubos_50ml_con_tubos.svg": {
+   "title": "Gradilla para tubos 50 mL (con tubos)",
+   "tags": [
+    "50",
+    "con",
+    "gradilla",
+    "laboratorio",
+    "ml",
+    "para",
+    "tubos"
+   ]
+  },
+  "Laboratorio/Gradilla_tubos_50ml_vacia.svg": {
+   "title": "Gradilla para tubos 50 mL (vacía)",
+   "tags": [
+    "50",
+    "gradilla",
+    "laboratorio",
+    "ml",
+    "para",
+    "tubos",
+    "vacía"
+   ]
+  },
+  "Laboratorio/Gradilla_tubos_Falcon.svg": {
+   "title": "Gradilla tubos Falcon",
+   "tags": [
+    "falcon",
+    "gradilla",
+    "laboratorio",
+    "tubos"
+   ]
+  },
+  "Laboratorio/Gradilla_tubos_ensayo.svg": {
+   "title": "Gradilla tubos ensayo",
+   "tags": [
+    "ensayo",
+    "gradilla",
+    "laboratorio",
+    "tubos"
+   ]
+  },
+  "Laboratorio/IV_Fluid_Bag_1.svg": {
+   "title": "IV Fluid Bag 1",
+   "tags": [
+    "iv",
+    "fluid",
+    "bag",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/IV_Fluid_Bag_2.svg": {
+   "title": "IV Fluid Bag 2",
+   "tags": [
+    "iv",
+    "fluid",
+    "bag",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Incubadora_CO2.svg": {
+   "title": "Incubadora CO2",
+   "tags": [
+    "co2",
+    "incubadora",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Injection_Rig.svg": {
+   "title": "Injection Rig",
+   "tags": [
+    "injection",
+    "rig",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Laboratory_Screen.svg": {
+   "title": "Laboratory Screen",
+   "tags": [
+    "laboratory",
+    "screen",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Laboratory_Screen_and_Cabinet.svg": {
+   "title": "Laboratory Screen and Cabinet",
+   "tags": [
+    "laboratory",
+    "screen",
+    "and",
+    "cabinet",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Manta_calefactora_matraz.svg": {
+   "title": "Manta calefactora matraz",
+   "tags": [
+    "calefactora",
+    "laboratorio",
+    "manta",
+    "matraz"
+   ]
+  },
+  "Laboratorio/Maquina_hielo_laboratorio.svg": {
+   "title": "Maquina hielo laboratorio",
+   "tags": [
+    "hielo",
+    "laboratorio",
+    "maquina"
+   ]
+  },
+  "Laboratorio/Matraz_Erlenmeyer.svg": {
+   "title": "Matraz Erlenmeyer",
+   "tags": [
+    "erlenmeyer",
+    "laboratorio",
+    "matraz"
+   ]
+  },
+  "Laboratorio/Matraz_aforado.svg": {
+   "title": "Matraz aforado",
+   "tags": [
+    "aforado",
+    "laboratorio",
+    "matraz"
+   ]
+  },
+  "Laboratorio/Membrana_Western_blot.svg": {
+   "title": "Membrana Western blot",
+   "tags": [
+    "blot",
+    "laboratorio",
+    "membrana",
+    "western"
+   ]
+  },
+  "Laboratorio/Microfluidics_Diagram.svg": {
+   "title": "Microfluidics Diagram",
+   "tags": [
+    "microfluidics",
+    "diagram",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Micropipeta.svg": {
+   "title": "Micropipeta",
+   "tags": [
+    "laboratorio",
+    "micropipeta"
+   ]
+  },
+  "Laboratorio/Microscope_Compound.svg": {
+   "title": "Microscope Compound",
+   "tags": [
+    "microscope",
+    "compound",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Microscope_Confocal.svg": {
+   "title": "Microscope Confocal",
+   "tags": [
+    "microscope",
+    "confocal",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Microscope_Lens_1.svg": {
+   "title": "Microscope Lens 1",
+   "tags": [
+    "microscope",
+    "lens",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Microscope_Lens_2.svg": {
+   "title": "Microscope Lens 2",
+   "tags": [
+    "microscope",
+    "lens",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Microscope_Lens_3.svg": {
+   "title": "Microscope Lens 3",
+   "tags": [
+    "microscope",
+    "lens",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Microscope_Slide.svg": {
+   "title": "Microscope Slide",
+   "tags": [
+    "microscope",
+    "slide",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Microscopio.svg": {
+   "title": "Microscopio óptico",
+   "tags": [
+    "laboratorio",
+    "microscopio",
+    "óptico"
+   ]
+  },
+  "Laboratorio/Migration_Dish_1.svg": {
+   "title": "Migration Dish 1",
+   "tags": [
+    "migration",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Nuclear_Symbol_1.svg": {
+   "title": "Nuclear Symbol 1",
+   "tags": [
+    "nuclear",
+    "symbol",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Nuclear_Symbol_2.svg": {
+   "title": "Nuclear Symbol 2",
+   "tags": [
+    "nuclear",
+    "symbol",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Petri_Dish6.svg": {
+   "title": "Petri Dish6",
+   "tags": [
+    "petri",
+    "dish6",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Petri_Dish_1.svg": {
+   "title": "Petri Dish 1",
+   "tags": [
+    "petri",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Petri_Dish_2_1.svg": {
+   "title": "Petri Dish 2 1",
+   "tags": [
+    "petri",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Petri_Dish_2_2.svg": {
+   "title": "Petri Dish 2 2",
+   "tags": [
+    "petri",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Petri_Dish_3_1.svg": {
+   "title": "Petri Dish 3 1",
+   "tags": [
+    "petri",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Petri_Dish_3_2.svg": {
+   "title": "Petri Dish 3 2",
+   "tags": [
+    "petri",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Petri_Dish_4_1.svg": {
+   "title": "Petri Dish 4 1",
+   "tags": [
+    "petri",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Petri_Dish_4_2.svg": {
+   "title": "Petri Dish 4 2",
+   "tags": [
+    "petri",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Petri_Dish_4_3.svg": {
+   "title": "Petri Dish 4 3",
+   "tags": [
+    "petri",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Petri_Dish_5_1.svg": {
+   "title": "Petri Dish 5 1",
+   "tags": [
+    "petri",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Petri_Dish_5_2.svg": {
+   "title": "Petri Dish 5 2",
+   "tags": [
+    "petri",
+    "dish",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Petri_Dish_Map.svg": {
+   "title": "Petri Dish Map",
+   "tags": [
+    "petri",
+    "dish",
+    "map",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Phone_1.svg": {
+   "title": "Phone 1",
+   "tags": [
+    "phone",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Phone_2.svg": {
+   "title": "Phone 2",
+   "tags": [
+    "phone",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Pipeta_multicanal.svg": {
+   "title": "Pipeta multicanal",
+   "tags": [
+    "laboratorio",
+    "multicanal",
+    "pipeta"
+   ]
+  },
+  "Laboratorio/Pipeta_repetidora_dispensador.svg": {
+   "title": "Pipeta repetidora dispensador",
+   "tags": [
+    "dispensador",
+    "laboratorio",
+    "pipeta",
+    "repetidora"
+   ]
+  },
+  "Laboratorio/Pipette_Repeater_1.svg": {
+   "title": "Pipette Repeater 1",
+   "tags": [
+    "pipette",
+    "repeater",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Pipette_Repeater_2.svg": {
+   "title": "Pipette Repeater 2",
+   "tags": [
+    "pipette",
+    "repeater",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Placa_24_pocillos.svg": {
+   "title": "Placa 24 pocillos",
+   "tags": [
+    "24",
+    "laboratorio",
+    "placa",
+    "pocillos"
+   ]
+  },
+  "Laboratorio/Placa_384_pocillos.svg": {
+   "title": "Placa 384 pocillos",
+   "tags": [
+    "384",
+    "laboratorio",
+    "placa",
+    "pocillos"
+   ]
+  },
+  "Laboratorio/Placa_6_pocillos.svg": {
+   "title": "Placa 6 pocillos",
+   "tags": [
+    "6",
+    "laboratorio",
+    "placa",
+    "pocillos"
+   ]
+  },
+  "Laboratorio/Placa_96_pocillos.svg": {
+   "title": "Placa de 96 pocillos",
+   "tags": [
+    "96",
+    "de",
+    "laboratorio",
+    "placa",
+    "pocillos"
+   ]
+  },
+  "Laboratorio/Placa_Petri.svg": {
+   "title": "Placa de Petri con colonias",
+   "tags": [
+    "colonias",
+    "con",
+    "de",
+    "laboratorio",
+    "petri",
+    "placa"
+   ]
+  },
+  "Laboratorio/Prescription_Bottle_1.svg": {
+   "title": "Prescription Bottle 1",
+   "tags": [
+    "prescription",
+    "bottle",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Prescription_Bottle_2.svg": {
+   "title": "Prescription Bottle 2",
+   "tags": [
+    "prescription",
+    "bottle",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Prescription_Bottle_3.svg": {
+   "title": "Prescription Bottle 3",
+   "tags": [
+    "prescription",
+    "bottle",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Propipeta_electronica_controlador.svg": {
+   "title": "Propipeta electrónica ergonómica",
+   "tags": [
+    "electrónica",
+    "ergonómica",
+    "laboratorio",
+    "propipeta"
+   ]
+  },
+  "Laboratorio/Publication_or_Clinical_Chart.svg": {
+   "title": "Publication or Clinical Chart",
+   "tags": [
+    "publication",
+    "or",
+    "clinical",
+    "chart",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Raspador_celulas_scraper.svg": {
+   "title": "Raspador celulas scraper",
+   "tags": [
+    "celulas",
+    "laboratorio",
+    "raspador",
+    "scraper"
+   ]
+  },
+  "Laboratorio/Recording_Equipment_1.svg": {
+   "title": "Recording Equipment 1",
+   "tags": [
+    "recording",
+    "equipment",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Recording_Equipment_2.svg": {
+   "title": "Recording Equipment 2",
+   "tags": [
+    "recording",
+    "equipment",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Rodent_Bottle.svg": {
+   "title": "Rodent Bottle",
+   "tags": [
+    "rodent",
+    "bottle",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Satellite.svg": {
+   "title": "Satellite",
+   "tags": [
+    "satellite",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Secuenciador_NGS.svg": {
+   "title": "Secuenciador NGS",
+   "tags": [
+    "laboratorio",
+    "ngs",
+    "secuenciador"
+   ]
+  },
+  "Laboratorio/Signal_Symbol.svg": {
+   "title": "Signal Symbol",
+   "tags": [
+    "signal",
+    "symbol",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Sonda_sonicador_ultrasonido.svg": {
+   "title": "Sonda sonicador ultrasonido",
+   "tags": [
+    "laboratorio",
+    "sonda",
+    "sonicador",
+    "ultrasonido"
+   ]
+  },
+  "Laboratorio/Syringe_1.svg": {
+   "title": "Syringe 1",
+   "tags": [
+    "syringe",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Syringe_2.svg": {
+   "title": "Syringe 2",
+   "tags": [
+    "syringe",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Syringe_3.svg": {
+   "title": "Syringe 3",
+   "tags": [
+    "syringe",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Syringe_4.svg": {
+   "title": "Syringe 4",
+   "tags": [
+    "syringe",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Syringe_5.svg": {
+   "title": "Syringe 5",
+   "tags": [
+    "syringe",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Tanque_nitrogeno_liquido.svg": {
+   "title": "Tanque nitrogeno liquido",
+   "tags": [
+    "laboratorio",
+    "liquido",
+    "nitrogeno",
+    "tanque"
+   ]
+  },
+  "Laboratorio/Termobloque_calefactor.svg": {
+   "title": "Termobloque calefactor",
+   "tags": [
+    "calefactor",
+    "laboratorio",
+    "termobloque"
+   ]
+  },
+  "Laboratorio/Termociclador_PCR.svg": {
+   "title": "Termociclador PCR",
+   "tags": [
+    "laboratorio",
+    "pcr",
+    "termociclador"
+   ]
+  },
+  "Laboratorio/Test_Tube_1_1.svg": {
+   "title": "Test Tube 1 1",
+   "tags": [
+    "test",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Test_Tube_1_2.svg": {
+   "title": "Test Tube 1 2",
+   "tags": [
+    "test",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Test_Tube_2_1.svg": {
+   "title": "Test Tube 2 1",
+   "tags": [
+    "test",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Test_Tube_2_2.svg": {
+   "title": "Test Tube 2 2",
+   "tags": [
+    "test",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Test_Tube_3_1.svg": {
+   "title": "Test Tube 3 1",
+   "tags": [
+    "test",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Test_Tube_3_2.svg": {
+   "title": "Test Tube 3 2",
+   "tags": [
+    "test",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Test_Tube_3_3.svg": {
+   "title": "Test Tube 3 3",
+   "tags": [
+    "test",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Test_Tube_3_4.svg": {
+   "title": "Test Tube 3 4",
+   "tags": [
+    "test",
+    "tube",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Tira_tubos_PCR_8.svg": {
+   "title": "Tira tubos PCR 8",
+   "tags": [
+    "8",
+    "laboratorio",
+    "pcr",
+    "tira",
+    "tubos"
+   ]
+  },
+  "Laboratorio/Toxic_Symbol.svg": {
+   "title": "Toxic Symbol",
+   "tags": [
+    "toxic",
+    "symbol",
+    "laboratorio"
+   ]
+  },
+  "Laboratorio/Transwell_inserto_cultivo.svg": {
+   "title": "Transwell inserto cultivo",
+   "tags": [
+    "cultivo",
+    "inserto",
+    "laboratorio",
+    "transwell"
+   ]
+  },
+  "Laboratorio/Tubo_Eppendorf.svg": {
+   "title": "Tubo Eppendorf",
+   "tags": [
+    "eppendorf",
+    "laboratorio",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Tubo_Eppendorf_abierto.svg": {
+   "title": "Tubo Eppendorf abierto",
+   "tags": [
+    "abierto",
+    "eppendorf",
+    "laboratorio",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Tubo_Eppendorf_ambar.svg": {
+   "title": "Tubo Eppendorf ambar",
+   "tags": [
+    "ambar",
+    "eppendorf",
+    "laboratorio",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Tubo_Eppendorf_pellet.svg": {
+   "title": "Tubo Eppendorf pellet",
+   "tags": [
+    "eppendorf",
+    "laboratorio",
+    "pellet",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Tubo_FACS_fondo_redondo.svg": {
+   "title": "Tubo FACS fondo redondo",
+   "tags": [
+    "facs",
+    "fondo",
+    "laboratorio",
+    "redondo",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Tubo_Falcon_15ml.svg": {
+   "title": "Tubo cónico Falcon 15 mL",
+   "tags": [
+    "15",
+    "15ml",
+    "cónico",
+    "falcon",
+    "laboratorio",
+    "ml",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Tubo_Falcon_15ml_perspectiva.svg": {
+   "title": "Tubo cónico 15 mL (tapa naranja)",
+   "tags": [
+    "15",
+    "cónico",
+    "laboratorio",
+    "ml",
+    "naranja",
+    "tapa",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Tubo_Falcon_50ml.svg": {
+   "title": "Tubo Falcon 50ml",
+   "tags": [
+    "50ml",
+    "falcon",
+    "laboratorio",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Tubo_Falcon_50ml_perspectiva.svg": {
+   "title": "Tubo cónico 50 mL (tapa azul)",
+   "tags": [
+    "50",
+    "azul",
+    "cónico",
+    "laboratorio",
+    "ml",
+    "tapa",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Tubo_Falcon_gradiente_Ficoll.svg": {
+   "title": "Tubo Falcon gradiente Ficoll",
+   "tags": [
+    "falcon",
+    "ficoll",
+    "gradiente",
+    "laboratorio",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Tubo_Falcon_pellet.svg": {
+   "title": "Tubo Falcon pellet",
+   "tags": [
+    "falcon",
+    "laboratorio",
+    "pellet",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Tubo_cultivo_tapa_ventilada.svg": {
+   "title": "Tubo cultivo tapa ventilada",
+   "tags": [
+    "cultivo",
+    "laboratorio",
+    "tapa",
+    "tubo",
+    "ventilada"
+   ]
+  },
+  "Laboratorio/Tubo_microcentrifuga_1_5ml_perspectiva.svg": {
+   "title": "Tubo microcentrífuga 1.5 mL (perspectiva)",
+   "tags": [
+    "1.5",
+    "laboratorio",
+    "microcentrífuga",
+    "ml",
+    "perspectiva",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Tubo_microcentrifuga_2ml_fondo_redondo.svg": {
+   "title": "Tubo microcentrífuga 2.0 mL (fondo redondo)",
+   "tags": [
+    "2.0",
+    "fondo",
+    "laboratorio",
+    "microcentrífuga",
+    "ml",
+    "redondo",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Tubo_microcentrifuga_dispensando_pipeta.svg": {
+   "title": "Tubo 1.5 mL abierto con pipeta dispensando",
+   "tags": [
+    "1.5",
+    "abierto",
+    "con",
+    "dispensando",
+    "laboratorio",
+    "ml",
+    "pipeta",
+    "tubo"
+   ]
+  },
+  "Laboratorio/Tubo_vacutainer_sangre.svg": {
+   "title": "Tubo vacutainer sangre",
+   "tags": [
+    "laboratorio",
+    "sangre",
+    "tubo",
+    "vacutainer"
+   ]
+  },
+  "Laboratorio/Tubos_microcentrifuga_colores_set.svg": {
+   "title": "Set tubos 1.5 mL codificados por color",
+   "tags": [
+    "1.5",
+    "codificados",
+    "color",
+    "laboratorio",
+    "ml",
+    "por",
+    "set",
+    "tubos"
+   ]
+  },
+  "Laboratorio/Vacuna_jeringa_LNP.svg": {
+   "title": "Vacuna ARNm / Jeringa con nanopartícula lipídica",
+   "tags": [
+    "/",
+    "arnm",
+    "con",
+    "jeringa",
+    "laboratorio",
+    "lipídica",
+    "lnp",
+    "nanopartícula",
+    "vacuna"
+   ]
+  },
+  "Laboratorio/Vaso_precipitados_beaker.svg": {
+   "title": "Vaso precipitados beaker",
+   "tags": [
+    "beaker",
+    "laboratorio",
+    "precipitados",
+    "vaso"
+   ]
+  },
+  "Laboratorio/Vial_farmaco_inyectable.svg": {
+   "title": "Vial farmaco inyectable",
+   "tags": [
+    "farmaco",
+    "inyectable",
+    "laboratorio",
+    "vial"
+   ]
+  },
+  "Laboratorio/Western_blot_anticuerpos_membrana.svg": {
+   "title": "Detección Western blot 1°/2° Ab (isométrica)",
+   "tags": [
+    "1°/2°",
+    "ab",
+    "blot",
+    "detección",
+    "isométrica",
+    "laboratorio",
+    "western"
+   ]
+  },
+  "Laboratorio/Western_blot_camara_transferencia.svg": {
+   "title": "Cámara electroblotting 3D (tapa verde)",
+   "tags": [
+    "3d",
+    "cámara",
+    "electroblotting",
+    "laboratorio",
+    "tapa",
+    "verde"
+   ]
+  },
+  "Laboratorio/Western_blot_membrana_proteinas_isometrica.svg": {
+   "title": "Membrana PVDF con proteínas (isométrica)",
+   "tags": [
+    "con",
+    "isométrica",
+    "laboratorio",
+    "membrana",
+    "proteínas",
+    "pvdf"
+   ]
+  },
+  "Laboratorio/Western_blot_sandwich_transferencia.svg": {
+   "title": "Sándwich transferencia Western (isométrico)",
+   "tags": [
+    "isométrico",
+    "laboratorio",
+    "sándwich",
+    "transferencia",
+    "western"
+   ]
+  },
+  "Lipidos_y_Carbohidratos/Acido_graso_insaturado_cis.svg": {
+   "title": "Acido graso insaturado cis",
+   "tags": [
+    "acido",
+    "carbohidratos",
+    "cis",
+    "graso",
+    "insaturado",
+    "lípidos",
+    "y"
+   ]
+  },
+  "Lipidos_y_Carbohidratos/Acido_graso_saturado.svg": {
+   "title": "Acido graso saturado",
+   "tags": [
+    "acido",
+    "carbohidratos",
+    "graso",
+    "lípidos",
+    "saturado",
+    "y"
+   ]
+  },
+  "Lipidos_y_Carbohidratos/Acido_sialico_diamante.svg": {
+   "title": "Acido sialico diamante",
+   "tags": [
+    "acido",
+    "carbohidratos",
+    "diamante",
+    "lípidos",
+    "sialico",
+    "y"
+   ]
+  },
+  "Lipidos_y_Carbohidratos/Cadena_N_glicano_ramificado.svg": {
+   "title": "Cadena N glicano ramificado",
+   "tags": [
+    "cadena",
+    "carbohidratos",
+    "glicano",
+    "lípidos",
+    "n",
+    "ramificado",
+    "y"
+   ]
+  },
+  "Lipidos_y_Carbohidratos/Colesterol_estructura.svg": {
+   "title": "Colesterol estructura",
+   "tags": [
+    "carbohidratos",
+    "colesterol",
+    "estructura",
+    "lípidos",
+    "y"
+   ]
+  },
+  "Lipidos_y_Carbohidratos/Disacarido_sacarosa_lactosa.svg": {
+   "title": "Disacarido sacarosa lactosa",
+   "tags": [
+    "carbohidratos",
+    "disacarido",
+    "lactosa",
+    "lípidos",
+    "sacarosa",
+    "y"
+   ]
+  },
+  "Lipidos_y_Carbohidratos/Fosfolipido_individual.svg": {
+   "title": "Fosfolipido individual",
+   "tags": [
+    "carbohidratos",
+    "fosfolipido",
+    "individual",
+    "lípidos",
+    "y"
+   ]
+  },
+  "Lipidos_y_Carbohidratos/Fructosa_anillo_furanosa.svg": {
+   "title": "Fructosa anillo furanosa",
+   "tags": [
+    "anillo",
+    "carbohidratos",
+    "fructosa",
+    "furanosa",
+    "lípidos",
+    "y"
+   ]
+  },
+  "Lipidos_y_Carbohidratos/Glicolipido_membrana.svg": {
+   "title": "Glicolipido membrana",
+   "tags": [
+    "carbohidratos",
+    "glicolipido",
+    "lípidos",
+    "membrana",
+    "y"
+   ]
+  },
+  "Lipidos_y_Carbohidratos/Glucosa_anillo_piranosa.svg": {
+   "title": "Glucosa anillo piranosa",
+   "tags": [
+    "anillo",
+    "carbohidratos",
+    "glucosa",
+    "lípidos",
+    "piranosa",
+    "y"
+   ]
+  },
+  "Lipidos_y_Carbohidratos/Lipoproteina_LDL_HDL.svg": {
+   "title": "Lipoproteina LDL HDL",
+   "tags": [
+    "carbohidratos",
+    "hdl",
+    "ldl",
+    "lipoproteina",
+    "lípidos",
+    "y"
+   ]
+  },
+  "Lipidos_y_Carbohidratos/Peptidoglicano_monomero.svg": {
+   "title": "Peptidoglicano monomero",
+   "tags": [
+    "carbohidratos",
+    "lípidos",
+    "monomero",
+    "peptidoglicano",
+    "y"
+   ]
+  },
+  "Lipidos_y_Carbohidratos/Polisacarido_glucogeno_ramificado.svg": {
+   "title": "Polisacarido glucogeno ramificado",
+   "tags": [
+    "carbohidratos",
+    "glucogeno",
+    "lípidos",
+    "polisacarido",
+    "ramificado",
+    "y"
+   ]
+  },
+  "Lipidos_y_Carbohidratos/Triglicerido_estructura.svg": {
+   "title": "Triglicerido estructura",
+   "tags": [
+    "carbohidratos",
+    "estructura",
+    "lípidos",
+    "triglicerido",
+    "y"
+   ]
+  },
+  "Membranas/Balsa_lipidica.svg": {
+   "title": "Balsa lipídica",
+   "tags": [
+    "balsa",
+    "lipidica",
+    "lipídica",
+    "membranas"
+   ]
+  },
+  "Membranas/Bicapa_asimetrica_fosfatidilserina.svg": {
+   "title": "Bicapa asimetrica fosfatidilserina",
+   "tags": [
+    "asimetrica",
+    "bicapa",
+    "fosfatidilserina",
+    "membranas"
+   ]
+  },
+  "Membranas/Bicapa_con_colesterol.svg": {
+   "title": "Bicapa con colesterol",
+   "tags": [
+    "bicapa",
+    "colesterol",
+    "con",
+    "membranas"
+   ]
+  },
+  "Membranas/Bicapa_curva_convexa.svg": {
+   "title": "Bicapa curva convexa",
+   "tags": [
+    "bicapa",
+    "convexa",
+    "curva",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Blue1.svg": {
+   "title": "Cell Background Blue1",
+   "tags": [
+    "cell",
+    "background",
+    "blue1",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Blue2.svg": {
+   "title": "Cell Background Blue2",
+   "tags": [
+    "cell",
+    "background",
+    "blue2",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Blue3.svg": {
+   "title": "Cell Background Blue3",
+   "tags": [
+    "cell",
+    "background",
+    "blue3",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Blue4.svg": {
+   "title": "Cell Background Blue4",
+   "tags": [
+    "cell",
+    "background",
+    "blue4",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Blue5.svg": {
+   "title": "Cell Background Blue5",
+   "tags": [
+    "cell",
+    "background",
+    "blue5",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Gray1.svg": {
+   "title": "Cell Background Gray1",
+   "tags": [
+    "cell",
+    "background",
+    "gray1",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Gray10.svg": {
+   "title": "Cell Background Gray10",
+   "tags": [
+    "cell",
+    "background",
+    "gray10",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Gray11.svg": {
+   "title": "Cell Background Gray11",
+   "tags": [
+    "cell",
+    "background",
+    "gray11",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Gray12.svg": {
+   "title": "Cell Background Gray12",
+   "tags": [
+    "cell",
+    "background",
+    "gray12",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Gray13.svg": {
+   "title": "Cell Background Gray13",
+   "tags": [
+    "cell",
+    "background",
+    "gray13",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Gray2.svg": {
+   "title": "Cell Background Gray2",
+   "tags": [
+    "cell",
+    "background",
+    "gray2",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Gray3.svg": {
+   "title": "Cell Background Gray3",
+   "tags": [
+    "cell",
+    "background",
+    "gray3",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Gray4.svg": {
+   "title": "Cell Background Gray4",
+   "tags": [
+    "cell",
+    "background",
+    "gray4",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Gray5.svg": {
+   "title": "Cell Background Gray5",
+   "tags": [
+    "cell",
+    "background",
+    "gray5",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Gray6.svg": {
+   "title": "Cell Background Gray6",
+   "tags": [
+    "cell",
+    "background",
+    "gray6",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Gray7.svg": {
+   "title": "Cell Background Gray7",
+   "tags": [
+    "cell",
+    "background",
+    "gray7",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Gray8.svg": {
+   "title": "Cell Background Gray8",
+   "tags": [
+    "cell",
+    "background",
+    "gray8",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Gray9.svg": {
+   "title": "Cell Background Gray9",
+   "tags": [
+    "cell",
+    "background",
+    "gray9",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Light_Blue1.svg": {
+   "title": "Cell Background Light Blue1",
+   "tags": [
+    "cell",
+    "background",
+    "light",
+    "blue1",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Light_Blue2.svg": {
+   "title": "Cell Background Light Blue2",
+   "tags": [
+    "cell",
+    "background",
+    "light",
+    "blue2",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Light_Blue3.svg": {
+   "title": "Cell Background Light Blue3",
+   "tags": [
+    "cell",
+    "background",
+    "light",
+    "blue3",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Light_Blue4.svg": {
+   "title": "Cell Background Light Blue4",
+   "tags": [
+    "cell",
+    "background",
+    "light",
+    "blue4",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Light_Blue5.svg": {
+   "title": "Cell Background Light Blue5",
+   "tags": [
+    "cell",
+    "background",
+    "light",
+    "blue5",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Light_Pink1.svg": {
+   "title": "Cell Background Light Pink1",
+   "tags": [
+    "cell",
+    "background",
+    "light",
+    "pink1",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Light_Pink2.svg": {
+   "title": "Cell Background Light Pink2",
+   "tags": [
+    "cell",
+    "background",
+    "light",
+    "pink2",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Light_Pink3.svg": {
+   "title": "Cell Background Light Pink3",
+   "tags": [
+    "cell",
+    "background",
+    "light",
+    "pink3",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Light_Pink4.svg": {
+   "title": "Cell Background Light Pink4",
+   "tags": [
+    "cell",
+    "background",
+    "light",
+    "pink4",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Orange1.svg": {
+   "title": "Cell Background Orange1",
+   "tags": [
+    "cell",
+    "background",
+    "orange1",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Orange2.svg": {
+   "title": "Cell Background Orange2",
+   "tags": [
+    "cell",
+    "background",
+    "orange2",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Orange3.svg": {
+   "title": "Cell Background Orange3",
+   "tags": [
+    "cell",
+    "background",
+    "orange3",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Orange4.svg": {
+   "title": "Cell Background Orange4",
+   "tags": [
+    "cell",
+    "background",
+    "orange4",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Pink1.svg": {
+   "title": "Cell Background Pink1",
+   "tags": [
+    "cell",
+    "background",
+    "pink1",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Pink2.svg": {
+   "title": "Cell Background Pink2",
+   "tags": [
+    "cell",
+    "background",
+    "pink2",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Pink3.svg": {
+   "title": "Cell Background Pink3",
+   "tags": [
+    "cell",
+    "background",
+    "pink3",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Pink4.svg": {
+   "title": "Cell Background Pink4",
+   "tags": [
+    "cell",
+    "background",
+    "pink4",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Tan1.svg": {
+   "title": "Cell Background Tan1",
+   "tags": [
+    "cell",
+    "background",
+    "tan1",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Tan2.svg": {
+   "title": "Cell Background Tan2",
+   "tags": [
+    "cell",
+    "background",
+    "tan2",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Tan3.svg": {
+   "title": "Cell Background Tan3",
+   "tags": [
+    "cell",
+    "background",
+    "tan3",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Tan4.svg": {
+   "title": "Cell Background Tan4",
+   "tags": [
+    "cell",
+    "background",
+    "tan4",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Two_Cells1.svg": {
+   "title": "Cell Background Two Cells1",
+   "tags": [
+    "cell",
+    "background",
+    "two",
+    "cells1",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Two_Cells2.svg": {
+   "title": "Cell Background Two Cells2",
+   "tags": [
+    "cell",
+    "background",
+    "two",
+    "cells2",
+    "membranas"
+   ]
+  },
+  "Membranas/Cell_Background_Two_Cells3.svg": {
+   "title": "Cell Background Two Cells3",
+   "tags": [
+    "cell",
+    "background",
+    "two",
+    "cells3",
+    "membranas"
+   ]
+  },
+  "Membranas/Complejo_ataque_membrana_MAC.svg": {
+   "title": "Complejo de ataque a la membrana (MAC C5b-9)",
+   "tags": [
+    "9",
+    "a",
+    "ataque",
+    "c5b",
+    "complejo",
+    "de",
+    "la",
+    "mac",
+    "membrana",
+    "membranas"
+   ]
+  },
+  "Membranas/Cuerpo_multivesicular_MVB.svg": {
+   "title": "Cuerpo multivesicular MVB",
+   "tags": [
+    "cuerpo",
+    "membranas",
+    "multivesicular",
+    "mvb"
+   ]
+  },
+  "Membranas/Endocitosis_vesicula.svg": {
+   "title": "Endocitosis mediada por clatrina",
+   "tags": [
+    "clatrina",
+    "endocitosis",
+    "mediada",
+    "membranas",
+    "por",
+    "vesicula"
+   ]
+  },
+  "Membranas/Endosoma_temprano_reciclaje.svg": {
+   "title": "Endosoma temprano reciclaje",
+   "tags": [
+    "endosoma",
+    "membranas",
+    "reciclaje",
+    "temprano"
+   ]
+  },
+  "Membranas/Exocitosis_fusion_vesicula.svg": {
+   "title": "Exocitosis fusion vesicula",
+   "tags": [
+    "exocitosis",
+    "fusion",
+    "membranas",
+    "vesicula"
+   ]
+  },
+  "Membranas/Exosoma.svg": {
+   "title": "Exosoma",
+   "tags": [
+    "exosoma",
+    "membranas"
+   ]
+  },
+  "Membranas/Fagocitosis_invaginacion.svg": {
+   "title": "Fagocitosis invaginacion",
+   "tags": [
+    "fagocitosis",
+    "invaginacion",
+    "membranas"
+   ]
+  },
+  "Membranas/Fagolisosoma_fusion.svg": {
+   "title": "Fagolisosoma fusion",
+   "tags": [
+    "fagolisosoma",
+    "fusion",
+    "membranas"
+   ]
+  },
+  "Membranas/Fusion_membrana_SNARE.svg": {
+   "title": "Fusion membrana SNARE",
+   "tags": [
+    "fusion",
+    "membrana",
+    "membranas",
+    "snare"
+   ]
+  },
+  "Membranas/Lipid_Bilayer1_1.svg": {
+   "title": "Lipid Bilayer1 1",
+   "tags": [
+    "lipid",
+    "bilayer1",
+    "membranas"
+   ]
+  },
+  "Membranas/Lipid_Bilayer1_Segment.svg": {
+   "title": "Lipid Bilayer1 Segment",
+   "tags": [
+    "lipid",
+    "bilayer1",
+    "segment",
+    "membranas"
+   ]
+  },
+  "Membranas/Lipid_Bilayer2_1.svg": {
+   "title": "Lipid Bilayer2 1",
+   "tags": [
+    "lipid",
+    "bilayer2",
+    "membranas"
+   ]
+  },
+  "Membranas/Lipid_Bilayer2_Segment.svg": {
+   "title": "Lipid Bilayer2 Segment",
+   "tags": [
+    "lipid",
+    "bilayer2",
+    "segment",
+    "membranas"
+   ]
+  },
+  "Membranas/Membrana_doble_nuclear_poro.svg": {
+   "title": "Membrana doble nuclear poro",
+   "tags": [
+    "doble",
+    "membrana",
+    "membranas",
+    "nuclear",
+    "poro"
+   ]
+  },
+  "Membranas/Membrana_fosfolipidica.svg": {
+   "title": "Membrana fosfolipídica con canal",
+   "tags": [
+    "canal",
+    "con",
+    "fosfolipidica",
+    "fosfolipídica",
+    "membrana",
+    "membranas"
+   ]
+  },
+  "Membranas/Micela_lipidica.svg": {
+   "title": "Micela lipídica",
+   "tags": [
+    "lipidica",
+    "lipídica",
+    "membranas",
+    "micela"
+   ]
+  },
+  "Membranas/Nanodisco_membrana_MSP.svg": {
+   "title": "Nanodisco membrana MSP",
+   "tags": [
+    "membrana",
+    "membranas",
+    "msp",
+    "nanodisco"
+   ]
+  },
+  "Membranas/Nanoesfera_polimerica_PLGA.svg": {
+   "title": "Nanoesfera polimerica PLGA",
+   "tags": [
+    "membranas",
+    "nanoesfera",
+    "plga",
+    "polimerica"
+   ]
+  },
+  "Membranas/Nanoparticula_lipidica_LNP.svg": {
+   "title": "Nanopartícula lipídica (LNP)",
+   "tags": [
+    "lipidica",
+    "lipídica",
+    "lnp",
+    "membranas",
+    "nanoparticula",
+    "nanopartícula"
+   ]
+  },
+  "Membranas/Pared_bacteriana_Gram_negativa.svg": {
+   "title": "Pared bacteriana Gram negativa",
+   "tags": [
+    "bacteriana",
+    "gram",
+    "membranas",
+    "negativa",
+    "pared"
+   ]
+  },
+  "Membranas/Pared_bacteriana_Gram_positiva.svg": {
+   "title": "Pared bacteriana Gram positiva",
+   "tags": [
+    "bacteriana",
+    "gram",
+    "membranas",
+    "pared",
+    "positiva"
+   ]
+  },
+  "Membranas/Phospholipid_Dimer.svg": {
+   "title": "Phospholipid Dimer",
+   "tags": [
+    "phospholipid",
+    "dimer",
+    "membranas"
+   ]
+  },
+  "Membranas/Phospholipid_Single.svg": {
+   "title": "Phospholipid Single",
+   "tags": [
+    "phospholipid",
+    "single",
+    "membranas"
+   ]
+  },
+  "Membranas/Poro_membrana_electroporacion.svg": {
+   "title": "Poro membrana electroporacion",
+   "tags": [
+    "electroporacion",
+    "membrana",
+    "membranas",
+    "poro"
+   ]
+  },
+  "Membranas/Vesicula_liposoma.svg": {
+   "title": "Vesícula lipídica / Liposoma",
+   "tags": [
+    "/",
+    "liposoma",
+    "lipídica",
+    "membranas",
+    "vesicula",
+    "vesícula"
+   ]
+  },
+  "Membranas/Vesicula_recubierta_clatrina.svg": {
+   "title": "Vesicula recubierta clatrina",
+   "tags": [
+    "clatrina",
+    "membranas",
+    "recubierta",
+    "vesicula"
+   ]
+  },
+  "Microorganismos/Bacteria1.svg": {
+   "title": "Bacteria1",
+   "tags": [
+    "bacteria1",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Bacteria2.svg": {
+   "title": "Bacteria2",
+   "tags": [
+    "bacteria2",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Bacteria3.svg": {
+   "title": "Bacteria3",
+   "tags": [
+    "bacteria3",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Bacteria4.svg": {
+   "title": "Bacteria4",
+   "tags": [
+    "bacteria4",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Bacteria5.svg": {
+   "title": "Bacteria5",
+   "tags": [
+    "bacteria5",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Bacteria_bacilo.svg": {
+   "title": "Bacteria bacilo",
+   "tags": [
+    "bacilo",
+    "bacteria",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Bacteria_estreptococo.svg": {
+   "title": "Bacteria estreptococo en cadena",
+   "tags": [
+    "bacteria",
+    "cadena",
+    "en",
+    "estreptococo",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Bacteriofago_T4.svg": {
+   "title": "Bacteriófago T4",
+   "tags": [
+    "bacteriofago",
+    "bacteriófago",
+    "microorganismos",
+    "t4"
+   ]
+  },
+  "Microorganismos/Espiroqueta.svg": {
+   "title": "Espiroqueta",
+   "tags": [
+    "espiroqueta",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Levadura_gemacion.svg": {
+   "title": "Levadura en gemación",
+   "tags": [
+    "en",
+    "gemacion",
+    "gemación",
+    "levadura",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Virus1.svg": {
+   "title": "Virus1",
+   "tags": [
+    "virus1",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Virus2.svg": {
+   "title": "Virus2",
+   "tags": [
+    "virus2",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Virus3.svg": {
+   "title": "Virus3",
+   "tags": [
+    "virus3",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Virus4.svg": {
+   "title": "Virus4",
+   "tags": [
+    "virus4",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Virus5.svg": {
+   "title": "Virus5",
+   "tags": [
+    "virus5",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Virus6.svg": {
+   "title": "Virus6",
+   "tags": [
+    "virus6",
+    "microorganismos"
+   ]
+  },
+  "Microorganismos/Virus_AAV_icosaedrico.svg": {
+   "title": "Virus icosaédrico (AAV)",
+   "tags": [
+    "aav",
+    "icosaedrico",
+    "icosaédrico",
+    "microorganismos",
+    "virus"
+   ]
+  },
+  "Microorganismos/Virus_envuelto.svg": {
+   "title": "Virus envuelto",
+   "tags": [
+    "envuelto",
+    "microorganismos",
+    "virus"
+   ]
+  },
+  "Moleculas/ARN_interferencia_siRNA.svg": {
+   "title": "ARN de interferencia (siRNA)",
+   "tags": [
+    "arn",
+    "de",
+    "interferencia",
+    "moléculas",
+    "sirna"
+   ]
+  },
+  "Moleculas/ARN_mensajero.svg": {
+   "title": "ARN mensajero (ARNm)",
+   "tags": [
+    "arn",
+    "arnm",
+    "mensajero",
+    "moléculas"
+   ]
+  },
+  "Moleculas/CRISPR_Cas9.svg": {
+   "title": "Complejo CRISPR-Cas9",
+   "tags": [
+    "cas9",
+    "complejo",
+    "crispr",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Circle_Engulfing.svg": {
+   "title": "Circle Engulfing",
+   "tags": [
+    "circle",
+    "engulfing",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Circle_Half_Rounded.svg": {
+   "title": "Circle Half Rounded",
+   "tags": [
+    "circle",
+    "half",
+    "rounded",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Circle_PacMan.svg": {
+   "title": "Circle PacMan",
+   "tags": [
+    "circle",
+    "pacman",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Circle_Quarters.svg": {
+   "title": "Circle Quarters",
+   "tags": [
+    "circle",
+    "quarters",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Circle_Sixths.svg": {
+   "title": "Circle Sixths",
+   "tags": [
+    "circle",
+    "sixths",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Circle_Water_Molecule.svg": {
+   "title": "Circle Water Molecule",
+   "tags": [
+    "circle",
+    "water",
+    "molecule",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Citoquinas_interleuquinas.svg": {
+   "title": "Citoquinas e interleuquinas",
+   "tags": [
+    "citoquinas",
+    "e",
+    "interleuquinas",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Cromosoma_X.svg": {
+   "title": "Cromosoma metafásico",
+   "tags": [
+    "cromosoma",
+    "metafásico",
+    "moléculas",
+    "x"
+   ]
+  },
+  "Moleculas/Doble_helice_ADN.svg": {
+   "title": "Doble hélice de ADN",
+   "tags": [
+    "adn",
+    "de",
+    "doble",
+    "helice",
+    "hélice",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Enzima_sustrato.svg": {
+   "title": "Complejo enzima-sustrato",
+   "tags": [
+    "complejo",
+    "enzima",
+    "moléculas",
+    "sustrato"
+   ]
+  },
+  "Moleculas/Farmaco_capsula.svg": {
+   "title": "Fármaco cápsula y molécula pequeña",
+   "tags": [
+    "capsula",
+    "cápsula",
+    "farmaco",
+    "fármaco",
+    "molécula",
+    "moléculas",
+    "pequeña",
+    "y"
+   ]
+  },
+  "Moleculas/Ligand_Circle_Cross.svg": {
+   "title": "Ligand Circle Cross",
+   "tags": [
+    "ligand",
+    "circle",
+    "cross",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Ligand_Circle_Dark.svg": {
+   "title": "Ligand Circle Dark",
+   "tags": [
+    "ligand",
+    "circle",
+    "dark",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Ligand_Circle_Dark_Mesh.svg": {
+   "title": "Ligand Circle Dark Mesh",
+   "tags": [
+    "ligand",
+    "circle",
+    "dark",
+    "mesh",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Ligand_Circle_Light.svg": {
+   "title": "Ligand Circle Light",
+   "tags": [
+    "ligand",
+    "circle",
+    "light",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Ligand_Circle_Light_Mesh.svg": {
+   "title": "Ligand Circle Light Mesh",
+   "tags": [
+    "ligand",
+    "circle",
+    "light",
+    "mesh",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Ligand_Circle_Line.svg": {
+   "title": "Ligand Circle Line",
+   "tags": [
+    "ligand",
+    "circle",
+    "line",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Ligand_Circle_Med.svg": {
+   "title": "Ligand Circle Med",
+   "tags": [
+    "ligand",
+    "circle",
+    "med",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Ligand_Circle_Med_Mesh.svg": {
+   "title": "Ligand Circle Med Mesh",
+   "tags": [
+    "ligand",
+    "circle",
+    "med",
+    "mesh",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Lightning_Bolt.svg": {
+   "title": "Lightning Bolt",
+   "tags": [
+    "lightning",
+    "bolt",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Nucleosoma_histona.svg": {
+   "title": "Nucleosoma e histonas",
+   "tags": [
+    "e",
+    "histona",
+    "histonas",
+    "moléculas",
+    "nucleosoma"
+   ]
+  },
+  "Moleculas/Phosphate.svg": {
+   "title": "Phosphate",
+   "tags": [
+    "phosphate",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Plasmido_circular.svg": {
+   "title": "Plásmido circular",
+   "tags": [
+    "circular",
+    "moléculas",
+    "plasmido",
+    "plásmido"
+   ]
+  },
+  "Moleculas/Repression_X.svg": {
+   "title": "Repression X",
+   "tags": [
+    "repression",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Spiral.svg": {
+   "title": "Spiral",
+   "tags": [
+    "spiral",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Squiggle1.svg": {
+   "title": "Squiggle1",
+   "tags": [
+    "squiggle1",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Squiggle2.svg": {
+   "title": "Squiggle2",
+   "tags": [
+    "squiggle2",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Squiggle3.svg": {
+   "title": "Squiggle3",
+   "tags": [
+    "squiggle3",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Squiggle4.svg": {
+   "title": "Squiggle4",
+   "tags": [
+    "squiggle4",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Star1.svg": {
+   "title": "Star1",
+   "tags": [
+    "star1",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Star2.svg": {
+   "title": "Star2",
+   "tags": [
+    "star2",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Star3.svg": {
+   "title": "Star3",
+   "tags": [
+    "star3",
+    "moléculas"
+   ]
+  },
+  "Moleculas/Tormenta_citoquinas.svg": {
+   "title": "Tormenta de citoquinas",
+   "tags": [
+    "citoquinas",
+    "de",
+    "moléculas",
+    "tormenta"
+   ]
+  },
+  "Organos_y_Modelos/Animal_Mouse_Brain_Sagittal.svg": {
+   "title": "Animal Mouse Brain Sagittal",
+   "tags": [
+    "animal",
+    "mouse",
+    "brain",
+    "sagittal",
+    "órganos",
+    "modelos"
+   ]
+  },
+  "Organos_y_Modelos/Animal_Mouse_Heart_Lungs.svg": {
+   "title": "Animal Mouse Heart Lungs",
+   "tags": [
+    "animal",
+    "mouse",
+    "heart",
+    "lungs",
+    "órganos",
+    "modelos"
+   ]
+  },
+  "Organos_y_Modelos/Animal_Mouse_Internal_Organs.svg": {
+   "title": "Animal Mouse Internal Organs",
+   "tags": [
+    "animal",
+    "mouse",
+    "internal",
+    "organs",
+    "órganos",
+    "modelos"
+   ]
+  },
+  "Organos_y_Modelos/Animal_Mouse_Kidney_Adrenal.svg": {
+   "title": "Animal Mouse Kidney Adrenal",
+   "tags": [
+    "animal",
+    "mouse",
+    "kidney",
+    "adrenal",
+    "órganos",
+    "modelos"
+   ]
+  },
+  "Organos_y_Modelos/Animal_Mouse_Liver_4Lobes.svg": {
+   "title": "Animal Mouse Liver 4Lobes",
+   "tags": [
+    "animal",
+    "mouse",
+    "liver",
+    "4lobes",
+    "órganos",
+    "modelos"
+   ]
+  },
+  "Organos_y_Modelos/Animal_Mouse_Lymph_Nodes_Map.svg": {
+   "title": "Animal Mouse Lymph Nodes Map",
+   "tags": [
+    "animal",
+    "mouse",
+    "lymph",
+    "nodes",
+    "map",
+    "órganos",
+    "modelos"
+   ]
+  },
+  "Organos_y_Modelos/Bazo.svg": {
+   "title": "Bazo",
+   "tags": [
+    "bazo",
+    "modelos",
+    "y",
+    "órganos"
+   ]
+  },
+  "Organos_y_Modelos/Cerebro_humano.svg": {
+   "title": "Cerebro humano",
+   "tags": [
+    "cerebro",
+    "humano",
+    "modelos",
+    "y",
+    "órganos"
+   ]
+  },
+  "Organos_y_Modelos/Corazon_anatomico.svg": {
+   "title": "Corazón anatómico",
+   "tags": [
+    "anatomico",
+    "anatómico",
+    "corazon",
+    "corazón",
+    "modelos",
+    "y",
+    "órganos"
+   ]
+  },
+  "Organos_y_Modelos/Ganglio_linfatico.svg": {
+   "title": "Ganglio linfático",
+   "tags": [
+    "ganglio",
+    "linfatico",
+    "linfático",
+    "modelos",
+    "y",
+    "órganos"
+   ]
+  },
+  "Organos_y_Modelos/Ganglio_linfatico_corte.svg": {
+   "title": "Ganglio linfático",
+   "tags": [
+    "corte",
+    "ganglio",
+    "linfatico",
+    "linfático",
+    "modelos",
+    "y",
+    "órganos"
+   ]
+  },
+  "Organos_y_Modelos/Higado.svg": {
+   "title": "Hígado y vesícula biliar",
+   "tags": [
+    "biliar",
+    "higado",
+    "hígado",
+    "modelos",
+    "vesícula",
+    "y",
+    "órganos"
+   ]
+  },
+  "Organos_y_Modelos/Intestino.svg": {
+   "title": "Tracto intestinal",
+   "tags": [
+    "intestinal",
+    "intestino",
+    "modelos",
+    "tracto",
+    "y",
+    "órganos"
+   ]
+  },
+  "Organos_y_Modelos/Organoide_3D.svg": {
+   "title": "Organoide 3D",
+   "tags": [
+    "3d",
+    "modelos",
+    "organoide",
+    "y",
+    "órganos"
+   ]
+  },
+  "Organos_y_Modelos/Pez_cebra.svg": {
+   "title": "Pez cebra (Danio rerio)",
+   "tags": [
+    "cebra",
+    "danio",
+    "modelos",
+    "pez",
+    "rerio",
+    "y",
+    "órganos"
+   ]
+  },
+  "Organos_y_Modelos/Pulmones.svg": {
+   "title": "Pulmones y tráquea",
+   "tags": [
+    "modelos",
+    "pulmones",
+    "tráquea",
+    "y",
+    "órganos"
+   ]
+  },
+  "Organos_y_Modelos/Raton_laboratorio.svg": {
+   "title": "Ratón de laboratorio",
+   "tags": [
+    "de",
+    "laboratorio",
+    "modelos",
+    "raton",
+    "ratón",
+    "y",
+    "órganos"
+   ]
+  },
+  "Organos_y_Modelos/Rinon.svg": {
+   "title": "Riñón",
+   "tags": [
+    "modelos",
+    "rinon",
+    "riñón",
+    "y",
+    "órganos"
+   ]
+  },
+  "Organos_y_Modelos/Timo.svg": {
+   "title": "Timo",
+   "tags": [
+    "modelos",
+    "timo",
+    "y",
+    "órganos"
+   ]
+  },
+  "Organos_y_Modelos/Vaso_sanguineo.svg": {
+   "title": "Vaso sanguíneo con eritrocitos",
+   "tags": [
+    "con",
+    "eritrocitos",
+    "modelos",
+    "sanguineo",
+    "sanguíneo",
+    "vaso",
+    "y",
+    "órganos"
+   ]
+  },
+  "Organulos/Aparato_Golgi.svg": {
+   "title": "Aparato de Golgi",
+   "tags": [
+    "aparato",
+    "de",
+    "estructuras",
+    "golgi",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Apoptosome.svg": {
+   "title": "Apoptosome",
+   "tags": [
+    "apoptosome",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Autofagosoma_doble_membrana.svg": {
+   "title": "Autofagosoma doble membrana",
+   "tags": [
+    "autofagosoma",
+    "doble",
+    "estructuras",
+    "membrana",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Centrosoma.svg": {
+   "title": "Centrosoma y centriolos",
+   "tags": [
+    "centriolos",
+    "centrosoma",
+    "estructuras",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Chloroplast.svg": {
+   "title": "Chloroplast",
+   "tags": [
+    "chloroplast",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Cilios_y_microvellosidades.svg": {
+   "title": "Cilios y microvellosidades",
+   "tags": [
+    "cilios",
+    "estructuras",
+    "microvellosidades",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Citoesqueleto_microtubulo.svg": {
+   "title": "Microtúbulo del citoesqueleto",
+   "tags": [
+    "citoesqueleto",
+    "del",
+    "estructuras",
+    "microtubulo",
+    "microtúbulo",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Cloroplasto.svg": {
+   "title": "Cloroplasto",
+   "tags": [
+    "cloroplasto",
+    "estructuras",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Desmosoma_placas_queratina.svg": {
+   "title": "Desmosoma placas queratina",
+   "tags": [
+    "desmosoma",
+    "estructuras",
+    "orgánulos",
+    "placas",
+    "queratina",
+    "y"
+   ]
+  },
+  "Organulos/Endoplasmic_Reticulum1.svg": {
+   "title": "Endoplasmic Reticulum1",
+   "tags": [
+    "endoplasmic",
+    "reticulum1",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Endoplasmic_Reticulum2.svg": {
+   "title": "Endoplasmic Reticulum2",
+   "tags": [
+    "endoplasmic",
+    "reticulum2",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Endoplasmic_Reticulum3.svg": {
+   "title": "Endoplasmic Reticulum3",
+   "tags": [
+    "endoplasmic",
+    "reticulum3",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Extracellular_Matrix.svg": {
+   "title": "Extracellular Matrix",
+   "tags": [
+    "extracellular",
+    "matrix",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Extracellular_Matrix2.svg": {
+   "title": "Extracellular Matrix2",
+   "tags": [
+    "extracellular",
+    "matrix2",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Filamento_actina_F.svg": {
+   "title": "Filamento actina F",
+   "tags": [
+    "actina",
+    "estructuras",
+    "f",
+    "filamento",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Filamento_intermedio.svg": {
+   "title": "Filamento intermedio",
+   "tags": [
+    "estructuras",
+    "filamento",
+    "intermedio",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Flagelo_eucariota_axonema.svg": {
+   "title": "Flagelo eucariota axonema",
+   "tags": [
+    "axonema",
+    "estructuras",
+    "eucariota",
+    "flagelo",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Golgi1.svg": {
+   "title": "Golgi1",
+   "tags": [
+    "golgi1",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Golgi2.svg": {
+   "title": "Golgi2",
+   "tags": [
+    "golgi2",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Gota_lipidica_intracelular.svg": {
+   "title": "Gota lipidica intracelular",
+   "tags": [
+    "estructuras",
+    "gota",
+    "intracelular",
+    "lipidica",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Grano_estres_condensado_LLPS.svg": {
+   "title": "Grano estres condensado LLPS",
+   "tags": [
+    "condensado",
+    "estres",
+    "estructuras",
+    "grano",
+    "llps",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Lisosoma.svg": {
+   "title": "Lisosoma",
+   "tags": [
+    "estructuras",
+    "lisosoma",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Matriz_extracelular_MEC.svg": {
+   "title": "Matriz extracelular MEC",
+   "tags": [
+    "estructuras",
+    "extracelular",
+    "matriz",
+    "mec",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Mitochondria1.svg": {
+   "title": "Mitochondria1",
+   "tags": [
+    "mitochondria1",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Mitochondria2.svg": {
+   "title": "Mitochondria2",
+   "tags": [
+    "mitochondria2",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Mitocondria.svg": {
+   "title": "Mitocondria",
+   "tags": [
+    "estructuras",
+    "mitocondria",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Mitocondria_fision_fusion.svg": {
+   "title": "Mitocondria fision fusion",
+   "tags": [
+    "estructuras",
+    "fision",
+    "fusion",
+    "mitocondria",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Motor_cinesina_microtubulo.svg": {
+   "title": "Motor cinesina microtubulo",
+   "tags": [
+    "cinesina",
+    "estructuras",
+    "microtubulo",
+    "motor",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Nucleo_celular.svg": {
+   "title": "Núcleo celular",
+   "tags": [
+    "celular",
+    "estructuras",
+    "nucleo",
+    "núcleo",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Nucleolo_cromatina_nuclear.svg": {
+   "title": "Nucleolo cromatina nuclear",
+   "tags": [
+    "cromatina",
+    "estructuras",
+    "nuclear",
+    "nucleolo",
+    "orgánulos",
+    "y"
+   ]
+  },
+  "Organulos/Peroxisoma_cristalino.svg": {
+   "title": "Peroxisoma cristalino",
+   "tags": [
+    "cristalino",
+    "estructuras",
+    "orgánulos",
+    "peroxisoma",
+    "y"
+   ]
+  },
+  "Organulos/Poro_nuclear_complejo_NPC.svg": {
+   "title": "Poro nuclear complejo NPC",
+   "tags": [
+    "complejo",
+    "estructuras",
+    "npc",
+    "nuclear",
+    "orgánulos",
+    "poro",
+    "y"
+   ]
+  },
+  "Organulos/Reticulo_endoplasmatico.svg": {
+   "title": "Retículo endoplasmático rugoso",
+   "tags": [
+    "endoplasmatico",
+    "endoplasmático",
+    "estructuras",
+    "orgánulos",
+    "reticulo",
+    "retículo",
+    "rugoso",
+    "y"
+   ]
+  },
+  "Organulos/Reticulo_endoplasmatico_liso.svg": {
+   "title": "Reticulo endoplasmatico liso",
+   "tags": [
+    "endoplasmatico",
+    "estructuras",
+    "liso",
+    "orgánulos",
+    "reticulo",
+    "y"
+   ]
+  },
+  "Organulos/Ribosoma_traduccion.svg": {
+   "title": "Ribosoma en traducción",
+   "tags": [
+    "en",
+    "estructuras",
+    "orgánulos",
+    "ribosoma",
+    "traduccion",
+    "traducción",
+    "y"
+   ]
+  },
+  "Organulos/Shape_Ribosome.svg": {
+   "title": "Shape Ribosome",
+   "tags": [
+    "shape",
+    "ribosome",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Sinapsis_quimica_hendidura.svg": {
+   "title": "Sinapsis quimica hendidura",
+   "tags": [
+    "estructuras",
+    "hendidura",
+    "orgánulos",
+    "quimica",
+    "sinapsis",
+    "y"
+   ]
+  },
+  "Organulos/Synapse1.svg": {
+   "title": "Synapse1",
+   "tags": [
+    "synapse1",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Synapse2.svg": {
+   "title": "Synapse2",
+   "tags": [
+    "synapse2",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Synapse3.svg": {
+   "title": "Synapse3",
+   "tags": [
+    "synapse3",
+    "orgánulos",
+    "estructuras"
+   ]
+  },
+  "Organulos/Union_gap_conexon.svg": {
+   "title": "Union gap conexon",
+   "tags": [
+    "conexon",
+    "estructuras",
+    "gap",
+    "orgánulos",
+    "union",
+    "y"
+   ]
+  },
+  "Organulos/Vacuola_vegetal_tonoplasto.svg": {
+   "title": "Vacuola vegetal tonoplasto",
+   "tags": [
+    "estructuras",
+    "orgánulos",
+    "tonoplasto",
+    "vacuola",
+    "vegetal",
+    "y"
+   ]
+  },
+  "Procesos_inmunes/Cancer_and_Inflammation_Cell_Cluster1.svg": {
+   "title": "Cancer and Inflammation Cell Cluster1",
+   "tags": [
+    "cancer",
+    "and",
+    "inflammation",
+    "cell",
+    "cluster1",
+    "procesos",
+    "inmunes"
+   ]
+  },
+  "Procesos_inmunes/Cancer_and_Inflammation_Cell_Cluster2.svg": {
+   "title": "Cancer and Inflammation Cell Cluster2",
+   "tags": [
+    "cancer",
+    "and",
+    "inflammation",
+    "cell",
+    "cluster2",
+    "procesos",
+    "inmunes"
+   ]
+  },
+  "Procesos_inmunes/Cancer_and_Inflammation_Cell_Cluster3.svg": {
+   "title": "Cancer and Inflammation Cell Cluster3",
+   "tags": [
+    "cancer",
+    "and",
+    "inflammation",
+    "cell",
+    "cluster3",
+    "procesos",
+    "inmunes"
+   ]
+  },
+  "Procesos_inmunes/Complejo_inmune.svg": {
+   "title": "Complejo inmune antígeno-anticuerpo",
+   "tags": [
+    "anticuerpo",
+    "antígeno",
+    "complejo",
+    "inmune",
+    "inmunes",
+    "procesos"
+   ]
+  },
+  "Procesos_inmunes/Desgranulacion_mastocito.svg": {
+   "title": "Desgranulación de mastocito",
+   "tags": [
+    "de",
+    "desgranulacion",
+    "desgranulación",
+    "inmunes",
+    "mastocito",
+    "procesos"
+   ]
+  },
+  "Procesos_inmunes/Fagocitosis.svg": {
+   "title": "Fagocitosis de bacteria",
+   "tags": [
+    "bacteria",
+    "de",
+    "fagocitosis",
+    "inmunes",
+    "procesos"
+   ]
+  },
+  "Procesos_inmunes/Lisis_celula_tumoral.svg": {
+   "title": "Lisis de célula tumoral",
+   "tags": [
+    "celula",
+    "célula",
+    "de",
+    "inmunes",
+    "lisis",
+    "procesos",
+    "tumoral"
+   ]
+  },
+  "Procesos_inmunes/NETosis.svg": {
+   "title": "Trampa extracelular de neutrófilo (NETosis)",
+   "tags": [
+    "de",
+    "extracelular",
+    "inmunes",
+    "netosis",
+    "neutrófilo",
+    "procesos",
+    "trampa"
+   ]
+  },
+  "Procesos_inmunes/Normal_Cell_Cluster.svg": {
+   "title": "Normal Cell Cluster",
+   "tags": [
+    "normal",
+    "cell",
+    "cluster",
+    "procesos",
+    "inmunes"
+   ]
+  },
+  "Procesos_inmunes/Normal_and_Cancer_Cell_Cluster1.svg": {
+   "title": "Normal and Cancer Cell Cluster1",
+   "tags": [
+    "normal",
+    "and",
+    "cancer",
+    "cell",
+    "cluster1",
+    "procesos",
+    "inmunes"
+   ]
+  },
+  "Procesos_inmunes/Normal_and_Cancer_Cell_Cluster2.svg": {
+   "title": "Normal and Cancer Cell Cluster2",
+   "tags": [
+    "normal",
+    "and",
+    "cancer",
+    "cell",
+    "cluster2",
+    "procesos",
+    "inmunes"
+   ]
+  },
+  "Procesos_inmunes/Normal_and_Cancer_Cell_Cluster3.svg": {
+   "title": "Normal and Cancer Cell Cluster3",
+   "tags": [
+    "normal",
+    "and",
+    "cancer",
+    "cell",
+    "cluster3",
+    "procesos",
+    "inmunes"
+   ]
+  },
+  "Procesos_inmunes/Normal_and_Cancer_Cell_Cluster4.svg": {
+   "title": "Normal and Cancer Cell Cluster4",
+   "tags": [
+    "normal",
+    "and",
+    "cancer",
+    "cell",
+    "cluster4",
+    "procesos",
+    "inmunes"
+   ]
+  },
+  "Procesos_inmunes/Normal_and_Cancer_Cell_Cluster5.svg": {
+   "title": "Normal and Cancer Cell Cluster5",
+   "tags": [
+    "normal",
+    "and",
+    "cancer",
+    "cell",
+    "cluster5",
+    "procesos",
+    "inmunes"
+   ]
+  },
+  "Procesos_inmunes/Sinapsis_inmunologica.svg": {
+   "title": "Sinapsis inmunológica APC-Linfocito T",
+   "tags": [
+    "apc",
+    "inmunes",
+    "inmunologica",
+    "inmunológica",
+    "linfocito",
+    "procesos",
+    "sinapsis",
+    "t"
+   ]
+  },
+  "Proteinas/ARN_polimerasa.svg": {
+   "title": "ARN polimerasa",
+   "tags": [
+    "arn",
+    "polimerasa",
+    "proteínas"
+   ]
+  },
+  "Proteinas/ATP_sintasa.svg": {
+   "title": "ATP sintasa",
+   "tags": [
+    "atp",
+    "proteínas",
+    "sintasa"
+   ]
+  },
+  "Proteinas/Acuaporina_porina.svg": {
+   "title": "Acuaporina porina",
+   "tags": [
+    "acuaporina",
+    "porina",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Bomba_Na_K_ATPasa.svg": {
+   "title": "Bomba Na K ATPasa",
+   "tags": [
+    "atpasa",
+    "bomba",
+    "k",
+    "na",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Cadena_polipeptidica_helice_alfa.svg": {
+   "title": "Cadena polipeptidica helice alfa",
+   "tags": [
+    "alfa",
+    "cadena",
+    "helice",
+    "polipeptidica",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Cadena_poliubiquitina.svg": {
+   "title": "Cadena poliubiquitina",
+   "tags": [
+    "cadena",
+    "poliubiquitina",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Cadherina_union_adherente.svg": {
+   "title": "Cadherina union adherente",
+   "tags": [
+    "adherente",
+    "cadherina",
+    "proteínas",
+    "union"
+   ]
+  },
+  "Proteinas/Claudina_union_estrecha.svg": {
+   "title": "Claudina union estrecha",
+   "tags": [
+    "claudina",
+    "estrecha",
+    "proteínas",
+    "union"
+   ]
+  },
+  "Proteinas/Colageno_triple_helice.svg": {
+   "title": "Colageno triple helice",
+   "tags": [
+    "colageno",
+    "helice",
+    "proteínas",
+    "triple"
+   ]
+  },
+  "Proteinas/Energia_ATP_fosforilacion.svg": {
+   "title": "Energia ATP fosforilacion",
+   "tags": [
+    "atp",
+    "energia",
+    "fosforilacion",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Factor_transcripcion_ADN.svg": {
+   "title": "Factor transcripcion ADN",
+   "tags": [
+    "adn",
+    "factor",
+    "proteínas",
+    "transcripcion"
+   ]
+  },
+  "Proteinas/Hemoglobina_tetramero.svg": {
+   "title": "Hemoglobina tetramero",
+   "tags": [
+    "hemoglobina",
+    "proteínas",
+    "tetramero"
+   ]
+  },
+  "Proteinas/Membrane_ABC_Transporter.svg": {
+   "title": "Membrane ABC Transporter",
+   "tags": [
+    "membrane",
+    "abc",
+    "transporter",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Membrane_Aquaporin_Channel.svg": {
+   "title": "Membrane Aquaporin Channel",
+   "tags": [
+    "membrane",
+    "aquaporin",
+    "channel",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Membrane_Beta_Barrel_Porin.svg": {
+   "title": "Membrane Beta Barrel Porin",
+   "tags": [
+    "membrane",
+    "beta",
+    "barrel",
+    "porin",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Membrane_GPI_and_Peripheral.svg": {
+   "title": "Membrane GPI and Peripheral",
+   "tags": [
+    "membrane",
+    "gpi",
+    "and",
+    "peripheral",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Membrane_Sodium_Potassium_Pump.svg": {
+   "title": "Membrane Sodium Potassium Pump",
+   "tags": [
+    "membrane",
+    "sodium",
+    "potassium",
+    "pump",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Membrane_Uniporter_Symporter_Antiporter.svg": {
+   "title": "Membrane Uniporter Symporter Antiporter",
+   "tags": [
+    "membrane",
+    "uniporter",
+    "symporter",
+    "antiporter",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Proteasa_tijera.svg": {
+   "title": "Proteasa tijera",
+   "tags": [
+    "proteasa",
+    "proteínas",
+    "tijera"
+   ]
+  },
+  "Proteinas/Proteasoma_26S.svg": {
+   "title": "Proteasoma 26S",
+   "tags": [
+    "26s",
+    "proteasoma",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Protein1.svg": {
+   "title": "Protein1",
+   "tags": [
+    "protein1",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Protein2.svg": {
+   "title": "Protein2",
+   "tags": [
+    "protein2",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Protein3.svg": {
+   "title": "Protein3",
+   "tags": [
+    "protein3",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Protein4.svg": {
+   "title": "Protein4",
+   "tags": [
+    "protein4",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Proteina_G_heterotrimerica.svg": {
+   "title": "Proteina G heterotrimerica",
+   "tags": [
+    "g",
+    "heterotrimerica",
+    "proteina",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Proteina_complejo_multimerico.svg": {
+   "title": "Proteina complejo multimerico",
+   "tags": [
+    "complejo",
+    "multimerico",
+    "proteina",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Proteina_dimero.svg": {
+   "title": "Proteina dimero",
+   "tags": [
+    "dimero",
+    "proteina",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Proteina_globular.svg": {
+   "title": "Proteina globular",
+   "tags": [
+    "globular",
+    "proteina",
+    "proteínas"
+   ]
+  },
+  "Proteinas/Proteina_sitio_union.svg": {
+   "title": "Proteina sitio union",
+   "tags": [
+    "proteina",
+    "proteínas",
+    "sitio",
+    "union"
+   ]
+  },
+  "Proteinas/Quinasa_enzima.svg": {
+   "title": "Quinasa enzima",
+   "tags": [
+    "enzima",
+    "proteínas",
+    "quinasa"
+   ]
+  },
+  "Proteinas/Transportador_ABC_abierto.svg": {
+   "title": "Transportador ABC abierto",
+   "tags": [
+    "abc",
+    "abierto",
+    "proteínas",
+    "transportador"
+   ]
+  },
+  "Proteinas/Transportador_ABC_cerrado.svg": {
+   "title": "Transportador ABC cerrado",
+   "tags": [
+    "abc",
+    "cerrado",
+    "proteínas",
+    "transportador"
+   ]
+  },
+  "Proteinas/Transportador_GLUT_simportador.svg": {
+   "title": "Transportador GLUT simportador",
+   "tags": [
+    "glut",
+    "proteínas",
+    "simportador",
+    "transportador"
+   ]
+  },
+  "Quimica/ATP.svg": {
+   "title": "ATP",
+   "tags": [
+    "atp",
+    "química"
+   ]
+  },
+  "Quimica/Acetylcholine.svg": {
+   "title": "Acetylcholine",
+   "tags": [
+    "acetylcholine",
+    "química"
+   ]
+  },
+  "Quimica/Adenine.svg": {
+   "title": "Adenine",
+   "tags": [
+    "adenine",
+    "química"
+   ]
+  },
+  "Quimica/Amino_Acid_Generic.svg": {
+   "title": "Amino Acid Generic",
+   "tags": [
+    "amino",
+    "acid",
+    "generic",
+    "química"
+   ]
+  },
+  "Quimica/Anillo_benceno_aromatico.svg": {
+   "title": "Anillo benceno aromatico",
+   "tags": [
+    "anillo",
+    "aromatico",
+    "benceno",
+    "química"
+   ]
+  },
+  "Quimica/Aspirin.svg": {
+   "title": "Aspirin",
+   "tags": [
+    "aspirin",
+    "química"
+   ]
+  },
+  "Quimica/Benzene_Ring.svg": {
+   "title": "Benzene Ring",
+   "tags": [
+    "benzene",
+    "ring",
+    "química"
+   ]
+  },
+  "Quimica/Bomba_pH_escala_color.svg": {
+   "title": "Bomba pH escala color",
+   "tags": [
+    "bomba",
+    "color",
+    "escala",
+    "ph",
+    "química"
+   ]
+  },
+  "Quimica/Bureta_soporte_titulacion.svg": {
+   "title": "Bureta soporte titulacion",
+   "tags": [
+    "bureta",
+    "química",
+    "soporte",
+    "titulacion"
+   ]
+  },
+  "Quimica/Bureta_titulacion.svg": {
+   "title": "Bureta titulacion",
+   "tags": [
+    "bureta",
+    "química",
+    "titulacion"
+   ]
+  },
+  "Quimica/Caffeine.svg": {
+   "title": "Caffeine",
+   "tags": [
+    "caffeine",
+    "química"
+   ]
+  },
+  "Quimica/Cholesterol.svg": {
+   "title": "Cholesterol",
+   "tags": [
+    "cholesterol",
+    "química"
+   ]
+  },
+  "Quimica/Condensador_reflujo_Liebig.svg": {
+   "title": "Condensador reflujo Liebig",
+   "tags": [
+    "condensador",
+    "liebig",
+    "química",
+    "reflujo"
+   ]
+  },
+  "Quimica/Cristal_red_cristalina.svg": {
+   "title": "Cristal red cristalina",
+   "tags": [
+    "cristal",
+    "cristalina",
+    "química",
+    "red"
+   ]
+  },
+  "Quimica/Cyclohexane_Chair.svg": {
+   "title": "Cyclohexane Chair",
+   "tags": [
+    "cyclohexane",
+    "chair",
+    "química"
+   ]
+  },
+  "Quimica/Cytosine.svg": {
+   "title": "Cytosine",
+   "tags": [
+    "cytosine",
+    "química"
+   ]
+  },
+  "Quimica/Dendrimero_polimerico.svg": {
+   "title": "Dendrimero polimerico",
+   "tags": [
+    "dendrimero",
+    "polimerico",
+    "química"
+   ]
+  },
+  "Quimica/Dopamine.svg": {
+   "title": "Dopamine",
+   "tags": [
+    "dopamine",
+    "química"
+   ]
+  },
+  "Quimica/Embudo_Buchner_Kitasato.svg": {
+   "title": "Embudo Buchner Kitasato",
+   "tags": [
+    "buchner",
+    "embudo",
+    "kitasato",
+    "química"
+   ]
+  },
+  "Quimica/Embudo_decantacion.svg": {
+   "title": "Embudo decantacion",
+   "tags": [
+    "decantacion",
+    "embudo",
+    "química"
+   ]
+  },
+  "Quimica/Estructura_ion_metalico_quelato.svg": {
+   "title": "Estructura ion metalico quelato",
+   "tags": [
+    "estructura",
+    "ion",
+    "metalico",
+    "quelato",
+    "química"
+   ]
+  },
+  "Quimica/Ethanol.svg": {
+   "title": "Ethanol",
+   "tags": [
+    "ethanol",
+    "química"
+   ]
+  },
+  "Quimica/Fatty_Acid_Unsaturated.svg": {
+   "title": "Fatty Acid Unsaturated",
+   "tags": [
+    "fatty",
+    "acid",
+    "unsaturated",
+    "química"
+   ]
+  },
+  "Quimica/Frasco_gotero_ambar.svg": {
+   "title": "Frasco gotero ambar",
+   "tags": [
+    "ambar",
+    "frasco",
+    "gotero",
+    "química"
+   ]
+  },
+  "Quimica/Functional_Groups_Sheet.svg": {
+   "title": "Functional Groups Sheet",
+   "tags": [
+    "functional",
+    "groups",
+    "sheet",
+    "química"
+   ]
+  },
+  "Quimica/Glucose_Haworth.svg": {
+   "title": "Glucose Haworth",
+   "tags": [
+    "glucose",
+    "haworth",
+    "química"
+   ]
+  },
+  "Quimica/Guanine.svg": {
+   "title": "Guanine",
+   "tags": [
+    "guanine",
+    "química"
+   ]
+  },
+  "Quimica/Hidrogel_red_polimerica.svg": {
+   "title": "Hidrogel red polimerica",
+   "tags": [
+    "hidrogel",
+    "polimerica",
+    "química",
+    "red"
+   ]
+  },
+  "Quimica/Matraz_aforado_ambar.svg": {
+   "title": "Matraz aforado ambar",
+   "tags": [
+    "aforado",
+    "ambar",
+    "matraz",
+    "química"
+   ]
+  },
+  "Quimica/Matraz_fondo_redondo.svg": {
+   "title": "Matraz fondo redondo",
+   "tags": [
+    "fondo",
+    "matraz",
+    "química",
+    "redondo"
+   ]
+  },
+  "Quimica/Matraz_tres_bocas.svg": {
+   "title": "Matraz tres bocas",
+   "tags": [
+    "bocas",
+    "matraz",
+    "química",
+    "tres"
+   ]
+  },
+  "Quimica/Mechero_Bunsen.svg": {
+   "title": "Mechero Bunsen",
+   "tags": [
+    "bunsen",
+    "mechero",
+    "química"
+   ]
+  },
+  "Quimica/Molecula_CO2_lineal.svg": {
+   "title": "Molecula CO2 lineal",
+   "tags": [
+    "co2",
+    "lineal",
+    "molecula",
+    "química"
+   ]
+  },
+  "Quimica/Molecula_agua_H2O.svg": {
+   "title": "Molecula agua H2O",
+   "tags": [
+    "agua",
+    "h2o",
+    "molecula",
+    "química"
+   ]
+  },
+  "Quimica/Molecula_oxigeno_O2.svg": {
+   "title": "Molecula oxigeno O2",
+   "tags": [
+    "molecula",
+    "o2",
+    "oxigeno",
+    "química"
+   ]
+  },
+  "Quimica/Molecula_pequena_farmaco.svg": {
+   "title": "Molecula pequena farmaco",
+   "tags": [
+    "farmaco",
+    "molecula",
+    "pequena",
+    "química"
+   ]
+  },
+  "Quimica/Mortero_y_pistilo.svg": {
+   "title": "Mortero y pistilo",
+   "tags": [
+    "mortero",
+    "pistilo",
+    "química",
+    "y"
+   ]
+  },
+  "Quimica/Nanoparticula_oro_AuNP.svg": {
+   "title": "Nanoparticula oro AuNP",
+   "tags": [
+    "aunp",
+    "nanoparticula",
+    "oro",
+    "química"
+   ]
+  },
+  "Quimica/Nave_pesaje_espatula.svg": {
+   "title": "Nave pesaje espatula",
+   "tags": [
+    "espatula",
+    "nave",
+    "pesaje",
+    "química"
+   ]
+  },
+  "Quimica/Peptide_Bond.svg": {
+   "title": "Peptide Bond",
+   "tags": [
+    "peptide",
+    "bond",
+    "química"
+   ]
+  },
+  "Quimica/Pipeta_Pasteur_gotero.svg": {
+   "title": "Pipeta Pasteur gotero",
+   "tags": [
+    "gotero",
+    "pasteur",
+    "pipeta",
+    "química"
+   ]
+  },
+  "Quimica/Pipeta_aforada_volumetrica.svg": {
+   "title": "Pipeta aforada volumetrica",
+   "tags": [
+    "aforada",
+    "pipeta",
+    "química",
+    "volumetrica"
+   ]
+  },
+  "Quimica/Pipeta_serologica_10ml.svg": {
+   "title": "Pipeta serologica 10ml",
+   "tags": [
+    "10ml",
+    "pipeta",
+    "química",
+    "serologica"
+   ]
+  },
+  "Quimica/Placa_TLC_cromatografia.svg": {
+   "title": "Placa TLC cromatografia",
+   "tags": [
+    "cromatografia",
+    "placa",
+    "química",
+    "tlc"
+   ]
+  },
+  "Quimica/Probeta_graduada.svg": {
+   "title": "Probeta graduada",
+   "tags": [
+    "graduada",
+    "probeta",
+    "química"
+   ]
+  },
+  "Quimica/Propipeta_pera_goma.svg": {
+   "title": "Propipeta pera goma",
+   "tags": [
+    "goma",
+    "pera",
+    "propipeta",
+    "química"
+   ]
+  },
+  "Quimica/Punto_cuantico_quantum_dot.svg": {
+   "title": "Punto cuantico quantum dot",
+   "tags": [
+    "cuantico",
+    "dot",
+    "punto",
+    "quantum",
+    "química"
+   ]
+  },
+  "Quimica/Rotavapor_evaporador.svg": {
+   "title": "Rotavapor evaporador",
+   "tags": [
+    "evaporador",
+    "química",
+    "rotavapor"
+   ]
+  },
+  "Quimica/Serotonin.svg": {
+   "title": "Serotonin",
+   "tags": [
+    "serotonin",
+    "química"
+   ]
+  },
+  "Quimica/Sonda_electrodo_pH.svg": {
+   "title": "Sonda electrodo pH",
+   "tags": [
+    "electrodo",
+    "ph",
+    "química",
+    "sonda"
+   ]
+  },
+  "Quimica/Sonda_temperatura_digital.svg": {
+   "title": "Sonda temperatura digital",
+   "tags": [
+    "digital",
+    "química",
+    "sonda",
+    "temperatura"
+   ]
+  },
+  "Quimica/Tableta_comprimido_farmaco.svg": {
+   "title": "Tableta comprimido farmaco",
+   "tags": [
+    "comprimido",
+    "farmaco",
+    "química",
+    "tableta"
+   ]
+  },
+  "Quimica/Thymine.svg": {
+   "title": "Thymine",
+   "tags": [
+    "thymine",
+    "química"
+   ]
+  },
+  "Quimica/Vial_HPLC_autosampler.svg": {
+   "title": "Vial HPLC autosampler",
+   "tags": [
+    "autosampler",
+    "hplc",
+    "química",
+    "vial"
+   ]
+  },
+  "Quimica/Water_Hydrogen_Bonds.svg": {
+   "title": "Water Hydrogen Bonds",
+   "tags": [
+    "water",
+    "hydrogen",
+    "bonds",
+    "química"
+   ]
+  },
+  "Receptores/Canal_ionico.svg": {
+   "title": "Canal iónico transmembrana",
+   "tags": [
+    "canal",
+    "ionico",
+    "iónico",
+    "receptores",
+    "transmembrana"
+   ]
+  },
+  "Receptores/Channel1_Closed.svg": {
+   "title": "Channel1 Closed",
+   "tags": [
+    "channel1",
+    "closed",
+    "receptores"
+   ]
+  },
+  "Receptores/Channel1_Open.svg": {
+   "title": "Channel1 Open",
+   "tags": [
+    "channel1",
+    "open",
+    "receptores"
+   ]
+  },
+  "Receptores/Channel2_Closed.svg": {
+   "title": "Channel2 Closed",
+   "tags": [
+    "channel2",
+    "closed",
+    "receptores"
+   ]
+  },
+  "Receptores/Channel2_Open.svg": {
+   "title": "Channel2 Open",
+   "tags": [
+    "channel2",
+    "open",
+    "receptores"
+   ]
+  },
+  "Receptores/Channel_Circle_Arrows.svg": {
+   "title": "Channel Circle Arrows",
+   "tags": [
+    "channel",
+    "circle",
+    "arrows",
+    "receptores"
+   ]
+  },
+  "Receptores/Checkpoint_PD1_PDL1.svg": {
+   "title": "Interacción checkpoint PD-1 / PD-L1",
+   "tags": [
+    "/",
+    "1",
+    "checkpoint",
+    "interacción",
+    "l1",
+    "pd",
+    "pd1",
+    "pdl1",
+    "receptores"
+   ]
+  },
+  "Receptores/Complejo_MHC_I.svg": {
+   "title": "Complejo MHC Clase I",
+   "tags": [
+    "clase",
+    "complejo",
+    "i",
+    "mhc",
+    "receptores"
+   ]
+  },
+  "Receptores/Complejo_MHC_II.svg": {
+   "title": "Complejo MHC Clase II",
+   "tags": [
+    "clase",
+    "complejo",
+    "ii",
+    "mhc",
+    "receptores"
+   ]
+  },
+  "Receptores/MHC_Clase_I.svg": {
+   "title": "MHC Clase I",
+   "tags": [
+    "clase",
+    "i",
+    "mhc",
+    "receptores"
+   ]
+  },
+  "Receptores/Membrane_GPCR_7TM.svg": {
+   "title": "Membrane GPCR 7TM",
+   "tags": [
+    "membrane",
+    "gpcr",
+    "7tm",
+    "receptores"
+   ]
+  },
+  "Receptores/Membrane_Integrin_Heterodimer.svg": {
+   "title": "Membrane Integrin Heterodimer",
+   "tags": [
+    "membrane",
+    "integrin",
+    "heterodimer",
+    "receptores"
+   ]
+  },
+  "Receptores/Membrane_Ion_Channel_Gated.svg": {
+   "title": "Membrane Ion Channel Gated",
+   "tags": [
+    "membrane",
+    "ion",
+    "channel",
+    "gated",
+    "receptores"
+   ]
+  },
+  "Receptores/Membrane_MHC_Class_I_II.svg": {
+   "title": "Membrane MHC Class I II",
+   "tags": [
+    "membrane",
+    "mhc",
+    "class",
+    "ii",
+    "receptores"
+   ]
+  },
+  "Receptores/Membrane_RTK_Dimer.svg": {
+   "title": "Membrane RTK Dimer",
+   "tags": [
+    "membrane",
+    "rtk",
+    "dimer",
+    "receptores"
+   ]
+  },
+  "Receptores/Membrane_TCR_Complex.svg": {
+   "title": "Membrane TCR Complex",
+   "tags": [
+    "membrane",
+    "tcr",
+    "complex",
+    "receptores"
+   ]
+  },
+  "Receptores/Notch_Signaling_Figure_Example.svg": {
+   "title": "Notch Signaling Figure Example",
+   "tags": [
+    "notch",
+    "signaling",
+    "figure",
+    "example",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_BCR_complejo.svg": {
+   "title": "Receptor BCR complejo",
+   "tags": [
+    "bcr",
+    "complejo",
+    "receptor",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_CAR_T.svg": {
+   "title": "Receptor quimérico CAR-T",
+   "tags": [
+    "car",
+    "quimérico",
+    "receptor",
+    "receptores",
+    "t"
+   ]
+  },
+  "Receptores/Receptor_Circle_Ligand.svg": {
+   "title": "Receptor Circle Ligand",
+   "tags": [
+    "receptor",
+    "circle",
+    "ligand",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_Circles.svg": {
+   "title": "Receptor Circles",
+   "tags": [
+    "receptor",
+    "circles",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_EGFR_RTK.svg": {
+   "title": "Receptor tirosina quinasa (EGFR / RTK)",
+   "tags": [
+    "/",
+    "egfr",
+    "quinasa",
+    "receptor",
+    "receptores",
+    "rtk",
+    "tirosina"
+   ]
+  },
+  "Receptores/Receptor_GPCR.svg": {
+   "title": "Receptor transmembrana GPCR",
+   "tags": [
+    "gpcr",
+    "receptor",
+    "receptores",
+    "transmembrana"
+   ]
+  },
+  "Receptores/Receptor_JAK_STAT.svg": {
+   "title": "Receptor de citoquinas JAK-STAT",
+   "tags": [
+    "citoquinas",
+    "de",
+    "jak",
+    "receptor",
+    "receptores",
+    "stat"
+   ]
+  },
+  "Receptores/Receptor_Notch.svg": {
+   "title": "Receptor Notch",
+   "tags": [
+    "notch",
+    "receptor",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_Pore1_Closed.svg": {
+   "title": "Receptor Pore1 Closed",
+   "tags": [
+    "receptor",
+    "pore1",
+    "closed",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_Pore1_Open.svg": {
+   "title": "Receptor Pore1 Open",
+   "tags": [
+    "receptor",
+    "pore1",
+    "open",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_Pore2_Closed.svg": {
+   "title": "Receptor Pore2 Closed",
+   "tags": [
+    "receptor",
+    "pore2",
+    "closed",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_Pore2_Open.svg": {
+   "title": "Receptor Pore2 Open",
+   "tags": [
+    "receptor",
+    "pore2",
+    "open",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_Rectangles.svg": {
+   "title": "Receptor Rectangles",
+   "tags": [
+    "receptor",
+    "rectangles",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_Rounded_Open_Circles.svg": {
+   "title": "Receptor Rounded Open Circles",
+   "tags": [
+    "receptor",
+    "rounded",
+    "open",
+    "circles",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_Rounded_Y1.svg": {
+   "title": "Receptor Rounded Y1",
+   "tags": [
+    "receptor",
+    "rounded",
+    "y1",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_Rounded_Y2.svg": {
+   "title": "Receptor Rounded Y2",
+   "tags": [
+    "receptor",
+    "rounded",
+    "y2",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_TLR.svg": {
+   "title": "Receptor tipo Toll (TLR)",
+   "tags": [
+    "receptor",
+    "receptores",
+    "tipo",
+    "tlr",
+    "toll"
+   ]
+  },
+  "Receptores/Receptor_TNF.svg": {
+   "title": "Receptor de TNF (TNFR trimérico)",
+   "tags": [
+    "de",
+    "receptor",
+    "receptores",
+    "tnf",
+    "tnfr",
+    "trimérico"
+   ]
+  },
+  "Receptores/Receptor_Triangle_Ligand.svg": {
+   "title": "Receptor Triangle Ligand",
+   "tags": [
+    "receptor",
+    "triangle",
+    "ligand",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_citocina_dimero.svg": {
+   "title": "Receptor citocina dimero",
+   "tags": [
+    "citocina",
+    "dimero",
+    "receptor",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_insulina.svg": {
+   "title": "Receptor de insulina",
+   "tags": [
+    "de",
+    "insulina",
+    "receptor",
+    "receptores"
+   ]
+  },
+  "Receptores/Receptor_integrina.svg": {
+   "title": "Receptor integrina α/β",
+   "tags": [
+    "integrina",
+    "receptor",
+    "receptores",
+    "α/β"
+   ]
+  },
+  "Receptores/Receptor_nuclear_ligando.svg": {
+   "title": "Receptor nuclear ligando",
+   "tags": [
+    "ligando",
+    "nuclear",
+    "receptor",
+    "receptores"
+   ]
+  },
+  "Receptores/Rectangle_Receptor_Rectangle_Ligand.svg": {
+   "title": "Rectangle Receptor Rectangle Ligand",
+   "tags": [
+    "rectangle",
+    "receptor",
+    "ligand",
+    "receptores"
+   ]
+  },
+  "Receptores/Rectangle_Receptor_Rectangle_Ligand_Rounded.svg": {
+   "title": "Rectangle Receptor Rectangle Ligand Rounded",
+   "tags": [
+    "rectangle",
+    "receptor",
+    "ligand",
+    "rounded",
+    "receptores"
+   ]
+  },
+  "Receptores/Rectangle_Receptor_Rectangle_Ligand_Rounded2.svg": {
+   "title": "Rectangle Receptor Rectangle Ligand Rounded2",
+   "tags": [
+    "rectangle",
+    "receptor",
+    "ligand",
+    "rounded2",
+    "receptores"
+   ]
+  },
+  "Receptores/Rounded_Receptor1_Circle_Ligand.svg": {
+   "title": "Rounded Receptor1 Circle Ligand",
+   "tags": [
+    "rounded",
+    "receptor1",
+    "circle",
+    "ligand",
+    "receptores"
+   ]
+  },
+  "Receptores/Rounded_Receptor2_Circle_Ligand.svg": {
+   "title": "Rounded Receptor2 Circle Ligand",
+   "tags": [
+    "rounded",
+    "receptor2",
+    "circle",
+    "ligand",
+    "receptores"
+   ]
+  },
+  "Receptores/Rounded_Receptor3_Square_Ligand.svg": {
+   "title": "Rounded Receptor3 Square Ligand",
+   "tags": [
+    "rounded",
+    "receptor3",
+    "square",
+    "ligand",
+    "receptores"
+   ]
+  },
+  "Receptores/Rounded_Receptor4_Diamond_Ligand.svg": {
+   "title": "Rounded Receptor4 Diamond Ligand",
+   "tags": [
+    "rounded",
+    "receptor4",
+    "diamond",
+    "ligand",
+    "receptores"
+   ]
+  },
+  "Receptores/Rounded_Receptor5_Hexagon_Ligand.svg": {
+   "title": "Rounded Receptor5 Hexagon Ligand",
+   "tags": [
+    "rounded",
+    "receptor5",
+    "hexagon",
+    "ligand",
+    "receptores"
+   ]
+  },
+  "Receptores/Square_Receptor_Circle_Ligand.svg": {
+   "title": "Square Receptor Circle Ligand",
+   "tags": [
+    "square",
+    "receptor",
+    "circle",
+    "ligand",
+    "receptores"
+   ]
+  },
+  "Receptores/Square_Receptor_Diamond_Ligand.svg": {
+   "title": "Square Receptor Diamond Ligand",
+   "tags": [
+    "square",
+    "receptor",
+    "diamond",
+    "ligand",
+    "receptores"
+   ]
+  },
+  "Receptores/Square_Receptor_Hexagon_Ligand.svg": {
+   "title": "Square Receptor Hexagon Ligand",
+   "tags": [
+    "square",
+    "receptor",
+    "hexagon",
+    "ligand",
+    "receptores"
+   ]
+  },
+  "Receptores/Square_Receptor_Rectangle_Ligand_Rounded.svg": {
+   "title": "Square Receptor Rectangle Ligand Rounded",
+   "tags": [
+    "square",
+    "receptor",
+    "rectangle",
+    "ligand",
+    "rounded",
+    "receptores"
+   ]
+  },
+  "Receptores/Square_Receptor_Square_Ligand.svg": {
+   "title": "Square Receptor Square Ligand",
+   "tags": [
+    "square",
+    "receptor",
+    "ligand",
+    "receptores"
+   ]
+  },
+  "Receptores/Wnt_and_Frizzled.svg": {
+   "title": "Wnt and Frizzled",
+   "tags": [
+    "wnt",
+    "and",
+    "frizzled",
+    "receptores"
+   ]
+  },
+  "Templates/Ciclo_celular_y_apoptosis.svg": {
+   "title": "Ciclo celular y apoptosis",
+   "tags": [
+    "apoptosis",
+    "celular",
+    "ciclo",
+    "diagrama",
+    "plantilla",
+    "template",
+    "y"
+   ]
+  },
+  "Templates/Comparacion_sano_vs_patologia.svg": {
+   "title": "Comparacion sano vs patologia",
+   "tags": [
+    "comparacion",
+    "diagrama",
+    "patologia",
+    "plantilla",
+    "sano",
+    "template",
+    "vs"
+   ]
+  },
+  "Templates/Diseno_ensayo_clinico_fases.svg": {
+   "title": "Diseno ensayo clinico fases",
+   "tags": [
+    "clinico",
+    "diagrama",
+    "diseno",
+    "ensayo",
+    "fases",
+    "plantilla",
+    "template"
+   ]
+  },
+  "Templates/Edicion_genica_CRISPR_Cas9.svg": {
+   "title": "Edicion genica CRISPR Cas9",
+   "tags": [
+    "cas9",
+    "crispr",
+    "diagrama",
+    "edicion",
+    "genica",
+    "plantilla",
+    "template"
+   ]
+  },
+  "Templates/Eje_intestino_microbiota_cerebro.svg": {
+   "title": "Eje intestino microbiota cerebro",
+   "tags": [
+    "cerebro",
+    "diagrama",
+    "eje",
+    "intestino",
+    "microbiota",
+    "plantilla",
+    "template"
+   ]
+  },
+  "Templates/Farmacocinetica_ADME_liberacion.svg": {
+   "title": "Farmacocinetica ADME liberacion",
+   "tags": [
+    "adme",
+    "diagrama",
+    "farmacocinetica",
+    "liberacion",
+    "plantilla",
+    "template"
+   ]
+  },
+  "Templates/Flujo_RNAseq_bioinformatica.svg": {
+   "title": "Flujo RNAseq bioinformatica",
+   "tags": [
+    "bioinformatica",
+    "diagrama",
+    "flujo",
+    "plantilla",
+    "rnaseq",
+    "template"
+   ]
+  },
+  "Templates/Flujo_Western_Blot_ELISA.svg": {
+   "title": "Flujo Western Blot ELISA",
+   "tags": [
+    "blot",
+    "diagrama",
+    "elisa",
+    "flujo",
+    "plantilla",
+    "template",
+    "western"
+   ]
+  },
+  "Templates/Flujo_experimental_in_vivo.svg": {
+   "title": "Flujo experimental in vivo",
+   "tags": [
+    "diagrama",
+    "experimental",
+    "flujo",
+    "in",
+    "plantilla",
+    "template",
+    "vivo"
+   ]
+  },
+  "Templates/Mecanismo_vacuna_ARNm_LNP.svg": {
+   "title": "Mecanismo vacuna ARNm LNP",
+   "tags": [
+    "arnm",
+    "diagrama",
+    "lnp",
+    "mecanismo",
+    "plantilla",
+    "template",
+    "vacuna"
+   ]
+  },
+  "Templates/Microambiente_tumoral_TME.svg": {
+   "title": "Microambiente tumoral TME",
+   "tags": [
+    "diagrama",
+    "microambiente",
+    "plantilla",
+    "template",
+    "tme",
+    "tumoral"
+   ]
+  },
+  "Templates/Protocolo_cultivo_ELISA_FACS.svg": {
+   "title": "Protocolo cultivo ELISA FACS",
+   "tags": [
+    "cultivo",
+    "diagrama",
+    "elisa",
+    "facs",
+    "plantilla",
+    "protocolo",
+    "template"
+   ]
+  },
+  "Templates/Respuesta_inmune_activacion_T.svg": {
+   "title": "Respuesta inmune activacion T",
+   "tags": [
+    "activacion",
+    "diagrama",
+    "inmune",
+    "plantilla",
+    "respuesta",
+    "t",
+    "template"
+   ]
+  },
+  "Templates/Resumen_grafico_3_pasos.svg": {
+   "title": "Resumen grafico 3 pasos",
+   "tags": [
+    "3",
+    "diagrama",
+    "grafico",
+    "pasos",
+    "plantilla",
+    "resumen",
+    "template"
+   ]
+  },
+  "Templates/Senalizacion_celular_membrana.svg": {
+   "title": "Senalizacion celular membrana",
+   "tags": [
+    "celular",
+    "diagrama",
+    "membrana",
+    "plantilla",
+    "senalizacion",
+    "template"
+   ]
+  },
+  "Templates/Sinapsis_quimica_neurotransmision.svg": {
+   "title": "Sinapsis quimica neurotransmision",
+   "tags": [
+    "diagrama",
+    "neurotransmision",
+    "plantilla",
+    "quimica",
+    "sinapsis",
+    "template"
+   ]
+  },
+  "Templates/Sintesis_quimica_y_caracterizacion.svg": {
+   "title": "Sintesis quimica y caracterizacion",
+   "tags": [
+    "caracterizacion",
+    "diagrama",
+    "plantilla",
+    "quimica",
+    "sintesis",
+    "template",
+    "y"
+   ]
+  },
+  "Templates/Terapia_CAR_T_lisis_tumoral.svg": {
+   "title": "Terapia CAR T lisis tumoral",
+   "tags": [
+    "car",
+    "diagrama",
+    "lisis",
+    "plantilla",
+    "t",
+    "template",
+    "terapia",
+    "tumoral"
+   ]
+  }
+ }
+}

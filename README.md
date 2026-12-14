@@ -30,9 +30,9 @@ Ready-to-customize `960×540` (16:9) vector templates with editable `<text>` lab
 <a href="Templates/Edicion_genica_CRISPR_Cas9.svg"><img src="Templates/Edicion_genica_CRISPR_Cas9.svg" width="280" alt="Edicion genica CRISPR Cas9" title="Edicion genica CRISPR Cas9"></a>
 <a href="Templates/Eje_intestino_microbiota_cerebro.svg"><img src="Templates/Eje_intestino_microbiota_cerebro.svg" width="280" alt="Eje intestino microbiota cerebro" title="Eje intestino microbiota cerebro"></a>
 <a href="Templates/Farmacocinetica_ADME_liberacion.svg"><img src="Templates/Farmacocinetica_ADME_liberacion.svg" width="280" alt="Farmacocinetica ADME liberacion" title="Farmacocinetica ADME liberacion"></a>
+<a href="Templates/Flujo_experimental_in_vivo.svg"><img src="Templates/Flujo_experimental_in_vivo.svg" width="280" alt="Flujo experimental in vivo" title="Flujo experimental in vivo"></a>
 <a href="Templates/Flujo_RNAseq_bioinformatica.svg"><img src="Templates/Flujo_RNAseq_bioinformatica.svg" width="280" alt="Flujo RNAseq bioinformatica" title="Flujo RNAseq bioinformatica"></a>
 <a href="Templates/Flujo_Western_Blot_ELISA.svg"><img src="Templates/Flujo_Western_Blot_ELISA.svg" width="280" alt="Flujo Western Blot ELISA" title="Flujo Western Blot ELISA"></a>
-<a href="Templates/Flujo_experimental_in_vivo.svg"><img src="Templates/Flujo_experimental_in_vivo.svg" width="280" alt="Flujo experimental in vivo" title="Flujo experimental in vivo"></a>
 <a href="Templates/Mecanismo_vacuna_ARNm_LNP.svg"><img src="Templates/Mecanismo_vacuna_ARNm_LNP.svg" width="280" alt="Mecanismo vacuna ARNm LNP" title="Mecanismo vacuna ARNm LNP"></a>
 <a href="Templates/Microambiente_tumoral_TME.svg"><img src="Templates/Microambiente_tumoral_TME.svg" width="280" alt="Microambiente tumoral TME" title="Microambiente tumoral TME"></a>
 <a href="Templates/Protocolo_cultivo_ELISA_FACS.svg"><img src="Templates/Protocolo_cultivo_ELISA_FACS.svg" width="280" alt="Protocolo cultivo ELISA FACS" title="Protocolo cultivo ELISA FACS"></a>
@@ -62,26 +62,26 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Celulas/Cardiomiocito.svg"><img src="Celulas/Cardiomiocito.svg" width="80" alt="Cardiomiocito" title="Cardiomiocito"></a>
 <a href="Celulas/Cell_Activated_Fibroblast.svg"><img src="Celulas/Cell_Activated_Fibroblast.svg" width="80" alt="Cell Activated Fibroblast" title="Cell Activated Fibroblast"></a>
 <a href="Celulas/Cell_Almond.svg"><img src="Celulas/Cell_Almond.svg" width="80" alt="Cell Almond" title="Cell Almond"></a>
-<a href="Celulas/Cell_Asymmetrical_Hard_Edge.svg"><img src="Celulas/Cell_Asymmetrical_Hard_Edge.svg" width="80" alt="Cell Asymmetrical Hard Edge" title="Cell Asymmetrical Hard Edge"></a>
 <a href="Celulas/Cell_Asymmetrical1.svg"><img src="Celulas/Cell_Asymmetrical1.svg" width="80" alt="Cell Asymmetrical1" title="Cell Asymmetrical1"></a>
 <a href="Celulas/Cell_Asymmetrical2.svg"><img src="Celulas/Cell_Asymmetrical2.svg" width="80" alt="Cell Asymmetrical2" title="Cell Asymmetrical2"></a>
 <a href="Celulas/Cell_Asymmetrical3.svg"><img src="Celulas/Cell_Asymmetrical3.svg" width="80" alt="Cell Asymmetrical3" title="Cell Asymmetrical3"></a>
 <a href="Celulas/Cell_Asymmetrical4.svg"><img src="Celulas/Cell_Asymmetrical4.svg" width="80" alt="Cell Asymmetrical4" title="Cell Asymmetrical4"></a>
 <a href="Celulas/Cell_Asymmetrical5.svg"><img src="Celulas/Cell_Asymmetrical5.svg" width="80" alt="Cell Asymmetrical5" title="Cell Asymmetrical5"></a>
+<a href="Celulas/Cell_Asymmetrical_Hard_Edge.svg"><img src="Celulas/Cell_Asymmetrical_Hard_Edge.svg" width="80" alt="Cell Asymmetrical Hard Edge" title="Cell Asymmetrical Hard Edge"></a>
 <a href="Celulas/Cell_Basophil.svg"><img src="Celulas/Cell_Basophil.svg" width="80" alt="Cell Basophil" title="Cell Basophil"></a>
 <a href="Celulas/Cell_Cilia1.svg"><img src="Celulas/Cell_Cilia1.svg" width="80" alt="Cell Cilia1" title="Cell Cilia1"></a>
 <a href="Celulas/Cell_Cilia2.svg"><img src="Celulas/Cell_Cilia2.svg" width="80" alt="Cell Cilia2" title="Cell Cilia2"></a>
 <a href="Celulas/Cell_Circle.svg"><img src="Celulas/Cell_Circle.svg" width="80" alt="Cell Circle" title="Cell Circle"></a>
 <a href="Celulas/Cell_Circle2.svg"><img src="Celulas/Cell_Circle2.svg" width="80" alt="Cell Circle2" title="Cell Circle2"></a>
-<a href="Celulas/Cell_Dendritic_Immature.svg"><img src="Celulas/Cell_Dendritic_Immature.svg" width="80" alt="Cell Dendritic Immature" title="Cell Dendritic Immature"></a>
 <a href="Celulas/Cell_Dendritic1.svg"><img src="Celulas/Cell_Dendritic1.svg" width="80" alt="Cell Dendritic1" title="Cell Dendritic1"></a>
 <a href="Celulas/Cell_Dendritic2.svg"><img src="Celulas/Cell_Dendritic2.svg" width="80" alt="Cell Dendritic2" title="Cell Dendritic2"></a>
 <a href="Celulas/Cell_Dendritic3.svg"><img src="Celulas/Cell_Dendritic3.svg" width="80" alt="Cell Dendritic3" title="Cell Dendritic3"></a>
+<a href="Celulas/Cell_Dendritic_Immature.svg"><img src="Celulas/Cell_Dendritic_Immature.svg" width="80" alt="Cell Dendritic Immature" title="Cell Dendritic Immature"></a>
 <a href="Celulas/Cell_Ellipse1.svg"><img src="Celulas/Cell_Ellipse1.svg" width="80" alt="Cell Ellipse1" title="Cell Ellipse1"></a>
 <a href="Celulas/Cell_Ellipse2.svg"><img src="Celulas/Cell_Ellipse2.svg" width="80" alt="Cell Ellipse2" title="Cell Ellipse2"></a>
-<a href="Celulas/Cell_Endothelium_Blood_Vessel.svg"><img src="Celulas/Cell_Endothelium_Blood_Vessel.svg" width="80" alt="Cell Endothelium Blood Vessel" title="Cell Endothelium Blood Vessel"></a>
 <a href="Celulas/Cell_Endothelium1.svg"><img src="Celulas/Cell_Endothelium1.svg" width="80" alt="Cell Endothelium1" title="Cell Endothelium1"></a>
 <a href="Celulas/Cell_Endothelium2.svg"><img src="Celulas/Cell_Endothelium2.svg" width="80" alt="Cell Endothelium2" title="Cell Endothelium2"></a>
+<a href="Celulas/Cell_Endothelium_Blood_Vessel.svg"><img src="Celulas/Cell_Endothelium_Blood_Vessel.svg" width="80" alt="Cell Endothelium Blood Vessel" title="Cell Endothelium Blood Vessel"></a>
 <a href="Celulas/Cell_Eosinophil.svg"><img src="Celulas/Cell_Eosinophil.svg" width="80" alt="Cell Eosinophil" title="Cell Eosinophil"></a>
 <a href="Celulas/Cell_Fibroblast.svg"><img src="Celulas/Cell_Fibroblast.svg" width="80" alt="Cell Fibroblast" title="Cell Fibroblast"></a>
 <a href="Celulas/Cell_Long_Branches.svg"><img src="Celulas/Cell_Long_Branches.svg" width="80" alt="Cell Long Branches" title="Cell Long Branches"></a>
@@ -93,12 +93,12 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Celulas/Cell_Muscle_Cardiac.svg"><img src="Celulas/Cell_Muscle_Cardiac.svg" width="80" alt="Cell Muscle Cardiac" title="Cell Muscle Cardiac"></a>
 <a href="Celulas/Cell_Muscle_Striated.svg"><img src="Celulas/Cell_Muscle_Striated.svg" width="80" alt="Cell Muscle Striated" title="Cell Muscle Striated"></a>
 <a href="Celulas/Cell_Myoblast.svg"><img src="Celulas/Cell_Myoblast.svg" width="80" alt="Cell Myoblast" title="Cell Myoblast"></a>
-<a href="Celulas/Cell_Neuron_Developing.svg"><img src="Celulas/Cell_Neuron_Developing.svg" width="80" alt="Cell Neuron Developing" title="Cell Neuron Developing"></a>
 <a href="Celulas/Cell_Neuron1.svg"><img src="Celulas/Cell_Neuron1.svg" width="80" alt="Cell Neuron1" title="Cell Neuron1"></a>
 <a href="Celulas/Cell_Neuron2.svg"><img src="Celulas/Cell_Neuron2.svg" width="80" alt="Cell Neuron2" title="Cell Neuron2"></a>
 <a href="Celulas/Cell_Neuron3.svg"><img src="Celulas/Cell_Neuron3.svg" width="80" alt="Cell Neuron3" title="Cell Neuron3"></a>
 <a href="Celulas/Cell_Neuron4.svg"><img src="Celulas/Cell_Neuron4.svg" width="80" alt="Cell Neuron4" title="Cell Neuron4"></a>
 <a href="Celulas/Cell_Neuron5.svg"><img src="Celulas/Cell_Neuron5.svg" width="80" alt="Cell Neuron5" title="Cell Neuron5"></a>
+<a href="Celulas/Cell_Neuron_Developing.svg"><img src="Celulas/Cell_Neuron_Developing.svg" width="80" alt="Cell Neuron Developing" title="Cell Neuron Developing"></a>
 <a href="Celulas/Cell_Neutrophil.svg"><img src="Celulas/Cell_Neutrophil.svg" width="80" alt="Cell Neutrophil" title="Cell Neutrophil"></a>
 <a href="Celulas/Cell_Oligodendrocyte.svg"><img src="Celulas/Cell_Oligodendrocyte.svg" width="80" alt="Cell Oligodendrocyte" title="Cell Oligodendrocyte"></a>
 <a href="Celulas/Cell_Osteoclast.svg"><img src="Celulas/Cell_Osteoclast.svg" width="80" alt="Cell Osteoclast" title="Cell Osteoclast"></a>
@@ -232,11 +232,11 @@ Open a category to see every icon. Click one to open its SVG.
 <br>
 <p>
 <a href="Receptores/Canal_ionico.svg"><img src="Receptores/Canal_ionico.svg" width="80" alt="Canal iónico transmembrana" title="Canal iónico transmembrana"></a>
-<a href="Receptores/Channel_Circle_Arrows.svg"><img src="Receptores/Channel_Circle_Arrows.svg" width="80" alt="Channel Circle Arrows" title="Channel Circle Arrows"></a>
 <a href="Receptores/Channel1_Closed.svg"><img src="Receptores/Channel1_Closed.svg" width="80" alt="Channel1 Closed" title="Channel1 Closed"></a>
 <a href="Receptores/Channel1_Open.svg"><img src="Receptores/Channel1_Open.svg" width="80" alt="Channel1 Open" title="Channel1 Open"></a>
 <a href="Receptores/Channel2_Closed.svg"><img src="Receptores/Channel2_Closed.svg" width="80" alt="Channel2 Closed" title="Channel2 Closed"></a>
 <a href="Receptores/Channel2_Open.svg"><img src="Receptores/Channel2_Open.svg" width="80" alt="Channel2 Open" title="Channel2 Open"></a>
+<a href="Receptores/Channel_Circle_Arrows.svg"><img src="Receptores/Channel_Circle_Arrows.svg" width="80" alt="Channel Circle Arrows" title="Channel Circle Arrows"></a>
 <a href="Receptores/Checkpoint_PD1_PDL1.svg"><img src="Receptores/Checkpoint_PD1_PDL1.svg" width="80" alt="Interacción checkpoint PD-1 / PD-L1" title="Interacción checkpoint PD-1 / PD-L1"></a>
 <a href="Receptores/Complejo_MHC_I.svg"><img src="Receptores/Complejo_MHC_I.svg" width="80" alt="Complejo MHC Clase I" title="Complejo MHC Clase I"></a>
 <a href="Receptores/Complejo_MHC_II.svg"><img src="Receptores/Complejo_MHC_II.svg" width="80" alt="Complejo MHC Clase II" title="Complejo MHC Clase II"></a>
@@ -307,8 +307,8 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Anticuerpos/Anticuerpo_IgD.svg"><img src="Anticuerpos/Anticuerpo_IgD.svg" width="80" alt="Anticuerpo IgD" title="Anticuerpo IgD"></a>
 <a href="Anticuerpos/Anticuerpo_IgE.svg"><img src="Anticuerpos/Anticuerpo_IgE.svg" width="80" alt="Anticuerpo IgE" title="Anticuerpo IgE"></a>
 <a href="Anticuerpos/Anticuerpo_IgG.svg"><img src="Anticuerpos/Anticuerpo_IgG.svg" width="80" alt="Anticuerpo IgG" title="Anticuerpo IgG"></a>
-<a href="Anticuerpos/Anticuerpo_IgG_purpura.svg"><img src="Anticuerpos/Anticuerpo_IgG_purpura.svg" width="80" alt="Anticuerpo IgG" title="Anticuerpo IgG"></a>
 <a href="Anticuerpos/Anticuerpo_IgG3_bisagra_larga.svg"><img src="Anticuerpos/Anticuerpo_IgG3_bisagra_larga.svg" width="80" alt="Anticuerpo IgG3 con bisagra larga" title="Anticuerpo IgG3 con bisagra larga"></a>
+<a href="Anticuerpos/Anticuerpo_IgG_purpura.svg"><img src="Anticuerpos/Anticuerpo_IgG_purpura.svg" width="80" alt="Anticuerpo IgG" title="Anticuerpo IgG"></a>
 <a href="Anticuerpos/Anticuerpo_IgM_azul.svg"><img src="Anticuerpos/Anticuerpo_IgM_azul.svg" width="80" alt="Anticuerpo IgM pentamérico" title="Anticuerpo IgM pentamérico"></a>
 <a href="Anticuerpos/Anticuerpo_IgM_pentamero.svg"><img src="Anticuerpos/Anticuerpo_IgM_pentamero.svg" width="80" alt="Anticuerpo IgM pentamérico" title="Anticuerpo IgM pentamérico"></a>
 <a href="Anticuerpos/Anticuerpo_secundario_fluorescente.svg"><img src="Anticuerpos/Anticuerpo_secundario_fluorescente.svg" width="80" alt="Anticuerpo secundario fluorescente" title="Anticuerpo secundario fluorescente"></a>
@@ -341,6 +341,20 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Acidos_Nucleicos/CRISPR_Cas9_2.svg"><img src="Acidos_Nucleicos/CRISPR_Cas9_2.svg" width="80" alt="CRISPR Cas9 2" title="CRISPR Cas9 2"></a>
 <a href="Acidos_Nucleicos/Cromosoma_telomeros.svg"><img src="Acidos_Nucleicos/Cromosoma_telomeros.svg" width="80" alt="Cromosoma telomeros" title="Cromosoma telomeros"></a>
 <a href="Acidos_Nucleicos/Dano_ADN_rotura_doble_hebra.svg"><img src="Acidos_Nucleicos/Dano_ADN_rotura_doble_hebra.svg" width="80" alt="Dano ADN rotura doble hebra" title="Dano ADN rotura doble hebra"></a>
+<a href="Acidos_Nucleicos/DNA1.svg"><img src="Acidos_Nucleicos/DNA1.svg" width="80" alt="DNA1" title="DNA1"></a>
+<a href="Acidos_Nucleicos/DNA1_1.svg"><img src="Acidos_Nucleicos/DNA1_1.svg" width="80" alt="DNA1 1" title="DNA1 1"></a>
+<a href="Acidos_Nucleicos/DNA1_2.svg"><img src="Acidos_Nucleicos/DNA1_2.svg" width="80" alt="DNA1 2" title="DNA1 2"></a>
+<a href="Acidos_Nucleicos/DNA1_3.svg"><img src="Acidos_Nucleicos/DNA1_3.svg" width="80" alt="DNA1 3" title="DNA1 3"></a>
+<a href="Acidos_Nucleicos/DNA1_Segment.svg"><img src="Acidos_Nucleicos/DNA1_Segment.svg" width="80" alt="DNA1 Segment" title="DNA1 Segment"></a>
+<a href="Acidos_Nucleicos/DNA2.svg"><img src="Acidos_Nucleicos/DNA2.svg" width="80" alt="DNA2" title="DNA2"></a>
+<a href="Acidos_Nucleicos/DNA2_1.svg"><img src="Acidos_Nucleicos/DNA2_1.svg" width="80" alt="DNA2 1" title="DNA2 1"></a>
+<a href="Acidos_Nucleicos/DNA2_2.svg"><img src="Acidos_Nucleicos/DNA2_2.svg" width="80" alt="DNA2 2" title="DNA2 2"></a>
+<a href="Acidos_Nucleicos/DNA2_3.svg"><img src="Acidos_Nucleicos/DNA2_3.svg" width="80" alt="DNA2 3" title="DNA2 3"></a>
+<a href="Acidos_Nucleicos/DNA2_Segment.svg"><img src="Acidos_Nucleicos/DNA2_Segment.svg" width="80" alt="DNA2 Segment" title="DNA2 Segment"></a>
+<a href="Acidos_Nucleicos/DNA3_1.svg"><img src="Acidos_Nucleicos/DNA3_1.svg" width="80" alt="DNA3 1" title="DNA3 1"></a>
+<a href="Acidos_Nucleicos/DNA3_2.svg"><img src="Acidos_Nucleicos/DNA3_2.svg" width="80" alt="DNA3 2" title="DNA3 2"></a>
+<a href="Acidos_Nucleicos/DNA3_3.svg"><img src="Acidos_Nucleicos/DNA3_3.svg" width="80" alt="DNA3 3" title="DNA3 3"></a>
+<a href="Acidos_Nucleicos/DNA3_Segment.svg"><img src="Acidos_Nucleicos/DNA3_Segment.svg" width="80" alt="DNA3 Segment" title="DNA3 Segment"></a>
 <a href="Acidos_Nucleicos/DNA_AForm_Compact.svg"><img src="Acidos_Nucleicos/DNA_AForm_Compact.svg" width="80" alt="DNA AForm Compact" title="DNA AForm Compact"></a>
 <a href="Acidos_Nucleicos/DNA_BForm_Horizontal_Wide.svg"><img src="Acidos_Nucleicos/DNA_BForm_Horizontal_Wide.svg" width="80" alt="DNA BForm Horizontal Wide" title="DNA BForm Horizontal Wide"></a>
 <a href="Acidos_Nucleicos/DNA_BForm_Vertical_3D.svg"><img src="Acidos_Nucleicos/DNA_BForm_Vertical_3D.svg" width="80" alt="DNA BForm Vertical 3D" title="DNA BForm Vertical 3D"></a>
@@ -360,20 +374,6 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Acidos_Nucleicos/DNA_Supercoiled_Plectonemic.svg"><img src="Acidos_Nucleicos/DNA_Supercoiled_Plectonemic.svg" width="80" alt="DNA Supercoiled Plectonemic" title="DNA Supercoiled Plectonemic"></a>
 <a href="Acidos_Nucleicos/DNA_Transcription_Bubble.svg"><img src="Acidos_Nucleicos/DNA_Transcription_Bubble.svg" width="80" alt="DNA Transcription Bubble" title="DNA Transcription Bubble"></a>
 <a href="Acidos_Nucleicos/DNA_ZForm_LeftHanded.svg"><img src="Acidos_Nucleicos/DNA_ZForm_LeftHanded.svg" width="80" alt="DNA ZForm LeftHanded" title="DNA ZForm LeftHanded"></a>
-<a href="Acidos_Nucleicos/DNA1.svg"><img src="Acidos_Nucleicos/DNA1.svg" width="80" alt="DNA1" title="DNA1"></a>
-<a href="Acidos_Nucleicos/DNA1_1.svg"><img src="Acidos_Nucleicos/DNA1_1.svg" width="80" alt="DNA1 1" title="DNA1 1"></a>
-<a href="Acidos_Nucleicos/DNA1_2.svg"><img src="Acidos_Nucleicos/DNA1_2.svg" width="80" alt="DNA1 2" title="DNA1 2"></a>
-<a href="Acidos_Nucleicos/DNA1_3.svg"><img src="Acidos_Nucleicos/DNA1_3.svg" width="80" alt="DNA1 3" title="DNA1 3"></a>
-<a href="Acidos_Nucleicos/DNA1_Segment.svg"><img src="Acidos_Nucleicos/DNA1_Segment.svg" width="80" alt="DNA1 Segment" title="DNA1 Segment"></a>
-<a href="Acidos_Nucleicos/DNA2.svg"><img src="Acidos_Nucleicos/DNA2.svg" width="80" alt="DNA2" title="DNA2"></a>
-<a href="Acidos_Nucleicos/DNA2_1.svg"><img src="Acidos_Nucleicos/DNA2_1.svg" width="80" alt="DNA2 1" title="DNA2 1"></a>
-<a href="Acidos_Nucleicos/DNA2_2.svg"><img src="Acidos_Nucleicos/DNA2_2.svg" width="80" alt="DNA2 2" title="DNA2 2"></a>
-<a href="Acidos_Nucleicos/DNA2_3.svg"><img src="Acidos_Nucleicos/DNA2_3.svg" width="80" alt="DNA2 3" title="DNA2 3"></a>
-<a href="Acidos_Nucleicos/DNA2_Segment.svg"><img src="Acidos_Nucleicos/DNA2_Segment.svg" width="80" alt="DNA2 Segment" title="DNA2 Segment"></a>
-<a href="Acidos_Nucleicos/DNA3_1.svg"><img src="Acidos_Nucleicos/DNA3_1.svg" width="80" alt="DNA3 1" title="DNA3 1"></a>
-<a href="Acidos_Nucleicos/DNA3_2.svg"><img src="Acidos_Nucleicos/DNA3_2.svg" width="80" alt="DNA3 2" title="DNA3 2"></a>
-<a href="Acidos_Nucleicos/DNA3_3.svg"><img src="Acidos_Nucleicos/DNA3_3.svg" width="80" alt="DNA3 3" title="DNA3 3"></a>
-<a href="Acidos_Nucleicos/DNA3_Segment.svg"><img src="Acidos_Nucleicos/DNA3_Segment.svg" width="80" alt="DNA3 Segment" title="DNA3 Segment"></a>
 <a href="Acidos_Nucleicos/Fibra_cromatina_collar_perlas.svg"><img src="Acidos_Nucleicos/Fibra_cromatina_collar_perlas.svg" width="80" alt="Fibra cromatina collar perlas" title="Fibra cromatina collar perlas"></a>
 <a href="Acidos_Nucleicos/Gen_promotor_exones_intrones.svg"><img src="Acidos_Nucleicos/Gen_promotor_exones_intrones.svg" width="80" alt="Gen promotor exones intrones" title="Gen promotor exones intrones"></a>
 <a href="Acidos_Nucleicos/gRNA1.svg"><img src="Acidos_Nucleicos/gRNA1.svg" width="80" alt="gRNA1" title="gRNA1"></a>
@@ -394,8 +394,8 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Acidos_Nucleicos/Plasmid_Recombinant_1_2.svg"><img src="Acidos_Nucleicos/Plasmid_Recombinant_1_2.svg" width="80" alt="Plasmid Recombinant 1 2" title="Plasmid Recombinant 1 2"></a>
 <a href="Acidos_Nucleicos/Plasmido_inserto_clonacion.svg"><img src="Acidos_Nucleicos/Plasmido_inserto_clonacion.svg" width="80" alt="Plasmido inserto clonacion" title="Plasmido inserto clonacion"></a>
 <a href="Acidos_Nucleicos/Polirribosoma_traduccion.svg"><img src="Acidos_Nucleicos/Polirribosoma_traduccion.svg" width="80" alt="Polirribosoma traduccion" title="Polirribosoma traduccion"></a>
-<a href="Acidos_Nucleicos/RNA_Sequencing.svg"><img src="Acidos_Nucleicos/RNA_Sequencing.svg" width="80" alt="RNA Sequencing" title="RNA Sequencing"></a>
 <a href="Acidos_Nucleicos/RNA1.svg"><img src="Acidos_Nucleicos/RNA1.svg" width="80" alt="RNA1" title="RNA1"></a>
+<a href="Acidos_Nucleicos/RNA_Sequencing.svg"><img src="Acidos_Nucleicos/RNA_Sequencing.svg" width="80" alt="RNA Sequencing" title="RNA Sequencing"></a>
 <a href="Acidos_Nucleicos/Sonda_fluorescente_hibridacion.svg"><img src="Acidos_Nucleicos/Sonda_fluorescente_hibridacion.svg" width="80" alt="Sonda fluorescente hibridacion" title="Sonda fluorescente hibridacion"></a>
 <a href="Acidos_Nucleicos/Splicing_alternativo.svg"><img src="Acidos_Nucleicos/Splicing_alternativo.svg" width="80" alt="Splicing alternativo" title="Splicing alternativo"></a>
 <a href="Acidos_Nucleicos/Vector_viral_genoma_ssRNA.svg"><img src="Acidos_Nucleicos/Vector_viral_genoma_ssRNA.svg" width="80" alt="Vector viral genoma ssRNA" title="Vector viral genoma ssRNA"></a>
@@ -707,24 +707,24 @@ Open a category to see every icon. Click one to open its SVG.
 <summary><b>🦠 Microorganisms</b> (18)</summary>
 <br>
 <p>
-<a href="Microorganismos/Bacteria_bacilo.svg"><img src="Microorganismos/Bacteria_bacilo.svg" width="80" alt="Bacteria bacilo" title="Bacteria bacilo"></a>
-<a href="Microorganismos/Bacteria_estreptococo.svg"><img src="Microorganismos/Bacteria_estreptococo.svg" width="80" alt="Bacteria estreptococo en cadena" title="Bacteria estreptococo en cadena"></a>
 <a href="Microorganismos/Bacteria1.svg"><img src="Microorganismos/Bacteria1.svg" width="80" alt="Bacteria1" title="Bacteria1"></a>
 <a href="Microorganismos/Bacteria2.svg"><img src="Microorganismos/Bacteria2.svg" width="80" alt="Bacteria2" title="Bacteria2"></a>
 <a href="Microorganismos/Bacteria3.svg"><img src="Microorganismos/Bacteria3.svg" width="80" alt="Bacteria3" title="Bacteria3"></a>
 <a href="Microorganismos/Bacteria4.svg"><img src="Microorganismos/Bacteria4.svg" width="80" alt="Bacteria4" title="Bacteria4"></a>
 <a href="Microorganismos/Bacteria5.svg"><img src="Microorganismos/Bacteria5.svg" width="80" alt="Bacteria5" title="Bacteria5"></a>
+<a href="Microorganismos/Bacteria_bacilo.svg"><img src="Microorganismos/Bacteria_bacilo.svg" width="80" alt="Bacteria bacilo" title="Bacteria bacilo"></a>
+<a href="Microorganismos/Bacteria_estreptococo.svg"><img src="Microorganismos/Bacteria_estreptococo.svg" width="80" alt="Bacteria estreptococo en cadena" title="Bacteria estreptococo en cadena"></a>
 <a href="Microorganismos/Bacteriofago_T4.svg"><img src="Microorganismos/Bacteriofago_T4.svg" width="80" alt="Bacteriófago T4" title="Bacteriófago T4"></a>
 <a href="Microorganismos/Espiroqueta.svg"><img src="Microorganismos/Espiroqueta.svg" width="80" alt="Espiroqueta" title="Espiroqueta"></a>
 <a href="Microorganismos/Levadura_gemacion.svg"><img src="Microorganismos/Levadura_gemacion.svg" width="80" alt="Levadura en gemación" title="Levadura en gemación"></a>
-<a href="Microorganismos/Virus_AAV_icosaedrico.svg"><img src="Microorganismos/Virus_AAV_icosaedrico.svg" width="80" alt="Virus icosaédrico (AAV)" title="Virus icosaédrico (AAV)"></a>
-<a href="Microorganismos/Virus_envuelto.svg"><img src="Microorganismos/Virus_envuelto.svg" width="80" alt="Virus envuelto" title="Virus envuelto"></a>
 <a href="Microorganismos/Virus1.svg"><img src="Microorganismos/Virus1.svg" width="80" alt="Virus1" title="Virus1"></a>
 <a href="Microorganismos/Virus2.svg"><img src="Microorganismos/Virus2.svg" width="80" alt="Virus2" title="Virus2"></a>
 <a href="Microorganismos/Virus3.svg"><img src="Microorganismos/Virus3.svg" width="80" alt="Virus3" title="Virus3"></a>
 <a href="Microorganismos/Virus4.svg"><img src="Microorganismos/Virus4.svg" width="80" alt="Virus4" title="Virus4"></a>
 <a href="Microorganismos/Virus5.svg"><img src="Microorganismos/Virus5.svg" width="80" alt="Virus5" title="Virus5"></a>
 <a href="Microorganismos/Virus6.svg"><img src="Microorganismos/Virus6.svg" width="80" alt="Virus6" title="Virus6"></a>
+<a href="Microorganismos/Virus_AAV_icosaedrico.svg"><img src="Microorganismos/Virus_AAV_icosaedrico.svg" width="80" alt="Virus icosaédrico (AAV)" title="Virus icosaédrico (AAV)"></a>
+<a href="Microorganismos/Virus_envuelto.svg"><img src="Microorganismos/Virus_envuelto.svg" width="80" alt="Virus envuelto" title="Virus envuelto"></a>
 </p>
 </details>
 
@@ -927,14 +927,14 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Laboratorio/Cage_with_Two_Floors.svg"><img src="Laboratorio/Cage_with_Two_Floors.svg" width="80" alt="Cage with Two Floors" title="Cage with Two Floors"></a>
 <a href="Laboratorio/Caja_crioconservacion_81.svg"><img src="Laboratorio/Caja_crioconservacion_81.svg" width="80" alt="Caja crioconservacion 81" title="Caja crioconservacion 81"></a>
 <a href="Laboratorio/Caja_puntas_pipeta.svg"><img src="Laboratorio/Caja_puntas_pipeta.svg" width="80" alt="Caja puntas pipeta" title="Caja puntas pipeta"></a>
-<a href="Laboratorio/Camara_electroforesis_vertical_PAGE.svg"><img src="Laboratorio/Camara_electroforesis_vertical_PAGE.svg" width="80" alt="Camara electroforesis vertical PAGE" title="Camara electroforesis vertical PAGE"></a>
+<a href="Laboratorio/Camara_electroforesis_vertical_PAGE.svg"><img src="Laboratorio/Camara_electroforesis_vertical_PAGE.svg" width="80" alt="Cámara vertical SDS-PAGE (tapa verde)" title="Cámara vertical SDS-PAGE (tapa verde)"></a>
 <a href="Laboratorio/Campana_extraccion_quimica.svg"><img src="Laboratorio/Campana_extraccion_quimica.svg" width="80" alt="Campana extraccion quimica" title="Campana extraccion quimica"></a>
 <a href="Laboratorio/Centrifuga_mesa.svg"><img src="Laboratorio/Centrifuga_mesa.svg" width="80" alt="Centrífuga de mesa" title="Centrífuga de mesa"></a>
 <a href="Laboratorio/Centrifuge.svg"><img src="Laboratorio/Centrifuge.svg" width="80" alt="Centrifuge" title="Centrifuge"></a>
 <a href="Laboratorio/Citometro_flujo.svg"><img src="Laboratorio/Citometro_flujo.svg" width="80" alt="Citometro flujo" title="Citometro flujo"></a>
 <a href="Laboratorio/Columna_cromatografia.svg"><img src="Laboratorio/Columna_cromatografia.svg" width="80" alt="Columna cromatografia" title="Columna cromatografia"></a>
 <a href="Laboratorio/Columna_extraccion_ADN_spin.svg"><img src="Laboratorio/Columna_extraccion_ADN_spin.svg" width="80" alt="Columna extraccion ADN spin" title="Columna extraccion ADN spin"></a>
-<a href="Laboratorio/Columna_spin_en_tubo_abierto.svg"><img src="Laboratorio/Columna_spin_en_tubo_abierto.svg" width="80" alt="Columna spin en tubo abierto" title="Columna spin en tubo abierto"></a>
+<a href="Laboratorio/Columna_spin_en_tubo_abierto.svg"><img src="Laboratorio/Columna_spin_en_tubo_abierto.svg" width="80" alt="Columna spin de sílice en tubo abierto" title="Columna spin de sílice en tubo abierto"></a>
 <a href="Laboratorio/Computer_1.svg"><img src="Laboratorio/Computer_1.svg" width="80" alt="Computer 1" title="Computer 1"></a>
 <a href="Laboratorio/Computer_2.svg"><img src="Laboratorio/Computer_2.svg" width="80" alt="Computer 2" title="Computer 2"></a>
 <a href="Laboratorio/Criotubo_almacenamiento.svg"><img src="Laboratorio/Criotubo_almacenamiento.svg" width="80" alt="Criotubo almacenamiento" title="Criotubo almacenamiento"></a>
@@ -950,8 +950,8 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Laboratorio/Cuvette_1.svg"><img src="Laboratorio/Cuvette_1.svg" width="80" alt="Cuvette 1" title="Cuvette 1"></a>
 <a href="Laboratorio/Cuvette_2.svg"><img src="Laboratorio/Cuvette_2.svg" width="80" alt="Cuvette 2" title="Cuvette 2"></a>
 <a href="Laboratorio/Cuvette_3.svg"><img src="Laboratorio/Cuvette_3.svg" width="80" alt="Cuvette 3" title="Cuvette 3"></a>
-<a href="Laboratorio/Diluciones_seriadas_microtubos.svg"><img src="Laboratorio/Diluciones_seriadas_microtubos.svg" width="80" alt="Diluciones seriadas microtubos" title="Diluciones seriadas microtubos"></a>
-<a href="Laboratorio/Documentador_geles_ChemiDoc.svg"><img src="Laboratorio/Documentador_geles_ChemiDoc.svg" width="80" alt="Documentador geles ChemiDoc" title="Documentador geles ChemiDoc"></a>
+<a href="Laboratorio/Diluciones_seriadas_microtubos.svg"><img src="Laboratorio/Diluciones_seriadas_microtubos.svg" width="80" alt="Diluciones seriadas en microtubos" title="Diluciones seriadas en microtubos"></a>
+<a href="Laboratorio/Documentador_geles_ChemiDoc.svg"><img src="Laboratorio/Documentador_geles_ChemiDoc.svg" width="80" alt="Documentador de geles / ChemiDoc" title="Documentador de geles / ChemiDoc"></a>
 <a href="Laboratorio/Electrode1.svg"><img src="Laboratorio/Electrode1.svg" width="80" alt="Electrode1" title="Electrode1"></a>
 <a href="Laboratorio/Electrode2.svg"><img src="Laboratorio/Electrode2.svg" width="80" alt="Electrode2" title="Electrode2"></a>
 <a href="Laboratorio/Electrode_for_Patch_Clamp.svg"><img src="Laboratorio/Electrode_for_Patch_Clamp.svg" width="80" alt="Electrode for Patch Clamp" title="Electrode for Patch Clamp"></a>
@@ -971,16 +971,16 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Laboratorio/Frasco_cultivo_Tflask.svg"><img src="Laboratorio/Frasco_cultivo_Tflask.svg" width="80" alt="Frasco cultivo Tflask" title="Frasco cultivo Tflask"></a>
 <a href="Laboratorio/Frasco_reactivo_botella.svg"><img src="Laboratorio/Frasco_reactivo_botella.svg" width="80" alt="Frasco reactivo botella" title="Frasco reactivo botella"></a>
 <a href="Laboratorio/Gel_electroforesis.svg"><img src="Laboratorio/Gel_electroforesis.svg" width="80" alt="Gel de electroforesis" title="Gel de electroforesis"></a>
-<a href="Laboratorio/Gel_SDS_PAGE_separacion_proteinas.svg"><img src="Laboratorio/Gel_SDS_PAGE_separacion_proteinas.svg" width="80" alt="Gel SDS PAGE separacion proteinas" title="Gel SDS PAGE separacion proteinas"></a>
-<a href="Laboratorio/Gradilla_combinada_15_50ml.svg"><img src="Laboratorio/Gradilla_combinada_15_50ml.svg" width="80" alt="Gradilla combinada 15 50ml" title="Gradilla combinada 15 50ml"></a>
-<a href="Laboratorio/Gradilla_tubos_15ml_con_tubos.svg"><img src="Laboratorio/Gradilla_tubos_15ml_con_tubos.svg" width="80" alt="Gradilla tubos 15ml con tubos" title="Gradilla tubos 15ml con tubos"></a>
-<a href="Laboratorio/Gradilla_tubos_15ml_vacia.svg"><img src="Laboratorio/Gradilla_tubos_15ml_vacia.svg" width="80" alt="Gradilla tubos 15ml vacia" title="Gradilla tubos 15ml vacia"></a>
-<a href="Laboratorio/Gradilla_tubos_1_5ml_con_tubos.svg"><img src="Laboratorio/Gradilla_tubos_1_5ml_con_tubos.svg" width="80" alt="Gradilla tubos 1 5ml con tubos" title="Gradilla tubos 1 5ml con tubos"></a>
-<a href="Laboratorio/Gradilla_tubos_1_5ml_vacia.svg"><img src="Laboratorio/Gradilla_tubos_1_5ml_vacia.svg" width="80" alt="Gradilla tubos 1 5ml vacia" title="Gradilla tubos 1 5ml vacia"></a>
-<a href="Laboratorio/Gradilla_tubos_2ml_con_tubos.svg"><img src="Laboratorio/Gradilla_tubos_2ml_con_tubos.svg" width="80" alt="Gradilla tubos 2ml con tubos" title="Gradilla tubos 2ml con tubos"></a>
-<a href="Laboratorio/Gradilla_tubos_2ml_vacia.svg"><img src="Laboratorio/Gradilla_tubos_2ml_vacia.svg" width="80" alt="Gradilla tubos 2ml vacia" title="Gradilla tubos 2ml vacia"></a>
-<a href="Laboratorio/Gradilla_tubos_50ml_con_tubos.svg"><img src="Laboratorio/Gradilla_tubos_50ml_con_tubos.svg" width="80" alt="Gradilla tubos 50ml con tubos" title="Gradilla tubos 50ml con tubos"></a>
-<a href="Laboratorio/Gradilla_tubos_50ml_vacia.svg"><img src="Laboratorio/Gradilla_tubos_50ml_vacia.svg" width="80" alt="Gradilla tubos 50ml vacia" title="Gradilla tubos 50ml vacia"></a>
+<a href="Laboratorio/Gel_SDS_PAGE_separacion_proteinas.svg"><img src="Laboratorio/Gel_SDS_PAGE_separacion_proteinas.svg" width="80" alt="Gel SDS-PAGE limpio con escalera" title="Gel SDS-PAGE limpio con escalera"></a>
+<a href="Laboratorio/Gradilla_combinada_15_50ml.svg"><img src="Laboratorio/Gradilla_combinada_15_50ml.svg" width="80" alt="Gradilla combinada 15 mL + 50 mL" title="Gradilla combinada 15 mL + 50 mL"></a>
+<a href="Laboratorio/Gradilla_tubos_15ml_con_tubos.svg"><img src="Laboratorio/Gradilla_tubos_15ml_con_tubos.svg" width="80" alt="Gradilla para tubos 15 mL (con tubos)" title="Gradilla para tubos 15 mL (con tubos)"></a>
+<a href="Laboratorio/Gradilla_tubos_15ml_vacia.svg"><img src="Laboratorio/Gradilla_tubos_15ml_vacia.svg" width="80" alt="Gradilla para tubos 15 mL (vacía)" title="Gradilla para tubos 15 mL (vacía)"></a>
+<a href="Laboratorio/Gradilla_tubos_1_5ml_con_tubos.svg"><img src="Laboratorio/Gradilla_tubos_1_5ml_con_tubos.svg" width="80" alt="Gradilla para tubos 1.5 mL (con tubos)" title="Gradilla para tubos 1.5 mL (con tubos)"></a>
+<a href="Laboratorio/Gradilla_tubos_1_5ml_vacia.svg"><img src="Laboratorio/Gradilla_tubos_1_5ml_vacia.svg" width="80" alt="Gradilla para tubos 1.5 mL (vacía)" title="Gradilla para tubos 1.5 mL (vacía)"></a>
+<a href="Laboratorio/Gradilla_tubos_2ml_con_tubos.svg"><img src="Laboratorio/Gradilla_tubos_2ml_con_tubos.svg" width="80" alt="Gradilla para tubos 2.0 mL (con tubos)" title="Gradilla para tubos 2.0 mL (con tubos)"></a>
+<a href="Laboratorio/Gradilla_tubos_2ml_vacia.svg"><img src="Laboratorio/Gradilla_tubos_2ml_vacia.svg" width="80" alt="Gradilla para tubos 2.0 mL (vacía)" title="Gradilla para tubos 2.0 mL (vacía)"></a>
+<a href="Laboratorio/Gradilla_tubos_50ml_con_tubos.svg"><img src="Laboratorio/Gradilla_tubos_50ml_con_tubos.svg" width="80" alt="Gradilla para tubos 50 mL (con tubos)" title="Gradilla para tubos 50 mL (con tubos)"></a>
+<a href="Laboratorio/Gradilla_tubos_50ml_vacia.svg"><img src="Laboratorio/Gradilla_tubos_50ml_vacia.svg" width="80" alt="Gradilla para tubos 50 mL (vacía)" title="Gradilla para tubos 50 mL (vacía)"></a>
 <a href="Laboratorio/Gradilla_tubos_ensayo.svg"><img src="Laboratorio/Gradilla_tubos_ensayo.svg" width="80" alt="Gradilla tubos ensayo" title="Gradilla tubos ensayo"></a>
 <a href="Laboratorio/Gradilla_tubos_Falcon.svg"><img src="Laboratorio/Gradilla_tubos_Falcon.svg" width="80" alt="Gradilla tubos Falcon" title="Gradilla tubos Falcon"></a>
 <a href="Laboratorio/Incubadora_CO2.svg"><img src="Laboratorio/Incubadora_CO2.svg" width="80" alt="Incubadora CO2" title="Incubadora CO2"></a>
@@ -1032,7 +1032,7 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Laboratorio/Prescription_Bottle_1.svg"><img src="Laboratorio/Prescription_Bottle_1.svg" width="80" alt="Prescription Bottle 1" title="Prescription Bottle 1"></a>
 <a href="Laboratorio/Prescription_Bottle_2.svg"><img src="Laboratorio/Prescription_Bottle_2.svg" width="80" alt="Prescription Bottle 2" title="Prescription Bottle 2"></a>
 <a href="Laboratorio/Prescription_Bottle_3.svg"><img src="Laboratorio/Prescription_Bottle_3.svg" width="80" alt="Prescription Bottle 3" title="Prescription Bottle 3"></a>
-<a href="Laboratorio/Propipeta_electronica_controlador.svg"><img src="Laboratorio/Propipeta_electronica_controlador.svg" width="80" alt="Propipeta electronica controlador" title="Propipeta electronica controlador"></a>
+<a href="Laboratorio/Propipeta_electronica_controlador.svg"><img src="Laboratorio/Propipeta_electronica_controlador.svg" width="80" alt="Propipeta electrónica ergonómica" title="Propipeta electrónica ergonómica"></a>
 <a href="Laboratorio/Publication_or_Clinical_Chart.svg"><img src="Laboratorio/Publication_or_Clinical_Chart.svg" width="80" alt="Publication or Clinical Chart" title="Publication or Clinical Chart"></a>
 <a href="Laboratorio/Raspador_celulas_scraper.svg"><img src="Laboratorio/Raspador_celulas_scraper.svg" width="80" alt="Raspador celulas scraper" title="Raspador celulas scraper"></a>
 <a href="Laboratorio/Recording_Equipment_1.svg"><img src="Laboratorio/Recording_Equipment_1.svg" width="80" alt="Recording Equipment 1" title="Recording Equipment 1"></a>
@@ -1068,23 +1068,23 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Laboratorio/Tubo_Eppendorf_pellet.svg"><img src="Laboratorio/Tubo_Eppendorf_pellet.svg" width="80" alt="Tubo Eppendorf pellet" title="Tubo Eppendorf pellet"></a>
 <a href="Laboratorio/Tubo_FACS_fondo_redondo.svg"><img src="Laboratorio/Tubo_FACS_fondo_redondo.svg" width="80" alt="Tubo FACS fondo redondo" title="Tubo FACS fondo redondo"></a>
 <a href="Laboratorio/Tubo_Falcon_15ml.svg"><img src="Laboratorio/Tubo_Falcon_15ml.svg" width="80" alt="Tubo cónico Falcon 15 mL" title="Tubo cónico Falcon 15 mL"></a>
-<a href="Laboratorio/Tubo_Falcon_15ml_perspectiva.svg"><img src="Laboratorio/Tubo_Falcon_15ml_perspectiva.svg" width="80" alt="Tubo Falcon 15ml perspectiva" title="Tubo Falcon 15ml perspectiva"></a>
+<a href="Laboratorio/Tubo_Falcon_15ml_perspectiva.svg"><img src="Laboratorio/Tubo_Falcon_15ml_perspectiva.svg" width="80" alt="Tubo cónico 15 mL (tapa naranja)" title="Tubo cónico 15 mL (tapa naranja)"></a>
 <a href="Laboratorio/Tubo_Falcon_50ml.svg"><img src="Laboratorio/Tubo_Falcon_50ml.svg" width="80" alt="Tubo Falcon 50ml" title="Tubo Falcon 50ml"></a>
-<a href="Laboratorio/Tubo_Falcon_50ml_perspectiva.svg"><img src="Laboratorio/Tubo_Falcon_50ml_perspectiva.svg" width="80" alt="Tubo Falcon 50ml perspectiva" title="Tubo Falcon 50ml perspectiva"></a>
+<a href="Laboratorio/Tubo_Falcon_50ml_perspectiva.svg"><img src="Laboratorio/Tubo_Falcon_50ml_perspectiva.svg" width="80" alt="Tubo cónico 50 mL (tapa azul)" title="Tubo cónico 50 mL (tapa azul)"></a>
 <a href="Laboratorio/Tubo_Falcon_gradiente_Ficoll.svg"><img src="Laboratorio/Tubo_Falcon_gradiente_Ficoll.svg" width="80" alt="Tubo Falcon gradiente Ficoll" title="Tubo Falcon gradiente Ficoll"></a>
 <a href="Laboratorio/Tubo_Falcon_pellet.svg"><img src="Laboratorio/Tubo_Falcon_pellet.svg" width="80" alt="Tubo Falcon pellet" title="Tubo Falcon pellet"></a>
-<a href="Laboratorio/Tubo_microcentrifuga_1_5ml_perspectiva.svg"><img src="Laboratorio/Tubo_microcentrifuga_1_5ml_perspectiva.svg" width="80" alt="Tubo microcentrifuga 1 5ml perspectiva" title="Tubo microcentrifuga 1 5ml perspectiva"></a>
-<a href="Laboratorio/Tubo_microcentrifuga_2ml_fondo_redondo.svg"><img src="Laboratorio/Tubo_microcentrifuga_2ml_fondo_redondo.svg" width="80" alt="Tubo microcentrifuga 2ml fondo redondo" title="Tubo microcentrifuga 2ml fondo redondo"></a>
-<a href="Laboratorio/Tubo_microcentrifuga_dispensando_pipeta.svg"><img src="Laboratorio/Tubo_microcentrifuga_dispensando_pipeta.svg" width="80" alt="Tubo microcentrifuga dispensando pipeta" title="Tubo microcentrifuga dispensando pipeta"></a>
+<a href="Laboratorio/Tubo_microcentrifuga_1_5ml_perspectiva.svg"><img src="Laboratorio/Tubo_microcentrifuga_1_5ml_perspectiva.svg" width="80" alt="Tubo microcentrífuga 1.5 mL (perspectiva)" title="Tubo microcentrífuga 1.5 mL (perspectiva)"></a>
+<a href="Laboratorio/Tubo_microcentrifuga_2ml_fondo_redondo.svg"><img src="Laboratorio/Tubo_microcentrifuga_2ml_fondo_redondo.svg" width="80" alt="Tubo microcentrífuga 2.0 mL (fondo redondo)" title="Tubo microcentrífuga 2.0 mL (fondo redondo)"></a>
+<a href="Laboratorio/Tubo_microcentrifuga_dispensando_pipeta.svg"><img src="Laboratorio/Tubo_microcentrifuga_dispensando_pipeta.svg" width="80" alt="Tubo 1.5 mL abierto con pipeta dispensando" title="Tubo 1.5 mL abierto con pipeta dispensando"></a>
 <a href="Laboratorio/Tubo_vacutainer_sangre.svg"><img src="Laboratorio/Tubo_vacutainer_sangre.svg" width="80" alt="Tubo vacutainer sangre" title="Tubo vacutainer sangre"></a>
-<a href="Laboratorio/Tubos_microcentrifuga_colores_set.svg"><img src="Laboratorio/Tubos_microcentrifuga_colores_set.svg" width="80" alt="Tubos microcentrifuga colores set" title="Tubos microcentrifuga colores set"></a>
+<a href="Laboratorio/Tubos_microcentrifuga_colores_set.svg"><img src="Laboratorio/Tubos_microcentrifuga_colores_set.svg" width="80" alt="Set tubos 1.5 mL codificados por color" title="Set tubos 1.5 mL codificados por color"></a>
 <a href="Laboratorio/Vacuna_jeringa_LNP.svg"><img src="Laboratorio/Vacuna_jeringa_LNP.svg" width="80" alt="Vacuna ARNm / Jeringa con nanopartícula lipídica" title="Vacuna ARNm / Jeringa con nanopartícula lipídica"></a>
 <a href="Laboratorio/Vaso_precipitados_beaker.svg"><img src="Laboratorio/Vaso_precipitados_beaker.svg" width="80" alt="Vaso precipitados beaker" title="Vaso precipitados beaker"></a>
 <a href="Laboratorio/Vial_farmaco_inyectable.svg"><img src="Laboratorio/Vial_farmaco_inyectable.svg" width="80" alt="Vial farmaco inyectable" title="Vial farmaco inyectable"></a>
-<a href="Laboratorio/Western_blot_anticuerpos_membrana.svg"><img src="Laboratorio/Western_blot_anticuerpos_membrana.svg" width="80" alt="Western blot anticuerpos membrana" title="Western blot anticuerpos membrana"></a>
-<a href="Laboratorio/Western_blot_camara_transferencia.svg"><img src="Laboratorio/Western_blot_camara_transferencia.svg" width="80" alt="Western blot camara transferencia" title="Western blot camara transferencia"></a>
-<a href="Laboratorio/Western_blot_membrana_proteinas_isometrica.svg"><img src="Laboratorio/Western_blot_membrana_proteinas_isometrica.svg" width="80" alt="Western blot membrana proteinas isometrica" title="Western blot membrana proteinas isometrica"></a>
-<a href="Laboratorio/Western_blot_sandwich_transferencia.svg"><img src="Laboratorio/Western_blot_sandwich_transferencia.svg" width="80" alt="Western blot sandwich transferencia" title="Western blot sandwich transferencia"></a>
+<a href="Laboratorio/Western_blot_anticuerpos_membrana.svg"><img src="Laboratorio/Western_blot_anticuerpos_membrana.svg" width="80" alt="Detección Western blot 1°/2° Ab (isométrica)" title="Detección Western blot 1°/2° Ab (isométrica)"></a>
+<a href="Laboratorio/Western_blot_camara_transferencia.svg"><img src="Laboratorio/Western_blot_camara_transferencia.svg" width="80" alt="Cámara electroblotting 3D (tapa verde)" title="Cámara electroblotting 3D (tapa verde)"></a>
+<a href="Laboratorio/Western_blot_membrana_proteinas_isometrica.svg"><img src="Laboratorio/Western_blot_membrana_proteinas_isometrica.svg" width="80" alt="Membrana PVDF con proteínas (isométrica)" title="Membrana PVDF con proteínas (isométrica)"></a>
+<a href="Laboratorio/Western_blot_sandwich_transferencia.svg"><img src="Laboratorio/Western_blot_sandwich_transferencia.svg" width="80" alt="Sándwich transferencia Western (isométrico)" title="Sándwich transferencia Western (isométrico)"></a>
 </p>
 </details>
 
@@ -1133,29 +1133,29 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Graficos_y_Simbolos/Scatterplot_Graph_Example.svg"><img src="Graficos_y_Simbolos/Scatterplot_Graph_Example.svg" width="80" alt="Scatterplot Graph Example" title="Scatterplot Graph Example"></a>
 <a href="Graficos_y_Simbolos/Shape_Circle.svg"><img src="Graficos_y_Simbolos/Shape_Circle.svg" width="80" alt="Shape Circle" title="Shape Circle"></a>
 <a href="Graficos_y_Simbolos/Shape_Decagon.svg"><img src="Graficos_y_Simbolos/Shape_Decagon.svg" width="80" alt="Shape Decagon" title="Shape Decagon"></a>
-<a href="Graficos_y_Simbolos/Shape_Ellipse_Group.svg"><img src="Graficos_y_Simbolos/Shape_Ellipse_Group.svg" width="80" alt="Shape Ellipse Group" title="Shape Ellipse Group"></a>
 <a href="Graficos_y_Simbolos/Shape_Ellipse1.svg"><img src="Graficos_y_Simbolos/Shape_Ellipse1.svg" width="80" alt="Shape Ellipse1" title="Shape Ellipse1"></a>
 <a href="Graficos_y_Simbolos/Shape_Ellipse2.svg"><img src="Graficos_y_Simbolos/Shape_Ellipse2.svg" width="80" alt="Shape Ellipse2" title="Shape Ellipse2"></a>
 <a href="Graficos_y_Simbolos/Shape_Ellipse3.svg"><img src="Graficos_y_Simbolos/Shape_Ellipse3.svg" width="80" alt="Shape Ellipse3" title="Shape Ellipse3"></a>
-<a href="Graficos_y_Simbolos/Shape_Hexagon_Rounded.svg"><img src="Graficos_y_Simbolos/Shape_Hexagon_Rounded.svg" width="80" alt="Shape Hexagon Rounded" title="Shape Hexagon Rounded"></a>
+<a href="Graficos_y_Simbolos/Shape_Ellipse_Group.svg"><img src="Graficos_y_Simbolos/Shape_Ellipse_Group.svg" width="80" alt="Shape Ellipse Group" title="Shape Ellipse Group"></a>
 <a href="Graficos_y_Simbolos/Shape_Hexagon1.svg"><img src="Graficos_y_Simbolos/Shape_Hexagon1.svg" width="80" alt="Shape Hexagon1" title="Shape Hexagon1"></a>
 <a href="Graficos_y_Simbolos/Shape_Hexagon2.svg"><img src="Graficos_y_Simbolos/Shape_Hexagon2.svg" width="80" alt="Shape Hexagon2" title="Shape Hexagon2"></a>
 <a href="Graficos_y_Simbolos/Shape_Hexagon3.svg"><img src="Graficos_y_Simbolos/Shape_Hexagon3.svg" width="80" alt="Shape Hexagon3" title="Shape Hexagon3"></a>
+<a href="Graficos_y_Simbolos/Shape_Hexagon_Rounded.svg"><img src="Graficos_y_Simbolos/Shape_Hexagon_Rounded.svg" width="80" alt="Shape Hexagon Rounded" title="Shape Hexagon Rounded"></a>
 <a href="Graficos_y_Simbolos/Shape_Octagon.svg"><img src="Graficos_y_Simbolos/Shape_Octagon.svg" width="80" alt="Shape Octagon" title="Shape Octagon"></a>
-<a href="Graficos_y_Simbolos/Shape_Pentagon_Rounded1.svg"><img src="Graficos_y_Simbolos/Shape_Pentagon_Rounded1.svg" width="80" alt="Shape Pentagon Rounded1" title="Shape Pentagon Rounded1"></a>
 <a href="Graficos_y_Simbolos/Shape_Pentagon1.svg"><img src="Graficos_y_Simbolos/Shape_Pentagon1.svg" width="80" alt="Shape Pentagon1" title="Shape Pentagon1"></a>
+<a href="Graficos_y_Simbolos/Shape_Pentagon_Rounded1.svg"><img src="Graficos_y_Simbolos/Shape_Pentagon_Rounded1.svg" width="80" alt="Shape Pentagon Rounded1" title="Shape Pentagon Rounded1"></a>
 <a href="Graficos_y_Simbolos/Shape_Rectangle.svg"><img src="Graficos_y_Simbolos/Shape_Rectangle.svg" width="80" alt="Shape Rectangle" title="Shape Rectangle"></a>
 <a href="Graficos_y_Simbolos/Shape_Rectangle_Cut1.svg"><img src="Graficos_y_Simbolos/Shape_Rectangle_Cut1.svg" width="80" alt="Shape Rectangle Cut1" title="Shape Rectangle Cut1"></a>
 <a href="Graficos_y_Simbolos/Shape_Rectangle_Cut2.svg"><img src="Graficos_y_Simbolos/Shape_Rectangle_Cut2.svg" width="80" alt="Shape Rectangle Cut2" title="Shape Rectangle Cut2"></a>
-<a href="Graficos_y_Simbolos/Shape_Rectangle_Rounded_Cut1.svg"><img src="Graficos_y_Simbolos/Shape_Rectangle_Rounded_Cut1.svg" width="80" alt="Shape Rectangle Rounded Cut1" title="Shape Rectangle Rounded Cut1"></a>
-<a href="Graficos_y_Simbolos/Shape_Rectangle_Rounded_Cut2.svg"><img src="Graficos_y_Simbolos/Shape_Rectangle_Rounded_Cut2.svg" width="80" alt="Shape Rectangle Rounded Cut2" title="Shape Rectangle Rounded Cut2"></a>
 <a href="Graficos_y_Simbolos/Shape_Rectangle_Rounded1.svg"><img src="Graficos_y_Simbolos/Shape_Rectangle_Rounded1.svg" width="80" alt="Shape Rectangle Rounded1" title="Shape Rectangle Rounded1"></a>
 <a href="Graficos_y_Simbolos/Shape_Rectangle_Rounded2.svg"><img src="Graficos_y_Simbolos/Shape_Rectangle_Rounded2.svg" width="80" alt="Shape Rectangle Rounded2" title="Shape Rectangle Rounded2"></a>
 <a href="Graficos_y_Simbolos/Shape_Rectangle_Rounded3.svg"><img src="Graficos_y_Simbolos/Shape_Rectangle_Rounded3.svg" width="80" alt="Shape Rectangle Rounded3" title="Shape Rectangle Rounded3"></a>
+<a href="Graficos_y_Simbolos/Shape_Rectangle_Rounded_Cut1.svg"><img src="Graficos_y_Simbolos/Shape_Rectangle_Rounded_Cut1.svg" width="80" alt="Shape Rectangle Rounded Cut1" title="Shape Rectangle Rounded Cut1"></a>
+<a href="Graficos_y_Simbolos/Shape_Rectangle_Rounded_Cut2.svg"><img src="Graficos_y_Simbolos/Shape_Rectangle_Rounded_Cut2.svg" width="80" alt="Shape Rectangle Rounded Cut2" title="Shape Rectangle Rounded Cut2"></a>
 <a href="Graficos_y_Simbolos/Shape_Square.svg"><img src="Graficos_y_Simbolos/Shape_Square.svg" width="80" alt="Shape Square" title="Shape Square"></a>
-<a href="Graficos_y_Simbolos/Shape_Triangle_Rounded.svg"><img src="Graficos_y_Simbolos/Shape_Triangle_Rounded.svg" width="80" alt="Shape Triangle Rounded" title="Shape Triangle Rounded"></a>
 <a href="Graficos_y_Simbolos/Shape_Triangle1.svg"><img src="Graficos_y_Simbolos/Shape_Triangle1.svg" width="80" alt="Shape Triangle1" title="Shape Triangle1"></a>
 <a href="Graficos_y_Simbolos/Shape_Triangle2.svg"><img src="Graficos_y_Simbolos/Shape_Triangle2.svg" width="80" alt="Shape Triangle2" title="Shape Triangle2"></a>
+<a href="Graficos_y_Simbolos/Shape_Triangle_Rounded.svg"><img src="Graficos_y_Simbolos/Shape_Triangle_Rounded.svg" width="80" alt="Shape Triangle Rounded" title="Shape Triangle Rounded"></a>
 <a href="Graficos_y_Simbolos/Shape_Unique1.svg"><img src="Graficos_y_Simbolos/Shape_Unique1.svg" width="80" alt="Shape Unique1" title="Shape Unique1"></a>
 <a href="Graficos_y_Simbolos/Shape_Unique2.svg"><img src="Graficos_y_Simbolos/Shape_Unique2.svg" width="80" alt="Shape Unique2" title="Shape Unique2"></a>
 <a href="Graficos_y_Simbolos/Shape_Unique3.svg"><img src="Graficos_y_Simbolos/Shape_Unique3.svg" width="80" alt="Shape Unique3" title="Shape Unique3"></a>
@@ -1195,8 +1195,9 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Flechas_y_Vias/Gene_Expression.svg"><img src="Flechas_y_Vias/Gene_Expression.svg" width="80" alt="Gene Expression" title="Gene Expression"></a>
 <a href="Flechas_y_Vias/Gradient_1.svg"><img src="Flechas_y_Vias/Gradient_1.svg" width="80" alt="Gradient 1" title="Gradient 1"></a>
 <a href="Flechas_y_Vias/Gradient_2.svg"><img src="Flechas_y_Vias/Gradient_2.svg" width="80" alt="Gradient 2" title="Gradient 2"></a>
-<a href="Flechas_y_Vias/Line_Arrow_Dotted1.svg"><img src="Flechas_y_Vias/Line_Arrow_Dotted1.svg" width="80" alt="Line Arrow Dotted1" title="Line Arrow Dotted1"></a>
-<a href="Flechas_y_Vias/Line_Arrow_Dotted2.svg"><img src="Flechas_y_Vias/Line_Arrow_Dotted2.svg" width="80" alt="Line Arrow Dotted2" title="Line Arrow Dotted2"></a>
+<a href="Flechas_y_Vias/Line1.svg"><img src="Flechas_y_Vias/Line1.svg" width="80" alt="Line1" title="Line1"></a>
+<a href="Flechas_y_Vias/Line2.svg"><img src="Flechas_y_Vias/Line2.svg" width="80" alt="Line2" title="Line2"></a>
+<a href="Flechas_y_Vias/Line3.svg"><img src="Flechas_y_Vias/Line3.svg" width="80" alt="Line3" title="Line3"></a>
 <a href="Flechas_y_Vias/Line_Arrow1.svg"><img src="Flechas_y_Vias/Line_Arrow1.svg" width="80" alt="Line Arrow1" title="Line Arrow1"></a>
 <a href="Flechas_y_Vias/Line_Arrow2.svg"><img src="Flechas_y_Vias/Line_Arrow2.svg" width="80" alt="Line Arrow2" title="Line Arrow2"></a>
 <a href="Flechas_y_Vias/Line_Arrow3.svg"><img src="Flechas_y_Vias/Line_Arrow3.svg" width="80" alt="Line Arrow3" title="Line Arrow3"></a>
@@ -1205,14 +1206,13 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Flechas_y_Vias/Line_Arrow6.svg"><img src="Flechas_y_Vias/Line_Arrow6.svg" width="80" alt="Line Arrow6" title="Line Arrow6"></a>
 <a href="Flechas_y_Vias/Line_Arrow7.svg"><img src="Flechas_y_Vias/Line_Arrow7.svg" width="80" alt="Line Arrow7" title="Line Arrow7"></a>
 <a href="Flechas_y_Vias/Line_Arrow9.svg"><img src="Flechas_y_Vias/Line_Arrow9.svg" width="80" alt="Line Arrow9" title="Line Arrow9"></a>
+<a href="Flechas_y_Vias/Line_Arrow_Dotted1.svg"><img src="Flechas_y_Vias/Line_Arrow_Dotted1.svg" width="80" alt="Line Arrow Dotted1" title="Line Arrow Dotted1"></a>
+<a href="Flechas_y_Vias/Line_Arrow_Dotted2.svg"><img src="Flechas_y_Vias/Line_Arrow_Dotted2.svg" width="80" alt="Line Arrow Dotted2" title="Line Arrow Dotted2"></a>
 <a href="Flechas_y_Vias/Line_Box.svg"><img src="Flechas_y_Vias/Line_Box.svg" width="80" alt="Line Box" title="Line Box"></a>
 <a href="Flechas_y_Vias/Line_Box_Dotted.svg"><img src="Flechas_y_Vias/Line_Box_Dotted.svg" width="80" alt="Line Box Dotted" title="Line Box Dotted"></a>
 <a href="Flechas_y_Vias/Line_Dotted1.svg"><img src="Flechas_y_Vias/Line_Dotted1.svg" width="80" alt="Line Dotted1" title="Line Dotted1"></a>
 <a href="Flechas_y_Vias/Line_Dotted2.svg"><img src="Flechas_y_Vias/Line_Dotted2.svg" width="80" alt="Line Dotted2" title="Line Dotted2"></a>
 <a href="Flechas_y_Vias/Line_Inhibitor.svg"><img src="Flechas_y_Vias/Line_Inhibitor.svg" width="80" alt="Line Inhibitor" title="Line Inhibitor"></a>
-<a href="Flechas_y_Vias/Line1.svg"><img src="Flechas_y_Vias/Line1.svg" width="80" alt="Line1" title="Line1"></a>
-<a href="Flechas_y_Vias/Line2.svg"><img src="Flechas_y_Vias/Line2.svg" width="80" alt="Line2" title="Line2"></a>
-<a href="Flechas_y_Vias/Line3.svg"><img src="Flechas_y_Vias/Line3.svg" width="80" alt="Line3" title="Line3"></a>
 <a href="Flechas_y_Vias/Shape_Arrow.svg"><img src="Flechas_y_Vias/Shape_Arrow.svg" width="80" alt="Shape Arrow" title="Shape Arrow"></a>
 <a href="Flechas_y_Vias/Shape_Arrow_Gradient.svg"><img src="Flechas_y_Vias/Shape_Arrow_Gradient.svg" width="80" alt="Shape Arrow Gradient" title="Shape Arrow Gradient"></a>
 <a href="Flechas_y_Vias/Shape_Inhibitor.svg"><img src="Flechas_y_Vias/Shape_Inhibitor.svg" width="80" alt="Shape Inhibitor" title="Shape Inhibitor"></a>
@@ -1265,6 +1265,14 @@ Open a category to see every icon. Click one to open its SVG.
 </p>
 </details>
 
+<details>
+<summary><b>🗂️ Zz Test</b> (1)</summary>
+<br>
+<p>
+<a href="Zz_Test/Test_icono.svg"><img src="Zz_Test/Test_icono.svg" width="80" alt="Test icono" title="Test icono"></a>
+</p>
+</details>
+
 ## 🗂️ Repository Structure (1069 SVG Icons)
 
 ```text
@@ -1304,6 +1312,16 @@ SVGlab-icons/
 - **Flat Category Structure:** 21 top-level folders (Celulas/, Proteinas/, Receptores/, Acidos_Nucleicos/, Anatomia_Humana/, Laboratorio/, Quimica/, Graficos_y_Simbolos/, Flechas_y_Vias/, etc.) with clean Title_Case.svg filenames for instant use in diagramming apps and auto-loading icon libraries.
 - **100% Pure Editable Vector SVG:** Clean Bézier paths, modern scientific shading, native gradients, and crisp scalable geometry.
 - **Collision-Free IDs:** All gradient, filter, pattern, and clipPath IDs are globally unique across the entire repository for safe inline rendering.
+
+---
+
+## ➕ Adding icons
+
+1. Put the `.svg` files in a category folder (a new folder becomes a new category).
+2. Run `python3 scripts/build_catalog.py`. It checks every SVG (well-formed, `viewBox`, no scripts, event handlers, external links, raster images or `paint-order`, and no clashing gradient/filter ids) and regenerates `index.html`, this README and the banner counts.
+3. Edit titles and search tags in [`docs/catalog.json`](docs/catalog.json) if needed and run the script again.
+
+Every push and pull request runs the same check (`--check`) on GitHub Actions.
 
 ---
 
