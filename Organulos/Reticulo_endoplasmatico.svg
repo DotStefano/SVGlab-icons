@@ -1,21 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Retículo endoplasmático rugoso">
   <defs>
-    <linearGradient id="v-rer-f" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E2D9FF" /><stop offset="55%" stop-color="#B09CF2" /><stop offset="100%" stop-color="#7D63D1" />
+    <linearGradient id="br2-rer-f" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EDE6FF" /><stop offset="55%" stop-color="#C8B8F5" /><stop offset="100%" stop-color="#9E8AE0" />
     </linearGradient>
   </defs>
-  <!-- Stacked Folded Lamellar Cisternae -->
-  <g id="rer-cisternae" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M 32 42 C 56 26, 104 26, 128 42 C 138 49, 136 62, 124 62 C 102 62, 58 62, 36 62 C 24 62, 22 49, 32 42 Z" fill="url(#v-rer-f)" stroke="#4C3596" stroke-width="1.8" />
-    <path d="M 24 72 C 52 56, 108 56, 136 72 C 145 78, 142 92, 129 92 C 103 92, 57 92, 31 92 C 18 92, 15 78, 24 72 Z" fill="url(#v-rer-f)" stroke="#4C3596" stroke-width="1.8" />
-    <path d="M 34 102 C 58 88, 102 88, 126 102 C 135 108, 133 122, 121 122 C 99 122, 61 122, 39 122 C 27 122, 25 108, 34 102 Z" fill="url(#v-rer-f)" stroke="#4C3596" stroke-width="1.8" />
+  <g stroke="#7A65BF" stroke-width="1.35" stroke-linejoin="round">
+    <path d="M 32 42 C 56 26, 104 26, 128 42 C 138 49, 136 62, 124 62 C 102 62, 58 62, 36 62 C 24 62, 22 49, 32 42 Z" fill="url(#br2-rer-f)" />
+    <path d="M 24 72 C 52 56, 108 56, 136 72 C 145 78, 142 92, 129 92 C 103 92, 57 92, 31 92 C 18 92, 15 78, 24 72 Z" fill="url(#br2-rer-f)" />
+    <path d="M 34 102 C 58 88, 102 88, 126 102 C 135 108, 133 122, 121 122 C 99 122, 61 122, 39 122 C 27 122, 25 108, 34 102 Z" fill="url(#br2-rer-f)" />
   </g>
-  <!-- Ribosome Studs Along Membrane -->
-  <g id="ribosomes" fill="#3D2682">
-    <circle cx="44" cy="36" r="2.6" /><circle cx="64" cy="31" r="2.6" /><circle cx="88" cy="31" r="2.6" /><circle cx="110" cy="35" r="2.6" />
-    <circle cx="34" cy="68" r="2.6" /><circle cx="58" cy="61" r="2.6" /><circle cx="84" cy="60" r="2.6" /><circle cx="112" cy="63" r="2.6" /><circle cx="132" cy="70" r="2.6" />
-    <circle cx="42" cy="98" r="2.6" /><circle cx="68" cy="92" r="2.6" /><circle cx="96" cy="93" r="2.6" /><circle cx="120" cy="99" r="2.6" />
-    <circle cx="54" cy="122" r="2.5" /><circle cx="82" cy="122" r="2.5" /><circle cx="108" cy="122" r="2.5" />
+  <g fill="#6E57B5">
+    <circle cx="44" cy="36" r="2.5" /><circle cx="64" cy="31" r="2.5" /><circle cx="88" cy="31" r="2.5" /><circle cx="110" cy="35" r="2.5" />
+    <circle cx="34" cy="68" r="2.5" /><circle cx="58" cy="61" r="2.5" /><circle cx="84" cy="60" r="2.5" /><circle cx="112" cy="63" r="2.5" /><circle cx="132" cy="70" r="2.5" />
+    <circle cx="42" cy="98" r="2.5" /><circle cx="68" cy="92" r="2.5" /><circle cx="96" cy="93" r="2.5" /><circle cx="120" cy="99" r="2.5" />
+    <circle cx="54" cy="122" r="2.4" /><circle cx="82" cy="122" r="2.4" /><circle cx="108" cy="122" r="2.4" />
   </g>
 </svg>

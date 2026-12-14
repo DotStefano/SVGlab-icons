@@ -1,20 +1,131 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Receptor de insulina">
-  <rect x="14" y="84" width="132" height="20" rx="6" fill="#FFF3D6" stroke="#E0B253" stroke-width="1.4" />
-  <!-- Beta Transmembrane & Kinase Subunits -->
-  <g stroke="#1C4675" stroke-width="1.4">
-    <rect x="61" y="54" width="9" height="62" rx="4.5" fill="#3B78BF" />
-    <rect x="90" y="54" width="9" height="62" rx="4.5" fill="#3B78BF" />
-    <rect x="55" y="114" width="21" height="26" rx="8" fill="#2A5E9E" />
-    <rect x="84" y="114" width="21" height="26" rx="8" fill="#2A5E9E" />
+  <defs>
+    <linearGradient id="br2-ins-b" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#B0CCF5" /><stop offset="55%" stop-color="#6490D1" /><stop offset="100%" stop-color="#3E67A6" />
+    </linearGradient>
+    <linearGradient id="br2-ins-a" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#D4E5FC" /><stop offset="60%" stop-color="#8CB4EB" /><stop offset="100%" stop-color="#5E8AC7" />
+    </linearGradient>
+    <radialGradient id="br2-ins-h" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFF0B8" /><stop offset="60%" stop-color="#F2C052" /><stop offset="100%" stop-color="#C78E22" />
+    </radialGradient>
+  </defs>
+  <defs><radialGradient id="br2-ins-lh" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFF2CC" /><stop offset="60%" stop-color="#F2CA74" /><stop offset="100%" stop-color="#D9A34A" /></radialGradient></defs>
+  <g id="phospholipid-bilayer">
+    <rect x="13" y="84" width="134" height="20" rx="5" fill="#FDF7E7" opacity="0.85" />
+    <g fill="none" stroke="#DDB56C" stroke-width="1.05" stroke-linecap="round" opacity="0.85">
+      <path d="M 14.6 86.0 Q 13.6 90.0 14.8 93.0" />
+      <path d="M 17.4 86.0 Q 16.4 90.0 17.6 93.0" />
+      <path d="M 14.6 102.0 Q 13.6 98.0 14.8 95.0" />
+      <path d="M 17.4 102.0 Q 16.4 98.0 17.6 95.0" />
+      <path d="M 23.1 86.0 Q 22.1 90.0 23.3 93.0" />
+      <path d="M 25.9 86.0 Q 24.9 90.0 26.1 93.0" />
+      <path d="M 23.1 102.0 Q 22.1 98.0 23.3 95.0" />
+      <path d="M 25.9 102.0 Q 24.9 98.0 26.1 95.0" />
+      <path d="M 31.6 86.0 Q 30.6 90.0 31.8 93.0" />
+      <path d="M 34.4 86.0 Q 33.4 90.0 34.6 93.0" />
+      <path d="M 31.6 102.0 Q 30.6 98.0 31.8 95.0" />
+      <path d="M 34.4 102.0 Q 33.4 98.0 34.6 95.0" />
+      <path d="M 40.1 86.0 Q 39.1 90.0 40.3 93.0" />
+      <path d="M 42.9 86.0 Q 41.9 90.0 43.1 93.0" />
+      <path d="M 40.1 102.0 Q 39.1 98.0 40.3 95.0" />
+      <path d="M 42.9 102.0 Q 41.9 98.0 43.1 95.0" />
+      <path d="M 48.6 86.0 Q 47.6 90.0 48.8 93.0" />
+      <path d="M 51.4 86.0 Q 50.4 90.0 51.6 93.0" />
+      <path d="M 48.6 102.0 Q 47.6 98.0 48.8 95.0" />
+      <path d="M 51.4 102.0 Q 50.4 98.0 51.6 95.0" />
+      <path d="M 74.1 86.0 Q 73.1 90.0 74.3 93.0" />
+      <path d="M 76.9 86.0 Q 75.9 90.0 77.1 93.0" />
+      <path d="M 74.1 102.0 Q 73.1 98.0 74.3 95.0" />
+      <path d="M 76.9 102.0 Q 75.9 98.0 77.1 95.0" />
+      <path d="M 82.6 86.0 Q 81.6 90.0 82.8 93.0" />
+      <path d="M 85.4 86.0 Q 84.4 90.0 85.6 93.0" />
+      <path d="M 82.6 102.0 Q 81.6 98.0 82.8 95.0" />
+      <path d="M 85.4 102.0 Q 84.4 98.0 85.6 95.0" />
+      <path d="M 108.1 86.0 Q 107.1 90.0 108.3 93.0" />
+      <path d="M 110.9 86.0 Q 109.9 90.0 111.1 93.0" />
+      <path d="M 108.1 102.0 Q 107.1 98.0 108.3 95.0" />
+      <path d="M 110.9 102.0 Q 109.9 98.0 111.1 95.0" />
+      <path d="M 116.6 86.0 Q 115.6 90.0 116.8 93.0" />
+      <path d="M 119.4 86.0 Q 118.4 90.0 119.6 93.0" />
+      <path d="M 116.6 102.0 Q 115.6 98.0 116.8 95.0" />
+      <path d="M 119.4 102.0 Q 118.4 98.0 119.6 95.0" />
+      <path d="M 125.1 86.0 Q 124.1 90.0 125.3 93.0" />
+      <path d="M 127.9 86.0 Q 126.9 90.0 128.1 93.0" />
+      <path d="M 125.1 102.0 Q 124.1 98.0 125.3 95.0" />
+      <path d="M 127.9 102.0 Q 126.9 98.0 128.1 95.0" />
+      <path d="M 133.6 86.0 Q 132.6 90.0 133.8 93.0" />
+      <path d="M 136.4 86.0 Q 135.4 90.0 136.6 93.0" />
+      <path d="M 133.6 102.0 Q 132.6 98.0 133.8 95.0" />
+      <path d="M 136.4 102.0 Q 135.4 98.0 136.6 95.0" />
+      <path d="M 142.1 86.0 Q 141.1 90.0 142.3 93.0" />
+      <path d="M 144.9 86.0 Q 143.9 90.0 145.1 93.0" />
+      <path d="M 142.1 102.0 Q 141.1 98.0 142.3 95.0" />
+      <path d="M 144.9 102.0 Q 143.9 98.0 145.1 95.0" />
+    </g>
+    <g stroke="#BA8838" stroke-width="0.85">
+      <circle cx="16.0" cy="83.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="15.0" cy="82.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="16.0" cy="104.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="15.0" cy="103.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="24.5" cy="83.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="23.5" cy="82.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="24.5" cy="104.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="23.5" cy="103.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="33.0" cy="83.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="32.0" cy="82.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="33.0" cy="104.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="32.0" cy="103.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="41.5" cy="83.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="40.5" cy="82.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="41.5" cy="104.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="40.5" cy="103.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="50.0" cy="83.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="49.0" cy="82.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="50.0" cy="104.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="49.0" cy="103.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="75.5" cy="83.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="74.5" cy="82.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="75.5" cy="104.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="74.5" cy="103.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="84.0" cy="83.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="83.0" cy="82.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="84.0" cy="104.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="83.0" cy="103.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="109.5" cy="83.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="108.5" cy="82.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="109.5" cy="104.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="108.5" cy="103.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="118.0" cy="83.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="117.0" cy="82.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="118.0" cy="104.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="117.0" cy="103.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="126.5" cy="83.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="125.5" cy="82.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="126.5" cy="104.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="125.5" cy="103.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="135.0" cy="83.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="134.0" cy="82.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="135.0" cy="104.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="134.0" cy="103.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="143.5" cy="83.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="142.5" cy="82.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="143.5" cy="104.5" r="3.5" fill="url(#br2-ins-lh)" />
+      <circle cx="142.5" cy="103.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    </g>
   </g>
-  <!-- Extracellular Alpha Subunits Forming Binding Arch -->
-  <g stroke="#294885" stroke-width="1.4">
-    <path d="M 45 52 C 44 30, 62 20, 79 26 L 76 42 C 66 39, 59 45, 59 54 Z" fill="#78A8EB" stroke-linejoin="round" />
-    <path d="M 115 52 C 116 30, 98 20, 81 26 L 84 42 C 94 39, 101 45, 101 54 Z" fill="#78A8EB" stroke-linejoin="round" />
+  <g stroke="#345991" stroke-width="1.2">
+    <rect x="61" y="54" width="9" height="62" rx="4.5" fill="url(#br2-ins-b)" />
+    <rect x="90" y="54" width="9" height="62" rx="4.5" fill="url(#br2-ins-b)" />
+    <rect x="55" y="114" width="21" height="26" rx="9" fill="url(#br2-ins-b)" />
+    <rect x="84" y="114" width="21" height="26" rx="9" fill="url(#br2-ins-b)" />
   </g>
-  <!-- Disulfide Bridges -->
-  <line x1="76" y1="33" x2="84" y2="33" stroke="#64748B" stroke-width="1.8" />
-  <!-- Bound Insulin Hormone -->
-  <circle cx="80" cy="48" r="8.5" fill="#F4B942" stroke="#8F5C0A" stroke-width="1.4" />
+  <g stroke="#4A73B0" stroke-width="1.2">
+    <path d="M 45 52 C 44 30, 62 20, 79 26 L 76 42 C 66 39, 59 45, 59 54 Z" fill="url(#br2-ins-a)" stroke-linejoin="round" />
+    <path d="M 115 52 C 116 30, 98 20, 81 26 L 84 42 C 94 39, 101 45, 101 54 Z" fill="url(#br2-ins-a)" stroke-linejoin="round" />
+  </g>
+  <line x1="76" y1="33" x2="84" y2="33" stroke="#788DA6" stroke-width="1.6" />
+  <circle cx="80" cy="48" r="8.5" fill="url(#br2-ins-h)" stroke="#A67417" stroke-width="1.15" />
+  <circle cx="77" cy="45" r="2.4" fill="#FFFFFF" opacity="0.55" />
 </svg>

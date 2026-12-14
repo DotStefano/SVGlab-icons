@@ -1,18 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Riñón">
   <defs>
-    <radialGradient id="v-kid-b" cx="35%" cy="32%" r="72%">
-      <stop offset="0%" stop-color="#E88E7B" /><stop offset="55%" stop-color="#BD4F3E" /><stop offset="100%" stop-color="#7D261B" />
+    <radialGradient id="br2-kid-b" cx="35%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#F2ABA0" /><stop offset="55%" stop-color="#CE7265" /><stop offset="100%" stop-color="#9E483D" />
     </radialGradient>
   </defs>
-  <!-- Ureter, Renal Artery & Renal Vein -->
-  <g id="renal-hilum" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M 96 86 C 114 92, 120 112, 120 144 L 111 144 C 111 116, 106 100, 92 94 Z" fill="#F5DFB0" stroke="#A6853F" stroke-width="1.5" />
-    <path d="M 94 72 L 144 68 L 144 76 L 94 80 Z" fill="#D9483B" stroke="#7D1E16" stroke-width="1.4" />
-    <path d="M 94 80 L 144 82 L 144 90 L 94 88 Z" fill="#4282C4" stroke="#1C4673" stroke-width="1.4" />
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 96 86 C 114 92, 120 112, 120 144 L 111 144 C 111 116, 106 100, 92 94 Z" fill="#F7E5BE" stroke="#BA9E5E" stroke-width="1.25" />
+    <path d="M 94 72 L 144 68 L 144 76 L 94 80 Z" fill="#DF7268" stroke="#A34139" stroke-width="1.15" />
+    <path d="M 94 80 L 144 82 L 144 90 L 94 88 Z" fill="#70A3D6" stroke="#4672A3" stroke-width="1.15" />
   </g>
-  <!-- Bean-Shaped Kidney Body -->
-  <path id="kidney-body" d="M 80 24 C 102 24, 114 40, 112 58 C 110 68, 96 70, 96 80 C 96 90, 110 92, 112 104 C 114 122, 98 136, 76 135 C 48 134, 34 110, 34 80 C 34 48, 52 24, 80 24 Z"
-        fill="url(#v-kid-b)" stroke="#661C13" stroke-width="2" />
-  <path d="M 46 66 C 48 46, 62 34, 80 34" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.35" />
+  <path d="M 80 24 C 102 24, 114 40, 112 58 C 110 68, 96 70, 96 80 C 96 90, 110 92, 112 104 C 114 122, 98 136, 76 135 C 48 134, 34 110, 34 80 C 34 48, 52 24, 80 24 Z"
+        fill="url(#br2-kid-b)" stroke="#8A392F" stroke-width="1.45" />
+  <path d="M 46 66 C 48 46, 62 34, 80 34" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" opacity="0.42" />
 </svg>

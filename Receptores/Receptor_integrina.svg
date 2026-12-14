@@ -1,16 +1,110 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Receptor integrina α/β">
-  <rect x="14" y="108" width="132" height="20" rx="6" fill="#FFF3D6" stroke="#E0B253" stroke-width="1.4" />
-  <!-- Alpha Subunit (Coral, left) -->
-  <g id="alpha-subunit" stroke="#8F2E1E" stroke-width="1.4">
-    <path d="M 62 140 L 62 62 C 62 46, 70 36, 77 36 L 77 52 C 73 54, 71 60, 71 68 L 71 140 Z" fill="#E36D56" stroke-linejoin="round" />
-    <circle cx="71" cy="36" r="15" fill="#F28E77" />
+  <defs>
+    <linearGradient id="br2-int-a" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFD2C4" /><stop offset="55%" stop-color="#ED8C77" /><stop offset="100%" stop-color="#C7604A" />
+    </linearGradient>
+    <linearGradient id="br2-int-b" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#BAD9FA" /><stop offset="55%" stop-color="#70A3DE" /><stop offset="100%" stop-color="#4778B3" />
+    </linearGradient>
+  </defs>
+  <defs><radialGradient id="br2-int-lh" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFF2CC" /><stop offset="60%" stop-color="#F2CA74" /><stop offset="100%" stop-color="#D9A34A" /></radialGradient></defs>
+  <g id="phospholipid-bilayer">
+    <rect x="13" y="108" width="134" height="20" rx="5" fill="#FDF7E7" opacity="0.85" />
+    <g fill="none" stroke="#DDB56C" stroke-width="1.05" stroke-linecap="round" opacity="0.85">
+      <path d="M 14.6 110.0 Q 13.6 114.0 14.8 117.0" />
+      <path d="M 17.4 110.0 Q 16.4 114.0 17.6 117.0" />
+      <path d="M 14.6 126.0 Q 13.6 122.0 14.8 119.0" />
+      <path d="M 17.4 126.0 Q 16.4 122.0 17.6 119.0" />
+      <path d="M 23.1 110.0 Q 22.1 114.0 23.3 117.0" />
+      <path d="M 25.9 110.0 Q 24.9 114.0 26.1 117.0" />
+      <path d="M 23.1 126.0 Q 22.1 122.0 23.3 119.0" />
+      <path d="M 25.9 126.0 Q 24.9 122.0 26.1 119.0" />
+      <path d="M 31.6 110.0 Q 30.6 114.0 31.8 117.0" />
+      <path d="M 34.4 110.0 Q 33.4 114.0 34.6 117.0" />
+      <path d="M 31.6 126.0 Q 30.6 122.0 31.8 119.0" />
+      <path d="M 34.4 126.0 Q 33.4 122.0 34.6 119.0" />
+      <path d="M 40.1 110.0 Q 39.1 114.0 40.3 117.0" />
+      <path d="M 42.9 110.0 Q 41.9 114.0 43.1 117.0" />
+      <path d="M 40.1 126.0 Q 39.1 122.0 40.3 119.0" />
+      <path d="M 42.9 126.0 Q 41.9 122.0 43.1 119.0" />
+      <path d="M 48.6 110.0 Q 47.6 114.0 48.8 117.0" />
+      <path d="M 51.4 110.0 Q 50.4 114.0 51.6 117.0" />
+      <path d="M 48.6 126.0 Q 47.6 122.0 48.8 119.0" />
+      <path d="M 51.4 126.0 Q 50.4 122.0 51.6 119.0" />
+      <path d="M 108.1 110.0 Q 107.1 114.0 108.3 117.0" />
+      <path d="M 110.9 110.0 Q 109.9 114.0 111.1 117.0" />
+      <path d="M 108.1 126.0 Q 107.1 122.0 108.3 119.0" />
+      <path d="M 110.9 126.0 Q 109.9 122.0 111.1 119.0" />
+      <path d="M 116.6 110.0 Q 115.6 114.0 116.8 117.0" />
+      <path d="M 119.4 110.0 Q 118.4 114.0 119.6 117.0" />
+      <path d="M 116.6 126.0 Q 115.6 122.0 116.8 119.0" />
+      <path d="M 119.4 126.0 Q 118.4 122.0 119.6 119.0" />
+      <path d="M 125.1 110.0 Q 124.1 114.0 125.3 117.0" />
+      <path d="M 127.9 110.0 Q 126.9 114.0 128.1 117.0" />
+      <path d="M 125.1 126.0 Q 124.1 122.0 125.3 119.0" />
+      <path d="M 127.9 126.0 Q 126.9 122.0 128.1 119.0" />
+      <path d="M 133.6 110.0 Q 132.6 114.0 133.8 117.0" />
+      <path d="M 136.4 110.0 Q 135.4 114.0 136.6 117.0" />
+      <path d="M 133.6 126.0 Q 132.6 122.0 133.8 119.0" />
+      <path d="M 136.4 126.0 Q 135.4 122.0 136.6 119.0" />
+      <path d="M 142.1 110.0 Q 141.1 114.0 142.3 117.0" />
+      <path d="M 144.9 110.0 Q 143.9 114.0 145.1 117.0" />
+      <path d="M 142.1 126.0 Q 141.1 122.0 142.3 119.0" />
+      <path d="M 144.9 126.0 Q 143.9 122.0 145.1 119.0" />
+    </g>
+    <g stroke="#BA8838" stroke-width="0.85">
+      <circle cx="16.0" cy="107.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="15.0" cy="106.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="16.0" cy="128.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="15.0" cy="127.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="24.5" cy="107.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="23.5" cy="106.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="24.5" cy="128.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="23.5" cy="127.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="33.0" cy="107.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="32.0" cy="106.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="33.0" cy="128.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="32.0" cy="127.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="41.5" cy="107.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="40.5" cy="106.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="41.5" cy="128.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="40.5" cy="127.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="50.0" cy="107.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="49.0" cy="106.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="50.0" cy="128.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="49.0" cy="127.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="109.5" cy="107.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="108.5" cy="106.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="109.5" cy="128.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="108.5" cy="127.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="118.0" cy="107.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="117.0" cy="106.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="118.0" cy="128.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="117.0" cy="127.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="126.5" cy="107.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="125.5" cy="106.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="126.5" cy="128.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="125.5" cy="127.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="135.0" cy="107.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="134.0" cy="106.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="135.0" cy="128.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="134.0" cy="127.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="143.5" cy="107.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="142.5" cy="106.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="143.5" cy="128.5" r="3.5" fill="url(#br2-int-lh)" />
+      <circle cx="142.5" cy="127.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    </g>
   </g>
-  <!-- Beta Subunit (Blue, right) -->
-  <g id="beta-subunit" stroke="#1B4878" stroke-width="1.4">
-    <path d="M 98 140 L 98 62 C 98 46, 90 36, 83 36 L 83 52 C 87 54, 89 60, 89 68 L 89 140 Z" fill="#4689CC" stroke-linejoin="round" />
-    <circle cx="89" cy="36" r="15" fill="#75B5F0" />
+  <g stroke="#A84C39" stroke-width="1.2">
+    <path d="M 62 142 L 62 62 C 62 46, 70 36, 77 36 L 77 52 C 73 54, 71 60, 71 68 L 71 142 Z" fill="url(#br2-int-a)" stroke-linejoin="round" />
+    <circle cx="70" cy="36" r="15" fill="url(#br2-int-a)" />
   </g>
-  <!-- ECM RGD Binding Peptide -->
-  <path d="M 46 20 Q 80 30 114 20" fill="none" stroke="#52A675" stroke-width="4" stroke-linecap="round" />
+  <g stroke="#396499" stroke-width="1.2">
+    <path d="M 98 142 L 98 62 C 98 46, 90 36, 83 36 L 83 52 C 87 54, 89 60, 89 68 L 89 142 Z" fill="url(#br2-int-b)" stroke-linejoin="round" />
+    <circle cx="90" cy="36" r="15" fill="url(#br2-int-b)" />
+  </g>
+  <path d="M 62 29 C 65 25, 71 24, 75 26" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+  <path d="M 85 26 C 89 24, 95 25, 98 29" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.45" />
+  <path d="M 46 19 Q 80 29 114 19" fill="none" stroke="#68B88C" stroke-width="3.6" stroke-linecap="round" />
 </svg>

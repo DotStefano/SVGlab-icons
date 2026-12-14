@@ -1,39 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Gel de electroforesis">
   <defs>
-    <linearGradient id="v-gel-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#334B6E" /><stop offset="100%" stop-color="#1E2D45" />
+    <linearGradient id="br2-gel-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D7E6F5" /><stop offset="100%" stop-color="#B5CCE3" />
     </linearGradient>
   </defs>
-  <!-- Agarose / SDS-PAGE Gel Slab -->
-  <rect x="20" y="22" width="120" height="116" rx="8" fill="url(#v-gel-bg)" stroke="#142033" stroke-width="2.2" />
-  <!-- Loading Wells at Top -->
-  <g id="loading-wells" fill="#0F172A" stroke="#6482A8" stroke-width="1">
+  <!-- Clean Translucent BioRender SDS-PAGE / Coomassie Gel -->
+  <rect x="20" y="22" width="120" height="116" rx="8" fill="url(#br2-gel-bg)" stroke="#7E9CB8" stroke-width="1.5" />
+  <g fill="#EDF4FC" stroke="#8AA8C4" stroke-width="1">
     <rect x="30" y="30" width="16" height="7" rx="1.5" />
     <rect x="54" y="30" width="16" height="7" rx="1.5" />
     <rect x="78" y="30" width="16" height="7" rx="1.5" />
     <rect x="102" y="30" width="16" height="7" rx="1.5" />
   </g>
-  <!-- Lane 1: Molecular Weight Ladder -->
-  <g id="dna-ladder" fill="#94A3B8" opacity="0.9">
-    <rect x="30" y="46" width="16" height="3.5" rx="1.5" />
-    <rect x="30" y="57" width="16" height="3.5" rx="1.5" />
-    <rect x="30" y="70" width="16" height="4.2" rx="1.5" fill="#CBD5E1" />
-    <rect x="30" y="85" width="16" height="3.5" rx="1.5" />
-    <rect x="30" y="102" width="16" height="3.5" rx="1.5" />
-    <rect x="30" y="119" width="16" height="3.5" rx="1.5" />
+  <!-- Ladder -->
+  <g fill="#738EA8" opacity="0.82">
+    <rect x="30" y="46" width="16" height="3.4" rx="1.5" /><rect x="30" y="57" width="16" height="3.4" rx="1.5" />
+    <rect x="30" y="70" width="16" height="4.2" rx="1.5" fill="#4E6E8F" /><rect x="30" y="85" width="16" height="3.4" rx="1.5" />
+    <rect x="30" y="102" width="16" height="3.4" rx="1.5" /><rect x="30" y="119" width="16" height="3.4" rx="1.5" />
   </g>
-  <!-- Sample Lanes: Glowing Migrated Bands -->
-  <g id="sample-bands">
-    <!-- Lane 2 -->
-    <rect x="54" y="55" width="16" height="4.8" rx="2" fill="#63E6EE" />
-    <rect x="54" y="94" width="16" height="4" rx="2" fill="#63E6EE" opacity="0.7" />
-    <!-- Lane 3 -->
-    <rect x="78" y="69" width="16" height="5.2" rx="2" fill="#63E6EE" />
-    <rect x="78" y="112" width="16" height="4.5" rx="2" fill="#86EFAC" />
-    <!-- Lane 4 -->
-    <rect x="102" y="55" width="16" height="4.8" rx="2" fill="#63E6EE" />
-    <rect x="102" y="83" width="16" height="5" rx="2" fill="#C4B5FD" />
-    <rect x="102" y="112" width="16" height="4" rx="2" fill="#86EFAC" opacity="0.8" />
+  <!-- Sample Bands (BioRender Indigo / Teal / Purple Bands) -->
+  <g>
+    <rect x="54" y="55" width="16" height="4.6" rx="2" fill="#467BB8" />
+    <rect x="54" y="94" width="16" height="3.8" rx="2" fill="#467BB8" opacity="0.7" />
+    <rect x="78" y="69" width="16" height="5" rx="2" fill="#467BB8" />
+    <rect x="78" y="112" width="16" height="4.4" rx="2" fill="#529E88" />
+    <rect x="102" y="55" width="16" height="4.6" rx="2" fill="#467BB8" />
+    <rect x="102" y="83" width="16" height="4.8" rx="2" fill="#7D64C2" />
+    <rect x="102" y="112" width="16" height="3.8" rx="2" fill="#529E88" opacity="0.8" />
   </g>
 </svg>

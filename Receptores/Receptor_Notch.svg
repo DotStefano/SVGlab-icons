@@ -1,24 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Receptor Notch">
   <defs>
-    <radialGradient id="v-ntc-b" cx="35%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#9BE8C4" /><stop offset="100%" stop-color="#2D9669" />
+    <radialGradient id="br2-ntc-b" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#D4F7E6" /><stop offset="55%" stop-color="#7FD4AC" /><stop offset="100%" stop-color="#4AA37A" />
     </radialGradient>
+    <linearGradient id="br2-ntc-i" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#B0E8CE" /><stop offset="100%" stop-color="#58A883" />
+    </linearGradient>
   </defs>
-  <rect x="14" y="88" width="132" height="19" rx="6" fill="#FFF3D6" stroke="#E0B253" stroke-width="1.4" />
-  <!-- Transmembrane Stalk & Intracellular NICD Domain -->
-  <rect x="76" y="76" width="8" height="40" rx="4" fill="#3AA67A" stroke="#1B6648" stroke-width="1.3" />
-  <path d="M 68 114 C 62 122, 66 138, 80 140 C 94 142, 100 128, 92 118 C 88 113, 74 111, 68 114 Z" fill="#63B597" stroke="#1B6648" stroke-width="1.4" />
-  <!-- NRR Cleavage Collar -->
-  <ellipse cx="80" cy="76" rx="13" ry="7" fill="#52BA8E" stroke="#1B6648" stroke-width="1.3" />
-  <!-- Extracellular EGF-like Repeat Bead Chain -->
-  <g id="egf-repeats" stroke="#1B6648" stroke-width="1.2">
-    <circle cx="76" cy="64" r="6.5" fill="url(#v-ntc-b)" />
-    <circle cx="67" cy="54" r="6.5" fill="url(#v-ntc-b)" />
-    <circle cx="62" cy="42" r="6.5" fill="url(#v-ntc-b)" />
-    <circle cx="66" cy="29" r="6.5" fill="url(#v-ntc-b)" />
-    <circle cx="78" cy="22" r="6.5" fill="url(#v-ntc-b)" />
-    <circle cx="91" cy="23" r="6.5" fill="url(#v-ntc-b)" />
-    <circle cx="102" cy="31" r="6.5" fill="url(#v-ntc-b)" />
+  <defs><radialGradient id="br2-ntc-lh" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFF2CC" /><stop offset="60%" stop-color="#F2CA74" /><stop offset="100%" stop-color="#D9A34A" /></radialGradient></defs>
+  <g id="phospholipid-bilayer">
+    <rect x="13" y="86" width="134" height="20" rx="5" fill="#FDF7E7" opacity="0.85" />
+    <g fill="none" stroke="#DDB56C" stroke-width="1.05" stroke-linecap="round" opacity="0.85">
+      <path d="M 14.6 88.0 Q 13.6 92.0 14.8 95.0" />
+      <path d="M 17.4 88.0 Q 16.4 92.0 17.6 95.0" />
+      <path d="M 14.6 104.0 Q 13.6 100.0 14.8 97.0" />
+      <path d="M 17.4 104.0 Q 16.4 100.0 17.6 97.0" />
+      <path d="M 23.1 88.0 Q 22.1 92.0 23.3 95.0" />
+      <path d="M 25.9 88.0 Q 24.9 92.0 26.1 95.0" />
+      <path d="M 23.1 104.0 Q 22.1 100.0 23.3 97.0" />
+      <path d="M 25.9 104.0 Q 24.9 100.0 26.1 97.0" />
+      <path d="M 31.6 88.0 Q 30.6 92.0 31.8 95.0" />
+      <path d="M 34.4 88.0 Q 33.4 92.0 34.6 95.0" />
+      <path d="M 31.6 104.0 Q 30.6 100.0 31.8 97.0" />
+      <path d="M 34.4 104.0 Q 33.4 100.0 34.6 97.0" />
+      <path d="M 40.1 88.0 Q 39.1 92.0 40.3 95.0" />
+      <path d="M 42.9 88.0 Q 41.9 92.0 43.1 95.0" />
+      <path d="M 40.1 104.0 Q 39.1 100.0 40.3 97.0" />
+      <path d="M 42.9 104.0 Q 41.9 100.0 43.1 97.0" />
+      <path d="M 48.6 88.0 Q 47.6 92.0 48.8 95.0" />
+      <path d="M 51.4 88.0 Q 50.4 92.0 51.6 95.0" />
+      <path d="M 48.6 104.0 Q 47.6 100.0 48.8 97.0" />
+      <path d="M 51.4 104.0 Q 50.4 100.0 51.6 97.0" />
+      <path d="M 57.1 88.0 Q 56.1 92.0 57.3 95.0" />
+      <path d="M 59.9 88.0 Q 58.9 92.0 60.1 95.0" />
+      <path d="M 57.1 104.0 Q 56.1 100.0 57.3 97.0" />
+      <path d="M 59.9 104.0 Q 58.9 100.0 60.1 97.0" />
+      <path d="M 65.6 88.0 Q 64.6 92.0 65.8 95.0" />
+      <path d="M 68.4 88.0 Q 67.4 92.0 68.6 95.0" />
+      <path d="M 65.6 104.0 Q 64.6 100.0 65.8 97.0" />
+      <path d="M 68.4 104.0 Q 67.4 100.0 68.6 97.0" />
+      <path d="M 91.1 88.0 Q 90.1 92.0 91.3 95.0" />
+      <path d="M 93.9 88.0 Q 92.9 92.0 94.1 95.0" />
+      <path d="M 91.1 104.0 Q 90.1 100.0 91.3 97.0" />
+      <path d="M 93.9 104.0 Q 92.9 100.0 94.1 97.0" />
+      <path d="M 99.6 88.0 Q 98.6 92.0 99.8 95.0" />
+      <path d="M 102.4 88.0 Q 101.4 92.0 102.6 95.0" />
+      <path d="M 99.6 104.0 Q 98.6 100.0 99.8 97.0" />
+      <path d="M 102.4 104.0 Q 101.4 100.0 102.6 97.0" />
+      <path d="M 108.1 88.0 Q 107.1 92.0 108.3 95.0" />
+      <path d="M 110.9 88.0 Q 109.9 92.0 111.1 95.0" />
+      <path d="M 108.1 104.0 Q 107.1 100.0 108.3 97.0" />
+      <path d="M 110.9 104.0 Q 109.9 100.0 111.1 97.0" />
+      <path d="M 116.6 88.0 Q 115.6 92.0 116.8 95.0" />
+      <path d="M 119.4 88.0 Q 118.4 92.0 119.6 95.0" />
+      <path d="M 116.6 104.0 Q 115.6 100.0 116.8 97.0" />
+      <path d="M 119.4 104.0 Q 118.4 100.0 119.6 97.0" />
+      <path d="M 125.1 88.0 Q 124.1 92.0 125.3 95.0" />
+      <path d="M 127.9 88.0 Q 126.9 92.0 128.1 95.0" />
+      <path d="M 125.1 104.0 Q 124.1 100.0 125.3 97.0" />
+      <path d="M 127.9 104.0 Q 126.9 100.0 128.1 97.0" />
+      <path d="M 133.6 88.0 Q 132.6 92.0 133.8 95.0" />
+      <path d="M 136.4 88.0 Q 135.4 92.0 136.6 95.0" />
+      <path d="M 133.6 104.0 Q 132.6 100.0 133.8 97.0" />
+      <path d="M 136.4 104.0 Q 135.4 100.0 136.6 97.0" />
+      <path d="M 142.1 88.0 Q 141.1 92.0 142.3 95.0" />
+      <path d="M 144.9 88.0 Q 143.9 92.0 145.1 95.0" />
+      <path d="M 142.1 104.0 Q 141.1 100.0 142.3 97.0" />
+      <path d="M 144.9 104.0 Q 143.9 100.0 145.1 97.0" />
+    </g>
+    <g stroke="#BA8838" stroke-width="0.85">
+      <circle cx="16.0" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="15.0" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="16.0" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="15.0" cy="105.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="24.5" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="23.5" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="24.5" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="23.5" cy="105.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="33.0" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="32.0" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="33.0" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="32.0" cy="105.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="41.5" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="40.5" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="41.5" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="40.5" cy="105.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="50.0" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="49.0" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="50.0" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="49.0" cy="105.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="58.5" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="57.5" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="58.5" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="57.5" cy="105.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="67.0" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="66.0" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="67.0" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="66.0" cy="105.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="92.5" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="91.5" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="92.5" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="91.5" cy="105.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="101.0" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="100.0" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="101.0" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="100.0" cy="105.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="109.5" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="108.5" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="109.5" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="108.5" cy="105.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="118.0" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="117.0" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="118.0" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="117.0" cy="105.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="126.5" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="125.5" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="126.5" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="125.5" cy="105.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="135.0" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="134.0" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="135.0" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="134.0" cy="105.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="143.5" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="142.5" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="143.5" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
+      <circle cx="142.5" cy="105.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    </g>
+  </g>
+  <g id="notch-receptor">
+    <rect x="76" y="75" width="8" height="43" rx="4" fill="url(#br2-ntc-i)" stroke="#3B8261" stroke-width="1.15" />
+    <path d="M 67 116 C 61 124, 65 139, 80 141 C 95 143, 101 129, 93 119 C 89 114, 73 113, 67 116 Z" fill="url(#br2-ntc-i)" stroke="#3B8261" stroke-width="1.2" />
+    <path d="M 71 122 C 74 118, 82 117, 87 120" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.45" />
+    <ellipse cx="80" cy="75" rx="13" ry="7" fill="url(#br2-ntc-b)" stroke="#3B8261" stroke-width="1.15" />
+    <g stroke="#3B8261" stroke-width="1.05">
+      <circle cx="76" cy="63" r="6.5" fill="url(#br2-ntc-b)" /><circle cx="67" cy="53" r="6.5" fill="url(#br2-ntc-b)" />
+      <circle cx="62" cy="41" r="6.5" fill="url(#br2-ntc-b)" /><circle cx="66" cy="28" r="6.5" fill="url(#br2-ntc-b)" />
+      <circle cx="78" cy="21" r="6.5" fill="url(#br2-ntc-b)" /><circle cx="91" cy="22" r="6.5" fill="url(#br2-ntc-b)" />
+      <circle cx="102" cy="30" r="6.5" fill="url(#br2-ntc-b)" />
+    </g>
   </g>
 </svg>

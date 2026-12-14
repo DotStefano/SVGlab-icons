@@ -1,27 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Centrosoma y centriolos">
-  <!-- Astral Microtubule Rays -->
-  <g id="astral-rays" stroke="#7CB8EB" stroke-width="1.8" stroke-linecap="round" opacity="0.78">
+  <defs>
+    <linearGradient id="br2-cen-y" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FCE4A6" /><stop offset="100%" stop-color="#E3B252" />
+    </linearGradient>
+    <linearGradient id="br2-cen-t" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B0E8F0" /><stop offset="100%" stop-color="#5EB3C2" />
+    </linearGradient>
+  </defs>
+  <g stroke="#9CC4EB" stroke-width="1.6" stroke-linecap="round" opacity="0.8">
     <line x1="80" y1="80" x2="80" y2="14" /><line x1="80" y1="80" x2="126" y2="26" /><line x1="80" y1="80" x2="146" y2="74" />
     <line x1="80" y1="80" x2="132" y2="128" /><line x1="80" y1="80" x2="82" y2="146" /><line x1="80" y1="80" x2="32" y2="130" />
     <line x1="80" y1="80" x2="14" y2="82" /><line x1="80" y1="80" x2="32" y2="30" />
   </g>
-  <!-- Pericentriolar Material Glow -->
-  <circle cx="80" cy="80" r="38" fill="#FFF3CC" opacity="0.72" />
-  <!-- Mother Centriole (Vertical) -->
-  <g id="centriole-1" stroke="#8F550B" stroke-width="1.3">
-    <rect x="52" y="54" width="24" height="44" rx="6" fill="#F2B441" />
-    <line x1="58" y1="56" x2="58" y2="96" stroke="#BA7711" stroke-width="1.5" />
-    <line x1="64" y1="56" x2="64" y2="96" stroke="#BA7711" stroke-width="1.5" />
-    <line x1="70" y1="56" x2="70" y2="96" stroke="#BA7711" stroke-width="1.5" />
-    <ellipse cx="64" cy="54" rx="12" ry="4" fill="#FFE699" />
+  <circle cx="80" cy="80" r="38" fill="#FFF7DE" opacity="0.8" />
+  <g stroke="#B88832" stroke-width="1.15">
+    <rect x="52" y="54" width="24" height="44" rx="6" fill="url(#br2-cen-y)" />
+    <line x1="58" y1="56" x2="58" y2="96" stroke="#C99940" stroke-width="1.2" />
+    <line x1="64" y1="56" x2="64" y2="96" stroke="#C99940" stroke-width="1.2" />
+    <line x1="70" y1="56" x2="70" y2="96" stroke="#C99940" stroke-width="1.2" />
+    <ellipse cx="64" cy="54" rx="12" ry="4" fill="#FFF2CC" />
   </g>
-  <!-- Daughter Centriole (Orthogonal Horizontal) -->
-  <g id="centriole-2" stroke="#155D6E" stroke-width="1.3">
-    <rect x="68" y="82" width="44" height="24" rx="6" fill="#35A6B8" />
-    <line x1="70" y1="88" x2="110" y2="88" stroke="#1E7587" stroke-width="1.5" />
-    <line x1="70" y1="94" x2="110" y2="94" stroke="#1E7587" stroke-width="1.5" />
-    <line x1="70" y1="100" x2="110" y2="100" stroke="#1E7587" stroke-width="1.5" />
-    <ellipse cx="112" cy="94" rx="4" ry="12" fill="#8AE6F2" />
+  <g stroke="#428E9C" stroke-width="1.15">
+    <rect x="68" y="82" width="44" height="24" rx="6" fill="url(#br2-cen-t)" />
+    <line x1="70" y1="88" x2="110" y2="88" stroke="#4D9BA8" stroke-width="1.2" />
+    <line x1="70" y1="94" x2="110" y2="94" stroke="#4D9BA8" stroke-width="1.2" />
+    <line x1="70" y1="100" x2="110" y2="100" stroke="#4D9BA8" stroke-width="1.2" />
+    <ellipse cx="112" cy="94" rx="4" ry="12" fill="#D4F5FA" />
   </g>
 </svg>

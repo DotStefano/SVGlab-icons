@@ -1,27 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Nanopartícula lipídica (LNP)">
   <defs>
-    <radialGradient id="v-lnp-b" cx="38%" cy="32%" r="68%">
-      <stop offset="0%" stop-color="#FFF4CC" /><stop offset="65%" stop-color="#F7CC6B" /><stop offset="100%" stop-color="#D49222" />
+    <radialGradient id="br2-lnp-b" cx="38%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#FFF7DC" /><stop offset="60%" stop-color="#F7D68A" /><stop offset="100%" stop-color="#DEB057" />
     </radialGradient>
   </defs>
-  <!-- PEG-Lipid Corona Wavy Chains -->
-  <g id="peg-corona" fill="none" stroke="#3A82C4" stroke-width="1.8" stroke-linecap="round">
+  <g fill="none" stroke="#75A3D4" stroke-width="1.7" stroke-linecap="round">
     <path d="M 80 28 C 77 20, 83 16, 80 10" /><path d="M 118 42 C 124 36, 129 39, 134 33" />
     <path d="M 132 80 C 140 77, 144 83, 150 80" /><path d="M 118 118 C 124 124, 129 121, 134 127" />
     <path d="M 80 132 C 83 140, 77 144, 80 150" /><path d="M 42 118 C 36 124, 31 121, 26 127" />
     <path d="M 28 80 C 20 83, 16 77, 10 80" /><path d="M 42 42 C 36 36, 31 39, 26 33" />
   </g>
-  <!-- LNP Ionizable Lipid Core -->
-  <circle cx="80" cy="80" r="52" fill="url(#v-lnp-b)" stroke="#9C6211" stroke-width="2" />
-  <circle cx="80" cy="80" r="44" fill="#FFFDF5" stroke="#D99C32" stroke-width="1.4" stroke-dasharray="5 3" />
-  <!-- Internal Inverted Lipid Pockets with mRNA Cargo -->
+  <circle cx="80" cy="80" r="52" fill="url(#br2-lnp-b)" stroke="#BA8D3A" stroke-width="1.5" />
+  <circle cx="80" cy="80" r="44" fill="#FFFCF5" stroke="#E0B663" stroke-width="1.2" stroke-dasharray="5 3" />
   <g id="mrna-pockets">
-    <circle cx="64" cy="64" r="15" fill="#E3F5FC" stroke="#4D8FB8" stroke-width="1.3" />
-    <path d="M 56 64 C 60 57, 68 71, 72 64" fill="none" stroke="#D95343" stroke-width="2.4" stroke-linecap="round" />
-    <circle cx="96" cy="68" r="14" fill="#E3F5FC" stroke="#4D8FB8" stroke-width="1.3" />
-    <path d="M 88 68 C 92 61, 100 75, 104 68" fill="none" stroke="#D95343" stroke-width="2.4" stroke-linecap="round" />
-    <circle cx="78" cy="97" r="16" fill="#E3F5FC" stroke="#4D8FB8" stroke-width="1.3" />
-    <path d="M 68 97 C 73 89, 83 105, 88 97" fill="none" stroke="#D95343" stroke-width="2.4" stroke-linecap="round" />
+    <circle cx="64" cy="64" r="15" fill="#E6F5FC" stroke="#7EB3D4" stroke-width="1.15" />
+    <path d="M 56 64 C 60 57, 68 71, 72 64" fill="none" stroke="#DB6B5C" stroke-width="2.2" stroke-linecap="round" />
+    <circle cx="96" cy="68" r="14" fill="#E6F5FC" stroke="#7EB3D4" stroke-width="1.15" />
+    <path d="M 88 68 C 92 61, 100 75, 104 68" fill="none" stroke="#DB6B5C" stroke-width="2.2" stroke-linecap="round" />
+    <circle cx="78" cy="97" r="16" fill="#E6F5FC" stroke="#7EB3D4" stroke-width="1.15" />
+    <path d="M 68 97 C 73 89, 83 105, 88 97" fill="none" stroke="#DB6B5C" stroke-width="2.2" stroke-linecap="round" />
   </g>
 </svg>

@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Bacteria estreptococo en cadena">
   <defs>
-    <radialGradient id="v-str-c" cx="35%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#A6F0C6" /><stop offset="55%" stop-color="#45B578" /><stop offset="100%" stop-color="#1E6E44" />
+    <radialGradient id="br2-str-c" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#D9F7E6" /><stop offset="58%" stop-color="#87D4AA" /><stop offset="100%" stop-color="#53A378" />
     </radialGradient>
   </defs>
-  <g id="cocci-chain" stroke="#165232" stroke-width="1.6">
-    <circle cx="30" cy="108" r="15" fill="url(#v-str-c)" /><circle cx="25" cy="103" r="4" fill="#FFFFFF" opacity="0.45" stroke="none" />
-    <circle cx="52" cy="91" r="15" fill="url(#v-str-c)" /><circle cx="47" cy="86" r="4" fill="#FFFFFF" opacity="0.45" stroke="none" />
-    <circle cx="77" cy="85" r="15" fill="url(#v-str-c)" /><circle cx="72" cy="80" r="4" fill="#FFFFFF" opacity="0.45" stroke="none" />
-    <circle cx="99" cy="70" r="15" fill="url(#v-str-c)" /><circle cx="94" cy="65" r="4" fill="#FFFFFF" opacity="0.45" stroke="none" />
-    <circle cx="116" cy="49" r="15" fill="url(#v-str-c)" /><circle cx="111" cy="44" r="4" fill="#FFFFFF" opacity="0.45" stroke="none" />
-    <circle cx="132" cy="72" r="14" fill="url(#v-str-c)" /><circle cx="127" cy="67" r="3.8" fill="#FFFFFF" opacity="0.45" stroke="none" />
+  <g stroke="#438F66" stroke-width="1.2">
+    <circle cx="30" cy="108" r="15" fill="url(#br2-str-c)" /><circle cx="25" cy="103" r="4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="52" cy="91" r="15" fill="url(#br2-str-c)" /><circle cx="47" cy="86" r="4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="77" cy="85" r="15" fill="url(#br2-str-c)" /><circle cx="72" cy="80" r="4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="99" cy="70" r="15" fill="url(#br2-str-c)" /><circle cx="94" cy="65" r="4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="116" cy="49" r="15" fill="url(#br2-str-c)" /><circle cx="111" cy="44" r="4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="132" cy="72" r="14" fill="url(#br2-str-c)" /><circle cx="127" cy="67" r="3.8" fill="#FFFFFF" opacity="0.55" stroke="none" />
   </g>
 </svg>

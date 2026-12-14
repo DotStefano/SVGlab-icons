@@ -1,18 +1,139 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Receptor de citoquinas JAK-STAT">
-  <rect x="14" y="74" width="132" height="20" rx="6" fill="#FFF3D6" stroke="#E0B253" stroke-width="1.4" />
-  <!-- Paired Cytokine Receptor Chains -->
-  <g stroke="#3F2B8A" stroke-width="1.4">
-    <path d="M 60 34 C 54 34, 54 58, 63 62 L 63 130 C 63 135, 71 135, 71 130 L 71 58 C 71 42, 66 34, 60 34 Z" fill="#8C73E3" />
-    <path d="M 100 34 C 106 34, 106 58, 97 62 L 97 130 C 97 135, 89 135, 89 130 L 89 58 C 89 42, 94 34, 100 34 Z" fill="#8C73E3" />
+  <defs>
+    <linearGradient id="br2-jak-r" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#D4C7FA" /><stop offset="55%" stop-color="#9A84E0" /><stop offset="100%" stop-color="#6B54B5" />
+    </linearGradient>
+    <radialGradient id="br2-jak-c" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#C5F2FA" /><stop offset="55%" stop-color="#63C8DB" /><stop offset="100%" stop-color="#3592A6" />
+    </radialGradient>
+    <radialGradient id="br2-jak-k" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFF0B8" /><stop offset="55%" stop-color="#F2C257" /><stop offset="100%" stop-color="#C78F22" />
+    </radialGradient>
+    <linearGradient id="br2-jak-s" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#AEE8C9" /><stop offset="100%" stop-color="#4DA87A" />
+    </linearGradient>
+  </defs>
+  <defs><radialGradient id="br2-jak-lh" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFF2CC" /><stop offset="60%" stop-color="#F2CA74" /><stop offset="100%" stop-color="#D9A34A" /></radialGradient></defs>
+  <g id="phospholipid-bilayer">
+    <rect x="13" y="74" width="134" height="20" rx="5" fill="#FDF7E7" opacity="0.85" />
+    <g fill="none" stroke="#DDB56C" stroke-width="1.05" stroke-linecap="round" opacity="0.85">
+      <path d="M 14.6 76.0 Q 13.6 80.0 14.8 83.0" />
+      <path d="M 17.4 76.0 Q 16.4 80.0 17.6 83.0" />
+      <path d="M 14.6 92.0 Q 13.6 88.0 14.8 85.0" />
+      <path d="M 17.4 92.0 Q 16.4 88.0 17.6 85.0" />
+      <path d="M 23.1 76.0 Q 22.1 80.0 23.3 83.0" />
+      <path d="M 25.9 76.0 Q 24.9 80.0 26.1 83.0" />
+      <path d="M 23.1 92.0 Q 22.1 88.0 23.3 85.0" />
+      <path d="M 25.9 92.0 Q 24.9 88.0 26.1 85.0" />
+      <path d="M 31.6 76.0 Q 30.6 80.0 31.8 83.0" />
+      <path d="M 34.4 76.0 Q 33.4 80.0 34.6 83.0" />
+      <path d="M 31.6 92.0 Q 30.6 88.0 31.8 85.0" />
+      <path d="M 34.4 92.0 Q 33.4 88.0 34.6 85.0" />
+      <path d="M 40.1 76.0 Q 39.1 80.0 40.3 83.0" />
+      <path d="M 42.9 76.0 Q 41.9 80.0 43.1 83.0" />
+      <path d="M 40.1 92.0 Q 39.1 88.0 40.3 85.0" />
+      <path d="M 42.9 92.0 Q 41.9 88.0 43.1 85.0" />
+      <path d="M 48.6 76.0 Q 47.6 80.0 48.8 83.0" />
+      <path d="M 51.4 76.0 Q 50.4 80.0 51.6 83.0" />
+      <path d="M 48.6 92.0 Q 47.6 88.0 48.8 85.0" />
+      <path d="M 51.4 92.0 Q 50.4 88.0 51.6 85.0" />
+      <path d="M 57.1 76.0 Q 56.1 80.0 57.3 83.0" />
+      <path d="M 59.9 76.0 Q 58.9 80.0 60.1 83.0" />
+      <path d="M 57.1 92.0 Q 56.1 88.0 57.3 85.0" />
+      <path d="M 59.9 92.0 Q 58.9 88.0 60.1 85.0" />
+      <path d="M 74.1 76.0 Q 73.1 80.0 74.3 83.0" />
+      <path d="M 76.9 76.0 Q 75.9 80.0 77.1 83.0" />
+      <path d="M 74.1 92.0 Q 73.1 88.0 74.3 85.0" />
+      <path d="M 76.9 92.0 Q 75.9 88.0 77.1 85.0" />
+      <path d="M 82.6 76.0 Q 81.6 80.0 82.8 83.0" />
+      <path d="M 85.4 76.0 Q 84.4 80.0 85.6 83.0" />
+      <path d="M 82.6 92.0 Q 81.6 88.0 82.8 85.0" />
+      <path d="M 85.4 92.0 Q 84.4 88.0 85.6 85.0" />
+      <path d="M 108.1 76.0 Q 107.1 80.0 108.3 83.0" />
+      <path d="M 110.9 76.0 Q 109.9 80.0 111.1 83.0" />
+      <path d="M 108.1 92.0 Q 107.1 88.0 108.3 85.0" />
+      <path d="M 110.9 92.0 Q 109.9 88.0 111.1 85.0" />
+      <path d="M 116.6 76.0 Q 115.6 80.0 116.8 83.0" />
+      <path d="M 119.4 76.0 Q 118.4 80.0 119.6 83.0" />
+      <path d="M 116.6 92.0 Q 115.6 88.0 116.8 85.0" />
+      <path d="M 119.4 92.0 Q 118.4 88.0 119.6 85.0" />
+      <path d="M 125.1 76.0 Q 124.1 80.0 125.3 83.0" />
+      <path d="M 127.9 76.0 Q 126.9 80.0 128.1 83.0" />
+      <path d="M 125.1 92.0 Q 124.1 88.0 125.3 85.0" />
+      <path d="M 127.9 92.0 Q 126.9 88.0 128.1 85.0" />
+      <path d="M 133.6 76.0 Q 132.6 80.0 133.8 83.0" />
+      <path d="M 136.4 76.0 Q 135.4 80.0 136.6 83.0" />
+      <path d="M 133.6 92.0 Q 132.6 88.0 133.8 85.0" />
+      <path d="M 136.4 92.0 Q 135.4 88.0 136.6 85.0" />
+      <path d="M 142.1 76.0 Q 141.1 80.0 142.3 83.0" />
+      <path d="M 144.9 76.0 Q 143.9 80.0 145.1 83.0" />
+      <path d="M 142.1 92.0 Q 141.1 88.0 142.3 85.0" />
+      <path d="M 144.9 92.0 Q 143.9 88.0 145.1 85.0" />
+    </g>
+    <g stroke="#BA8838" stroke-width="0.85">
+      <circle cx="16.0" cy="73.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="15.0" cy="72.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="16.0" cy="94.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="15.0" cy="93.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="24.5" cy="73.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="23.5" cy="72.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="24.5" cy="94.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="23.5" cy="93.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="33.0" cy="73.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="32.0" cy="72.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="33.0" cy="94.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="32.0" cy="93.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="41.5" cy="73.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="40.5" cy="72.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="41.5" cy="94.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="40.5" cy="93.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="50.0" cy="73.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="49.0" cy="72.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="50.0" cy="94.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="49.0" cy="93.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="58.5" cy="73.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="57.5" cy="72.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="58.5" cy="94.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="57.5" cy="93.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="75.5" cy="73.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="74.5" cy="72.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="75.5" cy="94.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="74.5" cy="93.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="84.0" cy="73.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="83.0" cy="72.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="84.0" cy="94.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="83.0" cy="93.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="109.5" cy="73.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="108.5" cy="72.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="109.5" cy="94.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="108.5" cy="93.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="118.0" cy="73.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="117.0" cy="72.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="118.0" cy="94.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="117.0" cy="93.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="126.5" cy="73.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="125.5" cy="72.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="126.5" cy="94.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="125.5" cy="93.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="135.0" cy="73.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="134.0" cy="72.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="135.0" cy="94.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="134.0" cy="93.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="143.5" cy="73.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="142.5" cy="72.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+      <circle cx="143.5" cy="94.5" r="3.5" fill="url(#br2-jak-lh)" />
+      <circle cx="142.5" cy="93.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    </g>
   </g>
-  <!-- Cytokine Ligand -->
-  <circle cx="80" cy="36" r="11" fill="#46C1D4" stroke="#165C6E" stroke-width="1.5" />
-  <circle cx="76.5" cy="32.5" r="3" fill="#FFFFFF" opacity="0.5" />
-  <!-- Associated JAK Kinases -->
-  <ellipse cx="52" cy="112" rx="12" ry="10" fill="#F4B942" stroke="#8F5C0A" stroke-width="1.4" />
-  <ellipse cx="108" cy="112" rx="12" ry="10" fill="#F4B942" stroke="#8F5C0A" stroke-width="1.4" />
-  <!-- STAT Dimer Recruited Below -->
-  <rect x="57" y="136" width="21" height="12" rx="6" fill="#43B076" stroke="#1B663E" stroke-width="1.2" />
-  <rect x="82" y="136" width="21" height="12" rx="6" fill="#43B076" stroke="#1B663E" stroke-width="1.2" />
+  <g stroke="#564199" stroke-width="1.2">
+    <path d="M 60 34 C 54 34, 54 58, 63 62 L 63 130 C 63 135, 71 135, 71 130 L 71 58 C 71 42, 66 34, 60 34 Z" fill="url(#br2-jak-r)" />
+    <path d="M 100 34 C 106 34, 106 58, 97 62 L 97 130 C 97 135, 89 135, 89 130 L 89 58 C 89 42, 94 34, 100 34 Z" fill="url(#br2-jak-r)" />
+  </g>
+  <circle cx="80" cy="36" r="11" fill="url(#br2-jak-c)" stroke="#297B8C" stroke-width="1.2" />
+  <circle cx="76.5" cy="32.5" r="3" fill="#FFFFFF" opacity="0.55" />
+  <ellipse cx="52" cy="112" rx="12" ry="10" fill="url(#br2-jak-k)" stroke="#A67417" stroke-width="1.15" />
+  <ellipse cx="108" cy="112" rx="12" ry="10" fill="url(#br2-jak-k)" stroke="#A67417" stroke-width="1.15" />
+  <rect x="57" y="136" width="21" height="12" rx="6" fill="url(#br2-jak-s)" stroke="#35825B" stroke-width="1.1" />
+  <rect x="82" y="136" width="21" height="12" rx="6" fill="url(#br2-jak-s)" stroke="#35825B" stroke-width="1.1" />
 </svg>

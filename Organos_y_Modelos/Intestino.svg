@@ -1,20 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Tracto intestinal">
-  <!-- Coiled Small Intestine Inside -->
-  <g id="small-intestine" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path d="M 52 68 C 72 60, 88 60, 108 68 C 102 80, 58 76, 52 88 C 72 96, 88 94, 108 88 C 102 102, 58 100, 56 110 C 70 116, 90 116, 104 110"
-          stroke="#9E4842" stroke-width="14" />
+          stroke="#C27870" stroke-width="13.5" />
     <path d="M 52 68 C 72 60, 88 60, 108 68 C 102 80, 58 76, 52 88 C 72 96, 88 94, 108 88 C 102 102, 58 100, 56 110 C 70 116, 90 116, 104 110"
-          stroke="#F7B8AE" stroke-width="10" />
-  </g>
-  <!-- Large Intestine (Colon Framing Outer Rim) -->
-  <g id="large-intestine" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          stroke="#FAD0C8" stroke-width="10.8" />
     <path d="M 32 118 L 32 48 C 32 34, 46 32, 80 34 C 114 36, 128 36, 128 50 L 128 112 C 128 124, 114 128, 92 128 C 82 128, 80 134, 80 144"
-          stroke="#8F3C37" stroke-width="21" />
+          stroke="#B3655D" stroke-width="20.5" />
     <path d="M 32 118 L 32 48 C 32 34, 46 32, 80 34 C 114 36, 128 36, 128 50 L 128 112 C 128 124, 114 128, 92 128 C 82 128, 80 134, 80 144"
-          stroke="#EB988D" stroke-width="16" />
-    <!-- Subtle haustra segmentation lines -->
+          stroke="#F2B3AA" stroke-width="17.2" />
     <path d="M 32 114 L 32 48 C 32 34, 46 32, 80 34 C 114 36, 128 36, 128 50 L 128 112"
-          stroke="#FFD6CF" stroke-width="3" stroke-dasharray="10 8" opacity="0.6" />
+          stroke="#FFE6E0" stroke-width="3" stroke-dasharray="10 8" opacity="0.68" />
   </g>
 </svg>

@@ -1,22 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Lisosoma">
   <defs>
-    <radialGradient id="v-lys-m" cx="38%" cy="32%" r="68%">
-      <stop offset="0%" stop-color="#FFE6B8" /><stop offset="60%" stop-color="#F5AD4C" /><stop offset="100%" stop-color="#C9701B" />
+    <radialGradient id="br2-lys-m" cx="38%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#FFF0D4" /><stop offset="58%" stop-color="#F5C67E" /><stop offset="100%" stop-color="#DB984B" />
     </radialGradient>
-    <radialGradient id="v-lys-l" cx="42%" cy="38%" r="65%">
-      <stop offset="0%" stop-color="#FFF8EB" /><stop offset="100%" stop-color="#FAD9A8" />
+    <radialGradient id="br2-lys-l" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#FFFBF2" /><stop offset="100%" stop-color="#FCE4BF" />
     </radialGradient>
   </defs>
-  <circle cx="80" cy="80" r="54" fill="url(#v-lys-m)" stroke="#944B0D" stroke-width="2" />
-  <circle cx="80" cy="80" r="45" fill="url(#v-lys-l)" stroke="#BA6A22" stroke-width="1.3" />
-  <!-- Hydrolytic Enzymes Inside Acidic Lumen -->
-  <g id="hydrolytic-enzymes">
-    <path d="M 62 66 A 10 10 0 1 1 56 58 L 62 66 Z" fill="#E56855" stroke="#8F281B" stroke-width="1.2" />
-    <path d="M 100 68 A 9.5 9.5 0 1 1 106 60 L 100 68 Z" fill="#5D9BE0" stroke="#1E4B7A" stroke-width="1.2" />
-    <path d="M 80 102 A 10 10 0 1 1 88 96 L 80 102 Z" fill="#48B87B" stroke="#1B663E" stroke-width="1.2" />
-    <circle cx="56" cy="95" r="5.5" fill="#8C73E3" stroke="#453096" stroke-width="1.1" />
-    <circle cx="104" cy="95" r="5" fill="#F08A74" stroke="#993A26" stroke-width="1.1" />
-    <circle cx="80" cy="54" r="4.5" fill="#46B8CC" stroke="#165C6B" stroke-width="1.1" />
+  <circle cx="80" cy="80" r="54" fill="url(#br2-lys-m)" stroke="#C2813A" stroke-width="1.5" />
+  <circle cx="80" cy="80" r="45" fill="url(#br2-lys-l)" stroke="#D99B57" stroke-width="1.15" />
+  <g id="enzymes">
+    <path d="M 62 66 A 10 10 0 1 1 56 58 L 62 66 Z" fill="#EB8B7A" stroke="#BA5E4E" stroke-width="1.05" />
+    <path d="M 100 68 A 9.5 9.5 0 1 1 106 60 L 100 68 Z" fill="#82B4E8" stroke="#5180B5" stroke-width="1.05" />
+    <path d="M 80 102 A 10 10 0 1 1 88 96 L 80 102 Z" fill="#7AD4A6" stroke="#469970" stroke-width="1.05" />
+    <circle cx="56" cy="95" r="5.5" fill="#B09EE8" /><circle cx="104" cy="95" r="5" fill="#F2A494" /><circle cx="80" cy="54" r="4.5" fill="#7ED4E0" />
   </g>
 </svg>
