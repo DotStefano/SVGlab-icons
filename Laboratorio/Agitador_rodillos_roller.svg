@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c17_rol_b" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EDF4FA"/><stop offset="100%" stop-color="#C8DAE8"/>
+    </linearGradient>
+  </defs>
+  <g id="base_agitador_rodillos">
+    <rect x="16" y="42" width="128" height="84" rx="9" fill="url(#c17_rol_b)" stroke="#627C98" stroke-width="1.45"/>
+    <rect x="24" y="50" width="22" height="68" rx="4" fill="#7EAAD4" stroke="#4874A2" stroke-width="1.2"/>
+    <circle cx="35" cy="70" r="6" fill="#EBF5FC" stroke="#4874A2" stroke-width="1.15"/>
+    <circle cx="35" cy="94" r="4.5" fill="#9EE6C8" stroke="#448668" stroke-width="1.0"/>
+  </g>
+  <g id="rodillos_y_tubos">
+    <rect x="50" y="54" width="84" height="9" rx="4.5" fill="#687C94" stroke="#46586E" stroke-width="1.1"/>
+    <rect x="50" y="79" width="84" height="9" rx="4.5" fill="#687C94" stroke="#46586E" stroke-width="1.1"/>
+    <rect x="50" y="104" width="84" height="9" rx="4.5" fill="#687C94" stroke="#46586E" stroke-width="1.1"/>
+    <rect x="64" y="64" width="56" height="14" rx="5" fill="#F4B2BA" stroke="#B65E6A" stroke-width="1.2"/>
+    <rect x="116" y="63" width="10" height="16" rx="2.5" fill="#72A6D8" stroke="#4272A2" stroke-width="1.1"/>
+    <rect x="64" y="89" width="56" height="14" rx="5" fill="#9EDAC6" stroke="#488A76" stroke-width="1.2"/>
+    <rect x="116" y="88" width="10" height="16" rx="2.5" fill="#72A6D8" stroke="#4272A2" stroke-width="1.1"/>
+  </g>
+</svg>

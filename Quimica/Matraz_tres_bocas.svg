@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c16_m3_l" cx="38%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#D4ECFA"/><stop offset="100%" stop-color="#76B0DE"/>
+    </radialGradient>
+  </defs>
+  <g id="matraz_tres_bocas">
+    <path d="M 70,22 L 90,22 L 90,56 C 96,57 102,60 107,64 L 120,46 L 132,54 L 118,74 C 126,86 128,104 120,120 C 112,134 98,142 80,142 C 62,142 48,134 40,120 C 32,104 34,86 42,74 L 28,54 L 40,46 L 53,64 C 58,60 64,57 70,56 Z" fill="#F4FAFE" stroke="#6888A6" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 38,98 L 122,98 C 125,118 106,140 80,140 C 54,140 35,118 38,98 Z" fill="url(#c16_m3_l)" opacity="0.88"/>
+    <ellipse cx="80" cy="98" rx="42" ry="5.5" fill="#E4F4FC" stroke="#538AB8" stroke-width="1.0"/>
+    <rect x="66" y="18" width="28" height="6" rx="2.5" fill="#D4E4F2" stroke="#6888A6" stroke-width="1.15"/>
+  </g>
+</svg>

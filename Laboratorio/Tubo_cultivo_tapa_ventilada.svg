@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c16_tc_l" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/><stop offset="100%" stop-color="#E4B458"/>
+    </linearGradient>
+  </defs>
+  <g id="tubo_cultivo_14ml">
+    <path d="M 62,40 L 98,40 L 98,124 C 98,136 90,142 80,142 C 70,142 62,136 62,124 Z" fill="#F4FAFE" stroke="#6C8CA8" stroke-width="1.4"/>
+    <path d="M 64,82 L 96,82 L 96,124 C 96,134 89,140 80,140 C 71,140 64,134 64,124 Z" fill="url(#c16_tc_l)" opacity="0.88"/>
+    <ellipse cx="80" cy="82" rx="16" ry="3.2" fill="#FFF2CA" stroke="#C09032" stroke-width="0.95"/>
+    <rect x="58" y="18" width="44" height="24" rx="5" fill="#92CEB8" stroke="#488A76" stroke-width="1.35"/>
+    <line x1="64" y1="30" x2="96" y2="30" stroke="#488A76" stroke-width="1.2" opacity="0.6"/>
+  </g>
+</svg>

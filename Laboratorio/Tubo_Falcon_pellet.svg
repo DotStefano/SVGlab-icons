@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c16_fpl_g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E4F0FA"/><stop offset="50%" stop-color="#FAFCFE"/><stop offset="100%" stop-color="#CCE0F0"/>
+    </linearGradient>
+  </defs>
+  <g id="falcon_pellet">
+    <path d="M 60,38 L 100,38 L 100,114 L 84,142 C 82,145 78,145 76,142 L 60,114 Z" fill="url(#c16_fpl_g)" stroke="#6888A6" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 62,68 L 98,68 L 98,114 L 83,140 C 81,143 79,143 77,140 L 62,114 Z" fill="#F8D2D8" opacity="0.72"/>
+    <path d="M 70,126 C 76,123 84,123 90,126 L 83,141 C 81,143 79,143 77,141 Z" fill="#C45C6C" stroke="#8E3846" stroke-width="1.05"/>
+    <ellipse cx="80" cy="68" rx="18" ry="3.2" fill="#FCE6EA" stroke="#C47886" stroke-width="0.95"/>
+    <rect x="56" y="18" width="48" height="20" rx="4.5" fill="#72A6D8" stroke="#4272A2" stroke-width="1.35"/>
+  </g>
+</svg>

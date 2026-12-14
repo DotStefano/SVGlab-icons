@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <g id="kitasato_y_buchner">
+    <line x1="94" y1="74" x2="128" y2="74" stroke="#6888A6" stroke-width="6.5" stroke-linecap="round"/>
+    <line x1="94" y1="74" x2="128" y2="74" stroke="#E4F0FA" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M 68,58 L 92,58 L 92,78 L 118,128 C 120,134 116,138 110,138 L 50,138 C 44,138 40,134 42,128 L 68,78 Z" fill="#F4FAFE" stroke="#6888A6" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 52,112 L 108,112 L 116,128 C 118,133 115,136 110,136 L 50,136 C 45,136 42,133 44,128 Z" fill="#9ED8F0" opacity="0.86"/>
+    <rect x="65" y="54" width="30" height="10" rx="3" fill="#68788C"/>
+    <path d="M 48,22 L 112,22 L 112,38 L 86,54 L 74,54 L 48,38 Z" fill="#FFFFFF" stroke="#7A8EA4" stroke-width="1.4" stroke-linejoin="round"/>
+    <line x1="52" y1="36" x2="108" y2="36" stroke="#B6C6D8" stroke-width="2.0" stroke-dasharray="4 3"/>
+  </g>
+</svg>

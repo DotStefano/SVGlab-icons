@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c16_ep2_g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E4F0FA"/><stop offset="50%" stop-color="#FAFCFE"/><stop offset="100%" stop-color="#CCE0F0"/>
+    </linearGradient>
+  </defs>
+  <g id="tapa_eppendorf">
+    <path d="M 56,34 L 104,34 C 106,34 108,36 108,40 L 108,44 L 52,44 L 52,40 C 52,36 54,34 56,34 Z" fill="#D8E8F6" stroke="#6C8CA8" stroke-width="1.35"/>
+    <path d="M 104,38 C 114,38 114,48 104,48" fill="none" stroke="#6C8CA8" stroke-width="1.4"/>
+  </g>
+  <g id="tubo_con_pellet">
+    <path d="M 60,44 L 100,44 L 98,104 L 84,140 C 82,144 78,144 76,140 L 62,104 Z" fill="url(#c16_ep2_g)" stroke="#6C8CA8" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 63,76 L 97,76 L 96,104 L 84,138 C 82,142 78,142 76,138 L 64,104 Z" fill="#CFEAF8" opacity="0.72"/>
+    <path d="M 73,126 C 78,124 84,126 87,130 L 84,139 C 82,142 78,142 76,139 Z" fill="#C97280" stroke="#9A4856" stroke-width="1.05"/>
+    <ellipse cx="80" cy="76" rx="17" ry="3.2" fill="#E6F5FD" stroke="#689EC4" stroke-width="0.95"/>
+    <line x1="68" y1="60" x2="78" y2="60" stroke="#7E9AB4" stroke-width="1.15"/>
+    <line x1="68" y1="90" x2="78" y2="90" stroke="#6894B4" stroke-width="1.15"/>
+  </g>
+</svg>

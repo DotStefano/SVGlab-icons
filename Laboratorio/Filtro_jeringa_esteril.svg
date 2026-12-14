@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c16_flt_bg" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#D4F2EC"/><stop offset="100%" stop-color="#68B8A8"/>
+    </radialGradient>
+  </defs>
+  <g id="filtro_jeringa">
+    <rect x="70" y="18" width="20" height="26" rx="4" fill="#DCEAF6" stroke="#6284A4" stroke-width="1.3"/>
+    <rect x="64" y="18" width="32" height="7" rx="2.5" fill="#B8CEE2" stroke="#6284A4" stroke-width="1.2"/>
+    <rect x="74" y="114" width="12" height="26" rx="3" fill="#DCEAF6" stroke="#6284A4" stroke-width="1.3"/>
+    <circle cx="80" cy="80" r="38" fill="url(#c16_flt_bg)" stroke="#3D8274" stroke-width="1.5"/>
+    <circle cx="80" cy="80" r="28" fill="#EBF8F5" stroke="#58A294" stroke-width="1.15" stroke-dasharray="4 3"/>
+    <path d="M 80,143 C 83.5,148 83.5,153 80,153 C 76.5,153 76.5,148 80,143 Z" fill="#78BCE6"/>
+  </g>
+</svg>

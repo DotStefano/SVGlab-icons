@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <g id="microtubos_termobloque">
+    <rect x="40" y="42" width="12" height="26" rx="3" fill="#F4FAFE" stroke="#6284A4" stroke-width="1.15"/><rect x="39" y="38" width="14" height="5" rx="2" fill="#92C8EC" stroke="#487AA6" stroke-width="0.95"/><rect x="62" y="42" width="12" height="26" rx="3" fill="#F4FAFE" stroke="#6284A4" stroke-width="1.15"/><rect x="61" y="38" width="14" height="5" rx="2" fill="#92C8EC" stroke="#487AA6" stroke-width="0.95"/><rect x="84" y="42" width="12" height="26" rx="3" fill="#F4FAFE" stroke="#6284A4" stroke-width="1.15"/><rect x="83" y="38" width="14" height="5" rx="2" fill="#92C8EC" stroke="#487AA6" stroke-width="0.95"/><rect x="106" y="42" width="12" height="26" rx="3" fill="#F4FAFE" stroke="#6284A4" stroke-width="1.15"/><rect x="105" y="38" width="14" height="5" rx="2" fill="#92C8EC" stroke="#487AA6" stroke-width="0.95"/>
+  </g>
+  <g id="bloque_aluminio_calefactor">
+    <rect x="28" y="62" width="104" height="26" rx="4" fill="#B8C8D8" stroke="#5E748C" stroke-width="1.35"/>
+    <path d="M 20,88 L 140,88 L 144,134 C 144,138 140,140 134,140 L 26,140 C 20,140 16,138 16,134 Z" fill="#EDF3F9" stroke="#627C98" stroke-width="1.45" stroke-linejoin="round"/>
+    <rect x="34" y="102" width="52" height="24" rx="4" fill="#324B64"/>
+    <line x1="42" y1="114" x2="78" y2="114" stroke="#F6B288" stroke-width="3.0" stroke-linecap="round"/>
+    <circle cx="108" cy="114" r="6.5" fill="#E89A8E" stroke="#B05850" stroke-width="1.15"/>
+    <circle cx="126" cy="114" r="6.5" fill="#82BCE6" stroke="#487AA6" stroke-width="1.15"/>
+  </g>
+</svg>

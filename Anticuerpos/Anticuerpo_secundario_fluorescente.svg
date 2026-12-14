@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c16_sec_g" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#84F2AE" stop-opacity="0.92"/><stop offset="100%" stop-color="#84F2AE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="anticuerpo_primario">
+    <path d="M 52,138 L 76,104 L 76,72 M 108,138 L 84,104 L 84,72" fill="none" stroke="#6294C8" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="50" cy="140" r="6" fill="#E8929E" stroke="#B0505E" stroke-width="1.1"/>
+    <circle cx="110" cy="140" r="6" fill="#E8929E" stroke="#B0505E" stroke-width="1.1"/>
+  </g>
+  <g id="anticuerpo_secundario_fluor">
+    <path d="M 60,72 L 76,50 L 76,26 M 100,72 L 84,50 L 84,26" fill="none" stroke="#AE96DC" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="80" cy="22" r="20" fill="url(#c16_sec_g)"/>
+    <circle cx="80" cy="22" r="8.5" fill="#5CE092" stroke="#328E58" stroke-width="1.25"/>
+    <circle cx="77" cy="19" r="2.4" fill="#FFFFFF" opacity="0.55"/>
+  </g>
+</svg>

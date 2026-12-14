@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c16_drp_b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C48244"/><stop offset="48%" stop-color="#EBBF86"/><stop offset="100%" stop-color="#A06228"/>
+    </linearGradient>
+  </defs>
+  <g id="frasco_gotero_ambar">
+    <path d="M 70,22 C 70,12 90,12 90,22 L 90,34 L 70,34 Z" fill="#5A6678" stroke="#3E4858" stroke-width="1.25"/>
+    <rect x="62" y="34" width="36" height="14" rx="3" fill="#7A889C" stroke="#4E5C70" stroke-width="1.25"/>
+    <path d="M 64,48 L 96,48 L 96,56 C 106,62 112,70 112,80 L 112,134 C 112,139 108,142 102,142 L 58,142 C 52,142 48,139 48,134 L 48,80 C 48,70 54,62 64,56 Z" fill="url(#c16_drp_b)" stroke="#7E4C1C" stroke-width="1.4" stroke-linejoin="round"/>
+    <rect x="56" y="84" width="48" height="36" rx="4" fill="#FFFDF6" stroke="#B68E5E" stroke-width="1.0"/>
+    <line x1="64" y1="96" x2="96" y2="96" stroke="#9A8268" stroke-width="2.0" stroke-linecap="round"/>
+    <line x1="64" y1="106" x2="86" y2="106" stroke="#BCA892" stroke-width="2.0" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c16_dm_l" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6B2BC"/><stop offset="100%" stop-color="#D86C7E"/>
+    </linearGradient>
+  </defs>
+  <g id="botella_medio_DMEM">
+    <path d="M 64,38 L 96,38 L 96,52 L 114,66 L 114,134 C 114,140 108,142 102,142 L 58,142 C 52,142 46,140 46,134 L 46,66 L 64,52 Z" fill="#F4FAFE" stroke="#6C8CA8" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 48,74 L 112,74 L 112,134 C 112,138 108,140 102,140 L 58,140 C 52,140 48,138 48,134 Z" fill="url(#c16_dm_l)" opacity="0.9"/>
+    <rect x="54" y="88" width="52" height="34" rx="4" fill="#FFFFFF" stroke="#C88894" stroke-width="1.0"/>
+    <rect x="54" y="88" width="52" height="9" rx="2" fill="#E68896"/>
+    <line x1="62" y1="106" x2="98" y2="106" stroke="#9AAEC4" stroke-width="2.0" stroke-linecap="round"/>
+    <line x1="62" y1="114" x2="86" y2="114" stroke="#B8C8D8" stroke-width="2.0" stroke-linecap="round"/>
+    <rect x="60" y="18" width="40" height="20" rx="4.5" fill="#E68894" stroke="#B04C5C" stroke-width="1.35"/>
+  </g>
+</svg>

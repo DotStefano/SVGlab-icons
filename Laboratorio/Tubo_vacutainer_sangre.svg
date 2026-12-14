@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c16_vac_b" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DF6E7C"/><stop offset="100%" stop-color="#A83C4C"/>
+    </linearGradient>
+  </defs>
+  <g id="tubo_vacutainer">
+    <path d="M 62,44 L 98,44 L 98,124 C 98,136 90,142 80,142 C 70,142 62,136 62,124 Z" fill="#F4FAFE" stroke="#6C8CA8" stroke-width="1.4"/>
+    <path d="M 64,74 L 96,74 L 96,124 C 96,134 89,140 80,140 C 71,140 64,134 64,124 Z" fill="url(#c16_vac_b)" opacity="0.92"/>
+    <rect x="64" y="64" width="32" height="36" rx="2" fill="#FFFFFF" stroke="#B6C6D8" stroke-width="0.95" opacity="0.88"/>
+    <rect x="64" y="64" width="32" height="8" fill="#B496DA"/>
+    <line x1="70" y1="80" x2="90" y2="80" stroke="#9AAEC4" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="70" y1="88" x2="84" y2="88" stroke="#B8C8D8" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="57" y="18" width="46" height="26" rx="5" fill="#B496DA" stroke="#7656A6" stroke-width="1.35"/>
+    <rect x="60" y="38" width="40" height="7" fill="#5A6474"/>
+  </g>
+</svg>

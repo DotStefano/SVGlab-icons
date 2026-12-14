@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c16_bn_fl" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#68B2E8"/><stop offset="65%" stop-color="#A8DCF8"/><stop offset="100%" stop-color="#FCE48A"/>
+    </linearGradient>
+  </defs>
+  <g id="llama_bunsen">
+    <path d="M 80,14 C 94,32 96,50 80,58 C 64,50 66,32 80,14 Z" fill="url(#c16_bn_fl)" stroke="#4E92C4" stroke-width="1.15"/>
+    <path d="M 80,32 C 86,42 86,52 80,56 C 74,52 74,42 80,32 Z" fill="#5EA6E0" opacity="0.85"/>
+  </g>
+  <g id="cuerpo_mechero">
+    <rect x="72" y="58" width="16" height="62" rx="3" fill="#B8C8D8" stroke="#627890" stroke-width="1.35"/>
+    <rect x="68" y="102" width="24" height="14" rx="3" fill="#8C9EB4" stroke="#536882" stroke-width="1.25"/>
+    <line x1="92" y1="112" x2="122" y2="112" stroke="#7A8EA4" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M 46,120 L 114,120 L 122,138 L 38,138 Z" fill="#7A8EA4" stroke="#4D6078" stroke-width="1.4" stroke-linejoin="round"/>
+  </g>
+</svg>

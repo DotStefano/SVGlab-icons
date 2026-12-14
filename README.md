@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="SVGlab icons: 443 editable scientific SVG icons" width="100%">
+<img src="docs/banner.svg" alt="SVGlab icons: 500 editable scientific SVG icons" width="100%">
 
 [![Live catalog](https://img.shields.io/badge/▶_Browse_the_catalog-0f1f4d?style=for-the-badge)](https://dotstefano.github.io/SVGlab-icons/)
 [![SVGlab](https://img.shields.io/badge/Use_them_in-SVGlab-10b981?style=for-the-badge)](https://github.com/DotStefano/SVGlab)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2563eb.svg)](https://creativecommons.org/licenses/by/4.0/)
-![Icons: 443 SVG](https://img.shields.io/badge/Icons-443_SVG-10b981.svg)
+![Icons: 500 SVG](https://img.shields.io/badge/Icons-500_SVG-10b981.svg)
 ![Format: Editable Vector](https://img.shields.io/badge/Format-Editable_SVG-8b5cf6.svg)
 
-[Gallery](#️-full-gallery) · [Structure](#️-repository-structure-443-svg-icons) · [Features](#-key-features) · [License](#-license--attribution)
+[Gallery](#️-full-gallery) · [Structure](#️-repository-structure-500-svg-icons) · [Features](#-key-features) · [License](#-license--attribution)
 
 </div>
 
-**Open-source collection of 443 editable scientific SVG icons** spanning all 15 major life-science illustration domains: cell biology, immunology, proteins, receptors, antibodies, nucleic acids, membranes, organelles, epithelium, lipids & carbs, chemistry, anatomy, model species, laboratory workflows, data graphs, pathway arrows, botany and Biomoji. Search, filter, copy the SVG code or export to PNG (1024 px) in the [live catalog](https://dotstefano.github.io/SVGlab-icons/).
+**Open-source collection of 500 editable scientific SVG icons** spanning all 15 major life-science illustration domains: cell biology, immunology, proteins, receptors, antibodies, nucleic acids, membranes, organelles, epithelium, lipids & carbs, chemistry, anatomy, model species, laboratory workflows, data graphs, pathway arrows, botany and Biomoji. Search, filter, copy the SVG code or export to PNG (1024 px) in the [live catalog](https://dotstefano.github.io/SVGlab-icons/).
 
 ## 🖼️ Full Gallery
 
@@ -162,7 +162,7 @@ Open a category to see every icon. Click one to open its SVG.
 </details>
 
 <details>
-<summary><b>🛡️ Antibodies</b> (19)</summary>
+<summary><b>🛡️ Antibodies</b> (23)</summary>
 <br>
 <p>
 <a href="Anticuerpos/Anticuerpo_BiTE.svg"><img src="Anticuerpos/Anticuerpo_BiTE.svg" width="80" alt="Anticuerpo BiTE" title="Anticuerpo BiTE"></a>
@@ -178,7 +178,11 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Anticuerpos/Anticuerpo_biespecifico.svg"><img src="Anticuerpos/Anticuerpo_biespecifico.svg" width="80" alt="Anticuerpo biespecifico" title="Anticuerpo biespecifico"></a>
 <a href="Anticuerpos/Anticuerpo_conjugado_ADC.svg"><img src="Anticuerpos/Anticuerpo_conjugado_ADC.svg" width="80" alt="Anticuerpo conjugado ADC" title="Anticuerpo conjugado ADC"></a>
 <a href="Anticuerpos/Anticuerpo_enzima_HRP.svg"><img src="Anticuerpos/Anticuerpo_enzima_HRP.svg" width="80" alt="Anticuerpo enzima HRP" title="Anticuerpo enzima HRP"></a>
+<a href="Anticuerpos/Anticuerpo_fluoroforo_APC_violeta.svg"><img src="Anticuerpos/Anticuerpo_fluoroforo_APC_violeta.svg" width="80" alt="Anticuerpo fluoroforo APC violeta" title="Anticuerpo fluoroforo APC violeta"></a>
+<a href="Anticuerpos/Anticuerpo_fluoroforo_Alexa488_verde.svg"><img src="Anticuerpos/Anticuerpo_fluoroforo_Alexa488_verde.svg" width="80" alt="Anticuerpo fluoroforo Alexa488 verde" title="Anticuerpo fluoroforo Alexa488 verde"></a>
 <a href="Anticuerpos/Anticuerpo_fluoroforo_FITC.svg"><img src="Anticuerpos/Anticuerpo_fluoroforo_FITC.svg" width="80" alt="Anticuerpo fluoroforo FITC" title="Anticuerpo fluoroforo FITC"></a>
+<a href="Anticuerpos/Anticuerpo_fluoroforo_PE_rojo.svg"><img src="Anticuerpos/Anticuerpo_fluoroforo_PE_rojo.svg" width="80" alt="Anticuerpo fluoroforo PE rojo" title="Anticuerpo fluoroforo PE rojo"></a>
+<a href="Anticuerpos/Anticuerpo_secundario_fluorescente.svg"><img src="Anticuerpos/Anticuerpo_secundario_fluorescente.svg" width="80" alt="Anticuerpo secundario fluorescente" title="Anticuerpo secundario fluorescente"></a>
 <a href="Anticuerpos/Fragmento_Fab.svg"><img src="Anticuerpos/Fragmento_Fab.svg" width="80" alt="Fragmento Fab" title="Fragmento Fab"></a>
 <a href="Anticuerpos/Fragmento_Fab2.svg"><img src="Anticuerpos/Fragmento_Fab2.svg" width="80" alt="Fragmento Fab2" title="Fragmento Fab2"></a>
 <a href="Anticuerpos/Fragmento_Fc.svg"><img src="Anticuerpos/Fragmento_Fc.svg" width="80" alt="Fragmento Fc" title="Fragmento Fc"></a>
@@ -188,7 +192,7 @@ Open a category to see every icon. Click one to open its SVG.
 </details>
 
 <details>
-<summary><b>🧪 Nucleic Acids</b> (24)</summary>
+<summary><b>🧪 Nucleic Acids</b> (25)</summary>
 <br>
 <p>
 <a href="Acidos_Nucleicos/ADN_circular_mitocondrial.svg"><img src="Acidos_Nucleicos/ADN_circular_mitocondrial.svg" width="80" alt="ADN circular mitocondrial" title="ADN circular mitocondrial"></a>
@@ -213,6 +217,7 @@ Open a category to see every icon. Click one to open its SVG.
 <a href="Acidos_Nucleicos/Par_bases_complementarias.svg"><img src="Acidos_Nucleicos/Par_bases_complementarias.svg" width="80" alt="Par bases complementarias" title="Par bases complementarias"></a>
 <a href="Acidos_Nucleicos/Plasmido_inserto_clonacion.svg"><img src="Acidos_Nucleicos/Plasmido_inserto_clonacion.svg" width="80" alt="Plasmido inserto clonacion" title="Plasmido inserto clonacion"></a>
 <a href="Acidos_Nucleicos/Polirribosoma_traduccion.svg"><img src="Acidos_Nucleicos/Polirribosoma_traduccion.svg" width="80" alt="Polirribosoma traduccion" title="Polirribosoma traduccion"></a>
+<a href="Acidos_Nucleicos/Sonda_fluorescente_hibridacion.svg"><img src="Acidos_Nucleicos/Sonda_fluorescente_hibridacion.svg" width="80" alt="Sonda fluorescente hibridacion" title="Sonda fluorescente hibridacion"></a>
 <a href="Acidos_Nucleicos/Splicing_alternativo.svg"><img src="Acidos_Nucleicos/Splicing_alternativo.svg" width="80" alt="Splicing alternativo" title="Splicing alternativo"></a>
 <a href="Acidos_Nucleicos/Vector_viral_genoma_ssRNA.svg"><img src="Acidos_Nucleicos/Vector_viral_genoma_ssRNA.svg" width="80" alt="Vector viral genoma ssRNA" title="Vector viral genoma ssRNA"></a>
 </p>
@@ -344,25 +349,44 @@ Open a category to see every icon. Click one to open its SVG.
 </details>
 
 <details>
-<summary><b>⚗️ Chemistry</b> (16)</summary>
+<summary><b>⚗️ Chemistry</b> (35)</summary>
 <br>
 <p>
 <a href="Quimica/Anillo_benceno_aromatico.svg"><img src="Quimica/Anillo_benceno_aromatico.svg" width="80" alt="Anillo benceno aromatico" title="Anillo benceno aromatico"></a>
 <a href="Quimica/Bomba_pH_escala_color.svg"><img src="Quimica/Bomba_pH_escala_color.svg" width="80" alt="Bomba pH escala color" title="Bomba pH escala color"></a>
+<a href="Quimica/Bureta_soporte_titulacion.svg"><img src="Quimica/Bureta_soporte_titulacion.svg" width="80" alt="Bureta soporte titulacion" title="Bureta soporte titulacion"></a>
 <a href="Quimica/Bureta_titulacion.svg"><img src="Quimica/Bureta_titulacion.svg" width="80" alt="Bureta titulacion" title="Bureta titulacion"></a>
+<a href="Quimica/Condensador_reflujo_Liebig.svg"><img src="Quimica/Condensador_reflujo_Liebig.svg" width="80" alt="Condensador reflujo Liebig" title="Condensador reflujo Liebig"></a>
 <a href="Quimica/Cristal_red_cristalina.svg"><img src="Quimica/Cristal_red_cristalina.svg" width="80" alt="Cristal red cristalina" title="Cristal red cristalina"></a>
 <a href="Quimica/Dendrimero_polimerico.svg"><img src="Quimica/Dendrimero_polimerico.svg" width="80" alt="Dendrimero polimerico" title="Dendrimero polimerico"></a>
+<a href="Quimica/Embudo_Buchner_Kitasato.svg"><img src="Quimica/Embudo_Buchner_Kitasato.svg" width="80" alt="Embudo Buchner Kitasato" title="Embudo Buchner Kitasato"></a>
 <a href="Quimica/Embudo_decantacion.svg"><img src="Quimica/Embudo_decantacion.svg" width="80" alt="Embudo decantacion" title="Embudo decantacion"></a>
 <a href="Quimica/Estructura_ion_metalico_quelato.svg"><img src="Quimica/Estructura_ion_metalico_quelato.svg" width="80" alt="Estructura ion metalico quelato" title="Estructura ion metalico quelato"></a>
+<a href="Quimica/Frasco_gotero_ambar.svg"><img src="Quimica/Frasco_gotero_ambar.svg" width="80" alt="Frasco gotero ambar" title="Frasco gotero ambar"></a>
 <a href="Quimica/Hidrogel_red_polimerica.svg"><img src="Quimica/Hidrogel_red_polimerica.svg" width="80" alt="Hidrogel red polimerica" title="Hidrogel red polimerica"></a>
+<a href="Quimica/Matraz_aforado_ambar.svg"><img src="Quimica/Matraz_aforado_ambar.svg" width="80" alt="Matraz aforado ambar" title="Matraz aforado ambar"></a>
 <a href="Quimica/Matraz_fondo_redondo.svg"><img src="Quimica/Matraz_fondo_redondo.svg" width="80" alt="Matraz fondo redondo" title="Matraz fondo redondo"></a>
+<a href="Quimica/Matraz_tres_bocas.svg"><img src="Quimica/Matraz_tres_bocas.svg" width="80" alt="Matraz tres bocas" title="Matraz tres bocas"></a>
+<a href="Quimica/Mechero_Bunsen.svg"><img src="Quimica/Mechero_Bunsen.svg" width="80" alt="Mechero Bunsen" title="Mechero Bunsen"></a>
 <a href="Quimica/Molecula_CO2_lineal.svg"><img src="Quimica/Molecula_CO2_lineal.svg" width="80" alt="Molecula CO2 lineal" title="Molecula CO2 lineal"></a>
 <a href="Quimica/Molecula_agua_H2O.svg"><img src="Quimica/Molecula_agua_H2O.svg" width="80" alt="Molecula agua H2O" title="Molecula agua H2O"></a>
 <a href="Quimica/Molecula_oxigeno_O2.svg"><img src="Quimica/Molecula_oxigeno_O2.svg" width="80" alt="Molecula oxigeno O2" title="Molecula oxigeno O2"></a>
 <a href="Quimica/Molecula_pequena_farmaco.svg"><img src="Quimica/Molecula_pequena_farmaco.svg" width="80" alt="Molecula pequena farmaco" title="Molecula pequena farmaco"></a>
+<a href="Quimica/Mortero_y_pistilo.svg"><img src="Quimica/Mortero_y_pistilo.svg" width="80" alt="Mortero y pistilo" title="Mortero y pistilo"></a>
 <a href="Quimica/Nanoparticula_oro_AuNP.svg"><img src="Quimica/Nanoparticula_oro_AuNP.svg" width="80" alt="Nanoparticula oro AuNP" title="Nanoparticula oro AuNP"></a>
+<a href="Quimica/Nave_pesaje_espatula.svg"><img src="Quimica/Nave_pesaje_espatula.svg" width="80" alt="Nave pesaje espatula" title="Nave pesaje espatula"></a>
+<a href="Quimica/Pipeta_Pasteur_gotero.svg"><img src="Quimica/Pipeta_Pasteur_gotero.svg" width="80" alt="Pipeta Pasteur gotero" title="Pipeta Pasteur gotero"></a>
+<a href="Quimica/Pipeta_aforada_volumetrica.svg"><img src="Quimica/Pipeta_aforada_volumetrica.svg" width="80" alt="Pipeta aforada volumetrica" title="Pipeta aforada volumetrica"></a>
+<a href="Quimica/Pipeta_serologica_10ml.svg"><img src="Quimica/Pipeta_serologica_10ml.svg" width="80" alt="Pipeta serologica 10ml" title="Pipeta serologica 10ml"></a>
+<a href="Quimica/Placa_TLC_cromatografia.svg"><img src="Quimica/Placa_TLC_cromatografia.svg" width="80" alt="Placa TLC cromatografia" title="Placa TLC cromatografia"></a>
+<a href="Quimica/Probeta_graduada.svg"><img src="Quimica/Probeta_graduada.svg" width="80" alt="Probeta graduada" title="Probeta graduada"></a>
+<a href="Quimica/Propipeta_pera_goma.svg"><img src="Quimica/Propipeta_pera_goma.svg" width="80" alt="Propipeta pera goma" title="Propipeta pera goma"></a>
 <a href="Quimica/Punto_cuantico_quantum_dot.svg"><img src="Quimica/Punto_cuantico_quantum_dot.svg" width="80" alt="Punto cuantico quantum dot" title="Punto cuantico quantum dot"></a>
+<a href="Quimica/Rotavapor_evaporador.svg"><img src="Quimica/Rotavapor_evaporador.svg" width="80" alt="Rotavapor evaporador" title="Rotavapor evaporador"></a>
+<a href="Quimica/Sonda_electrodo_pH.svg"><img src="Quimica/Sonda_electrodo_pH.svg" width="80" alt="Sonda electrodo pH" title="Sonda electrodo pH"></a>
+<a href="Quimica/Sonda_temperatura_digital.svg"><img src="Quimica/Sonda_temperatura_digital.svg" width="80" alt="Sonda temperatura digital" title="Sonda temperatura digital"></a>
 <a href="Quimica/Tableta_comprimido_farmaco.svg"><img src="Quimica/Tableta_comprimido_farmaco.svg" width="80" alt="Tableta comprimido farmaco" title="Tableta comprimido farmaco"></a>
+<a href="Quimica/Vial_HPLC_autosampler.svg"><img src="Quimica/Vial_HPLC_autosampler.svg" width="80" alt="Vial HPLC autosampler" title="Vial HPLC autosampler"></a>
 </p>
 </details>
 
@@ -477,40 +501,73 @@ Open a category to see every icon. Click one to open its SVG.
 </details>
 
 <details>
-<summary><b>🔬 Lab & Equipment</b> (34)</summary>
+<summary><b>🔬 Lab & Equipment</b> (67)</summary>
 <br>
 <p>
 <a href="Laboratorio/Agitador_magnetico_calefactor.svg"><img src="Laboratorio/Agitador_magnetico_calefactor.svg" width="80" alt="Agitador magnetico calefactor" title="Agitador magnetico calefactor"></a>
+<a href="Laboratorio/Agitador_orbital_shaker.svg"><img src="Laboratorio/Agitador_orbital_shaker.svg" width="80" alt="Agitador orbital shaker" title="Agitador orbital shaker"></a>
+<a href="Laboratorio/Agitador_rodillos_roller.svg"><img src="Laboratorio/Agitador_rodillos_roller.svg" width="80" alt="Agitador rodillos roller" title="Agitador rodillos roller"></a>
+<a href="Laboratorio/Agitador_vortex_tubos.svg"><img src="Laboratorio/Agitador_vortex_tubos.svg" width="80" alt="Agitador vortex tubos" title="Agitador vortex tubos"></a>
+<a href="Laboratorio/Asa_siembra_microbiologia.svg"><img src="Laboratorio/Asa_siembra_microbiologia.svg" width="80" alt="Asa siembra microbiologia" title="Asa siembra microbiologia"></a>
+<a href="Laboratorio/Autoclave_esterilizador.svg"><img src="Laboratorio/Autoclave_esterilizador.svg" width="80" alt="Autoclave esterilizador" title="Autoclave esterilizador"></a>
 <a href="Laboratorio/Balanza_analitica.svg"><img src="Laboratorio/Balanza_analitica.svg" width="80" alt="Balanza analitica" title="Balanza analitica"></a>
+<a href="Laboratorio/Bano_maria_termorregulado.svg"><img src="Laboratorio/Bano_maria_termorregulado.svg" width="80" alt="Bano maria termorregulado" title="Bano maria termorregulado"></a>
 <a href="Laboratorio/Biorreactor_agitador.svg"><img src="Laboratorio/Biorreactor_agitador.svg" width="80" alt="Biorreactor agitador" title="Biorreactor agitador"></a>
 <a href="Laboratorio/Bolsa_suero_intravenoso.svg"><img src="Laboratorio/Bolsa_suero_intravenoso.svg" width="80" alt="Bolsa suero intravenoso" title="Bolsa suero intravenoso"></a>
+<a href="Laboratorio/Botella_medio_cultivo_DMEM.svg"><img src="Laboratorio/Botella_medio_cultivo_DMEM.svg" width="80" alt="Botella medio cultivo DMEM" title="Botella medio cultivo DMEM"></a>
 <a href="Laboratorio/Cabina_bioseguridad.svg"><img src="Laboratorio/Cabina_bioseguridad.svg" width="80" alt="Cabina bioseguridad" title="Cabina bioseguridad"></a>
+<a href="Laboratorio/Cabina_flujo_laminar_horizontal.svg"><img src="Laboratorio/Cabina_flujo_laminar_horizontal.svg" width="80" alt="Cabina flujo laminar horizontal" title="Cabina flujo laminar horizontal"></a>
+<a href="Laboratorio/Caja_crioconservacion_81.svg"><img src="Laboratorio/Caja_crioconservacion_81.svg" width="80" alt="Caja crioconservacion 81" title="Caja crioconservacion 81"></a>
+<a href="Laboratorio/Caja_puntas_pipeta.svg"><img src="Laboratorio/Caja_puntas_pipeta.svg" width="80" alt="Caja puntas pipeta" title="Caja puntas pipeta"></a>
+<a href="Laboratorio/Campana_extraccion_quimica.svg"><img src="Laboratorio/Campana_extraccion_quimica.svg" width="80" alt="Campana extraccion quimica" title="Campana extraccion quimica"></a>
 <a href="Laboratorio/Centrifuga_mesa.svg"><img src="Laboratorio/Centrifuga_mesa.svg" width="80" alt="Centrifuga mesa" title="Centrifuga mesa"></a>
 <a href="Laboratorio/Citometro_flujo.svg"><img src="Laboratorio/Citometro_flujo.svg" width="80" alt="Citometro flujo" title="Citometro flujo"></a>
 <a href="Laboratorio/Columna_cromatografia.svg"><img src="Laboratorio/Columna_cromatografia.svg" width="80" alt="Columna cromatografia" title="Columna cromatografia"></a>
 <a href="Laboratorio/Columna_extraccion_ADN_spin.svg"><img src="Laboratorio/Columna_extraccion_ADN_spin.svg" width="80" alt="Columna extraccion ADN spin" title="Columna extraccion ADN spin"></a>
 <a href="Laboratorio/Criotubo_almacenamiento.svg"><img src="Laboratorio/Criotubo_almacenamiento.svg" width="80" alt="Criotubo almacenamiento" title="Criotubo almacenamiento"></a>
+<a href="Laboratorio/Cubeta_hielo_tubos.svg"><img src="Laboratorio/Cubeta_hielo_tubos.svg" width="80" alt="Cubeta hielo tubos" title="Cubeta hielo tubos"></a>
 <a href="Laboratorio/Espectrofotometro_nanodrop.svg"><img src="Laboratorio/Espectrofotometro_nanodrop.svg" width="80" alt="Espectrofotometro nanodrop" title="Espectrofotometro nanodrop"></a>
+<a href="Laboratorio/Estufa_secado_laboratorio.svg"><img src="Laboratorio/Estufa_secado_laboratorio.svg" width="80" alt="Estufa secado laboratorio" title="Estufa secado laboratorio"></a>
+<a href="Laboratorio/Filtro_jeringa_esteril.svg"><img src="Laboratorio/Filtro_jeringa_esteril.svg" width="80" alt="Filtro jeringa esteril" title="Filtro jeringa esteril"></a>
 <a href="Laboratorio/Frasco_cultivo_Tflask.svg"><img src="Laboratorio/Frasco_cultivo_Tflask.svg" width="80" alt="Frasco cultivo Tflask" title="Frasco cultivo Tflask"></a>
 <a href="Laboratorio/Frasco_reactivo_botella.svg"><img src="Laboratorio/Frasco_reactivo_botella.svg" width="80" alt="Frasco reactivo botella" title="Frasco reactivo botella"></a>
 <a href="Laboratorio/Gel_electroforesis.svg"><img src="Laboratorio/Gel_electroforesis.svg" width="80" alt="Gel electroforesis" title="Gel electroforesis"></a>
+<a href="Laboratorio/Gradilla_tubos_Falcon.svg"><img src="Laboratorio/Gradilla_tubos_Falcon.svg" width="80" alt="Gradilla tubos Falcon" title="Gradilla tubos Falcon"></a>
 <a href="Laboratorio/Gradilla_tubos_ensayo.svg"><img src="Laboratorio/Gradilla_tubos_ensayo.svg" width="80" alt="Gradilla tubos ensayo" title="Gradilla tubos ensayo"></a>
 <a href="Laboratorio/Incubadora_CO2.svg"><img src="Laboratorio/Incubadora_CO2.svg" width="80" alt="Incubadora CO2" title="Incubadora CO2"></a>
+<a href="Laboratorio/Manta_calefactora_matraz.svg"><img src="Laboratorio/Manta_calefactora_matraz.svg" width="80" alt="Manta calefactora matraz" title="Manta calefactora matraz"></a>
+<a href="Laboratorio/Maquina_hielo_laboratorio.svg"><img src="Laboratorio/Maquina_hielo_laboratorio.svg" width="80" alt="Maquina hielo laboratorio" title="Maquina hielo laboratorio"></a>
 <a href="Laboratorio/Matraz_Erlenmeyer.svg"><img src="Laboratorio/Matraz_Erlenmeyer.svg" width="80" alt="Matraz Erlenmeyer" title="Matraz Erlenmeyer"></a>
 <a href="Laboratorio/Matraz_aforado.svg"><img src="Laboratorio/Matraz_aforado.svg" width="80" alt="Matraz aforado" title="Matraz aforado"></a>
 <a href="Laboratorio/Membrana_Western_blot.svg"><img src="Laboratorio/Membrana_Western_blot.svg" width="80" alt="Membrana Western blot" title="Membrana Western blot"></a>
 <a href="Laboratorio/Micropipeta.svg"><img src="Laboratorio/Micropipeta.svg" width="80" alt="Micropipeta" title="Micropipeta"></a>
 <a href="Laboratorio/Microscopio.svg"><img src="Laboratorio/Microscopio.svg" width="80" alt="Microscopio" title="Microscopio"></a>
 <a href="Laboratorio/Pipeta_multicanal.svg"><img src="Laboratorio/Pipeta_multicanal.svg" width="80" alt="Pipeta multicanal" title="Pipeta multicanal"></a>
+<a href="Laboratorio/Pipeta_repetidora_dispensador.svg"><img src="Laboratorio/Pipeta_repetidora_dispensador.svg" width="80" alt="Pipeta repetidora dispensador" title="Pipeta repetidora dispensador"></a>
+<a href="Laboratorio/Placa_24_pocillos.svg"><img src="Laboratorio/Placa_24_pocillos.svg" width="80" alt="Placa 24 pocillos" title="Placa 24 pocillos"></a>
+<a href="Laboratorio/Placa_384_pocillos.svg"><img src="Laboratorio/Placa_384_pocillos.svg" width="80" alt="Placa 384 pocillos" title="Placa 384 pocillos"></a>
 <a href="Laboratorio/Placa_6_pocillos.svg"><img src="Laboratorio/Placa_6_pocillos.svg" width="80" alt="Placa 6 pocillos" title="Placa 6 pocillos"></a>
 <a href="Laboratorio/Placa_96_pocillos.svg"><img src="Laboratorio/Placa_96_pocillos.svg" width="80" alt="Placa 96 pocillos" title="Placa 96 pocillos"></a>
 <a href="Laboratorio/Placa_Petri.svg"><img src="Laboratorio/Placa_Petri.svg" width="80" alt="Placa Petri" title="Placa Petri"></a>
+<a href="Laboratorio/Raspador_celulas_scraper.svg"><img src="Laboratorio/Raspador_celulas_scraper.svg" width="80" alt="Raspador celulas scraper" title="Raspador celulas scraper"></a>
 <a href="Laboratorio/Secuenciador_NGS.svg"><img src="Laboratorio/Secuenciador_NGS.svg" width="80" alt="Secuenciador NGS" title="Secuenciador NGS"></a>
+<a href="Laboratorio/Sonda_sonicador_ultrasonido.svg"><img src="Laboratorio/Sonda_sonicador_ultrasonido.svg" width="80" alt="Sonda sonicador ultrasonido" title="Sonda sonicador ultrasonido"></a>
 <a href="Laboratorio/Tanque_nitrogeno_liquido.svg"><img src="Laboratorio/Tanque_nitrogeno_liquido.svg" width="80" alt="Tanque nitrogeno liquido" title="Tanque nitrogeno liquido"></a>
+<a href="Laboratorio/Termobloque_calefactor.svg"><img src="Laboratorio/Termobloque_calefactor.svg" width="80" alt="Termobloque calefactor" title="Termobloque calefactor"></a>
 <a href="Laboratorio/Termociclador_PCR.svg"><img src="Laboratorio/Termociclador_PCR.svg" width="80" alt="Termociclador PCR" title="Termociclador PCR"></a>
+<a href="Laboratorio/Tira_tubos_PCR_8.svg"><img src="Laboratorio/Tira_tubos_PCR_8.svg" width="80" alt="Tira tubos PCR 8" title="Tira tubos PCR 8"></a>
 <a href="Laboratorio/Transwell_inserto_cultivo.svg"><img src="Laboratorio/Transwell_inserto_cultivo.svg" width="80" alt="Transwell inserto cultivo" title="Transwell inserto cultivo"></a>
 <a href="Laboratorio/Tubo_Eppendorf.svg"><img src="Laboratorio/Tubo_Eppendorf.svg" width="80" alt="Tubo Eppendorf" title="Tubo Eppendorf"></a>
+<a href="Laboratorio/Tubo_Eppendorf_abierto.svg"><img src="Laboratorio/Tubo_Eppendorf_abierto.svg" width="80" alt="Tubo Eppendorf abierto" title="Tubo Eppendorf abierto"></a>
+<a href="Laboratorio/Tubo_Eppendorf_ambar.svg"><img src="Laboratorio/Tubo_Eppendorf_ambar.svg" width="80" alt="Tubo Eppendorf ambar" title="Tubo Eppendorf ambar"></a>
+<a href="Laboratorio/Tubo_Eppendorf_pellet.svg"><img src="Laboratorio/Tubo_Eppendorf_pellet.svg" width="80" alt="Tubo Eppendorf pellet" title="Tubo Eppendorf pellet"></a>
+<a href="Laboratorio/Tubo_FACS_fondo_redondo.svg"><img src="Laboratorio/Tubo_FACS_fondo_redondo.svg" width="80" alt="Tubo FACS fondo redondo" title="Tubo FACS fondo redondo"></a>
 <a href="Laboratorio/Tubo_Falcon_15ml.svg"><img src="Laboratorio/Tubo_Falcon_15ml.svg" width="80" alt="Tubo Falcon 15ml" title="Tubo Falcon 15ml"></a>
+<a href="Laboratorio/Tubo_Falcon_50ml.svg"><img src="Laboratorio/Tubo_Falcon_50ml.svg" width="80" alt="Tubo Falcon 50ml" title="Tubo Falcon 50ml"></a>
+<a href="Laboratorio/Tubo_Falcon_gradiente_Ficoll.svg"><img src="Laboratorio/Tubo_Falcon_gradiente_Ficoll.svg" width="80" alt="Tubo Falcon gradiente Ficoll" title="Tubo Falcon gradiente Ficoll"></a>
+<a href="Laboratorio/Tubo_Falcon_pellet.svg"><img src="Laboratorio/Tubo_Falcon_pellet.svg" width="80" alt="Tubo Falcon pellet" title="Tubo Falcon pellet"></a>
+<a href="Laboratorio/Tubo_cultivo_tapa_ventilada.svg"><img src="Laboratorio/Tubo_cultivo_tapa_ventilada.svg" width="80" alt="Tubo cultivo tapa ventilada" title="Tubo cultivo tapa ventilada"></a>
+<a href="Laboratorio/Tubo_vacutainer_sangre.svg"><img src="Laboratorio/Tubo_vacutainer_sangre.svg" width="80" alt="Tubo vacutainer sangre" title="Tubo vacutainer sangre"></a>
 <a href="Laboratorio/Vacuna_jeringa_LNP.svg"><img src="Laboratorio/Vacuna_jeringa_LNP.svg" width="80" alt="Vacuna jeringa LNP" title="Vacuna jeringa LNP"></a>
 <a href="Laboratorio/Vaso_precipitados_beaker.svg"><img src="Laboratorio/Vaso_precipitados_beaker.svg" width="80" alt="Vaso precipitados beaker" title="Vaso precipitados beaker"></a>
 <a href="Laboratorio/Vial_farmaco_inyectable.svg"><img src="Laboratorio/Vial_farmaco_inyectable.svg" width="80" alt="Vial farmaco inyectable" title="Vial farmaco inyectable"></a>
@@ -609,27 +666,27 @@ Open a category to see every icon. Click one to open its SVG.
 </p>
 </details>
 
-## 🗂️ Repository Structure (443 SVG Icons)
+## 🗂️ Repository Structure (500 SVG Icons)
 
 ```text
 SVGlab-icons/
 ├── Celulas/                  (81 icons — Immune & blood cells, diapedesis/crawling poses, tumor/apoptosis/necrosis, mitosis, muscle, neural, plant, reproductive, secretory & stromal cells)
 ├── Proteinas/                (23 icons — Globular proteins, heterodimers, alpha-helix/beta-sheet, ATP synthase, RNA polymerase, kinase, protease, 26S proteasome, ABC/GLUT/Na-K transporters, cadherin, claudin, collagen, hemoglobin)
 ├── Receptores/               (17 icons — EGFR/RTK, Notch, ion channel, integrin, insulin, JAK-STAT, GPCR, TLR, TNF, CAR-T, PD-1/PD-L1, MHC-I/II, nuclear receptor, cytokine receptor, BCR complex)
-├── Anticuerpos/              (19 icons — IgG, IgG3, IgD, IgM, IgA, IgE, VHH, Bispecific, ADC, Fab, F(ab')2, Fc, scFv, BiTE, FITC, HRP)
-├── Acidos_Nucleicos/         (24 icons — Linear/ssDNA/mtDNA/supercoiled DNA, chromatin beads, telomeres, tRNA, miRNA, circRNA, mature mRNA, sgRNA, gene exons, DNA methylation, histone acetylation, splicing, DSB, replication fork, PCR, NGS, polysome)
+├── Anticuerpos/              (23 icons — IgG, IgG3, IgD, IgM, IgA, IgE, VHH, Bispecific, ADC, Fab, F(ab')2, Fc, scFv, BiTE, FITC, HRP)
+├── Acidos_Nucleicos/         (25 icons — Linear/ssDNA/mtDNA/supercoiled DNA, chromatin beads, telomeres, tRNA, miRNA, circRNA, mature mRNA, sgRNA, gene exons, DNA methylation, histone acetylation, splicing, DSB, replication fork, PCR, NGS, polysome)
 ├── Membranas/                (24 icons — Flat/curved/cholesterol/PS bilayers, lipid raft, exosome, micelle, mRNA-LNP, PLGA, nanodisc, endocytosis/exocytosis, phagocytosis, endosome, MVB, clathrin, electroporation, Gram+/Gram- walls, SNARE)
 ├── Organulos/                (27 icons — Mitochondrion, fission, nucleus/NPC, Golgi, rough/smooth ER, lysosome, autophagosome, peroxisome, chloroplast, vacuole, F-actin, microtubules, kinesin, 9+2 axoneme, LLPS condensate, chemical synapse, gap junction, desmosome, ECM)
 ├── Epitelios/                (14 icons — Simple squamous/cuboidal/columnar, stratified squamous, ciliated respiratory, intestinal villus, blood-brain barrier, urothelium, diapedesis, leaky barrier, glandular acinus, tumor invasion, mucus/microbiota)
 ├── Lipidos_y_Carbohidratos/  (14 icons — Phospholipid, saturated/cis-unsaturated fatty acids, triglyceride, cholesterol, LDL/HDL lipoprotein, glucose, fructose, disaccharide, glycogen, SNFG N-glycan, glycolipid, sialic acid, peptidoglycan)
 ├── Moleculas/                (11 icons — DNA helix, mRNA, siRNA, plasmid, CRISPR-Cas9, chromosome, nucleosome, enzyme-substrate, drug capsule, cytokines, cytokine storm)
-├── Quimica/                  (16 icons — Benzene, H₂O, CO₂, O₂, small-molecule drug, gold nanoparticle (AuNP), quantum dot, dendrimer, hydrogel, round-bottom flask, separatory funnel, burette, metal chelate, crystal lattice, pH scale, tablets)
+├── Quimica/                  (35 icons — Benzene, H₂O, CO₂, O₂, small-molecule drug, gold nanoparticle (AuNP), quantum dot, dendrimer, hydrogel, round-bottom flask, separatory funnel, burette, metal chelate, crystal lattice, pH scale, tablets)
 ├── Procesos_inmunes/         (6 icons — Immunological synapse, phagocytosis, NETosis, mast cell degranulation, immune complex, tumor lysis)
 ├── Microorganismos/          (7 icons — Bacillus, streptococcus, spirochete, budding yeast, enveloped virus, icosahedral AAV, T4 bacteriophage)
 ├── Especies_y_Modelos/       (24 icons — Lab rat, rabbit, macaque, Xenopus, chick embryo, minipig, Drosophila, C. elegans, mosquito, planaria, coronavirus, lentivirus/HIV, adenovirus, influenza, filovirus, Staphylococcus, E. coli, Vibrio, biofilm, fungi, Plasmodium, amoeba, microalgae)
 ├── Anatomia_Humana/          (24 icons — Human silhouettes, torso, lymphatic system, skull/brain profile, stomach, pancreas, thyroid, gallbladder, colon, spinal cord, eye, sagittal brain, cochlea, bone marrow, synovial joint, skin layers, muscle, uterus, bladder, placenta, capillary bed, alveoli, nephron, tooth)
 ├── Organos_y_Modelos/        (14 icons — Lab mouse, zebrafish, 3D organoid, brain, heart, liver, lungs, kidney, intestine, blood vessel, lymph node, spleen, thymus)
-├── Laboratorio/              (34 icons — T-flask, 6/96-well plates, Transwell, bioreactor, CO₂ incubator, multichannel pipette, cryovial, test tube rack, beaker, volumetric flask, reagent bottle, qPCR, flow cytometer, NGS, balance, stirrer, biosafety cabinet, NanoDrop, chromatography, Western blot, spin column, vial, IV bag, LN₂ tank, Eppendorf, Falcon, Petri, microscope, centrifuge)
+├── Laboratorio/              (67 icons — T-flask, 6/96-well plates, Transwell, bioreactor, CO₂ incubator, multichannel pipette, cryovial, test tube rack, beaker, volumetric flask, reagent bottle, qPCR, flow cytometer, NGS, balance, stirrer, biosafety cabinet, NanoDrop, chromatography, Western blot, spin column, vial, IV bag, LN₂ tank, Eppendorf, Falcon, Petri, microscope, centrifuge)
 ├── Graficos_y_Simbolos/      (18 icons — Bar chart with SEM, scatter/regression, volcano plot, Kaplan–Meier survival, heatmap + dendrogram, box plot, violin plot, FACS dot-plot, IC₅₀ curve, Venn diagram, donut chart, check, cross, warning, clock, magnifying glass, thermometer, UV lightning)
 ├── Flechas_y_Vias/           (18 icons — Activation, T-bar inhibition, curved loops, reversible equilibrium, dashed transport, diverging/converging, 4-phase cell cycle, 2/3-step cycles, concentration gradient, secretion burst, zoom callout, brace, editable pathway nodes, activation starburst)
 ├── Botanica_y_Agricultura/   (14 icons — Arabidopsis, leaf veins, root nodules, germination, flower, wheat ear, maize cob, leaf mesophyll cross-section, soil rhizosphere, water droplet, sun, greenhouse, honeybee, potted experimental plant)
@@ -646,7 +703,7 @@ SVGlab-icons/
 
 - **Flat Category Structure:** 21 top-level folders (`Celulas/`, `Proteinas/`, `Receptores/`, `Acidos_Nucleicos/`, `Anatomia_Humana/`, `Laboratorio/`, `Graficos_y_Simbolos/`, `Flechas_y_Vias/`, etc.) with clean `Title_Case.svg` filenames for instant use in diagramming apps and auto-loading icon libraries.
 - **100% Pure Editable Vector SVG:** Clean Bézier paths, soft pastel 2.5D shading, native gradients, zero embedded text, and semantic `<g id="...">` layer groups.
-- **Collision-Free Gradients:** All 625 gradient and clipPath IDs are globally unique across the entire repository.
+- **Collision-Free Gradients:** All 661 gradient and clipPath IDs are globally unique across the entire repository.
 - **Consistent Canvas:** Every icon uses `viewBox="0 0 160 160"` for effortless alignment in **SVGlab**, **Inkscape**, **Adobe Illustrator**, **Figma**, **PowerPoint**, or **Keynote**.
 
 ---

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <g id="matraces_en_orbital">
+    <path d="M 46,36 L 56,36 L 55,48 L 66,76 L 36,76 L 47,48 Z" fill="#F4FAFE" stroke="#6888A6" stroke-width="1.25" stroke-linejoin="round"/>
+    <path d="M 40,64 L 62,64 L 65,75 L 37,75 Z" fill="#F4B2BA"/>
+    <path d="M 104,36 L 114,36 L 113,48 L 124,76 L 94,76 L 105,48 Z" fill="#F4FAFE" stroke="#6888A6" stroke-width="1.25" stroke-linejoin="round"/>
+    <path d="M 98,64 L 120,64 L 123,75 L 95,75 Z" fill="#9EDAC6"/>
+    <path d="M 70,50 C 76,44 84,44 90,50 M 90,50 L 85,50 M 90,50 L 88,45" fill="none" stroke="#5E8EC0" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="plataforma_orbital">
+    <rect x="20" y="76" width="120" height="12" rx="4" fill="#9EB4CA" stroke="#5E7894" stroke-width="1.35"/>
+    <path d="M 28,96 L 132,96 L 138,134 C 138,138 134,140 128,140 L 32,140 C 26,140 22,138 22,134 Z" fill="#E6EEF6" stroke="#627C98" stroke-width="1.4" stroke-linejoin="round"/>
+    <rect x="44" y="88" width="10" height="8" fill="#7A90A8"/>
+    <rect x="106" y="88" width="10" height="8" fill="#7A90A8"/>
+    <rect x="40" y="108" width="44" height="20" rx="4" fill="#324B64"/>
+    <circle cx="104" cy="118" r="7.5" fill="#82BCE6" stroke="#487AA6" stroke-width="1.2"/>
+    <circle cx="122" cy="118" r="5.5" fill="#92CEB8" stroke="#488A76" stroke-width="1.1"/>
+  </g>
+</svg>
