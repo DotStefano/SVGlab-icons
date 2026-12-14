@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c15_bac" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D2ECC8"/><stop offset="100%" stop-color="#7CB874"/>
+    </linearGradient>
+  </defs>
+  <g id="cola_bacteria">
+    <path d="M 38,84 C 22,78 18,94 10,86" fill="none" stroke="#589050" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+  <g id="cuerpo_bacteria_feliz">
+    <rect x="34" y="48" width="96" height="64" rx="32" fill="url(#c15_bac)" stroke="#447A3E" stroke-width="1.5"/>
+    <circle cx="72" cy="76" r="5.0" fill="#2E4630"/><circle cx="70.5" cy="74.5" r="1.6" fill="#FFFFFF"/>
+    <circle cx="102" cy="76" r="5.0" fill="#2E4630"/><circle cx="100.5" cy="74.5" r="1.6" fill="#FFFFFF"/>
+    <ellipse cx="62" cy="86" rx="6" ry="3.5" fill="#F29EA8" opacity="0.65"/>
+    <ellipse cx="112" cy="86" rx="6" ry="3.5" fill="#F29EA8" opacity="0.65"/>
+    <path d="M 78,88 C 83,95 91,95 96,88" fill="none" stroke="#2E4630" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c2_ub_tgt" cx="38%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#D7EEFA"/>
+      <stop offset="68%" stop-color="#8EC2E6"/>
+      <stop offset="100%" stop-color="#6196C4"/>
+    </radialGradient>
+    <radialGradient id="c2_ub_sph" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F2DCF6"/>
+      <stop offset="68%" stop-color="#CB99D8"/>
+      <stop offset="100%" stop-color="#9E68B0"/>
+    </radialGradient>
+  </defs>
+  <g id="enlaces_isopeptidicos" fill="none" stroke="#855696" stroke-width="2.4" stroke-linecap="round">
+    <path d="M 74,88 L 134,24"/>
+  </g>
+  <g id="proteina_diana">
+    <path d="M 24,104 C 22,82 40,68 62,72 C 78,74 90,88 86,108 C 82,126 62,138 44,134 C 30,130 24,118 24,104 Z" fill="url(#c2_ub_tgt)" stroke="#4C7DA8" stroke-width="1.4"/>
+    <path d="M 38,84 C 48,76 62,76 72,82" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" opacity="0.45"/>
+  </g>
+  <g id="cadena_ubiquitina">
+    <circle cx="88" cy="72" r="11.5" fill="url(#c2_ub_sph)" stroke="#7F4D91" stroke-width="1.25"/>
+    <circle cx="84.5" cy="68.5" r="3.2" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="104" cy="54" r="11.5" fill="url(#c2_ub_sph)" stroke="#7F4D91" stroke-width="1.25"/>
+    <circle cx="100.5" cy="50.5" r="3.2" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="118" cy="36" r="11.5" fill="url(#c2_ub_sph)" stroke="#7F4D91" stroke-width="1.25"/>
+    <circle cx="114.5" cy="32.5" r="3.2" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="134" cy="24" r="11.5" fill="url(#c2_ub_sph)" stroke="#7F4D91" stroke-width="1.25"/>
+    <circle cx="130.5" cy="20.5" r="3.2" fill="#FFFFFF" opacity="0.45"/>
+  </g>
+</svg>

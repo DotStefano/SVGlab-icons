@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c6_pln_bg" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#E6CBB2"/>
+      <stop offset="65%" stop-color="#C89E7E"/>
+      <stop offset="100%" stop-color="#A67858"/>
+    </linearGradient>
+  </defs>
+  <g id="planaria">
+    <path d="M 80,22 C 92,28 104,42 108,52 C 102,58 96,58 96,66 C 98,94 94,124 80,144 C 66,124 62,94 64,66 C 64,58 58,58 52,52 C 56,42 68,28 80,22 Z" fill="url(#c6_pln_bg)" stroke="#7E563C" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 80,58 L 80,126 M 80,76 L 68,70 M 80,76 L 92,70 M 80,96 L 68,104 M 80,96 L 92,104" fill="none" stroke="#9A6E50" stroke-width="2.0" stroke-linecap="round" opacity="0.45"/>
+    <ellipse cx="72" cy="46" rx="4.5" ry="5.5" fill="#FFFFFF" stroke="#7E563C" stroke-width="1.0"/>
+    <circle cx="73" cy="46" r="2.2" fill="#3B2E28"/>
+    <ellipse cx="88" cy="46" rx="4.5" ry="5.5" fill="#FFFFFF" stroke="#7E563C" stroke-width="1.0"/>
+    <circle cx="87" cy="46" r="2.2" fill="#3B2E28"/>
+  </g>
+</svg>

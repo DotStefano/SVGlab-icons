@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c2_nr_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DDD6FA"/>
+      <stop offset="65%" stop-color="#AD9EE6"/>
+      <stop offset="100%" stop-color="#8472C4"/>
+    </linearGradient>
+    <radialGradient id="c2_nr_lig" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFF2B8"/>
+      <stop offset="100%" stop-color="#E2A83B"/>
+    </radialGradient>
+  </defs>
+  <g id="ligandos_hormonales">
+    <circle cx="48" cy="46" r="14" fill="url(#c2_nr_lig)" stroke="#B58020" stroke-width="1.3"/>
+    <circle cx="44" cy="42" r="3.6" fill="#FFFFFF" opacity="0.5"/>
+    <circle cx="112" cy="46" r="14" fill="url(#c2_nr_lig)" stroke="#B58020" stroke-width="1.3"/>
+    <circle cx="108" cy="42" r="3.6" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <g id="dimero_receptor_nuclear">
+    <path d="M 28,60 C 28,54 34,50 40,52 C 42,60 54,60 56,52 L 70,52 C 75,52 78,56 78,62 L 78,120 C 78,128 72,134 64,134 L 40,134 C 32,134 28,128 28,120 Z" fill="url(#c2_nr_bg)" stroke="#62509E" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M 82,62 C 82,56 85,52 90,52 L 104,52 C 106,60 118,60 120,52 C 126,50 132,54 132,60 L 132,120 C 132,128 128,134 120,134 L 96,134 C 88,134 82,128 82,120 Z" fill="url(#c2_nr_bg)" stroke="#62509E" stroke-width="1.35" stroke-linejoin="round"/>
+    <line x1="36" y1="70" x2="36" y2="116" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.4"/>
+    <line x1="90" y1="70" x2="90" y2="116" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.4"/>
+  </g>
+</svg>

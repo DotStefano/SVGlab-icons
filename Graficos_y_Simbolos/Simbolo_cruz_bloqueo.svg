@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c12_crs_bg" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#FAD4D8"/><stop offset="100%" stop-color="#DC707E"/>
+    </radialGradient>
+  </defs>
+  <g id="cruz_negativo">
+    <circle cx="80" cy="80" r="52" fill="url(#c12_crs_bg)" stroke="#A84252" stroke-width="1.5"/>
+    <line x1="58" y1="58" x2="102" y2="102" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+    <line x1="102" y1="58" x2="58" y2="102" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>

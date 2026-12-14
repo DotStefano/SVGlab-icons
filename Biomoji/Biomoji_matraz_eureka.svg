@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c15_fl_l" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#96DFCE"/><stop offset="100%" stop-color="#4FA894"/>
+    </linearGradient>
+  </defs>
+  <g id="destellos_eureka">
+    <circle cx="64" cy="24" r="4.5" fill="#FCE072" stroke="#C0881E" stroke-width="0.9"/>
+    <circle cx="96" cy="20" r="5.5" fill="#F29EA8" stroke="#B65462" stroke-width="0.9"/>
+    <circle cx="80" cy="14" r="3.8" fill="#88C2EC"/>
+  </g>
+  <g id="matraz_feliz">
+    <path d="M 68,36 L 92,36 L 90,64 L 122,120 C 126,128 120,136 110,136 L 50,136 C 40,136 34,128 38,120 L 70,64 Z" fill="#F2FAFE" stroke="#6284A4" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M 54,92 L 106,92 L 120,120 C 123,126 118,134 110,134 L 50,134 C 42,134 37,126 40,120 Z" fill="url(#c15_fl_l)"/>
+    <circle cx="68" cy="108" r="4.2" fill="#2A4A42"/><circle cx="92" cy="108" r="4.2" fill="#2A4A42"/>
+    <path d="M 74,118 C 78,123 82,123 86,118" fill="none" stroke="#2A4A42" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+</svg>

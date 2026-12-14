@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c1_hep_bg" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FBE0CC"/>
+      <stop offset="68%" stop-color="#EBAC8C"/>
+      <stop offset="100%" stop-color="#D48464"/>
+    </radialGradient>
+    <radialGradient id="c1_hep_nuc" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#B97D96"/>
+      <stop offset="100%" stop-color="#7F4660"/>
+    </radialGradient>
+  </defs>
+  <g id="cuerpo_poligonal_hepatocito">
+    <path d="M 48,30 L 112,30 C 122,30 130,38 134,50 L 140,80 L 132,114 C 128,124 120,130 108,132 L 52,132 C 40,130 32,124 28,114 L 20,80 L 26,50 C 30,38 38,30 48,30 Z" fill="url(#c1_hep_bg)" stroke="#B5684C" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 44,44 C 60,36 96,36 114,44" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" opacity="0.38"/>
+  </g>
+  <g id="glucogeno_organulos" opacity="0.6">
+    <circle cx="46" cy="64" r="3.4" fill="#FBECE0"/>
+    <circle cx="114" cy="66" r="4.0" fill="#FBECE0"/>
+    <circle cx="52" cy="108" r="3.8" fill="#FBECE0"/>
+    <circle cx="108" cy="108" r="3.2" fill="#FBECE0"/>
+    <circle cx="80" cy="52" r="2.8" fill="#FBECE0"/>
+    <circle cx="80" cy="112" r="3.0" fill="#FBECE0"/>
+  </g>
+  <g id="binucleado">
+    <circle cx="64" cy="82" r="15" fill="url(#c1_hep_nuc)" stroke="#6B374F" stroke-width="1.15"/>
+    <circle cx="67" cy="84" r="4.5" fill="#5B2A42" opacity="0.78"/>
+    <circle cx="59" cy="77" r="3.4" fill="#E3B9CB" opacity="0.38"/>
+    <circle cx="96" cy="82" r="15" fill="url(#c1_hep_nuc)" stroke="#6B374F" stroke-width="1.15"/>
+    <circle cx="99" cy="84" r="4.5" fill="#5B2A42" opacity="0.78"/>
+    <circle cx="91" cy="77" r="3.4" fill="#E3B9CB" opacity="0.38"/>
+  </g>
+</svg>

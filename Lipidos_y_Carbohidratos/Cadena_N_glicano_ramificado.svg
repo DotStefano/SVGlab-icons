@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="enlaces_glicano" fill="none" stroke="#687C94" stroke-width="2.2" stroke-linecap="round">
+    <line x1="80" y1="140" x2="80" y2="94"/>
+    <path d="M 80,94 L 54,74 L 46,48 L 40,26"/>
+    <path d="M 80,94 L 106,74 L 114,48 L 120,26"/>
+    <line x1="80" y1="132" x2="104" y2="128"/>
+  </g>
+  <g id="residuos_SNFG">
+    <rect x="72" y="126" width="16" height="16" rx="2.5" fill="#7EB4E6" stroke="#4474A6" stroke-width="1.25"/>
+    <rect x="72" y="106" width="16" height="16" rx="2.5" fill="#7EB4E6" stroke="#4474A6" stroke-width="1.25"/>
+    <polygon points="104,120 116,134 94,134" fill="#EB8C94" stroke="#B04C58" stroke-width="1.15" stroke-linejoin="round"/>
+    <circle cx="80" cy="92" r="8.5" fill="#82C284" stroke="#48844A" stroke-width="1.25"/>
+    <circle cx="54" cy="74" r="8.5" fill="#82C284" stroke="#48844A" stroke-width="1.25"/>
+    <circle cx="106" cy="74" r="8.5" fill="#82C284" stroke="#48844A" stroke-width="1.25"/>
+    <rect x="38" y="42" width="15" height="15" rx="2.5" fill="#7EB4E6" stroke="#4474A6" stroke-width="1.2"/>
+    <rect x="107" y="42" width="15" height="15" rx="2.5" fill="#7EB4E6" stroke="#4474A6" stroke-width="1.2"/>
+    <polygon points="40,14 50,26 40,38 30,26" fill="#C49AE2" stroke="#7E52A4" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="120,14 130,26 120,38 110,26" fill="#C49AE2" stroke="#7E52A4" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c3_cap_g" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFF2B8"/>
+      <stop offset="100%" stop-color="#DF9E38"/>
+    </radialGradient>
+    <linearGradient id="c3_cds_g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#90C7B8"/>
+      <stop offset="100%" stop-color="#60A392"/>
+    </linearGradient>
+  </defs>
+  <g id="esqueleto_ARNm">
+    <line x1="28" y1="80" x2="146" y2="80" stroke="#7A8EA8" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+  <g id="cap_5prima">
+    <circle cx="24" cy="80" r="11" fill="url(#c3_cap_g)" stroke="#B57E20" stroke-width="1.3"/>
+    <circle cx="20.5" cy="76.5" r="3.0" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <g id="regiones_UTR_y_ORF">
+    <rect x="38" y="73" width="14" height="14" rx="4" fill="#C4D8F0" stroke="#6E94BE" stroke-width="1.1"/>
+    <rect x="52" y="66" width="44" height="28" rx="7" fill="url(#c3_cds_g)" stroke="#447D6E" stroke-width="1.3"/>
+    <line x1="60" y1="73" x2="88" y2="73" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.45"/>
+    <rect x="96" y="73" width="14" height="14" rx="4" fill="#C4D8F0" stroke="#6E94BE" stroke-width="1.1"/>
+  </g>
+  <g id="cola_poliA">
+    <circle cx="114" cy="84" r="4.0" fill="#E89FA8" stroke="#B5606C" stroke-width="0.95"/><circle cx="122" cy="76" r="4.0" fill="#E89FA8" stroke="#B5606C" stroke-width="0.95"/><circle cx="130" cy="84" r="4.0" fill="#E89FA8" stroke="#B5606C" stroke-width="0.95"/><circle cx="138" cy="76" r="4.0" fill="#E89FA8" stroke="#B5606C" stroke-width="0.95"/><circle cx="146" cy="84" r="4.0" fill="#E89FA8" stroke="#B5606C" stroke-width="0.95"/>
+  </g>
+</svg>

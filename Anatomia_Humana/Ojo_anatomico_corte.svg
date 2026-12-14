@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c4_eye_vit" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#F2E4DC"/>
+    </radialGradient>
+    <radialGradient id="c4_eye_lens" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#EBF7FE"/>
+      <stop offset="100%" stop-color="#9ACCEB"/>
+    </radialGradient>
+  </defs>
+  <g id="nervio_optico">
+    <path d="M 122,72 L 148,78 L 146,94 L 120,88 Z" fill="#F2D89A" stroke="#BA9544" stroke-width="1.25" stroke-linejoin="round"/>
+    <line x1="124" y1="80" x2="146" y2="86" stroke="#C97474" stroke-width="1.3"/>
+  </g>
+  <g id="globo_ocular">
+    <circle cx="78" cy="80" r="50" fill="#F6F4F0" stroke="#9EAAB8" stroke-width="1.4"/>
+    <circle cx="78" cy="80" r="44" fill="#E69E8A" stroke="#B66556" stroke-width="1.2"/>
+    <circle cx="78" cy="80" r="39" fill="url(#c4_eye_vit)"/>
+  </g>
+  <g id="cornea_iris_cristalino">
+    <path d="M 38,52 C 18,62 18,98 38,108" fill="#E2F2FC" stroke="#6CA6CC" stroke-width="1.4"/>
+    <path d="M 38,52 L 42,68 M 38,108 L 42,92" stroke="#648EC2" stroke-width="4.5" stroke-linecap="round"/>
+    <ellipse cx="47" cy="80" rx="8.5" ry="18" fill="url(#c4_eye_lens)" stroke="#5C94BA" stroke-width="1.25"/>
+    <path d="M 44,68 C 42,74 42,84 44,90" fill="none" stroke="#FFFFFF" stroke-width="2.0" stroke-linecap="round" opacity="0.65"/>
+  </g>
+</svg>

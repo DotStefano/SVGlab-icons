@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c8_per_bg" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#FCE8CE"/>
+      <stop offset="68%" stop-color="#EDBA86"/>
+      <stop offset="100%" stop-color="#CE8C52"/>
+    </radialGradient>
+    <linearGradient id="c8_per_cr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DF9A68"/>
+      <stop offset="100%" stop-color="#A85E34"/>
+    </linearGradient>
+  </defs>
+  <g id="membrana_peroxisoma">
+    <circle cx="80" cy="80" r="54" fill="url(#c8_per_bg)" stroke="#A66632" stroke-width="1.45"/>
+    <path d="M 46,52 C 58,38 80,32 100,38" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" opacity="0.45"/>
+  </g>
+  <g id="nucleo_cristalino_urato">
+    <polygon points="80,46 110,64 110,96 80,114 50,96 50,64" fill="url(#c8_per_cr)" stroke="#7E4220" stroke-width="1.3" stroke-linejoin="round"/>
+    <polyline points="50,64 80,80 110,64" fill="none" stroke="#F6C8A2" stroke-width="1.3" opacity="0.7"/>
+    <line x1="80" y1="80" x2="80" y2="114" stroke="#F6C8A2" stroke-width="1.3" opacity="0.7"/>
+  </g>
+</svg>

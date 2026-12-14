@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="capa_superheroe">
+    <path d="M 64,74 L 30,130 C 54,138 106,138 130,130 L 96,74 Z" fill="#E8848C" stroke="#B04856" stroke-width="1.4" stroke-linejoin="round"/>
+  </g>
+  <g id="anticuerpo_heroe">
+    <rect x="68" y="72" width="24" height="54" rx="10" fill="#88BCE8" stroke="#4878A6" stroke-width="1.4"/>
+    <rect x="34" y="24" width="22" height="52" rx="10" transform="rotate(-32 45 50)" fill="#88BCE8" stroke="#4878A6" stroke-width="1.4"/>
+    <rect x="104" y="24" width="22" height="52" rx="10" transform="rotate(32 115 50)" fill="#88BCE8" stroke="#4878A6" stroke-width="1.4"/>
+    <circle cx="74" cy="92" r="3.4" fill="#2E4258"/><circle cx="86" cy="92" r="3.4" fill="#2E4258"/>
+    <path d="M 74,102 C 77,106 83,106 86,102" fill="none" stroke="#2E4258" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>

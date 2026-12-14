@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c1_smm_bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCD6CE"/>
+      <stop offset="52%" stop-color="#EF9E92"/>
+      <stop offset="100%" stop-color="#D97A6E"/>
+    </linearGradient>
+    <radialGradient id="c1_smm_nuc" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#BC7C94"/>
+      <stop offset="100%" stop-color="#83445C"/>
+    </radialGradient>
+  </defs>
+  <g id="celula_fusiforme">
+    <path d="M 12,84 C 36,74 58,56 80,56 C 102,56 124,74 148,84 C 124,90 102,104 80,104 C 58,104 36,90 12,84 Z" fill="url(#c1_smm_bg)" stroke="#B75F56" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M 36,80 C 56,70 104,70 124,80" fill="none" stroke="#C56E64" stroke-width="0.9" opacity="0.38"/>
+    <path d="M 40,86 C 60,94 100,94 120,86" fill="none" stroke="#C56E64" stroke-width="0.9" opacity="0.38"/>
+    <path d="M 52,66 C 66,60 94,60 108,66" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.38"/>
+  </g>
+  <g id="nucleo_central">
+    <ellipse cx="80" cy="80" rx="18" ry="7.8" fill="url(#c1_smm_nuc)" stroke="#70364D" stroke-width="1.1"/>
+    <ellipse cx="76" cy="77.5" rx="8" ry="2.6" fill="#E3B3C5" opacity="0.36"/>
+  </g>
+</svg>

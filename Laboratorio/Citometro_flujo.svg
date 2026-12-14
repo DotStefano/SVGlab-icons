@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c5_fc_ch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F6FA"/>
+      <stop offset="100%" stop-color="#D0DEE9"/>
+    </linearGradient>
+  </defs>
+  <g id="chasis_citometro">
+    <rect x="18" y="28" width="124" height="106" rx="10" fill="url(#c5_fc_ch)" stroke="#68829E" stroke-width="1.45"/>
+    <rect x="18" y="28" width="124" height="16" rx="6" fill="#7EAAD4" stroke="#4D78A4" stroke-width="1.3"/>
+  </g>
+  <g id="pantalla_dotplot">
+    <rect x="30" y="52" width="52" height="44" rx="5" fill="#2A3E54" stroke="#58708C" stroke-width="1.15"/>
+    <line x1="34" y1="74" x2="78" y2="74" stroke="#6E88A6" stroke-width="0.9" stroke-dasharray="2 2"/>
+    <line x1="56" y1="56" x2="56" y2="92" stroke="#6E88A6" stroke-width="0.9" stroke-dasharray="2 2"/>
+    <circle cx="42" cy="82" r="1.6" fill="#76C8B0"/><circle cx="46" cy="78" r="1.6" fill="#76C8B0"/><circle cx="44" cy="86" r="1.6" fill="#76C8B0"/><circle cx="49" cy="83" r="1.6" fill="#76C8B0"/><circle cx="62" cy="62" r="1.6" fill="#F29EA8"/><circle cx="66" cy="58" r="1.6" fill="#F29EA8"/><circle cx="65" cy="65" r="1.6" fill="#F29EA8"/><circle cx="70" cy="61" r="1.6" fill="#F29EA8"/><circle cx="64" cy="80" r="1.6" fill="#8CC2EC"/><circle cx="68" cy="76" r="1.6" fill="#8CC2EC"/><circle cx="67" cy="84" r="1.6" fill="#8CC2EC"/>
+  </g>
+  <g id="cargador_tubo_laser">
+    <rect x="94" y="54" width="36" height="68" rx="6" fill="#E2EEF8" stroke="#7A96B4" stroke-width="1.2"/>
+    <line x1="112" y1="62" x2="112" y2="96" stroke="#6682A0" stroke-width="2.0"/>
+    <path d="M 104,84 L 120,84 L 120,112 C 120,116 116,118 112,118 C 108,118 104,116 104,112 Z" fill="#BCE0F5" stroke="#5A8EB8" stroke-width="1.15"/>
+    <line x1="96" y1="74" x2="128" y2="74" stroke="#5EB8A6" stroke-width="1.6" opacity="0.8"/>
+    <rect x="32" y="106" width="48" height="14" rx="4" fill="#B8CBE0" stroke="#7892AE" stroke-width="1.05"/>
+  </g>
+</svg>

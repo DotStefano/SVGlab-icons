@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="flecha_activacion">
+    <line x1="20" y1="80" x2="122" y2="80" stroke="#537AA6" stroke-width="8" stroke-linecap="round"/>
+    <polygon points="142,80 112,62 118,80 112,98" fill="#537AA6" stroke="#3D608A" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+</svg>

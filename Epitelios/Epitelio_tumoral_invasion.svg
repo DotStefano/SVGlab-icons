@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="membrana_basal_rota">
+    <rect x="14" y="102" width="44" height="8" rx="3" fill="#DDE6F0" stroke="#9EB2C8" stroke-width="1.1"/>
+    <rect x="102" y="102" width="44" height="8" rx="3" fill="#DDE6F0" stroke="#9EB2C8" stroke-width="1.1"/>
+  </g>
+  <g id="epitelio_sano">
+    <rect x="16" y="64" width="22" height="38" rx="5" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.15"/><circle cx="27" cy="86" r="4.8" fill="#9E6278"/>
+    <rect x="38" y="64" width="22" height="38" rx="5" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.15"/><circle cx="49" cy="86" r="4.8" fill="#9E6278"/>
+    <rect x="100" y="64" width="22" height="38" rx="5" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.15"/><circle cx="111" cy="86" r="4.8" fill="#9E6278"/>
+    <rect x="122" y="64" width="22" height="38" rx="5" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.15"/><circle cx="133" cy="86" r="4.8" fill="#9E6278"/>
+  </g>
+  <g id="nodulo_invasivo">
+    <circle cx="72" cy="56" r="14" fill="#E68E98" stroke="#A64856" stroke-width="1.2"/><circle cx="72" cy="56" r="5.5" fill="#782E42"/>
+    <circle cx="90" cy="58" r="13.5" fill="#E68E98" stroke="#A64856" stroke-width="1.2"/><circle cx="90" cy="58" r="5.5" fill="#782E42"/>
+    <circle cx="80" cy="76" r="15" fill="#DF7C88" stroke="#A64856" stroke-width="1.25"/><circle cx="80" cy="76" r="6.2" fill="#782E42"/>
+    <circle cx="74" cy="96" r="13" fill="#E68E98" stroke="#A64856" stroke-width="1.2"/><circle cx="74" cy="96" r="5.2" fill="#782E42"/>
+    <circle cx="90" cy="100" r="12.5" fill="#DF7C88" stroke="#A64856" stroke-width="1.2"/><circle cx="90" cy="100" r="5.0" fill="#782E42"/>
+    <circle cx="82" cy="122" r="12" fill="#DF7C88" stroke="#A64856" stroke-width="1.2"/><circle cx="82" cy="122" r="5.0" fill="#782E42"/>
+  </g>
+</svg>

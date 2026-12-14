@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c2_pro_bg" cx="38%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#FCE0D2"/>
+      <stop offset="65%" stop-color="#EDAA8E"/>
+      <stop offset="100%" stop-color="#D18062"/>
+    </radialGradient>
+    <radialGradient id="c2_pro_pep" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#D7EFF0"/>
+      <stop offset="100%" stop-color="#76B8BF"/>
+    </radialGradient>
+  </defs>
+  <g id="proteasa">
+    <path d="M 38,54 C 46,34 72,26 94,34 C 114,42 126,64 122,88 C 118,114 96,130 70,128 C 46,126 30,108 32,84 C 46,84 62,88 74,80 C 62,72 46,66 38,54 Z" fill="url(#c2_pro_bg)" stroke="#B06248" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 54,44 C 68,36 88,38 100,48" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.45"/>
+  </g>
+  <g id="peptido_escindido">
+    <line x1="20" y1="62" x2="54" y2="74" stroke="#53939C" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="22" cy="62" r="6.0" fill="url(#c2_pro_pep)" stroke="#47838C" stroke-width="1.05"/>
+    <circle cx="36" cy="67" r="6.0" fill="url(#c2_pro_pep)" stroke="#47838C" stroke-width="1.05"/>
+    <circle cx="50" cy="72" r="6.0" fill="url(#c2_pro_pep)" stroke="#47838C" stroke-width="1.05"/>
+    <line x1="22" y1="104" x2="52" y2="90" stroke="#53939C" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="24" cy="103" r="6.0" fill="url(#c2_pro_pep)" stroke="#47838C" stroke-width="1.05"/>
+    <circle cx="38" cy="96" r="6.0" fill="url(#c2_pro_pep)" stroke="#47838C" stroke-width="1.05"/>
+    <circle cx="52" cy="89" r="6.0" fill="url(#c2_pro_pep)" stroke="#47838C" stroke-width="1.05"/>
+    <path d="M 60,78 L 66,80 L 60,82" fill="none" stroke="#A6553C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

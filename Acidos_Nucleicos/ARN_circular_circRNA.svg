@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c3_crc_r" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF9E92"/>
+      <stop offset="100%" stop-color="#CE6E66"/>
+    </linearGradient>
+  </defs>
+  <g id="bases_internas">
+    <line x1="128.0" y1="80.0" x2="118.0" y2="80.0" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="126.4" y1="92.4" x2="116.7" y2="89.8" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="121.6" y1="104.0" x2="112.9" y2="99.0" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="113.9" y1="113.9" x2="106.9" y2="106.9" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="104.0" y1="121.6" x2="99.0" y2="112.9" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="92.4" y1="126.4" x2="89.8" y2="116.7" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="80.0" y1="128.0" x2="80.0" y2="118.0" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="67.6" y1="126.4" x2="70.2" y2="116.7" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="56.0" y1="121.6" x2="61.0" y2="112.9" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="46.1" y1="113.9" x2="53.1" y2="106.9" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="38.4" y1="104.0" x2="47.1" y2="99.0" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="33.6" y1="92.4" x2="43.3" y2="89.8" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="32.0" y1="80.0" x2="42.0" y2="80.0" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="33.6" y1="67.6" x2="43.3" y2="70.2" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="38.4" y1="56.0" x2="47.1" y2="61.0" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="46.1" y1="46.1" x2="53.1" y2="53.1" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="56.0" y1="38.4" x2="61.0" y2="47.1" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="67.6" y1="33.6" x2="70.2" y2="43.3" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="80.0" y1="32.0" x2="80.0" y2="42.0" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="92.4" y1="33.6" x2="89.8" y2="43.3" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="104.0" y1="38.4" x2="99.0" y2="47.1" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="113.9" y1="46.1" x2="106.9" y2="53.1" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="121.6" y1="56.0" x2="112.9" y2="61.0" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/><line x1="126.4" y1="67.6" x2="116.7" y2="70.2" stroke="#E3A89E" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g id="anillo_circRNA" fill="none">
+    <circle cx="80" cy="80" r="48" stroke="url(#c3_crc_r)" stroke-width="6.0"/>
+    <circle cx="80" cy="80" r="48" stroke="#FCE2DD" stroke-width="1.5" opacity="0.55"/>
+  </g>
+  <g id="union_backsplicing">
+    <circle cx="80" cy="32" r="6.5" fill="#7AB8A8" stroke="#488476" stroke-width="1.2"/>
+    <circle cx="122" cy="104" r="5.5" fill="#88B6E4" stroke="#5380B0" stroke-width="1.15"/>
+    <circle cx="38" cy="104" r="5.5" fill="#B8A4E2" stroke="#7A65AE" stroke-width="1.15"/>
+  </g>
+</svg>

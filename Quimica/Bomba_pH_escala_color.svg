@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c11_ph_g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E57A82"/>
+      <stop offset="28%" stop-color="#F6C872"/>
+      <stop offset="50%" stop-color="#88C696"/>
+      <stop offset="75%" stop-color="#76B4DC"/>
+      <stop offset="100%" stop-color="#9A82CE"/>
+    </linearGradient>
+  </defs>
+  <g id="escala_pH">
+    <rect x="14" y="68" width="132" height="26" rx="13" fill="url(#c11_ph_g)" stroke="#687C94" stroke-width="1.35"/>
+    <line x1="40" y1="68" x2="40" y2="94" stroke="#FFFFFF" stroke-width="1.2" opacity="0.6"/>
+    <line x1="60" y1="68" x2="60" y2="94" stroke="#FFFFFF" stroke-width="1.2" opacity="0.6"/>
+    <line x1="80" y1="68" x2="80" y2="94" stroke="#FFFFFF" stroke-width="1.8" opacity="0.85"/>
+    <line x1="100" y1="68" x2="100" y2="94" stroke="#FFFFFF" stroke-width="1.2" opacity="0.6"/>
+    <line x1="120" y1="68" x2="120" y2="94" stroke="#FFFFFF" stroke-width="1.2" opacity="0.6"/>
+    <polygon points="80,62 72,48 88,48" fill="#536884"/>
+  </g>
+</svg>

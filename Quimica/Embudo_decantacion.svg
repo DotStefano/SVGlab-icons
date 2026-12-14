@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c11_sf_gl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E4F0FA"/><stop offset="50%" stop-color="#F9FCFE"/><stop offset="100%" stop-color="#CCE0F0"/>
+    </linearGradient>
+  </defs>
+  <g id="embudo_decantacion">
+    <path d="M 70,22 L 90,22 L 90,34 C 110,42 120,62 108,86 L 86,118 L 86,142 L 74,142 L 74,118 L 52,86 C 40,62 50,42 70,34 Z" fill="url(#c11_sf_gl)" stroke="#6C8CA8" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 50,62 L 110,62 C 113,70 112,78 106,84 L 54,84 C 48,78 47,70 50,62 Z" fill="#F8D882" opacity="0.88"/>
+    <path d="M 54,84 L 106,84 L 86,116 L 74,116 Z" fill="#8CC4E8" opacity="0.88"/>
+    <rect x="66" y="16" width="28" height="7" rx="3" fill="#B8CBE0" stroke="#68829E" stroke-width="1.2"/>
+    <rect x="64" y="122" width="32" height="7" rx="3" fill="#E89298" stroke="#B0505C" stroke-width="1.15"/>
+    <circle cx="80" cy="125.5" r="4.5" fill="#FFFFFF" stroke="#B0505C" stroke-width="1.1"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c7_end_bg" cx="38%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#EBF5FE"/>
+      <stop offset="70%" stop-color="#B6D8F4"/>
+      <stop offset="100%" stop-color="#86B4DC"/>
+    </radialGradient>
+  </defs>
+  <g id="endosoma_tubular">
+    <path d="M 48,66 C 48,46 66,36 86,40 C 102,44 106,54 126,46 C 138,42 146,54 134,64 C 120,74 112,78 112,92 C 112,110 96,120 76,118 C 60,116 54,108 34,116 C 22,120 16,108 28,98 C 42,88 48,80 48,66 Z" fill="url(#c7_end_bg)" stroke="#5384B2" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="74" cy="72" r="7.5" fill="#F2B4BC" stroke="#B66472" stroke-width="1.05"/>
+    <circle cx="92" cy="86" r="6.5" fill="#F8D882" stroke="#BC8F28" stroke-width="1.05"/>
+    <circle cx="72" cy="94" r="5.5" fill="#92CEB8" stroke="#4D907A" stroke-width="1.0"/>
+    <circle cx="136" cy="34" r="6.0" fill="#B6D8F4" stroke="#5384B2" stroke-width="1.15"/>
+  </g>
+</svg>

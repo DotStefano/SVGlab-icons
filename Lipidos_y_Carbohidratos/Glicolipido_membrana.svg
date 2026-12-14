@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="colas_ceramida" fill="none" stroke="#C8A26A" stroke-width="4.4" stroke-linecap="round">
+    <path d="M 72,94 L 68,116 L 74,140"/>
+    <path d="M 88,94 L 92,116 L 86,140"/>
+  </g>
+  <g id="antena_oligosacarido">
+    <line x1="80" y1="84" x2="80" y2="54" stroke="#687C94" stroke-width="2.2"/>
+    <line x1="80" y1="54" x2="58" y2="34" stroke="#687C94" stroke-width="2.2"/>
+    <line x1="80" y1="54" x2="102" y2="34" stroke="#687C94" stroke-width="2.2"/>
+    <circle cx="80" cy="84" r="11" fill="#F2CE7A" stroke="#BA8D2C" stroke-width="1.3"/>
+    <circle cx="80" cy="54" r="9.5" fill="#82C284" stroke="#48844A" stroke-width="1.25"/>
+    <circle cx="58" cy="34" r="8.5" fill="#7EB4E6" stroke="#4474A6" stroke-width="1.2"/>
+    <polygon points="102,22 112,34 102,46 92,34" fill="#C49AE2" stroke="#7E52A4" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+</svg>

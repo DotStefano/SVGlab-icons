@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c11_hg_bg" cx="40%" cy="35%" r="72%">
+      <stop offset="0%" stop-color="#EBF8FE"/><stop offset="100%" stop-color="#C2E4F8"/>
+    </radialGradient>
+  </defs>
+  <g id="bloque_hidrogel">
+    <rect x="20" y="24" width="120" height="112" rx="18" fill="url(#c11_hg_bg)" stroke="#68A0CC" stroke-width="1.5"/>
+  </g>
+  <g id="red_entrecruzada" fill="none" stroke="#5C94C0" stroke-width="2.4" stroke-linecap="round">
+    <path d="M 26,56 C 52,42 108,70 134,52"/>
+    <path d="M 26,104 C 58,118 102,88 134,106"/>
+    <path d="M 56,28 C 44,62 72,98 54,132"/>
+    <path d="M 106,28 C 118,64 90,98 108,132"/>
+  </g>
+  <g id="nodos_crosslink_y_carga">
+    <circle cx="54" cy="52" r="4.5" fill="#F4C868" stroke="#B68824" stroke-width="1.0"/>
+    <circle cx="108" cy="57" r="4.5" fill="#F4C868" stroke="#B68824" stroke-width="1.0"/>
+    <circle cx="58" cy="107" r="4.5" fill="#F4C868" stroke="#B68824" stroke-width="1.0"/>
+    <circle cx="104" cy="102" r="4.5" fill="#F4C868" stroke="#B68824" stroke-width="1.0"/>
+    <circle cx="80" cy="80" r="8.5" fill="#F0A4AE" stroke="#B65E6C" stroke-width="1.15"/>
+    <circle cx="80" cy="40" r="5.5" fill="#92CEB8" stroke="#488A76" stroke-width="1.0"/>
+    <circle cx="38" cy="80" r="5.5" fill="#92CEB8" stroke="#488A76" stroke-width="1.0"/>
+    <circle cx="122" cy="80" r="5.5" fill="#B8A4E2" stroke="#725CA8" stroke-width="1.0"/>
+  </g>
+</svg>

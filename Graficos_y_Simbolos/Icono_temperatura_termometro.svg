@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="termometro_lab">
+    <path d="M 68,26 C 68,18 92,18 92,26 L 92,94 C 102,100 106,112 102,124 C 98,136 88,142 80,142 C 72,142 62,136 58,124 C 54,112 58,100 68,94 Z" fill="#F2F8FC" stroke="#6884A2" stroke-width="1.5"/>
+    <circle cx="80" cy="118" r="14" fill="#E67A82" stroke="#B04854" stroke-width="1.15"/>
+    <rect x="75" y="54" width="10" height="62" rx="5" fill="#E67A82"/>
+    <line x1="94" y1="40" x2="104" y2="40" stroke="#6884A2" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="94" y1="54" x2="102" y2="54" stroke="#6884A2" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="94" y1="68" x2="104" y2="68" stroke="#6884A2" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="94" y1="82" x2="102" y2="82" stroke="#6884A2" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+</svg>

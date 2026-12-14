@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c7_phg_c" cx="38%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#E2DCF8"/><stop offset="100%" stop-color="#A696DC"/>
+    </radialGradient>
+    <radialGradient id="c7_phg_p" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FBD8D4"/><stop offset="100%" stop-color="#DC7C7E"/>
+    </radialGradient>
+  </defs>
+  <g id="copa_fagocitica">
+    <path d="M 16,104 C 24,78 40,54 58,42 C 66,36 70,48 62,58 C 52,70 54,96 80,96 C 106,96 108,70 98,58 C 90,48 94,36 102,42 C 120,54 136,78 144,104 L 144,140 L 16,140 Z" fill="url(#c7_phg_c)" stroke="#7260AC" stroke-width="1.45" stroke-linejoin="round"/>
+  </g>
+  <g id="particula_engullida">
+    <circle cx="80" cy="64" r="20" fill="url(#c7_phg_p)" stroke="#B0505C" stroke-width="1.35"/>
+    <circle cx="74" cy="58" r="5.0" fill="#FFFFFF" opacity="0.4"/>
+    <path d="M 80,22 L 80,38 M 75,33 L 80,39 L 85,33" fill="none" stroke="#7A8CA6" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

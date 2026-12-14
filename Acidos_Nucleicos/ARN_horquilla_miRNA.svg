@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c3_mir_s" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E5898E"/>
+      <stop offset="100%" stop-color="#C8636D"/>
+    </linearGradient>
+  </defs>
+  <g id="pares_tallo">
+    <line x1="68" y1="60" x2="92" y2="60" stroke="#D9A3A8" stroke-width="2.4" stroke-linecap="round"/><line x1="68" y1="69" x2="92" y2="69" stroke="#D9A3A8" stroke-width="2.4" stroke-linecap="round"/><line x1="68" y1="78" x2="92" y2="78" stroke="#D9A3A8" stroke-width="2.4" stroke-linecap="round"/><line x1="68" y1="87" x2="92" y2="87" stroke="#D9A3A8" stroke-width="2.4" stroke-linecap="round"/><line x1="68" y1="96" x2="92" y2="96" stroke="#D9A3A8" stroke-width="2.4" stroke-linecap="round"/><line x1="68" y1="105" x2="92" y2="105" stroke="#D9A3A8" stroke-width="2.4" stroke-linecap="round"/><line x1="68" y1="114" x2="92" y2="114" stroke="#D9A3A8" stroke-width="2.4" stroke-linecap="round"/><line x1="68" y1="123" x2="92" y2="123" stroke="#D9A3A8" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g id="horquilla_miRNA" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 68,136 L 68,54 C 54,48 54,24 80,24 C 106,24 106,48 92,54 L 92,130" stroke="url(#c3_mir_s)" stroke-width="5.2"/>
+    <path d="M 68,136 L 68,54 C 54,48 54,24 80,24 C 106,24 106,48 92,54 L 92,130" stroke="#FAD8DC" stroke-width="1.4" opacity="0.55"/>
+    <path d="M 52,136 L 68,136" stroke="#76B4C8" stroke-width="4.2"/>
+    <path d="M 92,130 L 106,130" stroke="#76B4C8" stroke-width="4.2"/>
+  </g>
+  <g id="sitio_corte_Dicer">
+    <line x1="56" y1="68" x2="64" y2="68" stroke="#6E829E" stroke-width="1.6" stroke-dasharray="2 2"/>
+    <line x1="96" y1="68" x2="104" y2="68" stroke="#6E829E" stroke-width="1.6" stroke-dasharray="2 2"/>
+  </g>
+</svg>

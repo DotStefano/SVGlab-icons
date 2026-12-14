@@ -22,7 +22,7 @@
     <circle cx="146" cy="56" r="2.8" /><circle cx="148" cy="68" r="2.5" /><circle cx="149" cy="81" r="2.8" />
     <circle cx="146" cy="101" r="2.8" /><circle cx="148" cy="91" r="2.4" />
   </g>
-  <!-- Pillowy BioRender Myelin Sheaths (Schwann / Oligodendrocyte) -->
+  <!-- Pillowy Myelin Sheaths (Schwann / Oligodendrocyte) -->
   <g id="myelin-sheaths" stroke="#BA8D36" stroke-width="1.1">
     <rect x="65" y="71.5" width="16.5" height="15" rx="7" fill="url(#br2-neu-m)" />
     <rect x="85" y="71.5" width="16.5" height="15" rx="7" fill="url(#br2-neu-m)" />
@@ -31,7 +31,7 @@
       <line x1="69" y1="75" x2="77" y2="75" /><line x1="89" y1="75" x2="97" y2="75" /><line x1="109" y1="75" x2="117" y2="75" />
     </g>
   </g>
-  <!-- Organic Tapered Dendritic Soma (continuous BioRender silhouette) -->
+  <!-- Organic Tapered Dendritic Soma (continuous silhouette) -->
   <g id="soma">
     <path d="M 38 62 C 33 50, 26 40, 17 34 C 15 32, 18 29, 22 33 C 27 38, 30 43, 33 48 C 32 41, 31 35, 31 30 C 31 27, 34 28, 36 35 C 37 42, 40 50, 44 58
              C 48 48, 53 39, 58 32 C 60 30, 62 32, 59 38 C 55 45, 51 54, 50 64 C 54 70, 58 74, 62 77 L 62 81 C 57 84, 53 89, 50 95

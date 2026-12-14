@@ -5,7 +5,7 @@
       <stop offset="0%" stop-color="#D7E6F5" /><stop offset="100%" stop-color="#B5CCE3" />
     </linearGradient>
   </defs>
-  <!-- Clean Translucent BioRender SDS-PAGE / Coomassie Gel -->
+  <!-- Clean Translucent SDS-PAGE / Coomassie Gel -->
   <rect x="20" y="22" width="120" height="116" rx="8" fill="url(#br2-gel-bg)" stroke="#7E9CB8" stroke-width="1.5" />
   <g fill="#EDF4FC" stroke="#8AA8C4" stroke-width="1">
     <rect x="30" y="30" width="16" height="7" rx="1.5" />
@@ -19,7 +19,7 @@
     <rect x="30" y="70" width="16" height="4.2" rx="1.5" fill="#4E6E8F" /><rect x="30" y="85" width="16" height="3.4" rx="1.5" />
     <rect x="30" y="102" width="16" height="3.4" rx="1.5" /><rect x="30" y="119" width="16" height="3.4" rx="1.5" />
   </g>
-  <!-- Sample Bands (BioRender Indigo / Teal / Purple Bands) -->
+  <!-- Sample Bands (Indigo / Teal / Purple Bands) -->
   <g>
     <rect x="54" y="55" width="16" height="4.6" rx="2" fill="#467BB8" />
     <rect x="54" y="94" width="16" height="3.8" rx="2" fill="#467BB8" opacity="0.7" />

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c7_fl_ph" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#E4F2FC"/><stop offset="100%" stop-color="#96C2E6"/>
+    </radialGradient>
+    <radialGradient id="c7_fl_ly" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FCE0D4"/><stop offset="100%" stop-color="#E6927E"/>
+    </radialGradient>
+  </defs>
+  <g id="fusion_fagolisosoma">
+    <path d="M 58,42 C 74,42 84,54 90,60 C 96,54 106,48 118,52 C 134,56 142,72 138,88 C 134,104 116,112 102,104 C 94,98 88,96 82,104 C 72,118 50,122 34,110 C 18,98 18,72 30,56 C 38,46 48,42 58,42 Z" fill="url(#c7_fl_ph)" stroke="#5382B0" stroke-width="1.45" stroke-linejoin="round"/>
+    <circle cx="114" cy="80" r="24" fill="url(#c7_fl_ly)" opacity="0.72"/>
+  </g>
+  <g id="degradacion_interna">
+    <rect x="42" y="72" width="28" height="14" rx="7" transform="rotate(-22 56 79)" fill="#88BE7E" stroke="#487A42" stroke-width="1.15" stroke-dasharray="6 2"/>
+    <circle cx="106" cy="70" r="4.2" fill="#D46658" opacity="0.8"/>
+    <circle cx="122" cy="80" r="3.8" fill="#D46658" opacity="0.8"/>
+    <circle cx="110" cy="92" r="4.0" fill="#D46658" opacity="0.8"/>
+    <circle cx="88" cy="80" r="3.6" fill="#D46658" opacity="0.75"/>
+  </g>
+</svg>

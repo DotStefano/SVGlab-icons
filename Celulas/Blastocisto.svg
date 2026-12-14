@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c1_bla_zp" cx="40%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#EBF6FD"/>
+      <stop offset="82%" stop-color="#C6E4F5"/>
+      <stop offset="100%" stop-color="#9AC8E4"/>
+    </radialGradient>
+    <radialGradient id="c1_bla_cav" cx="50%" cy="55%" r="60%">
+      <stop offset="0%" stop-color="#FDF4F5"/>
+      <stop offset="100%" stop-color="#F6DCE1"/>
+    </radialGradient>
+    <radialGradient id="c1_bla_icm" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FCECC2"/>
+      <stop offset="100%" stop-color="#E6B86C"/>
+    </radialGradient>
+  </defs>
+  <g id="zona_pelucida">
+    <circle cx="80" cy="80" r="58" fill="url(#c1_bla_zp)" stroke="#75A9CA" stroke-width="1.4"/>
+    <circle cx="80" cy="80" r="49" fill="url(#c1_bla_cav)" stroke="#9EC6DF" stroke-width="0.95"/>
+  </g>
+  <g id="trofoectodermo">
+    <ellipse cx="122.5" cy="80.0" rx="7.6" ry="5.0" transform="rotate(90.0 122.5 80.0)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="122.5" cy="80.0" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="120.4" cy="93.1" rx="7.6" ry="5.0" transform="rotate(108.0 120.4 93.1)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="120.4" cy="93.1" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="114.4" cy="105.0" rx="7.6" ry="5.0" transform="rotate(126.0 114.4 105.0)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="114.4" cy="105.0" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="105.0" cy="114.4" rx="7.6" ry="5.0" transform="rotate(144.0 105.0 114.4)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="105.0" cy="114.4" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="93.1" cy="120.4" rx="7.6" ry="5.0" transform="rotate(162.0 93.1 120.4)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="93.1" cy="120.4" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="80.0" cy="122.5" rx="7.6" ry="5.0" transform="rotate(180.0 80.0 122.5)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="80.0" cy="122.5" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="66.9" cy="120.4" rx="7.6" ry="5.0" transform="rotate(198.0 66.9 120.4)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="66.9" cy="120.4" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="55.0" cy="114.4" rx="7.6" ry="5.0" transform="rotate(216.0 55.0 114.4)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="55.0" cy="114.4" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="45.6" cy="105.0" rx="7.6" ry="5.0" transform="rotate(234.0 45.6 105.0)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="45.6" cy="105.0" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="39.6" cy="93.1" rx="7.6" ry="5.0" transform="rotate(252.0 39.6 93.1)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="39.6" cy="93.1" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="37.5" cy="80.0" rx="7.6" ry="5.0" transform="rotate(270.0 37.5 80.0)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="37.5" cy="80.0" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="39.6" cy="66.9" rx="7.6" ry="5.0" transform="rotate(288.0 39.6 66.9)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="39.6" cy="66.9" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="45.6" cy="55.0" rx="7.6" ry="5.0" transform="rotate(306.0 45.6 55.0)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="45.6" cy="55.0" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="55.0" cy="45.6" rx="7.6" ry="5.0" transform="rotate(324.0 55.0 45.6)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="55.0" cy="45.6" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="66.9" cy="39.6" rx="7.6" ry="5.0" transform="rotate(342.0 66.9 39.6)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="66.9" cy="39.6" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="80.0" cy="37.5" rx="7.6" ry="5.0" transform="rotate(360.0 80.0 37.5)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="80.0" cy="37.5" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="93.1" cy="39.6" rx="7.6" ry="5.0" transform="rotate(378.0 93.1 39.6)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="93.1" cy="39.6" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="105.0" cy="45.6" rx="7.6" ry="5.0" transform="rotate(396.0 105.0 45.6)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="105.0" cy="45.6" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="114.4" cy="55.0" rx="7.6" ry="5.0" transform="rotate(414.0 114.4 55.0)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="114.4" cy="55.0" r="2.1" fill="#8C475B" opacity="0.72"/>
+    <ellipse cx="120.4" cy="66.9" rx="7.6" ry="5.0" transform="rotate(432.0 120.4 66.9)" fill="#E89BA8" stroke="#B66474" stroke-width="1.0"/>
+    <circle cx="120.4" cy="66.9" r="2.1" fill="#8C475B" opacity="0.72"/>
+  </g>
+  <g id="masa_celular_interna">
+    <circle cx="66" cy="52" r="8.2" fill="url(#c1_bla_icm)" stroke="#BD8D42" stroke-width="1.05"/>
+    <circle cx="66" cy="52" r="2.8" fill="#8F6526" opacity="0.7"/>
+    <circle cx="80" cy="48" r="8.2" fill="url(#c1_bla_icm)" stroke="#BD8D42" stroke-width="1.05"/>
+    <circle cx="80" cy="48" r="2.8" fill="#8F6526" opacity="0.7"/>
+    <circle cx="94" cy="52" r="8.2" fill="url(#c1_bla_icm)" stroke="#BD8D42" stroke-width="1.05"/>
+    <circle cx="94" cy="52" r="2.8" fill="#8F6526" opacity="0.7"/>
+    <circle cx="72" cy="62" r="8.2" fill="url(#c1_bla_icm)" stroke="#BD8D42" stroke-width="1.05"/>
+    <circle cx="72" cy="62" r="2.8" fill="#8F6526" opacity="0.7"/>
+    <circle cx="88" cy="62" r="8.2" fill="url(#c1_bla_icm)" stroke="#BD8D42" stroke-width="1.05"/>
+    <circle cx="88" cy="62" r="2.8" fill="#8F6526" opacity="0.7"/>
+    <circle cx="80" cy="58" r="8.2" fill="url(#c1_bla_icm)" stroke="#BD8D42" stroke-width="1.05"/>
+    <circle cx="80" cy="58" r="2.8" fill="#8F6526" opacity="0.7"/>
+    <circle cx="80" cy="68" r="8.2" fill="url(#c1_bla_icm)" stroke="#BD8D42" stroke-width="1.05"/>
+    <circle cx="80" cy="68" r="2.8" fill="#8F6526" opacity="0.7"/>
+  </g>
+</svg>

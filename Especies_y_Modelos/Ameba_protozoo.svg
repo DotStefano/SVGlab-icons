@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c6_amo_bg" cx="40%" cy="35%" r="72%">
+      <stop offset="0%" stop-color="#E6F5FE"/>
+      <stop offset="68%" stop-color="#A6D4EE"/>
+      <stop offset="100%" stop-color="#76B0D6"/>
+    </radialGradient>
+    <radialGradient id="c6_amo_nuc" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#C8A8E2"/>
+      <stop offset="100%" stop-color="#8B66AE"/>
+    </radialGradient>
+  </defs>
+  <g id="pseudopodos_ameba">
+    <path d="M 52,58 C 44,34 62,20 74,38 C 82,48 90,46 102,30 C 114,18 130,30 116,52 C 108,64 116,74 134,76 C 148,78 148,96 128,96 C 110,96 106,108 114,126 C 120,140 100,146 92,130 C 84,114 72,114 60,130 C 48,142 32,128 44,112 C 54,98 44,88 26,86 C 12,84 14,66 32,68 C 44,68 54,66 52,58 Z" fill="url(#c6_amo_bg)" stroke="#4E88B4" stroke-width="1.4" stroke-linejoin="round"/>
+  </g>
+  <g id="organulos_ameba">
+    <circle cx="80" cy="80" r="14" fill="url(#c6_amo_nuc)" stroke="#68488C" stroke-width="1.15"/>
+    <circle cx="76" cy="76" r="3.8" fill="#EADBF8" opacity="0.45"/>
+    <circle cx="100" cy="68" r="6.5" fill="#F8FCFE" stroke="#629AC0" stroke-width="1.05"/>
+    <circle cx="62" cy="98" r="5.0" fill="#A6D8B8" stroke="#53946E" stroke-width="0.95"/>
+    <circle cx="96" cy="100" r="4.2" fill="#F2C894" stroke="#B88848" stroke-width="0.95"/>
+  </g>
+</svg>

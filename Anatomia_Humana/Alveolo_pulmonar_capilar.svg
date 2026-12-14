@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c4_alv_bg" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#FCE8E2"/>
+      <stop offset="70%" stop-color="#F2B8B4"/>
+      <stop offset="100%" stop-color="#DA8E8C"/>
+    </radialGradient>
+    <linearGradient id="c4_alv_cap" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6A9AD0"/>
+      <stop offset="100%" stop-color="#DF7078"/>
+    </linearGradient>
+  </defs>
+  <g id="bronquiolo">
+    <path d="M 70,20 L 70,58 L 90,58 L 90,20 Z" fill="#F2C8C0" stroke="#BA6D6E" stroke-width="1.3"/>
+  </g>
+  <g id="sacos_alveolares">
+    <circle cx="60" cy="74" r="18" fill="url(#c4_alv_bg)" stroke="#BA6D6E" stroke-width="1.25"/>
+    <circle cx="98" cy="74" r="18" fill="url(#c4_alv_bg)" stroke="#BA6D6E" stroke-width="1.25"/>
+    <circle cx="48" cy="96" r="17" fill="url(#c4_alv_bg)" stroke="#BA6D6E" stroke-width="1.25"/>
+    <circle cx="112" cy="96" r="17" fill="url(#c4_alv_bg)" stroke="#BA6D6E" stroke-width="1.25"/>
+    <circle cx="64" cy="118" r="18" fill="url(#c4_alv_bg)" stroke="#BA6D6E" stroke-width="1.25"/>
+    <circle cx="96" cy="118" r="18" fill="url(#c4_alv_bg)" stroke="#BA6D6E" stroke-width="1.25"/>
+    <circle cx="80" cy="94" r="20" fill="url(#c4_alv_bg)" stroke="#BA6D6E" stroke-width="1.25"/>
+    <circle cx="80" cy="122" r="16" fill="url(#c4_alv_bg)" stroke="#BA6D6E" stroke-width="1.25"/>
+  </g>
+  <g id="red_capilar_alveolar" fill="none" stroke="url(#c4_alv_cap)" stroke-width="2.6" stroke-linecap="round" opacity="0.82">
+    <path d="M 56,28 C 52,54 38,76 42,102 C 48,124 72,138 96,132 C 118,126 126,100 116,74 C 108,54 102,42 104,28"/>
+    <path d="M 48,88 C 66,80 94,80 112,88"/>
+    <path d="M 54,114 C 72,104 90,104 106,114"/>
+  </g>
+</svg>

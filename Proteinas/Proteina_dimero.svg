@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c2_dim_a" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#D5EAFA"/>
+      <stop offset="68%" stop-color="#90BFE6"/>
+      <stop offset="100%" stop-color="#6598C9"/>
+    </radialGradient>
+    <radialGradient id="c2_dim_b" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F2D7EB"/>
+      <stop offset="68%" stop-color="#CE9BC2"/>
+      <stop offset="100%" stop-color="#A66D99"/>
+    </radialGradient>
+  </defs>
+  <g id="subunidad_alfa">
+    <path d="M 24,80 C 24,50 44,36 68,40 C 80,42 86,52 80,64 C 74,74 74,86 80,96 C 86,108 80,118 68,120 C 44,124 24,110 24,80 Z" fill="url(#c2_dim_a)" stroke="#4F7EAE" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M 38,56 C 46,46 60,44 70,48" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" opacity="0.45"/>
+  </g>
+  <g id="subunidad_beta">
+    <path d="M 136,80 C 136,50 116,36 92,40 C 80,42 76,52 82,64 C 88,74 88,86 82,96 C 76,108 80,118 92,120 C 116,124 136,110 136,80 Z" fill="url(#c2_dim_b)" stroke="#88547D" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M 96,48 C 108,46 120,52 124,62" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.42"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c3_pcr_1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7EAEE0"/><stop offset="100%" stop-color="#5586BD"/>
+    </linearGradient>
+  </defs>
+  <g id="hebras_molde" fill="none" stroke-linecap="round">
+    <line x1="16" y1="48" x2="144" y2="48" stroke="url(#c3_pcr_1)" stroke-width="5.2"/>
+    <line x1="16" y1="112" x2="144" y2="112" stroke="#9A88D0" stroke-width="5.2"/>
+  </g>
+  <g id="primer_forward_extension">
+    <line x1="30" y1="62" x2="62" y2="62" stroke="#DF7B78" stroke-width="4.8" stroke-linecap="round"/>
+    <line x1="66" y1="62" x2="124" y2="62" stroke="#DF7B78" stroke-width="3.4" stroke-dasharray="6 4" stroke-linecap="round"/>
+    <path d="M 118,57 L 127,62 L 118,67" fill="none" stroke="#DF7B78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="primer_reverse_extension">
+    <line x1="98" y1="98" x2="130" y2="98" stroke="#62B29C" stroke-width="4.8" stroke-linecap="round"/>
+    <line x1="36" y1="98" x2="94" y2="98" stroke="#62B29C" stroke-width="3.4" stroke-dasharray="6 4" stroke-linecap="round"/>
+    <path d="M 42,93 L 33,98 L 42,103" fill="none" stroke="#62B29C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="polimerasa_Taq">
+    <circle cx="72" cy="62" r="9.5" fill="#FCE5A8" stroke="#C08D2A" stroke-width="1.2" opacity="0.92"/>
+    <circle cx="88" cy="98" r="9.5" fill="#FCE5A8" stroke="#C08D2A" stroke-width="1.2" opacity="0.92"/>
+  </g>
+</svg>

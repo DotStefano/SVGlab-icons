@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c14_cn_c" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FCE898"/><stop offset="100%" stop-color="#E5B242"/>
+    </linearGradient>
+  </defs>
+  <g id="mazorca_maiz">
+    <ellipse cx="80" cy="72" rx="24" ry="48" fill="url(#c14_cn_c)" stroke="#B07E20" stroke-width="1.4"/>
+    <line x1="60" y1="42" x2="100" y2="42" stroke="#C28E28" stroke-width="1.1" opacity="0.5"/><line x1="60" y1="52" x2="100" y2="52" stroke="#C28E28" stroke-width="1.1" opacity="0.5"/><line x1="60" y1="62" x2="100" y2="62" stroke="#C28E28" stroke-width="1.1" opacity="0.5"/><line x1="60" y1="72" x2="100" y2="72" stroke="#C28E28" stroke-width="1.1" opacity="0.5"/><line x1="60" y1="82" x2="100" y2="82" stroke="#C28E28" stroke-width="1.1" opacity="0.5"/><line x1="60" y1="92" x2="100" y2="92" stroke="#C28E28" stroke-width="1.1" opacity="0.5"/><line x1="60" y1="102" x2="100" y2="102" stroke="#C28E28" stroke-width="1.1" opacity="0.5"/><line x1="60" y1="112" x2="100" y2="112" stroke="#C28E28" stroke-width="1.1" opacity="0.5"/><line x1="68" y1="34" x2="68" y2="116" stroke="#C28E28" stroke-width="1.1" opacity="0.5"/><line x1="80" y1="34" x2="80" y2="116" stroke="#C28E28" stroke-width="1.1" opacity="0.5"/><line x1="92" y1="34" x2="92" y2="116" stroke="#C28E28" stroke-width="1.1" opacity="0.5"/>
+  </g>
+  <g id="hojas_chalas">
+    <path d="M 80,138 C 52,128 38,98 44,64 C 54,84 64,106 80,118 Z" fill="#8CC482" stroke="#487E40" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M 80,138 C 108,128 122,98 116,64 C 106,84 96,106 80,118 Z" fill="#8CC482" stroke="#487E40" stroke-width="1.3" stroke-linejoin="round"/>
+  </g>
+</svg>

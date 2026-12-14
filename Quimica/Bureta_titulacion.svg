@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="tubo_bureta">
+    <rect x="72" y="16" width="16" height="104" rx="3" fill="#F2F8FC" stroke="#6C8CA8" stroke-width="1.35"/>
+    <rect x="73.5" y="48" width="13" height="70" fill="#A6DCF4" opacity="0.82"/>
+    <line x1="76" y1="28" x2="86" y2="28" stroke="#6C8CA8" stroke-width="1.1"/><line x1="76" y1="38" x2="86" y2="38" stroke="#6C8CA8" stroke-width="1.1"/><line x1="76" y1="48" x2="86" y2="48" stroke="#6C8CA8" stroke-width="1.1"/><line x1="76" y1="58" x2="86" y2="58" stroke="#6C8CA8" stroke-width="1.1"/><line x1="76" y1="68" x2="86" y2="68" stroke="#6C8CA8" stroke-width="1.1"/><line x1="76" y1="78" x2="86" y2="78" stroke="#6C8CA8" stroke-width="1.1"/><line x1="76" y1="88" x2="86" y2="88" stroke="#6C8CA8" stroke-width="1.1"/><line x1="76" y1="98" x2="86" y2="98" stroke="#6C8CA8" stroke-width="1.1"/>
+    <path d="M 74,120 L 86,120 L 82,138 L 78,138 Z" fill="#F2F8FC" stroke="#6C8CA8" stroke-width="1.25" stroke-linejoin="round"/>
+    <rect x="64" y="114" width="32" height="7" rx="3" fill="#7EAEDB" stroke="#4876A4" stroke-width="1.15"/>
+    <path d="M 80,141 C 83.5,146 83.5,151 80,151 C 76.5,151 76.5,146 80,141 Z" fill="#6CB4DE" stroke="#4482AA" stroke-width="0.9"/>
+  </g>
+</svg>

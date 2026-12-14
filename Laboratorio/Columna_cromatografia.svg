@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c5_chr_gl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E4F0FA"/>
+      <stop offset="50%" stop-color="#F9FCFE"/>
+      <stop offset="100%" stop-color="#CCE0F0"/>
+    </linearGradient>
+  </defs>
+  <g id="columna_vidrio">
+    <path d="M 56,22 L 104,22 L 104,104 C 104,114 90,118 84,124 L 84,138 L 76,138 L 76,124 C 70,118 56,114 56,104 Z" fill="url(#c5_chr_gl)" stroke="#6C8CA8" stroke-width="1.4" stroke-linejoin="round"/>
+    <rect x="52" y="18" width="56" height="7" rx="3" fill="#B6C8DC" stroke="#6C8CA8" stroke-width="1.2"/>
+    <rect x="58" y="34" width="44" height="72" rx="3" fill="#F7F1E2" opacity="0.75"/>
+  </g>
+  <g id="bandas_separacion">
+    <rect x="58" y="42" width="44" height="11" rx="2" fill="#E89298" opacity="0.88"/>
+    <rect x="58" y="64" width="44" height="12" rx="2" fill="#F2CB74" opacity="0.88"/>
+    <rect x="58" y="88" width="44" height="11" rx="2" fill="#7CB4DC" opacity="0.88"/>
+    <line x1="64" y1="28" x2="64" y2="108" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.5"/>
+  </g>
+  <g id="gota_eluido">
+    <path d="M 80,141 C 84,146 84,151 80,151 C 76,151 76,146 80,141 Z" fill="#7CB4DC" stroke="#4D82AD" stroke-width="0.95"/>
+  </g>
+</svg>

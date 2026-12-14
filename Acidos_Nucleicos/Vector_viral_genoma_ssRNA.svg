@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c3_vr_1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B0D6F5"/><stop offset="100%" stop-color="#6FA3D6"/>
+    </linearGradient>
+    <linearGradient id="c3_vr_2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7C4C0"/><stop offset="100%" stop-color="#DC7E7A"/>
+    </linearGradient>
+    <linearGradient id="c3_vr_3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D8C9F5"/><stop offset="100%" stop-color="#9E86D0"/>
+    </linearGradient>
+  </defs>
+  <g id="hebra_genoma_viral">
+    <path d="M 14,80 L 146,80" stroke="#7A8CA4" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="18" cy="80" r="6.5" fill="#F8D87A" stroke="#BC8D26" stroke-width="1.15"/>
+    <circle cx="144" cy="80" r="5.5" fill="#E69AA4" stroke="#B05866" stroke-width="1.1"/>
+  </g>
+  <g id="marcos_lectura_ORF">
+    <rect x="30" y="64" width="38" height="32" rx="6" fill="url(#c3_vr_1)" stroke="#4C7EAE" stroke-width="1.3"/>
+    <rect x="72" y="68" width="26" height="24" rx="5" fill="url(#c3_vr_2)" stroke="#B65D5A" stroke-width="1.3"/>
+    <rect x="102" y="66" width="30" height="28" rx="6" fill="url(#c3_vr_3)" stroke="#755EA8" stroke-width="1.3"/>
+    <line x1="36" y1="71" x2="62" y2="71" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.45"/>
+    <line x1="77" y1="74" x2="93" y2="74" stroke="#FFFFFF" stroke-width="2.0" stroke-linecap="round" opacity="0.45"/>
+    <line x1="108" y1="73" x2="126" y2="73" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.45"/>
+  </g>
+</svg>

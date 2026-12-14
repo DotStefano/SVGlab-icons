@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c5_ngs_ch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F9FC"/>
+      <stop offset="100%" stop-color="#D4E0EC"/>
+    </linearGradient>
+    <linearGradient id="c5_ngs_gl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#76C6D8"/>
+      <stop offset="100%" stop-color="#88B6E8"/>
+    </linearGradient>
+  </defs>
+  <g id="secuenciador_mesa">
+    <rect x="18" y="30" width="124" height="100" rx="12" fill="url(#c5_ngs_ch)" stroke="#6C849E" stroke-width="1.45"/>
+    <rect x="28" y="42" width="104" height="6" rx="3" fill="url(#c5_ngs_gl)"/>
+    <rect x="30" y="58" width="54" height="58" rx="7" fill="#DCE8F4" stroke="#7A96B4" stroke-width="1.25"/>
+    <rect x="42" y="72" width="30" height="30" rx="4" fill="#92C4E8" stroke="#5384B2" stroke-width="1.1"/>
+    <line x1="48" y1="80" x2="66" y2="80" stroke="#FFFFFF" stroke-width="2.0" stroke-linecap="round"/>
+    <line x1="48" y1="87" x2="66" y2="87" stroke="#FFFFFF" stroke-width="2.0" stroke-linecap="round"/>
+    <line x1="48" y1="94" x2="66" y2="94" stroke="#FFFFFF" stroke-width="2.0" stroke-linecap="round"/>
+    <rect x="94" y="58" width="36" height="28" rx="5" fill="#2E445E" stroke="#536C88" stroke-width="1.15"/>
+    <rect x="100" y="68" width="6" height="12" rx="1.5" fill="#88C4EC"/>
+    <rect x="109" y="64" width="6" height="16" rx="1.5" fill="#8CE0B8"/>
+    <rect x="118" y="71" width="6" height="9" rx="1.5" fill="#F6B2B8"/>
+    <circle cx="112" cy="104" r="7" fill="#A6D9C8" stroke="#539480" stroke-width="1.15"/>
+  </g>
+</svg>

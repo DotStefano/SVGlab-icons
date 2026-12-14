@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="ciclo_reversible_2">
+    <path d="M 34,72 A 46,46 0 0,1 120,56" fill="none" stroke="#6298C8" stroke-width="8" stroke-linecap="round"/>
+    <polygon points="130,70 108,58 122,52 126,38" fill="#6298C8"/>
+    <path d="M 126,88 A 46,46 0 0,1 40,104" fill="none" stroke="#6EB6A0" stroke-width="8" stroke-linecap="round"/>
+    <polygon points="30,90 52,102 38,108 34,122" fill="#6EB6A0"/>
+  </g>
+</svg>

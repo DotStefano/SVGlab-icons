@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c7_nd_b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6EA6D8"/>
+      <stop offset="50%" stop-color="#B0D6F6"/>
+      <stop offset="100%" stop-color="#4D80B4"/>
+    </linearGradient>
+  </defs>
+  <g id="cinturon_MSP_posterior">
+    <ellipse cx="80" cy="64" rx="52" ry="18" fill="#F2E2C4" stroke="#B89563" stroke-width="1.25"/>
+    <circle cx="46" cy="62" r="4.0" fill="#E8C99B" stroke="#B6905A" stroke-width="0.9"/><circle cx="58" cy="58" r="4.0" fill="#E8C99B" stroke="#B6905A" stroke-width="0.9"/><circle cx="72" cy="56" r="4.0" fill="#E8C99B" stroke="#B6905A" stroke-width="0.9"/><circle cx="88" cy="56" r="4.0" fill="#E8C99B" stroke="#B6905A" stroke-width="0.9"/><circle cx="102" cy="58" r="4.0" fill="#E8C99B" stroke="#B6905A" stroke-width="0.9"/><circle cx="114" cy="62" r="4.0" fill="#E8C99B" stroke="#B6905A" stroke-width="0.9"/><circle cx="52" cy="68" r="4.0" fill="#E8C99B" stroke="#B6905A" stroke-width="0.9"/><circle cx="66" cy="66" r="4.0" fill="#E8C99B" stroke="#B6905A" stroke-width="0.9"/><circle cx="80" cy="65" r="4.0" fill="#E8C99B" stroke="#B6905A" stroke-width="0.9"/><circle cx="94" cy="66" r="4.0" fill="#E8C99B" stroke="#B6905A" stroke-width="0.9"/><circle cx="108" cy="68" r="4.0" fill="#E8C99B" stroke="#B6905A" stroke-width="0.9"/>
+  </g>
+  <g id="cinturon_proteina_MSP">
+    <path d="M 28,64 C 28,76 52,84 80,84 C 108,84 132,76 132,64 L 132,80 C 132,92 108,100 80,100 C 52,100 28,92 28,80 Z" fill="url(#c7_nd_b)" stroke="#3D6B9A" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M 28,80 C 28,92 52,100 80,100 C 108,100 132,92 132,80 L 132,96 C 132,108 108,116 80,116 C 52,116 28,108 28,96 Z" fill="#8CC4B4" stroke="#468272" stroke-width="1.35" stroke-linejoin="round"/>
+  </g>
+</svg>

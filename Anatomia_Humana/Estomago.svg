@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c4_sto_bg" cx="38%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#FCE2D6"/>
+      <stop offset="65%" stop-color="#EDA596"/>
+      <stop offset="100%" stop-color="#D47E70"/>
+    </radialGradient>
+  </defs>
+  <g id="estomago">
+    <path d="M 66,18 L 66,44 C 52,44 36,56 32,76 C 28,104 46,128 74,132 C 102,136 122,120 128,106 C 134,108 138,116 142,124 L 130,130 C 126,122 122,118 118,120 C 108,136 86,144 64,140 C 34,134 18,106 24,74 C 28,50 48,36 78,42 L 78,18 Z" fill="url(#c4_sto_bg)" stroke="#B45E52" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M 66,44 C 68,60 76,82 94,90 C 106,96 118,96 128,106 L 122,116 C 108,128 84,136 62,132 C 42,128 30,104 34,78 C 38,56 54,44 66,44 Z" fill="url(#c4_sto_bg)" stroke="#B45E52" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M 46,66 C 42,84 48,104 66,114 M 58,76 C 56,92 64,106 82,112 M 72,90 C 78,100 90,106 104,106" fill="none" stroke="#BA675A" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/>
+    <path d="M 42,60 C 48,50 58,46 66,48" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.4"/>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c1_sto_g" cx="35%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#CBE4BD"/>
+      <stop offset="68%" stop-color="#8DBE7E"/>
+      <stop offset="100%" stop-color="#699B5C"/>
+    </radialGradient>
+    <radialGradient id="c1_sto_vac" cx="40%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#E7F6FC"/>
+      <stop offset="100%" stop-color="#B0D8EE"/>
+    </radialGradient>
+  </defs>
+  <g id="poro_estomatico">
+    <ellipse cx="80" cy="80" rx="14" ry="34" fill="#F2F7F0" stroke="#7EA972" stroke-width="1.0"/>
+  </g>
+  <g id="celula_guarda_izquierda">
+    <path d="M 79,28 C 46,28 28,52 28,80 C 28,108 46,132 79,132 C 82,124 80,116 74,112 C 65,104 64,56 74,48 C 80,44 82,36 79,28 Z" fill="url(#c1_sto_g)" stroke="#4E7C44" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 68,46 C 58,56 58,104 68,114" fill="none" stroke="#4E7C44" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M 52,52 C 42,64 42,96 52,108 C 58,104 60,92 60,80 C 60,68 58,56 52,52 Z" fill="url(#c1_sto_vac)" stroke="#75AAC7" stroke-width="0.95"/>
+    <circle cx="48" cy="80" r="6.5" fill="#5D8A52" opacity="0.8"/>
+    <ellipse cx="56" cy="44" rx="4.5" ry="3.2" fill="#4F7E44"/>
+    <ellipse cx="40" cy="64" rx="4.2" ry="3.0" fill="#4F7E44"/>
+    <ellipse cx="40" cy="96" rx="4.2" ry="3.0" fill="#4F7E44"/>
+    <ellipse cx="56" cy="116" rx="4.5" ry="3.2" fill="#4F7E44"/>
+  </g>
+  <g id="celula_guarda_derecha">
+    <path d="M 81,28 C 114,28 132,52 132,80 C 132,108 114,132 81,132 C 78,124 80,116 86,112 C 95,104 96,56 86,48 C 80,44 78,36 81,28 Z" fill="url(#c1_sto_g)" stroke="#4E7C44" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 92,46 C 102,56 102,104 92,114" fill="none" stroke="#4E7C44" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M 108,52 C 118,64 118,96 108,108 C 102,104 100,92 100,80 C 100,68 102,56 108,52 Z" fill="url(#c1_sto_vac)" stroke="#75AAC7" stroke-width="0.95"/>
+    <circle cx="112" cy="80" r="6.5" fill="#5D8A52" opacity="0.8"/>
+    <ellipse cx="104" cy="44" rx="4.5" ry="3.2" fill="#4F7E44"/>
+    <ellipse cx="120" cy="64" rx="4.2" ry="3.0" fill="#4F7E44"/>
+    <ellipse cx="120" cy="96" rx="4.2" ry="3.0" fill="#4F7E44"/>
+    <ellipse cx="104" cy="116" rx="4.5" ry="3.2" fill="#4F7E44"/>
+  </g>
+</svg>

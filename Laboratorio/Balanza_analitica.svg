@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c5_bal_gl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EEF7FD"/>
+      <stop offset="100%" stop-color="#D2E6F5"/>
+    </linearGradient>
+  </defs>
+  <g id="camara_vidrio">
+    <rect x="34" y="24" width="92" height="72" rx="5" fill="url(#c5_bal_gl)" stroke="#7290AE" stroke-width="1.35"/>
+    <line x1="46" y1="30" x2="46" y2="90" stroke="#FFFFFF" stroke-width="3.0" stroke-linecap="round" opacity="0.65"/>
+    <rect x="52" y="78" width="56" height="6" rx="3" fill="#9EB2C6" stroke="#627890" stroke-width="1.15"/>
+    <rect x="74" y="84" width="12" height="12" fill="#869CB2" stroke="#627890" stroke-width="1.0"/>
+  </g>
+  <g id="base_digital">
+    <path d="M 24,96 L 136,96 L 142,134 C 142,138 138,140 134,140 L 26,140 C 22,140 18,138 18,134 Z" fill="#E4ECF4" stroke="#6C849E" stroke-width="1.4" stroke-linejoin="round"/>
+    <rect x="38" y="106" width="58" height="22" rx="4" fill="#324B64" stroke="#536C88" stroke-width="1.1"/>
+    <line x1="46" y1="117" x2="86" y2="117" stroke="#98E6C8" stroke-width="3.0" stroke-dasharray="10 4" stroke-linecap="round"/>
+    <circle cx="112" cy="117" r="5" fill="#88BCE4" stroke="#5382B0" stroke-width="1.05"/>
+    <circle cx="126" cy="117" r="5" fill="#F2A8AE" stroke="#B6626E" stroke-width="1.05"/>
+  </g>
+</svg>

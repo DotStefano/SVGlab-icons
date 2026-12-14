@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c12_wrn_bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2B8"/><stop offset="100%" stop-color="#EBBA4A"/>
+    </linearGradient>
+  </defs>
+  <g id="triangulo_alerta">
+    <path d="M 80,22 L 138,128 C 141,134 137,138 130,138 L 30,138 C 23,138 19,134 22,128 Z" fill="url(#c12_wrn_bg)" stroke="#B6821E" stroke-width="1.8" stroke-linejoin="round"/>
+    <line x1="80" y1="60" x2="80" y2="98" stroke="#6E4C10" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="80" cy="118" r="5.5" fill="#6E4C10"/>
+  </g>
+</svg>

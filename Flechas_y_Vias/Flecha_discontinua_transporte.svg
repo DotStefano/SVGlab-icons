@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="flecha_indirecta">
+    <line x1="20" y1="80" x2="118" y2="80" stroke="#6484A6" stroke-width="6.5" stroke-dasharray="12 10" stroke-linecap="round"/>
+    <polygon points="142,80 112,64 118,80 112,96" fill="#6484A6"/>
+  </g>
+</svg>

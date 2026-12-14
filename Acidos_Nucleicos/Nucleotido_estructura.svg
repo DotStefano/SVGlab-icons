@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c3_nt_p" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFF2B8"/><stop offset="100%" stop-color="#E2A83B"/>
+    </radialGradient>
+    <linearGradient id="c3_nt_s" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4ECFC"/><stop offset="100%" stop-color="#7BB4E0"/>
+    </linearGradient>
+    <linearGradient id="c3_nt_b" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D0E2"/><stop offset="100%" stop-color="#C47DA4"/>
+    </linearGradient>
+  </defs>
+  <g id="enlaces_nucleotido" stroke="#6C7F99" stroke-width="3.0" stroke-linecap="round">
+    <line x1="42" y1="62" x2="62" y2="78"/>
+    <line x1="94" y1="78" x2="110" y2="68"/>
+  </g>
+  <g id="grupo_fosfato">
+    <circle cx="32" cy="54" r="16" fill="url(#c3_nt_p)" stroke="#B58020" stroke-width="1.35"/>
+    <circle cx="27" cy="49" r="4.2" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <g id="azucar_pentosa">
+    <polygon points="78,62 102,80 93,108 63,108 54,80" fill="url(#c3_nt_s)" stroke="#4C82B0" stroke-width="1.35" stroke-linejoin="round"/>
+    <circle cx="78" cy="65" r="4.0" fill="#E89A96" stroke="#B65E5C" stroke-width="0.9"/>
+  </g>
+  <g id="base_nitrogenada">
+    <rect x="106" y="46" width="36" height="44" rx="9" fill="url(#c3_nt_b)" stroke="#9A547A" stroke-width="1.35"/>
+    <line x1="114" y1="56" x2="134" y2="56" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.4"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c11_me_c" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FCEBB6"/><stop offset="100%" stop-color="#DC9834"/>
+    </radialGradient>
+  </defs>
+  <g id="coordinacion_quelato" fill="none" stroke="#53988C" stroke-width="2.6" stroke-dasharray="4 3">
+    <line x1="80" y1="80" x2="44" y2="44"/><line x1="80" y1="80" x2="116" y2="44"/>
+    <line x1="80" y1="80" x2="44" y2="116"/><line x1="80" y1="80" x2="116" y2="116"/>
+  </g>
+  <g id="brazos_quelantes" fill="none" stroke="#68AEA2" stroke-width="4.2" stroke-linecap="round">
+    <path d="M 44,44 C 24,62 24,98 44,116"/>
+    <path d="M 116,44 C 136,62 136,98 116,116"/>
+  </g>
+  <g id="ion_y_donadores">
+    <circle cx="44" cy="44" r="10" fill="#A6DFD2" stroke="#448676" stroke-width="1.25"/>
+    <circle cx="116" cy="44" r="10" fill="#A6DFD2" stroke="#448676" stroke-width="1.25"/>
+    <circle cx="44" cy="116" r="10" fill="#A6DFD2" stroke="#448676" stroke-width="1.25"/>
+    <circle cx="116" cy="116" r="10" fill="#A6DFD2" stroke="#448676" stroke-width="1.25"/>
+    <circle cx="80" cy="80" r="18" fill="url(#c11_me_c)" stroke="#A66E18" stroke-width="1.4"/>
+    <circle cx="74" cy="74" r="4.8" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c4_pan_bg" x1="15%" y1="20%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#FCECC2"/>
+      <stop offset="65%" stop-color="#EFC574"/>
+      <stop offset="100%" stop-color="#D49E48"/>
+    </linearGradient>
+  </defs>
+  <g id="lobulos_pancreas">
+    <circle cx="36" cy="98" r="16" fill="url(#c4_pan_bg)" stroke="#B6822E" stroke-width="1.2"/>
+    <circle cx="48" cy="86" r="15" fill="url(#c4_pan_bg)" stroke="#B6822E" stroke-width="1.2"/>
+    <circle cx="52" cy="108" r="14" fill="url(#c4_pan_bg)" stroke="#B6822E" stroke-width="1.2"/>
+    <circle cx="66" cy="94" r="15" fill="url(#c4_pan_bg)" stroke="#B6822E" stroke-width="1.2"/>
+    <circle cx="78" cy="82" r="14" fill="url(#c4_pan_bg)" stroke="#B6822E" stroke-width="1.2"/>
+    <circle cx="92" cy="76" r="13" fill="url(#c4_pan_bg)" stroke="#B6822E" stroke-width="1.2"/>
+    <circle cx="106" cy="70" r="12" fill="url(#c4_pan_bg)" stroke="#B6822E" stroke-width="1.2"/>
+    <circle cx="118" cy="64" r="10.5" fill="url(#c4_pan_bg)" stroke="#B6822E" stroke-width="1.2"/>
+    <circle cx="130" cy="58" r="8.5" fill="url(#c4_pan_bg)" stroke="#B6822E" stroke-width="1.2"/>
+    <circle cx="138" cy="54" r="6.5" fill="url(#c4_pan_bg)" stroke="#B6822E" stroke-width="1.2"/>
+  </g>
+  <g id="conducto_pancreatico" fill="none" stroke="#FFF8DC" stroke-width="3.0" stroke-linecap="round">
+    <path d="M 38,102 C 56,96 76,84 96,74 C 110,67 124,60 136,54"/>
+    <path d="M 52,98 L 48,86 M 68,90 L 66,102 M 84,80 L 78,70 M 102,72 L 106,80 M 118,64 L 114,56" stroke-width="1.7" opacity="0.85"/>
+  </g>
+</svg>

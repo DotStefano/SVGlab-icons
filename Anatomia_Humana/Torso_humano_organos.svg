@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c4_tor_bg" x1="25%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#E7F1FA"/>
+      <stop offset="100%" stop-color="#C2D9EE"/>
+    </linearGradient>
+  </defs>
+  <g id="silueta_torso">
+    <path d="M 68,16 L 92,16 L 96,30 C 114,34 128,44 130,66 L 132,144 L 28,144 L 30,66 C 32,44 46,34 64,30 Z" fill="url(#c4_tor_bg)" stroke="#7EA2C4" stroke-width="1.35" stroke-linejoin="round"/>
+  </g>
+  <g id="organos_internos">
+    <path d="M 74,48 C 56,48 48,66 48,84 C 48,92 56,94 74,88 Z" fill="#F2B8B8" stroke="#BC7276" stroke-width="1.1" stroke-linejoin="round"/>
+    <path d="M 86,48 C 104,48 112,66 112,84 C 112,92 104,94 86,88 Z" fill="#F2B8B8" stroke="#BC7276" stroke-width="1.1" stroke-linejoin="round"/>
+    <path d="M 80,68 C 76,62 70,66 72,74 C 74,80 82,86 84,86 C 86,86 92,78 90,70 C 88,64 82,64 80,68 Z" fill="#DC767E" stroke="#A64652" stroke-width="1.05"/>
+    <path d="M 52,96 C 58,92 84,92 92,98 C 86,108 62,114 52,110 Z" fill="#C97E6E" stroke="#965044" stroke-width="1.1" stroke-linejoin="round"/>
+    <path d="M 88,98 C 98,96 106,104 102,114 C 98,122 86,120 82,114 C 86,110 88,104 88,98 Z" fill="#F0B498" stroke="#BA765A" stroke-width="1.05"/>
+    <rect x="56" y="118" width="48" height="20" rx="8" fill="#F4C4B4" stroke="#BE806E" stroke-width="1.05"/>
+    <path d="M 62,126 C 72,122 88,132 98,126" fill="none" stroke="#BE806E" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+</svg>

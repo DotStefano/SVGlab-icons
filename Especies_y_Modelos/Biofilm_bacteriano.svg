@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c6_bf_eps" cx="45%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#E2F4EC" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#9CD0BE" stop-opacity="0.82"/>
+    </radialGradient>
+  </defs>
+  <g id="superficie_sustrato">
+    <rect x="14" y="114" width="132" height="14" rx="5" fill="#DCE5EE" stroke="#9EB0C4" stroke-width="1.25"/>
+  </g>
+  <g id="matriz_EPS">
+    <path d="M 20,114 C 22,66 48,40 80,40 C 112,40 138,66 140,114 Z" fill="url(#c6_bf_eps)" stroke="#589A84" stroke-width="1.4" stroke-linejoin="round"/>
+  </g>
+  <g id="comunidad_bacteriana">
+    <rect x="42" y="88" width="22" height="10" rx="5" transform="rotate(-18 53 93)" fill="#88BBE6" stroke="#4D7CAE" stroke-width="1.05"/>
+    <rect x="74" y="72" width="24" height="10" rx="5" transform="rotate(14 86 77)" fill="#F0A8AE" stroke="#B65E6A" stroke-width="1.05"/>
+    <rect x="96" y="92" width="22" height="10" rx="5" transform="rotate(-10 107 97)" fill="#88BBE6" stroke="#4D7CAE" stroke-width="1.05"/>
+    <circle cx="62" cy="68" r="6.5" fill="#F4CC72" stroke="#BC8D2C" stroke-width="1.05"/>
+    <circle cx="72" cy="100" r="6.5" fill="#F4CC72" stroke="#BC8D2C" stroke-width="1.05"/>
+    <circle cx="106" cy="72" r="6.0" fill="#B8A4E2" stroke="#7A65AE" stroke-width="1.05"/>
+    <circle cx="84" cy="54" r="5.5" fill="#92CEB0" stroke="#4A8A6E" stroke-width="1.0"/>
+    <circle cx="48" cy="104" r="5.5" fill="#F0A8AE" stroke="#B65E6A" stroke-width="1.0"/>
+  </g>
+</svg>

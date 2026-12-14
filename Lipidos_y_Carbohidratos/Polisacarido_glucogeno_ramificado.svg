@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c10_gly_u" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#D8EEFC"/><stop offset="100%" stop-color="#7AB2DE"/>
+    </radialGradient>
+  </defs>
+  <g id="enlaces_ramificacion" fill="none" stroke="#5A8AB8" stroke-width="2.4" stroke-linecap="round">
+    <line x1="24" y1="96" x2="140" y2="96"/>
+    <path d="M 72,96 L 72,70 L 92,54 L 114,44"/>
+    <path d="M 48,96 L 48,70 L 34,48"/>
+  </g>
+  <g id="unidades_glucosa">
+    <polygon points="33.1,90.8 33.1,101.2 24.0,106.5 14.9,101.2 14.9,90.8 24.0,85.5" fill="url(#c10_gly_u)" stroke="#487AA8" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="57.1,90.8 57.1,101.2 48.0,106.5 38.9,101.2 38.9,90.8 48.0,85.5" fill="url(#c10_gly_u)" stroke="#487AA8" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="81.1,90.8 81.1,101.2 72.0,106.5 62.9,101.2 62.9,90.8 72.0,85.5" fill="url(#c10_gly_u)" stroke="#487AA8" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="105.1,90.8 105.1,101.2 96.0,106.5 86.9,101.2 86.9,90.8 96.0,85.5" fill="url(#c10_gly_u)" stroke="#487AA8" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="129.1,90.8 129.1,101.2 120.0,106.5 110.9,101.2 110.9,90.8 120.0,85.5" fill="url(#c10_gly_u)" stroke="#487AA8" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="149.1,90.8 149.1,101.2 140.0,106.5 130.9,101.2 130.9,90.8 140.0,85.5" fill="url(#c10_gly_u)" stroke="#487AA8" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="81.1,64.8 81.1,75.2 72.0,80.5 62.9,75.2 62.9,64.8 72.0,59.5" fill="url(#c10_gly_u)" stroke="#487AA8" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="101.1,48.8 101.1,59.2 92.0,64.5 82.9,59.2 82.9,48.8 92.0,43.5" fill="url(#c10_gly_u)" stroke="#487AA8" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="123.1,38.8 123.1,49.2 114.0,54.5 104.9,49.2 104.9,38.8 114.0,33.5" fill="url(#c10_gly_u)" stroke="#487AA8" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="57.1,64.8 57.1,75.2 48.0,80.5 38.9,75.2 38.9,64.8 48.0,59.5" fill="url(#c10_gly_u)" stroke="#487AA8" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="43.1,42.8 43.1,53.2 34.0,58.5 24.9,53.2 24.9,42.8 34.0,37.5" fill="url(#c10_gly_u)" stroke="#487AA8" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+</svg>

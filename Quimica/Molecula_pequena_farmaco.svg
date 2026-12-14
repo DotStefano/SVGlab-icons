@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="estructura_farmaco" fill="none" stroke="#536E92" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="52.0,62.0 72.8,74.0 72.8,98.0 52.0,110.0 31.2,98.0 31.2,74.0" fill="#EBF4FC"/>
+    <polygon points="94.0,38.0 114.8,50.0 114.8,74.0 94.0,86.0 73.2,74.0 73.2,50.0" fill="#EBF7F2"/>
+    <line x1="52" y1="62" x2="52" y2="40"/>
+    <line x1="115" y1="74" x2="136" y2="86"/>
+    <line x1="136" y1="86" x2="136" y2="110"/>
+    <line x1="31" y1="98" x2="16" y2="108"/>
+  </g>
+  <g id="heteroatomos">
+    <circle cx="52" cy="36" r="7.5" fill="#F29EA8" stroke="#B0505C" stroke-width="1.15"/>
+    <circle cx="73" cy="74" r="7.5" fill="#82BCE6" stroke="#467CA8" stroke-width="1.15"/>
+    <circle cx="136" cy="86" r="7.5" fill="#82C284" stroke="#48844A" stroke-width="1.15"/>
+    <circle cx="136" cy="112" r="6.5" fill="#F6D07C" stroke="#BC8E28" stroke-width="1.1"/>
+    <circle cx="16" cy="108" r="6.5" fill="#C4B0E8" stroke="#7A62AE" stroke-width="1.1"/>
+  </g>
+</svg>

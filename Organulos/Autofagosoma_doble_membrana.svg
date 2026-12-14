@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c8_aut_bg" cx="40%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#EBF7F2"/>
+      <stop offset="100%" stop-color="#B8DFD2"/>
+    </radialGradient>
+  </defs>
+  <g id="doble_membrana_autofagosoma">
+    <circle cx="80" cy="80" r="56" fill="url(#c8_aut_bg)" stroke="#4E8E7A" stroke-width="2.4"/>
+    <circle cx="80" cy="80" r="46" fill="#F6FCFA" stroke="#6EB09C" stroke-width="2.0"/>
+  </g>
+  <g id="organulos_secuestrados">
+    <ellipse cx="66" cy="70" rx="18" ry="10" transform="rotate(-24 66 70)" fill="#F2B49A" stroke="#BA6E54" stroke-width="1.2"/>
+    <path d="M 54,74 C 60,66 66,74 72,66 C 75,64 78,68 78,68" fill="none" stroke="#BA6E54" stroke-width="1.15" stroke-linecap="round"/>
+    <circle cx="98" cy="76" r="11" fill="#D4C6F2" stroke="#7E6AB5" stroke-width="1.15"/>
+    <circle cx="82" cy="102" r="9.5" fill="#F6D48A" stroke="#BC8E32" stroke-width="1.1"/>
+    <circle cx="58" cy="98" r="5.5" fill="#9CC4E8" stroke="#5382B0" stroke-width="1.0"/>
+  </g>
+</svg>

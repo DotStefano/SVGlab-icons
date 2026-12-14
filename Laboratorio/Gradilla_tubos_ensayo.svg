@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c5_rk_f" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4E2EE"/>
+      <stop offset="100%" stop-color="#A8BDD2"/>
+    </linearGradient>
+  </defs>
+  <g id="gradilla_posterior">
+    <rect x="20" y="64" width="120" height="8" rx="3" fill="#B8CBE0" stroke="#728CA8" stroke-width="1.2"/>
+  </g>
+  <g id="tubos_ensayo">
+    <path d="M 32,26 L 48,26 L 48,116 C 48,122 44,126 40,126 C 36,126 32,122 32,116 Z" fill="#F2F8FC" stroke="#7896B4" stroke-width="1.25"/>
+    <path d="M 33,68 L 47,68 L 47,116 C 47,121 44,125 40,125 C 36,125 33,121 33,116 Z" fill="#8CC2E8" opacity="0.88"/>
+    <line x1="31" y1="26" x2="49" y2="26" stroke="#7896B4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="36" y1="34" x2="36" y2="112" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 58,26 L 74,26 L 74,116 C 74,122 70,126 66,126 C 62,126 58,122 58,116 Z" fill="#F2F8FC" stroke="#7896B4" stroke-width="1.25"/>
+    <path d="M 59,68 L 73,68 L 73,116 C 73,121 70,125 66,125 C 62,125 59,121 59,116 Z" fill="#F0A4AE" opacity="0.88"/>
+    <line x1="57" y1="26" x2="75" y2="26" stroke="#7896B4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="62" y1="34" x2="62" y2="112" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 86,26 L 102,26 L 102,116 C 102,122 98,126 94,126 C 90,126 86,122 86,116 Z" fill="#F2F8FC" stroke="#7896B4" stroke-width="1.25"/>
+    <path d="M 87,68 L 101,68 L 101,116 C 101,121 98,125 94,125 C 90,125 87,121 87,116 Z" fill="#92CEB8" opacity="0.88"/>
+    <line x1="85" y1="26" x2="103" y2="26" stroke="#7896B4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="90" y1="34" x2="90" y2="112" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 112,26 L 128,26 L 128,116 C 128,122 124,126 120,126 C 116,126 112,122 112,116 Z" fill="#F2F8FC" stroke="#7896B4" stroke-width="1.25"/>
+    <path d="M 113,68 L 127,68 L 127,116 C 127,121 124,125 120,125 C 116,125 113,121 113,116 Z" fill="#F6D07C" opacity="0.88"/>
+    <line x1="111" y1="26" x2="129" y2="26" stroke="#7896B4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="116" y1="34" x2="116" y2="112" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <g id="gradilla_frontal">
+    <rect x="18" y="68" width="124" height="10" rx="3" fill="url(#c5_rk_f)" stroke="#68829E" stroke-width="1.3"/>
+    <rect x="18" y="124" width="124" height="12" rx="3" fill="url(#c5_rk_f)" stroke="#68829E" stroke-width="1.3"/>
+    <rect x="22" y="78" width="7" height="46" fill="#B6C8DC" stroke="#68829E" stroke-width="1.2"/>
+    <rect x="131" y="78" width="7" height="46" fill="#B6C8DC" stroke="#68829E" stroke-width="1.2"/>
+  </g>
+</svg>

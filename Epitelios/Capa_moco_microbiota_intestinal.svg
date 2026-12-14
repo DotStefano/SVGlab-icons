@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="capas_mucina">
+    <rect x="16" y="24" width="128" height="32" rx="6" fill="#E6F7EE" opacity="0.78"/>
+    <rect x="16" y="56" width="128" height="22" fill="#CBEBD9" opacity="0.82"/>
+  </g>
+  <g id="microbiota_comensal">
+    <rect x="28" y="34" width="18" height="7.5" rx="3.7" transform="rotate(-14 37 37)" fill="#88BBE6" stroke="#4D7CAE" stroke-width="1.0"/>
+    <rect x="68" y="30" width="18" height="7.5" rx="3.7" transform="rotate(12 77 34)" fill="#F0A8AE" stroke="#B65E6A" stroke-width="1.0"/>
+    <rect x="108" y="36" width="18" height="7.5" rx="3.7" transform="rotate(-8 117 40)" fill="#A694DC" stroke="#6E5AA6" stroke-width="1.0"/>
+    <circle cx="56" cy="46" r="4.5" fill="#F4CC72" stroke="#BC8D2C" stroke-width="0.95"/>
+    <circle cx="96" cy="44" r="4.5" fill="#88BE7E" stroke="#487A42" stroke-width="0.95"/>
+  </g>
+  <g id="epitelio_intestinal">
+    <rect x="18" y="78" width="24" height="44" rx="5" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.2"/><ellipse cx="30" cy="104" rx="5.5" ry="8" fill="#9E6278"/>
+    <rect x="42" y="78" width="24" height="44" rx="5" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.2"/><ellipse cx="54" cy="104" rx="5.5" ry="8" fill="#9E6278"/>
+    <rect x="66" y="78" width="26" height="44" rx="5" fill="#92C68A" stroke="#4D8046" stroke-width="1.2"/><circle cx="79" cy="92" r="5" fill="#E3F5DE"/>
+    <rect x="92" y="78" width="24" height="44" rx="5" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.2"/><ellipse cx="104" cy="104" rx="5.5" ry="8" fill="#9E6278"/>
+    <rect x="116" y="78" width="26" height="44" rx="5" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.2"/><ellipse cx="129" cy="104" rx="5.5" ry="8" fill="#9E6278"/>
+    <rect x="16" y="122" width="128" height="9" rx="3" fill="#DDE6F0" stroke="#9EB2C8" stroke-width="1.1"/>
+  </g>
+</svg>

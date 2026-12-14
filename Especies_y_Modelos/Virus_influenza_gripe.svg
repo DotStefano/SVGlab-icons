@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c6_flu_bg" cx="40%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#E8F6F2"/>
+      <stop offset="100%" stop-color="#B0D9CE"/>
+    </radialGradient>
+  </defs>
+  <g id="hemaglutinina_neuraminidasa">
+    <line x1="124.0" y1="80.0" x2="135.0" y2="80.0" stroke="#5C94C2" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="120.7" y1="96.8" x2="130.8" y2="101.0" stroke="#C88464" stroke-width="2.0"/><rect x="127.6" y="97.8" width="6.4" height="6.4" rx="1.6" fill="#F0B88A" stroke="#B67248" stroke-width="0.9"/>
+    <line x1="111.1" y1="111.1" x2="118.9" y2="118.9" stroke="#5C94C2" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="96.8" y1="120.7" x2="101.0" y2="130.8" stroke="#C88464" stroke-width="2.0"/><rect x="97.8" y="127.6" width="6.4" height="6.4" rx="1.6" fill="#F0B88A" stroke="#B67248" stroke-width="0.9"/>
+    <line x1="80.0" y1="124.0" x2="80.0" y2="135.0" stroke="#5C94C2" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="63.2" y1="120.7" x2="59.0" y2="130.8" stroke="#C88464" stroke-width="2.0"/><rect x="55.8" y="127.6" width="6.4" height="6.4" rx="1.6" fill="#F0B88A" stroke="#B67248" stroke-width="0.9"/>
+    <line x1="48.9" y1="111.1" x2="41.1" y2="118.9" stroke="#5C94C2" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="39.3" y1="96.8" x2="29.2" y2="101.0" stroke="#C88464" stroke-width="2.0"/><rect x="26.0" y="97.8" width="6.4" height="6.4" rx="1.6" fill="#F0B88A" stroke="#B67248" stroke-width="0.9"/>
+    <line x1="36.0" y1="80.0" x2="25.0" y2="80.0" stroke="#5C94C2" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="39.3" y1="63.2" x2="29.2" y2="59.0" stroke="#C88464" stroke-width="2.0"/><rect x="26.0" y="55.8" width="6.4" height="6.4" rx="1.6" fill="#F0B88A" stroke="#B67248" stroke-width="0.9"/>
+    <line x1="48.9" y1="48.9" x2="41.1" y2="41.1" stroke="#5C94C2" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="63.2" y1="39.3" x2="59.0" y2="29.2" stroke="#C88464" stroke-width="2.0"/><rect x="55.8" y="26.0" width="6.4" height="6.4" rx="1.6" fill="#F0B88A" stroke="#B67248" stroke-width="0.9"/>
+    <line x1="80.0" y1="36.0" x2="80.0" y2="25.0" stroke="#5C94C2" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="96.8" y1="39.3" x2="101.0" y2="29.2" stroke="#C88464" stroke-width="2.0"/><rect x="97.8" y="26.0" width="6.4" height="6.4" rx="1.6" fill="#F0B88A" stroke="#B67248" stroke-width="0.9"/>
+    <line x1="111.1" y1="48.9" x2="118.9" y2="41.1" stroke="#5C94C2" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="120.7" y1="63.2" x2="130.8" y2="59.0" stroke="#C88464" stroke-width="2.0"/><rect x="127.6" y="55.8" width="6.4" height="6.4" rx="1.6" fill="#F0B88A" stroke="#B67248" stroke-width="0.9"/>
+  </g>
+  <g id="envoltura_influenza">
+    <circle cx="80" cy="80" r="44" fill="url(#c6_flu_bg)" stroke="#4E8E7E" stroke-width="2.8"/>
+    <circle cx="80" cy="80" r="36" fill="#F8FCFB" stroke="#85BEB0" stroke-width="1.15"/>
+  </g>
+  <g id="ocho_segmentos_ARN">
+    <rect x="56.0" y="64" width="4.2" height="28" rx="2.1" fill="#8C74BC" stroke="#624C92" stroke-width="0.8"/><rect x="62.5" y="69" width="4.2" height="24" rx="2.1" fill="#8C74BC" stroke="#624C92" stroke-width="0.8"/><rect x="69.0" y="64" width="4.2" height="20" rx="2.1" fill="#8C74BC" stroke="#624C92" stroke-width="0.8"/><rect x="75.5" y="69" width="4.2" height="28" rx="2.1" fill="#8C74BC" stroke="#624C92" stroke-width="0.8"/><rect x="82.0" y="64" width="4.2" height="24" rx="2.1" fill="#8C74BC" stroke="#624C92" stroke-width="0.8"/><rect x="88.5" y="69" width="4.2" height="20" rx="2.1" fill="#8C74BC" stroke="#624C92" stroke-width="0.8"/><rect x="95.0" y="64" width="4.2" height="28" rx="2.1" fill="#8C74BC" stroke="#624C92" stroke-width="0.8"/><rect x="101.5" y="69" width="4.2" height="24" rx="2.1" fill="#8C74BC" stroke="#624C92" stroke-width="0.8"/>
+  </g>
+</svg>

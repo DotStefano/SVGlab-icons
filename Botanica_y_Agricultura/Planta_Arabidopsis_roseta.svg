@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c14_ar_lf" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#CBE8C0"/><stop offset="100%" stop-color="#6EA664"/>
+    </radialGradient>
+  </defs>
+  <g id="tallos_florales_silicuas" fill="none" stroke="#629858" stroke-width="2.6" stroke-linecap="round">
+    <path d="M 80,104 L 80,26"/>
+    <path d="M 80,82 C 66,68 58,52 54,36"/>
+    <path d="M 80,76 C 94,62 102,48 106,32"/>
+    <path d="M 80,58 L 94,46 M 80,46 L 68,36"/>
+  </g>
+  <g id="flores_blancas">
+    <circle cx="80" cy="24" r="5.5" fill="#FFFFFF" stroke="#85A87E" stroke-width="1.0"/><circle cx="80" cy="24" r="2.0" fill="#F2CB64"/>
+    <circle cx="54" cy="34" r="4.8" fill="#FFFFFF" stroke="#85A87E" stroke-width="1.0"/><circle cx="54" cy="34" r="1.8" fill="#F2CB64"/>
+    <circle cx="106" cy="30" r="4.8" fill="#FFFFFF" stroke="#85A87E" stroke-width="1.0"/><circle cx="106" cy="30" r="1.8" fill="#F2CB64"/>
+  </g>
+  <g id="roseta_basal">
+    <ellipse cx="46" cy="112" rx="26" ry="11" transform="rotate(-14 46 112)" fill="url(#c14_ar_lf)" stroke="#487A40" stroke-width="1.25"/>
+    <ellipse cx="114" cy="112" rx="26" ry="11" transform="rotate(14 114 112)" fill="url(#c14_ar_lf)" stroke="#487A40" stroke-width="1.25"/>
+    <ellipse cx="58" cy="126" rx="22" ry="10" transform="rotate(24 58 126)" fill="url(#c14_ar_lf)" stroke="#487A40" stroke-width="1.25"/>
+    <ellipse cx="102" cy="126" rx="22" ry="10" transform="rotate(-24 102 126)" fill="url(#c14_ar_lf)" stroke="#487A40" stroke-width="1.25"/>
+    <ellipse cx="80" cy="116" rx="14" ry="18" fill="url(#c14_ar_lf)" stroke="#487A40" stroke-width="1.25"/>
+  </g>
+</svg>

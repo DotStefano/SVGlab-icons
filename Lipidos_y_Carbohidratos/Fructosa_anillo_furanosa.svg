@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c10_fru_bg" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#FCE8D4"/><stop offset="100%" stop-color="#EBA474"/>
+    </radialGradient>
+  </defs>
+  <g id="anillo_furanosa">
+    <polygon points="80,40 122,70 106,118 54,118 38,70" fill="url(#c10_fru_bg)" stroke="#B56A3A" stroke-width="2.0" stroke-linejoin="round"/>
+    <circle cx="80" cy="40" r="8.5" fill="#F29EA8" stroke="#B0505C" stroke-width="1.2"/>
+    <line x1="38" y1="70" x2="24" y2="62" stroke="#B56A3A" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="20" cy="60" r="5.5" fill="#88BBE6" stroke="#4D7CAE" stroke-width="1.0"/>
+    <line x1="122" y1="70" x2="136" y2="62" stroke="#B56A3A" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="140" cy="60" r="5.5" fill="#88BBE6" stroke="#4D7CAE" stroke-width="1.0"/>
+  </g>
+</svg>

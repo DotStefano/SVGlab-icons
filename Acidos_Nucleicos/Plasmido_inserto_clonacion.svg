@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c3_pls_ins" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F29E96"/><stop offset="100%" stop-color="#D46E6A"/>
+    </linearGradient>
+  </defs>
+  <g id="esqueleto_vector" fill="none">
+    <circle cx="80" cy="80" r="46" stroke="#9EB4CC" stroke-width="7.5"/>
+    <circle cx="80" cy="80" r="46" stroke="#DCE6F2" stroke-width="1.8" opacity="0.7"/>
+  </g>
+  <g id="elementos_funcionales" fill="none" stroke-linecap="round">
+    <path d="M 80,34 A 46,46 0 0,1 124,68" stroke="url(#c3_pls_ins)" stroke-width="10.5"/>
+    <path d="M 118,106 A 46,46 0 0,1 66,124" stroke="#76BA9E" stroke-width="10.5"/>
+    <path d="M 42,106 A 46,46 0 0,1 40,56" stroke="#A896DC" stroke-width="10.5"/>
+    <path d="M 52,43 A 46,46 0 0,1 70,35" stroke="#F0C666" stroke-width="10.5"/>
+  </g>
+  <g id="sitios_restriccion">
+    <line x1="78" y1="26" x2="78" y2="42" stroke="#536884" stroke-width="1.8"/>
+    <line x1="118" y1="68" x2="132" y2="66" stroke="#536884" stroke-width="1.8"/>
+  </g>
+</svg>

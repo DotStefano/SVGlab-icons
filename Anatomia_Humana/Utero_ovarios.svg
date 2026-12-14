@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c4_ut_bg" cx="40%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#FAD4DC"/>
+      <stop offset="68%" stop-color="#E58FA4"/>
+      <stop offset="100%" stop-color="#C2647C"/>
+    </radialGradient>
+    <radialGradient id="c4_ov_bg" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FCE8C8"/>
+      <stop offset="100%" stop-color="#E2AC6C"/>
+    </radialGradient>
+  </defs>
+  <g id="trompas_falopio" fill="none" stroke="#D27A90" stroke-width="6.5" stroke-linecap="round">
+    <path d="M 58,48 C 40,40 22,48 22,68"/>
+    <path d="M 102,48 C 120,40 138,48 138,68"/>
+  </g>
+  <g id="ovarios">
+    <ellipse cx="32" cy="78" rx="12" ry="8.5" transform="rotate(-18 32 78)" fill="url(#c4_ov_bg)" stroke="#B67C3E" stroke-width="1.25"/>
+    <ellipse cx="128" cy="78" rx="12" ry="8.5" transform="rotate(18 128 78)" fill="url(#c4_ov_bg)" stroke="#B67C3E" stroke-width="1.25"/>
+    <circle cx="29" cy="77" r="2.2" fill="#FFF7E4" opacity="0.7"/>
+    <circle cx="131" cy="77" r="2.2" fill="#FFF7E4" opacity="0.7"/>
+  </g>
+  <g id="cuerpo_uterino">
+    <path d="M 56,46 C 66,34 94,34 104,46 C 110,58 102,84 92,98 L 90,136 C 86,140 74,140 70,136 L 68,98 C 58,84 50,58 56,46 Z" fill="url(#c4_ut_bg)" stroke="#9E4860" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 66,54 C 72,48 88,48 94,54 C 94,68 86,84 80,92 C 74,84 66,68 66,54 Z" fill="#FBE8EC" stroke="#B8687E" stroke-width="1.1" opacity="0.82"/>
+  </g>
+</svg>

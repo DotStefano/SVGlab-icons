@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c11_o2_a" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FCE0E0"/><stop offset="68%" stop-color="#E67A82"/><stop offset="100%" stop-color="#BA4854"/>
+    </radialGradient>
+  </defs>
+  <g id="doble_enlace_O2" stroke="#8598AE" stroke-width="4.2">
+    <line x1="54" y1="73" x2="106" y2="73"/>
+    <line x1="54" y1="87" x2="106" y2="87"/>
+  </g>
+  <g id="atomos_O2">
+    <circle cx="52" cy="80" r="26" fill="url(#c11_o2_a)" stroke="#9A3A46" stroke-width="1.4"/>
+    <circle cx="44" cy="72" r="6.8" fill="#FFFFFF" opacity="0.4"/>
+    <circle cx="108" cy="80" r="26" fill="url(#c11_o2_a)" stroke="#9A3A46" stroke-width="1.4"/>
+    <circle cx="100" cy="72" r="6.8" fill="#FFFFFF" opacity="0.4"/>
+  </g>
+</svg>

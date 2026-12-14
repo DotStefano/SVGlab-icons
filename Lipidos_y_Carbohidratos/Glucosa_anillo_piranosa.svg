@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c10_glu_bg" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#E2F2FC"/><stop offset="100%" stop-color="#7EB8E4"/>
+    </radialGradient>
+  </defs>
+  <g id="anillo_glucosa">
+    <polygon points="116.4,61.0 116.4,103.0 80.0,124.0 43.6,103.0 43.6,61.0 80.0,40.0" fill="url(#c10_glu_bg)" stroke="#487EA8" stroke-width="2.0" stroke-linejoin="round"/>
+    <circle cx="101" cy="46" r="8.5" fill="#F29EA8" stroke="#B0505C" stroke-width="1.2"/>
+    <line x1="44" y1="61" x2="32" y2="52" stroke="#487EA8" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="28" cy="49" r="5.5" fill="#F29EA8" stroke="#B0505C" stroke-width="1.0"/>
+    <line x1="116" y1="103" x2="128" y2="112" stroke="#487EA8" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="132" cy="115" r="5.5" fill="#F29EA8" stroke="#B0505C" stroke-width="1.0"/>
+    <line x1="80" y1="124" x2="80" y2="138" stroke="#487EA8" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="80" cy="142" r="5.5" fill="#F29EA8" stroke="#B0505C" stroke-width="1.0"/>
+  </g>
+</svg>

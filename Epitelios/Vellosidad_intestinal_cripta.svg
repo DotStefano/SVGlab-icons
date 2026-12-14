@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c9_vil_bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCE2D6"/><stop offset="100%" stop-color="#E6A696"/>
+    </linearGradient>
+  </defs>
+  <g id="lamina_propia_vellosidad">
+    <path d="M 36,136 L 36,78 C 36,42 54,28 80,28 C 106,28 124,42 124,78 L 124,136 Z" fill="#FBECE4" stroke="#C89480" stroke-width="1.2"/>
+    <path d="M 74,134 L 74,56 C 74,48 86,48 86,56 L 86,134" fill="none" stroke="#8AC496" stroke-width="5.0" stroke-linecap="round"/>
+    <path d="M 60,134 L 62,62 C 64,44 96,44 98,62 L 100,134" fill="none" stroke="#DF767E" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g id="enterocitos_y_caliciformes">
+    <circle cx="36" cy="126" r="11" fill="#F4C2A8" stroke="#BA745A" stroke-width="1.15"/><circle cx="36" cy="126" r="3.4" fill="#8C4E64" opacity="0.72"/>    <circle cx="36" cy="104" r="11" fill="#F4C2A8" stroke="#BA745A" stroke-width="1.15"/><circle cx="36" cy="104" r="3.4" fill="#8C4E64" opacity="0.72"/>    <circle cx="38" cy="82" r="11" fill="#F4C2A8" stroke="#BA745A" stroke-width="1.15"/><circle cx="38" cy="82" r="3.4" fill="#8C4E64" opacity="0.72"/>    <circle cx="44" cy="60" r="11" fill="#92C68A" stroke="#4D8046" stroke-width="1.15"/><circle cx="44" cy="60" r="3.4" fill="#8C4E64" opacity="0.72"/>    <circle cx="56" cy="40" r="11" fill="#F4C2A8" stroke="#BA745A" stroke-width="1.15"/><circle cx="56" cy="40" r="3.4" fill="#8C4E64" opacity="0.72"/>    <circle cx="80" cy="30" r="11" fill="#F4C2A8" stroke="#BA745A" stroke-width="1.15"/><circle cx="80" cy="30" r="3.4" fill="#8C4E64" opacity="0.72"/>    <circle cx="104" cy="40" r="11" fill="#F4C2A8" stroke="#BA745A" stroke-width="1.15"/><circle cx="104" cy="40" r="3.4" fill="#8C4E64" opacity="0.72"/>    <circle cx="116" cy="60" r="11" fill="#92C68A" stroke="#4D8046" stroke-width="1.15"/><circle cx="116" cy="60" r="3.4" fill="#8C4E64" opacity="0.72"/>    <circle cx="122" cy="82" r="11" fill="#F4C2A8" stroke="#BA745A" stroke-width="1.15"/><circle cx="122" cy="82" r="3.4" fill="#8C4E64" opacity="0.72"/>    <circle cx="124" cy="104" r="11" fill="#F4C2A8" stroke="#BA745A" stroke-width="1.15"/><circle cx="124" cy="104" r="3.4" fill="#8C4E64" opacity="0.72"/>    <circle cx="124" cy="126" r="11" fill="#F4C2A8" stroke="#BA745A" stroke-width="1.15"/><circle cx="124" cy="126" r="3.4" fill="#8C4E64" opacity="0.72"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="flecha_bifurcada">
+    <path d="M 20,80 L 66,80 C 82,80 90,46 118,46" fill="none" stroke="#537AA6" stroke-width="6.8" stroke-linecap="round"/>
+    <path d="M 66,80 C 82,80 90,114 118,114" fill="none" stroke="#537AA6" stroke-width="6.8" stroke-linecap="round"/>
+    <polygon points="140,46 114,34 118,46 114,58" fill="#537AA6"/>
+    <polygon points="140,114 114,102 118,114 114,126" fill="#537AA6"/>
+  </g>
+</svg>

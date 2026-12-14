@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c9_ac_bg" cx="38%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#EAE0FA"/><stop offset="100%" stop-color="#B096D8"/>
+    </radialGradient>
+  </defs>
+  <g id="acino_roseta">
+    <path d="M 98.0,80.0 L 134.0,80.0 A 54,54 0 0,1 118.2,118.2 L 92.7,92.7 A 18,18 0 0,0 98.0,80.0 Z" fill="url(#c9_ac_bg)" stroke="#725AA4" stroke-width="1.25"/>
+    <circle cx="117.0" cy="95.3" r="6.5" fill="#6F509E"/>
+    <path d="M 92.7,92.7 L 118.2,118.2 A 54,54 0 0,1 80.0,134.0 L 80.0,98.0 A 18,18 0 0,0 92.7,92.7 Z" fill="url(#c9_ac_bg)" stroke="#725AA4" stroke-width="1.25"/>
+    <circle cx="95.3" cy="117.0" r="6.5" fill="#6F509E"/>
+    <path d="M 80.0,98.0 L 80.0,134.0 A 54,54 0 0,1 41.8,118.2 L 67.3,92.7 A 18,18 0 0,0 80.0,98.0 Z" fill="url(#c9_ac_bg)" stroke="#725AA4" stroke-width="1.25"/>
+    <circle cx="64.7" cy="117.0" r="6.5" fill="#6F509E"/>
+    <path d="M 67.3,92.7 L 41.8,118.2 A 54,54 0 0,1 26.0,80.0 L 62.0,80.0 A 18,18 0 0,0 67.3,92.7 Z" fill="url(#c9_ac_bg)" stroke="#725AA4" stroke-width="1.25"/>
+    <circle cx="43.0" cy="95.3" r="6.5" fill="#6F509E"/>
+    <path d="M 62.0,80.0 L 26.0,80.0 A 54,54 0 0,1 41.8,41.8 L 67.3,67.3 A 18,18 0 0,0 62.0,80.0 Z" fill="url(#c9_ac_bg)" stroke="#725AA4" stroke-width="1.25"/>
+    <circle cx="43.0" cy="64.7" r="6.5" fill="#6F509E"/>
+    <path d="M 67.3,67.3 L 41.8,41.8 A 54,54 0 0,1 80.0,26.0 L 80.0,62.0 A 18,18 0 0,0 67.3,67.3 Z" fill="url(#c9_ac_bg)" stroke="#725AA4" stroke-width="1.25"/>
+    <circle cx="64.7" cy="43.0" r="6.5" fill="#6F509E"/>
+    <path d="M 80.0,62.0 L 80.0,26.0 A 54,54 0 0,1 118.2,41.8 L 92.7,67.3 A 18,18 0 0,0 80.0,62.0 Z" fill="url(#c9_ac_bg)" stroke="#725AA4" stroke-width="1.25"/>
+    <circle cx="95.3" cy="43.0" r="6.5" fill="#6F509E"/>
+    <path d="M 92.7,67.3 L 118.2,41.8 A 54,54 0 0,1 134.0,80.0 L 98.0,80.0 A 18,18 0 0,0 92.7,67.3 Z" fill="url(#c9_ac_bg)" stroke="#725AA4" stroke-width="1.25"/>
+    <circle cx="117.0" cy="64.7" r="6.5" fill="#6F509E"/>
+    <circle cx="80" cy="80" r="18" fill="#FAF7FE" stroke="#8C74BC" stroke-width="1.15"/>
+    <circle cx="76" cy="77" r="2.8" fill="#76BCA8"/><circle cx="85" cy="82" r="2.8" fill="#76BCA8"/><circle cx="79" cy="86" r="2.4" fill="#76BCA8"/>
+  </g>
+</svg>

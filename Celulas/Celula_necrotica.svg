@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c1_nec_bg" cx="40%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#F7DFD4"/>
+      <stop offset="70%" stop-color="#E6B6A6"/>
+      <stop offset="100%" stop-color="#CE9282"/>
+    </radialGradient>
+    <radialGradient id="c1_nec_nuc" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#B990A8"/>
+      <stop offset="100%" stop-color="#8C607A"/>
+    </radialGradient>
+  </defs>
+  <g id="contenido_liberado">
+    <path d="M 106,52 C 118,40 132,36 142,42 C 146,54 138,70 124,78 C 114,72 106,62 106,52 Z" fill="#F2CEC1" opacity="0.55"/>
+    <circle cx="122" cy="44" r="4.8" fill="#E3A595" opacity="0.85"/>
+    <circle cx="134" cy="54" r="3.6" fill="#D58E80" opacity="0.8"/>
+    <circle cx="116" cy="36" r="3.0" fill="#C489A4" opacity="0.75"/>
+    <circle cx="138" cy="38" r="2.8" fill="#E3A595" opacity="0.7"/>
+    <circle cx="128" cy="67" r="3.2" fill="#D58E80" opacity="0.75"/>
+    <circle cx="142" cy="64" r="2.4" fill="#C489A4" opacity="0.65"/>
+    <circle cx="110" cy="46" r="2.6" fill="#B37D98" opacity="0.7"/>
+  </g>
+  <g id="membrana_lisada">
+    <path d="M 96,42 C 80,34 56,38 42,54 C 26,72 28,100 44,116 C 60,132 92,134 110,116 C 122,104 124,86 118,74" fill="url(#c1_nec_bg)" stroke="#B57566" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M 96,42 L 99,51 L 106,48 M 118,74 L 111,70 L 115,63" fill="none" stroke="#B57566" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 46,64 C 54,50 70,44 86,46" fill="none" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" opacity="0.35"/>
+  </g>
+  <g id="organulos_hinchados" opacity="0.72">
+    <ellipse cx="52" cy="96" rx="9" ry="6" fill="#FBECE5" stroke="#C58D7D" stroke-width="0.9"/>
+    <ellipse cx="94" cy="108" rx="8" ry="5.5" fill="#FBECE5" stroke="#C58D7D" stroke-width="0.9"/>
+    <circle cx="62" cy="60" r="5" fill="#FBECE5" stroke="#C58D7D" stroke-width="0.9"/>
+  </g>
+  <g id="nucleo_cariolisis">
+    <path d="M 56,74 C 62,64 80,64 88,74 C 94,82 90,96 78,100 C 66,104 52,92 56,74 Z" fill="url(#c1_nec_nuc)" stroke="#754C64" stroke-width="1.15" stroke-dasharray="5 3" opacity="0.82"/>
+    <circle cx="70" cy="80" r="3.5" fill="#6B4159" opacity="0.55"/>
+    <circle cx="80" cy="88" r="2.8" fill="#6B4159" opacity="0.5"/>
+  </g>
+</svg>

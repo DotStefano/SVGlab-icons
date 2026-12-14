@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="epidermis_superior">
+    <rect x="16" y="30" width="128" height="14" rx="4" fill="#CBE6BE" stroke="#5E9054" stroke-width="1.25"/>
+  </g>
+  <g id="mesofilo_empalizada">
+    <rect x="20" y="44" width="16" height="32" rx="4" fill="#92C886" stroke="#4A7E42" stroke-width="1.1"/><rect x="38" y="44" width="16" height="32" rx="4" fill="#92C886" stroke="#4A7E42" stroke-width="1.1"/><rect x="56" y="44" width="16" height="32" rx="4" fill="#92C886" stroke="#4A7E42" stroke-width="1.1"/><rect x="74" y="44" width="16" height="32" rx="4" fill="#92C886" stroke="#4A7E42" stroke-width="1.1"/><rect x="92" y="44" width="16" height="32" rx="4" fill="#92C886" stroke="#4A7E42" stroke-width="1.1"/><rect x="110" y="44" width="16" height="32" rx="4" fill="#92C886" stroke="#4A7E42" stroke-width="1.1"/><rect x="128" y="44" width="16" height="32" rx="4" fill="#92C886" stroke="#4A7E42" stroke-width="1.1"/>
+  </g>
+  <g id="mesofilo_esponjoso">
+    <circle cx="34" cy="94" r="11" fill="#A8D89E" stroke="#538A4C" stroke-width="1.15"/>
+    <circle cx="62" cy="98" r="10" fill="#A8D89E" stroke="#538A4C" stroke-width="1.15"/>
+    <circle cx="96" cy="94" r="11" fill="#A8D89E" stroke="#538A4C" stroke-width="1.15"/>
+    <circle cx="124" cy="96" r="10.5" fill="#A8D89E" stroke="#538A4C" stroke-width="1.15"/>
+    <circle cx="80" cy="84" r="12" fill="#F2C89E" stroke="#B67E4E" stroke-width="1.2"/>
+    <circle cx="77" cy="82" r="3.4" fill="#D4747C"/><circle cx="84" cy="86" r="3.4" fill="#6AA4D4"/>
+  </g>
+  <g id="epidermis_inferior_estoma">
+    <rect x="16" y="114" width="52" height="12" rx="4" fill="#CBE6BE" stroke="#5E9054" stroke-width="1.2"/>
+    <rect x="92" y="114" width="52" height="12" rx="4" fill="#CBE6BE" stroke="#5E9054" stroke-width="1.2"/>
+    <ellipse cx="72" cy="120" rx="5.5" ry="6.5" fill="#6EA664" stroke="#42723C" stroke-width="1.1"/>
+    <ellipse cx="88" cy="120" rx="5.5" ry="6.5" fill="#6EA664" stroke="#42723C" stroke-width="1.1"/>
+  </g>
+</svg>

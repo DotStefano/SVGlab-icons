@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c5_sp_t" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E6F2FA"/>
+      <stop offset="50%" stop-color="#FAFCFE"/>
+      <stop offset="100%" stop-color="#CCE0F0"/>
+    </linearGradient>
+  </defs>
+  <g id="tubo_colector">
+    <path d="M 52,44 L 108,44 L 104,122 C 104,136 92,144 80,144 C 68,144 56,136 56,122 Z" fill="url(#c5_sp_t)" stroke="#7290AE" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M 58,118 L 102,118 L 102,122 C 102,134 91,142 80,142 C 69,142 58,134 58,122 Z" fill="#9BD8F0" opacity="0.85"/>
+  </g>
+  <g id="columna_silice">
+    <path d="M 58,28 L 102,28 L 98,94 C 98,100 90,104 80,104 C 70,104 62,100 62,94 Z" fill="#FFFFFF" stroke="#5888B8" stroke-width="1.35" stroke-linejoin="round"/>
+    <rect x="54" y="24" width="52" height="7" rx="3" fill="#7EAEDB" stroke="#4876A4" stroke-width="1.2"/>
+    <rect x="64" y="84" width="32" height="9" rx="2.5" fill="#B8E4D8" stroke="#4E9480" stroke-width="1.15"/>
+    <path d="M 80,107 C 83,111 83,115 80,115 C 77,115 77,111 80,107 Z" fill="#76BEE6"/>
+  </g>
+</svg>

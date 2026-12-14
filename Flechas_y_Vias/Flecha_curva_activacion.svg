@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="flecha_curva_activacion">
+    <path d="M 24,116 C 32,48 92,36 126,64" fill="none" stroke="#537AA6" stroke-width="7.5" stroke-linecap="round"/>
+    <polygon points="140,78 110,72 122,62 128,48" fill="#537AA6" stroke="#3D608A" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+</svg>

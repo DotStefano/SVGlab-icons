@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c8_mv_bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCE0D4"/>
+      <stop offset="100%" stop-color="#E6A694"/>
+    </linearGradient>
+  </defs>
+  <g id="borde_en_cepillo">
+    <path d="M 16,134 L 16,88 L 24,88 M 24,88 L 24,42 C 24,32 38,32 38,42 L 38,88 M 46,88 L 46,42 C 46,32 60,32 60,42 L 60,88 M 68,88 L 68,42 C 68,32 82,32 82,42 L 82,88 M 90,88 L 90,42 C 90,32 104,32 104,42 L 104,88 M 112,88 L 112,42 C 112,32 126,32 126,42 L 126,88  L 144,88 L 144,134 Z" fill="url(#c8_mv_bg)" stroke="#B66D5C" stroke-width="1.4" stroke-linejoin="round"/>
+  </g>
+  <g id="cuerpos_basales_actina">
+    <line x1="31" y1="42" x2="31" y2="108" stroke="#BC6E5E" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.55"/><rect x="27.5" y="106" width="7" height="10" rx="2.5" fill="#9A88CE" stroke="#6856A2" stroke-width="0.95"/><line x1="53" y1="42" x2="53" y2="108" stroke="#BC6E5E" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.55"/><rect x="49.5" y="106" width="7" height="10" rx="2.5" fill="#9A88CE" stroke="#6856A2" stroke-width="0.95"/><line x1="75" y1="42" x2="75" y2="108" stroke="#BC6E5E" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.55"/><rect x="71.5" y="106" width="7" height="10" rx="2.5" fill="#9A88CE" stroke="#6856A2" stroke-width="0.95"/><line x1="97" y1="42" x2="97" y2="108" stroke="#BC6E5E" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.55"/><rect x="93.5" y="106" width="7" height="10" rx="2.5" fill="#9A88CE" stroke="#6856A2" stroke-width="0.95"/><line x1="119" y1="42" x2="119" y2="108" stroke="#BC6E5E" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.55"/><rect x="115.5" y="106" width="7" height="10" rx="2.5" fill="#9A88CE" stroke="#6856A2" stroke-width="0.95"/>
+  </g>
+</svg>

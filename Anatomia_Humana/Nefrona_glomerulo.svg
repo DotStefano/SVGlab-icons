@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c4_nef_bc" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FCECC4"/>
+      <stop offset="100%" stop-color="#E4B866"/>
+    </radialGradient>
+  </defs>
+  <g id="tubulo_renal_y_asa_henle" fill="none" stroke="#DCA854" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 60,52 C 74,40 84,56 96,46 C 108,38 112,56 100,68 L 92,132 C 92,142 106,142 106,132 L 114,72 C 118,54 128,58 134,54 L 134,140"/>
+    <path d="M 60,52 C 74,40 84,56 96,46 C 108,38 112,56 100,68 L 92,132 C 92,142 106,142 106,132 L 114,72 C 118,54 128,58 134,54 L 134,140" stroke="#FBF0D2" stroke-width="2.4" opacity="0.7"/>
+  </g>
+  <g id="capsula_Bowman">
+    <path d="M 44,30 C 60,30 68,42 64,56 C 60,70 42,74 30,64 C 20,56 20,38 34,32" fill="url(#c4_nef_bc)" stroke="#B5822A" stroke-width="1.35"/>
+  </g>
+  <g id="glomerulo_capilar" fill="none" stroke="#D96B74" stroke-width="3.2" stroke-linecap="round">
+    <path d="M 14,44 L 36,44 C 46,38 54,48 44,54 C 34,58 46,64 52,52"/>
+    <path d="M 14,56 L 34,54"/>
+    <circle cx="44" cy="49" r="9.5" fill="#E88890" stroke="#B04E58" stroke-width="1.15" opacity="0.88"/>
+  </g>
+</svg>

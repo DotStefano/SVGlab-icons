@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c11_h2o_o" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FCE0E0"/><stop offset="68%" stop-color="#E67A82"/><stop offset="100%" stop-color="#BA4854"/>
+    </radialGradient>
+    <radialGradient id="c11_h2o_h" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#C8DAE8"/>
+    </radialGradient>
+  </defs>
+  <g id="enlaces_H2O" stroke="#8598AE" stroke-width="6.5" stroke-linecap="round">
+    <line x1="80" y1="68" x2="44" y2="104"/>
+    <line x1="80" y1="68" x2="116" y2="104"/>
+  </g>
+  <g id="atomos_H2O">
+    <circle cx="80" cy="64" r="30" fill="url(#c11_h2o_o)" stroke="#9A3A46" stroke-width="1.45"/>
+    <circle cx="70" cy="54" r="8" fill="#FFFFFF" opacity="0.38"/>
+    <circle cx="42" cy="106" r="19" fill="url(#c11_h2o_h)" stroke="#7E96AE" stroke-width="1.35"/>
+    <circle cx="36" cy="100" r="4.8" fill="#FFFFFF" opacity="0.6"/>
+    <circle cx="118" cy="106" r="19" fill="url(#c11_h2o_h)" stroke="#7E96AE" stroke-width="1.35"/>
+    <circle cx="112" cy="100" r="4.8" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+</svg>

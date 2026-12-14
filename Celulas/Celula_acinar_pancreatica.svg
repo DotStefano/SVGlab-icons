@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c1_aci_bg" x1="25%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#E6D8F3"/>
+      <stop offset="60%" stop-color="#C6A8DE"/>
+      <stop offset="100%" stop-color="#A47FC4"/>
+    </linearGradient>
+    <radialGradient id="c1_aci_nuc" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#9A72B8"/>
+      <stop offset="100%" stop-color="#654182"/>
+    </radialGradient>
+  </defs>
+  <g id="cuerpo_piramidal">
+    <path d="M 66,30 C 70,26 90,26 94,30 C 106,56 122,94 126,118 C 128,130 116,136 80,136 C 44,136 32,130 34,118 C 38,94 54,56 66,30 Z" fill="url(#c1_aci_bg)" stroke="#7F5B9E" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M 46,118 C 60,126 100,126 114,118 M 50,110 C 62,118 98,118 110,110" fill="none" stroke="#8C66AC" stroke-width="1.15" stroke-linecap="round" opacity="0.5"/>
+  </g>
+  <g id="granulos_zimogeno">
+    <circle cx="72" cy="46" r="4.6" fill="#7D549E" stroke="#5A3978" stroke-width="0.75" opacity="0.88"/>
+    <circle cx="70.6" cy="44.6" r="1.4" fill="#E9DDF5" opacity="0.6"/>
+    <circle cx="86" cy="45" r="4.6" fill="#7D549E" stroke="#5A3978" stroke-width="0.75" opacity="0.88"/>
+    <circle cx="84.6" cy="43.6" r="1.4" fill="#E9DDF5" opacity="0.6"/>
+    <circle cx="66" cy="56" r="4.6" fill="#7D549E" stroke="#5A3978" stroke-width="0.75" opacity="0.88"/>
+    <circle cx="64.6" cy="54.6" r="1.4" fill="#E9DDF5" opacity="0.6"/>
+    <circle cx="79" cy="55" r="4.6" fill="#7D549E" stroke="#5A3978" stroke-width="0.75" opacity="0.88"/>
+    <circle cx="77.6" cy="53.6" r="1.4" fill="#E9DDF5" opacity="0.6"/>
+    <circle cx="92" cy="57" r="4.6" fill="#7D549E" stroke="#5A3978" stroke-width="0.75" opacity="0.88"/>
+    <circle cx="90.6" cy="55.6" r="1.4" fill="#E9DDF5" opacity="0.6"/>
+    <circle cx="73" cy="66" r="4.6" fill="#7D549E" stroke="#5A3978" stroke-width="0.75" opacity="0.88"/>
+    <circle cx="71.6" cy="64.6" r="1.4" fill="#E9DDF5" opacity="0.6"/>
+    <circle cx="86" cy="67" r="4.6" fill="#7D549E" stroke="#5A3978" stroke-width="0.75" opacity="0.88"/>
+    <circle cx="84.6" cy="65.6" r="1.4" fill="#E9DDF5" opacity="0.6"/>
+    <circle cx="80" cy="75" r="4.6" fill="#7D549E" stroke="#5A3978" stroke-width="0.75" opacity="0.88"/>
+    <circle cx="78.6" cy="73.6" r="1.4" fill="#E9DDF5" opacity="0.6"/>
+  </g>
+  <g id="nucleo_basal">
+    <circle cx="80" cy="105" r="16.5" fill="url(#c1_aci_nuc)" stroke="#53326E" stroke-width="1.15"/>
+    <circle cx="83" cy="107" r="5.2" fill="#462560" opacity="0.8"/>
+    <circle cx="75" cy="100" r="3.8" fill="#DFC9F0" opacity="0.38"/>
+  </g>
+</svg>

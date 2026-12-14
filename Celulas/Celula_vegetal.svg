@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c1_plt_wall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A8CE98"/>
+      <stop offset="100%" stop-color="#76A468"/>
+    </linearGradient>
+    <radialGradient id="c1_plt_cyto" cx="45%" cy="40%" r="68%">
+      <stop offset="0%" stop-color="#F6FAE9"/>
+      <stop offset="100%" stop-color="#E2EED1"/>
+    </radialGradient>
+    <radialGradient id="c1_plt_vac" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#E8F6FC"/>
+      <stop offset="70%" stop-color="#BDE0F2"/>
+      <stop offset="100%" stop-color="#9AC9E2"/>
+    </radialGradient>
+    <radialGradient id="c1_plt_nuc" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#D2B6E2"/>
+      <stop offset="100%" stop-color="#9A76B5"/>
+    </radialGradient>
+  </defs>
+  <g id="pared_celular">
+    <path d="M 38,24 L 122,24 C 130,24 136,30 138,38 L 142,80 L 138,122 C 136,130 130,136 122,136 L 38,136 C 30,136 24,130 22,122 L 18,80 L 22,38 C 24,30 30,24 38,24 Z" fill="url(#c1_plt_wall)" stroke="#5C8550" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 42,32 L 118,32 C 124,32 128,36 130,42 L 133,80 L 130,118 C 128,124 124,128 118,128 L 42,128 C 36,128 32,124 30,118 L 27,80 L 30,42 C 32,36 36,32 42,32 Z" fill="url(#c1_plt_cyto)" stroke="#7EA870" stroke-width="1.1"/>
+  </g>
+  <g id="vacuola_central">
+    <path d="M 42,56 C 46,44 70,42 84,54 C 94,62 96,94 84,110 C 72,122 46,118 38,104 C 32,92 36,68 42,56 Z" fill="url(#c1_plt_vac)" stroke="#76A9C7" stroke-width="1.15"/>
+    <path d="M 48,62 C 54,54 66,52 74,58" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <g id="nucleo">
+    <circle cx="106" cy="58" r="15" fill="url(#c1_plt_nuc)" stroke="#7B5994" stroke-width="1.15"/>
+    <circle cx="109" cy="60" r="4.8" fill="#6F4B8A" opacity="0.72"/>
+    <circle cx="101" cy="53" r="3.5" fill="#EDE0F5" opacity="0.45"/>
+  </g>
+  <g id="cloroplastos">
+    <ellipse cx="110" cy="96" rx="11.5" ry="6.2" transform="rotate(-18 110 96)" fill="#7FB872" stroke="#538449" stroke-width="1.05"/>
+    <line x1="104" y1="98" x2="116" y2="94" stroke="#47733E" stroke-width="1.1" opacity="0.65"/>
+    <ellipse cx="102" cy="115" rx="10.5" ry="5.6" transform="rotate(14 102 115)" fill="#7FB872" stroke="#538449" stroke-width="1.05"/>
+    <line x1="96" y1="113" x2="108" y2="117" stroke="#47733E" stroke-width="1.1" opacity="0.65"/>
+    <ellipse cx="52" cy="40" rx="10" ry="5.2" transform="rotate(-8 52 40)" fill="#7FB872" stroke="#538449" stroke-width="1.0"/>
+  </g>
+  <g id="mitocondria_golgi">
+    <ellipse cx="118" cy="80" rx="7.5" ry="4.2" transform="rotate(35 118 80)" fill="#F0B196" stroke="#C07B60" stroke-width="0.95"/>
+    <path d="M 88,118 C 92,114 98,114 102,118" fill="none" stroke="#E5A270" stroke-width="2.0" stroke-linecap="round"/>
+  </g>
+</svg>

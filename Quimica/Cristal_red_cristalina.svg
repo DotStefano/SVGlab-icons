@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="aristas_celda" fill="none" stroke="#859CB6" stroke-width="2.2" stroke-linejoin="round">
+    <rect x="34" y="54" width="66" height="66"/>
+    <rect x="60" y="34" width="66" height="66"/>
+    <line x1="34" y1="54" x2="60" y2="34"/><line x1="100" y1="54" x2="126" y2="34"/>
+    <line x1="34" y1="120" x2="60" y2="100"/><line x1="100" y1="120" x2="126" y2="100"/>
+  </g>
+  <g id="nodos_red_cristalina">
+    <circle cx="60" cy="34" r="8.5" fill="#92CEB8" stroke="#488A76" stroke-width="1.2"/>
+    <circle cx="126" cy="34" r="8.5" fill="#88BCE8" stroke="#487AA8" stroke-width="1.2"/>
+    <circle cx="60" cy="100" r="8.5" fill="#88BCE8" stroke="#487AA8" stroke-width="1.2"/>
+    <circle cx="126" cy="100" r="8.5" fill="#92CEB8" stroke="#488A76" stroke-width="1.2"/>
+    <circle cx="34" cy="54" r="9.5" fill="#88BCE8" stroke="#487AA8" stroke-width="1.25"/>
+    <circle cx="100" cy="54" r="9.5" fill="#92CEB8" stroke="#488A76" stroke-width="1.25"/>
+    <circle cx="34" cy="120" r="9.5" fill="#92CEB8" stroke="#488A76" stroke-width="1.25"/>
+    <circle cx="100" cy="120" r="9.5" fill="#88BCE8" stroke="#487AA8" stroke-width="1.25"/>
+    <circle cx="80" cy="77" r="10.5" fill="#F4C872" stroke="#BA8824" stroke-width="1.25"/>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c8_kin_v" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#E8DDFB"/><stop offset="100%" stop-color="#A690DA"/>
+    </radialGradient>
+  </defs>
+  <g id="microtubulo_carril">
+    <circle cx="18" cy="122" r="5.5" fill="#92CEB8" stroke="#488478" stroke-width="0.9"/><circle cx="29" cy="122" r="5.5" fill="#76B6C2" stroke="#488478" stroke-width="0.9"/><circle cx="40" cy="122" r="5.5" fill="#92CEB8" stroke="#488478" stroke-width="0.9"/><circle cx="51" cy="122" r="5.5" fill="#76B6C2" stroke="#488478" stroke-width="0.9"/><circle cx="62" cy="122" r="5.5" fill="#92CEB8" stroke="#488478" stroke-width="0.9"/><circle cx="73" cy="122" r="5.5" fill="#76B6C2" stroke="#488478" stroke-width="0.9"/><circle cx="84" cy="122" r="5.5" fill="#92CEB8" stroke="#488478" stroke-width="0.9"/><circle cx="95" cy="122" r="5.5" fill="#76B6C2" stroke="#488478" stroke-width="0.9"/><circle cx="106" cy="122" r="5.5" fill="#92CEB8" stroke="#488478" stroke-width="0.9"/><circle cx="117" cy="122" r="5.5" fill="#76B6C2" stroke="#488478" stroke-width="0.9"/><circle cx="128" cy="122" r="5.5" fill="#92CEB8" stroke="#488478" stroke-width="0.9"/><circle cx="139" cy="122" r="5.5" fill="#76B6C2" stroke="#488478" stroke-width="0.9"/><circle cx="18" cy="132" r="5.5" fill="#76B6C2" stroke="#488478" stroke-width="0.9"/><circle cx="29" cy="132" r="5.5" fill="#92CEB8" stroke="#488478" stroke-width="0.9"/><circle cx="40" cy="132" r="5.5" fill="#76B6C2" stroke="#488478" stroke-width="0.9"/><circle cx="51" cy="132" r="5.5" fill="#92CEB8" stroke="#488478" stroke-width="0.9"/><circle cx="62" cy="132" r="5.5" fill="#76B6C2" stroke="#488478" stroke-width="0.9"/><circle cx="73" cy="132" r="5.5" fill="#92CEB8" stroke="#488478" stroke-width="0.9"/><circle cx="84" cy="132" r="5.5" fill="#76B6C2" stroke="#488478" stroke-width="0.9"/><circle cx="95" cy="132" r="5.5" fill="#92CEB8" stroke="#488478" stroke-width="0.9"/><circle cx="106" cy="132" r="5.5" fill="#76B6C2" stroke="#488478" stroke-width="0.9"/><circle cx="117" cy="132" r="5.5" fill="#92CEB8" stroke="#488478" stroke-width="0.9"/><circle cx="128" cy="132" r="5.5" fill="#76B6C2" stroke="#488478" stroke-width="0.9"/><circle cx="139" cy="132" r="5.5" fill="#92CEB8" stroke="#488478" stroke-width="0.9"/>
+  </g>
+  <g id="vesicula_carga">
+    <circle cx="80" cy="40" r="24" fill="url(#c8_kin_v)" stroke="#6C56A6" stroke-width="1.4"/>
+    <path d="M 66,30 C 74,22 86,22 94,28" fill="none" stroke="#FFFFFF" stroke-width="3.0" stroke-linecap="round" opacity="0.48"/>
+  </g>
+  <g id="proteina_motora_cinesina" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 74,64 C 74,78 86,80 78,94 L 64,114" stroke="#DC7A7E" stroke-width="4.2"/>
+    <path d="M 86,64 C 86,78 74,80 82,94 L 98,114" stroke="#E89A82" stroke-width="4.2"/>
+    <ellipse cx="62" cy="115" rx="9" ry="5.5" fill="#E6888C" stroke="#AA4E56" stroke-width="1.15"/>
+    <ellipse cx="100" cy="115" rx="9" ry="5.5" fill="#F0AA90" stroke="#B66A4E" stroke-width="1.15"/>
+  </g>
+</svg>

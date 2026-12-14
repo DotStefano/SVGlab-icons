@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c2_pol_bg" cx="38%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#DDF0FC" stop-opacity="0.92"/>
+      <stop offset="65%" stop-color="#9DC8EC" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6EA0D0" stop-opacity="0.92"/>
+    </radialGradient>
+  </defs>
+  <g id="polimerasa_posterior">
+    <path d="M 48,66 C 48,40 70,28 92,34 C 114,40 124,60 116,84 C 110,104 94,116 74,114 C 54,112 46,92 48,66 Z" fill="url(#c2_pol_bg)" stroke="#5382B0" stroke-width="1.35"/>
+  </g>
+  <g id="adn_burbuja_transcripcion" fill="none" stroke-linecap="round">
+    <path d="M 14,74 C 24,64 34,84 44,74 C 54,64 62,56 80,56 C 98,56 108,64 118,74 C 128,84 138,64 148,74" stroke="#5D8AC0" stroke-width="3.2"/>
+    <path d="M 14,84 C 24,94 34,74 44,84 C 54,94 62,102 80,102 C 98,102 108,94 118,84 C 128,74 138,94 148,84" stroke="#85AAD8" stroke-width="3.2"/>
+    <line x1="24" y1="70" x2="24" y2="88" stroke="#9EB9DC" stroke-width="1.4"/>
+    <line x1="34" y1="78" x2="34" y2="80" stroke="#9EB9DC" stroke-width="1.4"/>
+    <line x1="128" y1="78" x2="128" y2="80" stroke="#9EB9DC" stroke-width="1.4"/>
+    <line x1="138" y1="70" x2="138" y2="88" stroke="#9EB9DC" stroke-width="1.4"/>
+  </g>
+  <g id="arn_naciente">
+    <path d="M 88,92 C 74,92 64,96 54,110 C 44,124 34,132 20,130" fill="none" stroke="#DE7A72" stroke-width="3.4" stroke-linecap="round"/>
+    <line x1="78" y1="93" x2="78" y2="101" stroke="#DE7A72" stroke-width="1.4"/>
+    <line x1="70" y1="95" x2="70" y2="101" stroke="#DE7A72" stroke-width="1.4"/>
+    <line x1="56" y1="108" x2="50" y2="103" stroke="#DE7A72" stroke-width="1.4"/>
+    <line x1="46" y1="119" x2="40" y2="114" stroke="#DE7A72" stroke-width="1.4"/>
+    <line x1="34" y1="128" x2="30" y2="121" stroke="#DE7A72" stroke-width="1.4"/>
+  </g>
+  <g id="brillo_polimerasa">
+    <path d="M 60,46 C 72,36 90,36 102,44" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.5"/>
+  </g>
+</svg>

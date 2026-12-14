@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c12_chk_bg" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#CBEED8"/><stop offset="100%" stop-color="#68B684"/>
+    </radialGradient>
+  </defs>
+  <g id="check_positivo">
+    <circle cx="80" cy="80" r="52" fill="url(#c12_chk_bg)" stroke="#40865A" stroke-width="1.5"/>
+    <polyline points="54,82 72,100 108,60" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

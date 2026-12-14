@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c3_dna_s1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6B9AD0"/>
+      <stop offset="100%" stop-color="#4D7BB5"/>
+    </linearGradient>
+    <linearGradient id="c3_dna_s2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A696DC"/>
+      <stop offset="100%" stop-color="#7C6BB8"/>
+    </linearGradient>
+  </defs>
+  <g id="pares_bases">
+    <line x1="18.4" y1="73.2" x2="18.4" y2="80.0" stroke="#E7938C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="18.4" y1="80.0" x2="18.4" y2="86.8" stroke="#78B8A8" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="27.2" y1="63.1" x2="27.2" y2="80.0" stroke="#88B6E4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="27.2" y1="80.0" x2="27.2" y2="96.9" stroke="#E6C16C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="36.0" y1="61.6" x2="36.0" y2="80.0" stroke="#E7938C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="36.0" y1="80.0" x2="36.0" y2="98.4" stroke="#78B8A8" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="44.8" y1="69.7" x2="44.8" y2="80.0" stroke="#88B6E4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="44.8" y1="80.0" x2="44.8" y2="90.3" stroke="#E6C16C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="53.6" y1="83.0" x2="53.6" y2="80.0" stroke="#E7938C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="53.6" y1="80.0" x2="53.6" y2="77.0" stroke="#78B8A8" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="62.4" y1="94.8" x2="62.4" y2="80.0" stroke="#88B6E4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="62.4" y1="80.0" x2="62.4" y2="65.2" stroke="#E6C16C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="71.2" y1="99.0" x2="71.2" y2="80.0" stroke="#E7938C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="71.2" y1="80.0" x2="71.2" y2="61.0" stroke="#78B8A8" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="80.0" y1="93.4" x2="80.0" y2="80.0" stroke="#88B6E4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="80.0" y1="80.0" x2="80.0" y2="66.6" stroke="#E6C16C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="97.6" y1="68.0" x2="97.6" y2="80.0" stroke="#88B6E4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="97.6" y1="80.0" x2="97.6" y2="92.0" stroke="#E6C16C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="106.4" y1="61.2" x2="106.4" y2="80.0" stroke="#E7938C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="106.4" y1="80.0" x2="106.4" y2="98.8" stroke="#78B8A8" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="115.2" y1="64.1" x2="115.2" y2="80.0" stroke="#88B6E4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="115.2" y1="80.0" x2="115.2" y2="95.9" stroke="#E6C16C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="124.0" y1="75.1" x2="124.0" y2="80.0" stroke="#E7938C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="124.0" y1="80.0" x2="124.0" y2="84.9" stroke="#78B8A8" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="132.8" y1="88.6" x2="132.8" y2="80.0" stroke="#88B6E4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="132.8" y1="80.0" x2="132.8" y2="71.4" stroke="#E6C16C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="141.6" y1="97.7" x2="141.6" y2="80.0" stroke="#E7938C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="141.6" y1="80.0" x2="141.6" y2="62.3" stroke="#78B8A8" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <g id="esqueleto_azucar_fosfato" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 14.0,80.0 L 16.8,84.3 L 19.5,88.4 L 22.2,92.1 L 25.0,95.1 L 27.8,97.3 L 30.5,98.6 L 33.2,99.0 L 36.0,98.4 L 38.8,96.8 L 41.5,94.3 L 44.2,91.1 L 47.0,87.3 L 49.8,83.1 L 52.5,78.8 L 55.2,74.5 L 58.0,70.5 L 60.8,67.0 L 63.5,64.2 L 66.2,62.2 L 69.0,61.2 L 71.8,61.1 L 74.5,62.0 L 77.2,63.9 L 80.0,66.6 L 82.8,70.0 L 85.5,73.9 L 88.2,78.1 L 91.0,82.5 L 93.8,86.7 L 96.5,90.6 L 99.2,93.9 L 102.0,96.5 L 104.8,98.2 L 107.5,99.0 L 110.2,98.7 L 113.0,97.6 L 115.8,95.4 L 118.5,92.5 L 121.2,89.0 L 124.0,84.9 L 126.8,80.6 L 129.5,76.3 L 132.2,72.2 L 135.0,68.4 L 137.8,65.3 L 140.5,63.0 L 143.2,61.5 L 146.0,61.0" stroke="url(#c3_dna_s2)" stroke-width="5.2"/>
+    <path d="M 14.0,80.0 L 16.8,84.3 L 19.5,88.4 L 22.2,92.1 L 25.0,95.1 L 27.8,97.3 L 30.5,98.6 L 33.2,99.0 L 36.0,98.4 L 38.8,96.8 L 41.5,94.3 L 44.2,91.1 L 47.0,87.3 L 49.8,83.1 L 52.5,78.8 L 55.2,74.5 L 58.0,70.5 L 60.8,67.0 L 63.5,64.2 L 66.2,62.2 L 69.0,61.2 L 71.8,61.1 L 74.5,62.0 L 77.2,63.9 L 80.0,66.6 L 82.8,70.0 L 85.5,73.9 L 88.2,78.1 L 91.0,82.5 L 93.8,86.7 L 96.5,90.6 L 99.2,93.9 L 102.0,96.5 L 104.8,98.2 L 107.5,99.0 L 110.2,98.7 L 113.0,97.6 L 115.8,95.4 L 118.5,92.5 L 121.2,89.0 L 124.0,84.9 L 126.8,80.6 L 129.5,76.3 L 132.2,72.2 L 135.0,68.4 L 137.8,65.3 L 140.5,63.0 L 143.2,61.5 L 146.0,61.0" stroke="#DFD7F7" stroke-width="1.4" opacity="0.6"/>
+    <path d="M 14.0,80.0 L 16.8,75.7 L 19.5,71.6 L 22.2,67.9 L 25.0,64.9 L 27.8,62.7 L 30.5,61.4 L 33.2,61.0 L 36.0,61.6 L 38.8,63.2 L 41.5,65.7 L 44.2,68.9 L 47.0,72.7 L 49.8,76.9 L 52.5,81.2 L 55.2,85.5 L 58.0,89.5 L 60.8,93.0 L 63.5,95.8 L 66.2,97.8 L 69.0,98.8 L 71.8,98.9 L 74.5,98.0 L 77.2,96.1 L 80.0,93.4 L 82.8,90.0 L 85.5,86.1 L 88.2,81.9 L 91.0,77.5 L 93.8,73.3 L 96.5,69.4 L 99.2,66.1 L 102.0,63.5 L 104.8,61.8 L 107.5,61.0 L 110.2,61.3 L 113.0,62.4 L 115.8,64.6 L 118.5,67.5 L 121.2,71.0 L 124.0,75.1 L 126.8,79.4 L 129.5,83.7 L 132.2,87.8 L 135.0,91.6 L 137.8,94.7 L 140.5,97.0 L 143.2,98.5 L 146.0,99.0" stroke="url(#c3_dna_s1)" stroke-width="5.2"/>
+    <path d="M 14.0,80.0 L 16.8,75.7 L 19.5,71.6 L 22.2,67.9 L 25.0,64.9 L 27.8,62.7 L 30.5,61.4 L 33.2,61.0 L 36.0,61.6 L 38.8,63.2 L 41.5,65.7 L 44.2,68.9 L 47.0,72.7 L 49.8,76.9 L 52.5,81.2 L 55.2,85.5 L 58.0,89.5 L 60.8,93.0 L 63.5,95.8 L 66.2,97.8 L 69.0,98.8 L 71.8,98.9 L 74.5,98.0 L 77.2,96.1 L 80.0,93.4 L 82.8,90.0 L 85.5,86.1 L 88.2,81.9 L 91.0,77.5 L 93.8,73.3 L 96.5,69.4 L 99.2,66.1 L 102.0,63.5 L 104.8,61.8 L 107.5,61.0 L 110.2,61.3 L 113.0,62.4 L 115.8,64.6 L 118.5,67.5 L 121.2,71.0 L 124.0,75.1 L 126.8,79.4 L 129.5,83.7 L 132.2,87.8 L 135.0,91.6 L 137.8,94.7 L 140.5,97.0 L 143.2,98.5 L 146.0,99.0" stroke="#CCE2FA" stroke-width="1.4" opacity="0.6"/>
+  </g>
+</svg>

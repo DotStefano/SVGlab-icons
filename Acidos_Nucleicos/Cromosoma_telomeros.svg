@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c3_tel_arm" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A8C8EE"/>
+      <stop offset="50%" stop-color="#D2E6FA"/>
+      <stop offset="100%" stop-color="#7BA6DA"/>
+    </linearGradient>
+    <radialGradient id="c3_tel_cap" cx="40%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#FCE7A2"/>
+      <stop offset="100%" stop-color="#E2A93E"/>
+    </radialGradient>
+  </defs>
+  <g id="cromatidas_hermanas">
+    <path d="M 54,24 C 54,18 68,18 68,24 L 72,66 C 72,72 68,76 68,78 C 68,80 72,84 72,90 L 68,136 C 68,142 54,142 54,136 L 56,90 C 56,84 60,80 60,78 C 60,76 56,72 56,66 Z" fill="url(#c3_tel_arm)" stroke="#537EB0" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M 92,24 C 92,18 106,18 106,24 L 104,66 C 104,72 100,76 100,78 C 100,80 104,84 104,90 L 106,136 C 106,142 92,142 92,136 L 88,90 C 88,84 92,80 92,78 C 92,76 88,72 88,66 Z" fill="url(#c3_tel_arm)" stroke="#537EB0" stroke-width="1.35" stroke-linejoin="round"/>
+  </g>
+  <g id="bandas_G" opacity="0.45">
+    <rect x="55" y="42" width="14" height="6" rx="2" fill="#537EB0"/>
+    <rect x="56" y="56" width="14" height="5" rx="2" fill="#537EB0"/>
+    <rect x="56" y="98" width="14" height="7" rx="2" fill="#537EB0"/>
+    <rect x="55" y="114" width="14" height="6" rx="2" fill="#537EB0"/>
+    <rect x="91" y="42" width="14" height="6" rx="2" fill="#537EB0"/>
+    <rect x="90" y="56" width="14" height="5" rx="2" fill="#537EB0"/>
+    <rect x="90" y="98" width="14" height="7" rx="2" fill="#537EB0"/>
+    <rect x="91" y="114" width="14" height="6" rx="2" fill="#537EB0"/>
+  </g>
+  <g id="centromero">
+    <ellipse cx="80" cy="78" rx="14" ry="7.5" fill="#E6A0AE" stroke="#B36072" stroke-width="1.25"/>
+  </g>
+  <g id="telomeros">
+    <rect x="53.5" y="18" width="15" height="10" rx="5" fill="url(#c3_tel_cap)" stroke="#B88220" stroke-width="1.15"/>
+    <rect x="91.5" y="18" width="15" height="10" rx="5" fill="url(#c3_tel_cap)" stroke="#B88220" stroke-width="1.15"/>
+    <rect x="53.5" y="132" width="15" height="10" rx="5" fill="url(#c3_tel_cap)" stroke="#B88220" stroke-width="1.15"/>
+    <rect x="91.5" y="132" width="15" height="10" rx="5" fill="url(#c3_tel_cap)" stroke="#B88220" stroke-width="1.15"/>
+  </g>
+</svg>

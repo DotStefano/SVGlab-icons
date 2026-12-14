@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c6_ec_bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CBE8C2"/>
+      <stop offset="60%" stop-color="#88BE7E"/>
+      <stop offset="100%" stop-color="#5E9456"/>
+    </linearGradient>
+  </defs>
+  <g id="flagelos_peritricos" fill="none" stroke="#62985A" stroke-width="2.2" stroke-linecap="round">
+    <path d="M 46,74 C 32,68 24,78 12,72"/>
+    <path d="M 46,84 C 30,90 22,82 10,90"/>
+    <path d="M 52,92 C 36,104 28,100 18,112"/>
+    <path d="M 62,62 C 52,48 42,50 32,40"/>
+  </g>
+  <g id="cuerpo_E_coli" transform="rotate(-14 92 78)">
+    <rect x="46" y="56" width="90" height="44" rx="22" fill="url(#c6_ec_bg)" stroke="#44743E" stroke-width="1.45"/>
+    <rect x="52" y="62" width="78" height="32" rx="16" fill="#E3F4DC" stroke="#6CA264" stroke-width="1.0" opacity="0.72"/>
+    <path d="M 68,78 C 74,70 84,84 92,74 C 100,66 108,84 114,76" fill="none" stroke="#5386B8" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+    <circle cx="118" cy="78" r="4.5" fill="none" stroke="#C8727E" stroke-width="1.6"/>
+  </g>
+</svg>

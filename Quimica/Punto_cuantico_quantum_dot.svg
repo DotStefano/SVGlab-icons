@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c11_qd_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#84ECE0" stop-opacity="0.75"/><stop offset="100%" stop-color="#84ECE0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="c11_qd_core" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#E6FFF8"/><stop offset="60%" stop-color="#58D2BE"/><stop offset="100%" stop-color="#2E9488"/>
+    </radialGradient>
+  </defs>
+  <g id="halo_fluorescencia">
+    <circle cx="80" cy="80" r="64" fill="url(#c11_qd_glow)"/>
+  </g>
+  <g id="coraza_y_nucleo_QD">
+    <circle cx="80" cy="80" r="42" fill="#D4F2F8" stroke="#5E9EC0" stroke-width="2.0" stroke-dasharray="6 3"/>
+    <circle cx="80" cy="80" r="28" fill="url(#c11_qd_core)" stroke="#26766C" stroke-width="1.4"/>
+    <circle cx="71" cy="70" r="6.5" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+</svg>

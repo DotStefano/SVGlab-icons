@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c5_tw_bas" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D2ECFA"/>
+      <stop offset="100%" stop-color="#96C8E8"/>
+    </linearGradient>
+    <linearGradient id="c5_tw_api" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FAD4D8"/>
+      <stop offset="100%" stop-color="#E69AA4"/>
+    </linearGradient>
+  </defs>
+  <g id="pocillo_exterior">
+    <path d="M 24,38 L 28,128 C 28,134 34,136 42,136 L 118,136 C 126,136 132,134 132,128 L 136,38" fill="#F2F7FB" stroke="#7594B2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 27,76 L 133,76 L 130,128 C 130,132 126,134 118,134 L 42,134 C 34,134 30,132 30,128 Z" fill="url(#c5_tw_bas)" opacity="0.72"/>
+  </g>
+  <g id="inserto_transwell">
+    <path d="M 38,32 L 122,32 L 114,38 L 110,88 L 50,88 L 46,38 Z" fill="#F8FBFE" stroke="#6686A6" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M 48,54 L 112,54 L 110,88 L 50,88 Z" fill="url(#c5_tw_api)" opacity="0.82"/>
+    <line x1="50" y1="88" x2="110" y2="88" stroke="#537294" stroke-width="2.4" stroke-dasharray="4 3"/>
+  </g>
+  <g id="celulas_monocapa">
+    <ellipse cx="60" cy="84" rx="5.5" ry="3.2" fill="#9E88D4" stroke="#6E58A6" stroke-width="0.9"/><ellipse cx="73" cy="84" rx="5.5" ry="3.2" fill="#9E88D4" stroke="#6E58A6" stroke-width="0.9"/><ellipse cx="87" cy="84" rx="5.5" ry="3.2" fill="#9E88D4" stroke="#6E58A6" stroke-width="0.9"/><ellipse cx="100" cy="84" rx="5.5" ry="3.2" fill="#9E88D4" stroke="#6E58A6" stroke-width="0.9"/>
+    <circle cx="68" cy="108" r="2.8" fill="#DC7684" opacity="0.75"/>
+    <circle cx="80" cy="116" r="2.8" fill="#DC7684" opacity="0.75"/>
+    <circle cx="92" cy="106" r="2.8" fill="#DC7684" opacity="0.75"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c6_vib_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CBECE6"/>
+      <stop offset="65%" stop-color="#76BFB4"/>
+      <stop offset="100%" stop-color="#4A948A"/>
+    </linearGradient>
+  </defs>
+  <g id="flagelo_polar">
+    <path d="M 52,96 C 36,106 32,96 20,108 C 12,116 14,128 24,132" fill="none" stroke="#4D948A" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <g id="vibrio_curvado">
+    <path d="M 54,84 C 66,54 96,42 126,56 C 140,62 142,80 126,86 C 104,76 86,82 74,104 C 66,118 46,106 54,84 Z" fill="url(#c6_vib_bg)" stroke="#38766E" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 66,76 C 78,60 100,54 118,62" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.45"/>
+  </g>
+</svg>

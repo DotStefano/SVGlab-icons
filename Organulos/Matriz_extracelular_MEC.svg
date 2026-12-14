@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="fibras_colageno_MEC" fill="none" stroke-linecap="round">
+    <path d="M 16,44 C 54,32 106,56 144,40" stroke="#E49E9A" stroke-width="7.0"/>
+    <path d="M 16,44 C 54,32 106,56 144,40" stroke="#F8D6D4" stroke-width="2.2" opacity="0.65"/>
+    <path d="M 16,120 C 56,132 104,108 144,122" stroke="#E49E9A" stroke-width="7.0"/>
+    <path d="M 16,120 C 56,132 104,108 144,122" stroke="#F8D6D4" stroke-width="2.2" opacity="0.65"/>
+    <path d="M 42,20 C 54,60 44,100 58,142" stroke="#B6A4E0" stroke-width="4.2" opacity="0.8"/>
+    <path d="M 116,20 C 104,60 114,100 102,142" stroke="#B6A4E0" stroke-width="4.2" opacity="0.8"/>
+  </g>
+  <g id="proteoglicano_hialuronano">
+    <line x1="34" y1="80" x2="28" y2="66" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="34" y1="80" x2="40" y2="94" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="46" y1="80" x2="40" y2="66" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="46" y1="80" x2="52" y2="94" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="58" y1="80" x2="52" y2="66" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="58" y1="80" x2="64" y2="94" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="70" y1="80" x2="64" y2="66" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="70" y1="80" x2="76" y2="94" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="82" y1="80" x2="76" y2="66" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="82" y1="80" x2="88" y2="94" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="94" y1="80" x2="88" y2="66" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="94" y1="80" x2="100" y2="94" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="106" y1="80" x2="100" y2="66" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="106" y1="80" x2="112" y2="94" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="118" y1="80" x2="112" y2="66" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="118" y1="80" x2="124" y2="94" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="130" y1="80" x2="124" y2="66" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/><line x1="130" y1="80" x2="136" y2="94" stroke="#62B29C" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M 22,80 L 138,80" stroke="#488A78" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+</svg>

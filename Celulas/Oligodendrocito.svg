@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c1_oli_soma" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#DDD6F7"/>
+      <stop offset="68%" stop-color="#B5A4E3"/>
+      <stop offset="100%" stop-color="#907BC9"/>
+    </radialGradient>
+    <linearGradient id="c1_oli_mye" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ECE7FB"/>
+      <stop offset="55%" stop-color="#C9BCEB"/>
+      <stop offset="100%" stop-color="#A392D4"/>
+    </linearGradient>
+    <radialGradient id="c1_oli_nuc" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#9B86CF"/>
+      <stop offset="100%" stop-color="#6B56A3"/>
+    </radialGradient>
+  </defs>
+  <g id="axones">
+    <line x1="14" y1="112" x2="146" y2="112" stroke="#E2B28A" stroke-width="4.6" stroke-linecap="round"/>
+    <line x1="14" y1="111" x2="146" y2="111" stroke="#F8D8BC" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+    <line x1="14" y1="132" x2="146" y2="132" stroke="#E2B28A" stroke-width="4.2" stroke-linecap="round"/>
+  </g>
+  <g id="procesos_oligodendrocito">
+    <path d="M 68,58 C 54,74 44,86 42,102" fill="none" stroke="#9B87CE" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M 92,58 C 106,74 114,86 116,102" fill="none" stroke="#9B87CE" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M 80,64 C 80,86 80,104 80,122" fill="none" stroke="#9B87CE" stroke-width="4.6" stroke-linecap="round"/>
+  </g>
+  <g id="vainas_mielina">
+    <rect x="24" y="102" width="38" height="20" rx="8" fill="url(#c1_oli_mye)" stroke="#7F6AB5" stroke-width="1.2"/>
+    <line x1="30" y1="106.5" x2="56" y2="106.5" stroke="#FFFFFF" stroke-width="2.0" stroke-linecap="round" opacity="0.5"/>
+    <rect x="98" y="102" width="38" height="20" rx="8" fill="url(#c1_oli_mye)" stroke="#7F6AB5" stroke-width="1.2"/>
+    <line x1="104" y1="106.5" x2="130" y2="106.5" stroke="#FFFFFF" stroke-width="2.0" stroke-linecap="round" opacity="0.5"/>
+    <rect x="60" y="123" width="40" height="18" rx="7.5" fill="url(#c1_oli_mye)" stroke="#7F6AB5" stroke-width="1.2"/>
+    <line x1="66" y1="127" x2="94" y2="127" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.5"/>
+  </g>
+  <g id="soma_oligodendrocito">
+    <path d="M 58,46 C 58,30 70,22 80,22 C 90,22 102,30 102,46 C 102,60 92,66 80,66 C 68,66 58,60 58,46 Z" fill="url(#c1_oli_soma)" stroke="#7B66B3" stroke-width="1.3"/>
+    <ellipse cx="80" cy="44" rx="12" ry="10.5" fill="url(#c1_oli_nuc)" stroke="#5D4894" stroke-width="1.05"/>
+    <ellipse cx="76" cy="40.5" rx="4.8" ry="3.0" fill="#D5C8F2" opacity="0.38"/>
+  </g>
+</svg>

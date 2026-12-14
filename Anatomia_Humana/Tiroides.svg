@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c4_tr_bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4E2F0"/><stop offset="50%" stop-color="#EEF4FA"/><stop offset="100%" stop-color="#B8CCE0"/>
+    </linearGradient>
+    <radialGradient id="c4_thy_bg" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#FAD4D8"/>
+      <stop offset="65%" stop-color="#E68E9C"/>
+      <stop offset="100%" stop-color="#C46476"/>
+    </radialGradient>
+  </defs>
+  <g id="traquea">
+    <rect x="64" y="22" width="32" height="7" rx="3.5" fill="url(#c4_tr_bg)" stroke="#7E98B4" stroke-width="1.05"/><rect x="64" y="33" width="32" height="7" rx="3.5" fill="url(#c4_tr_bg)" stroke="#7E98B4" stroke-width="1.05"/><rect x="64" y="44" width="32" height="7" rx="3.5" fill="url(#c4_tr_bg)" stroke="#7E98B4" stroke-width="1.05"/><rect x="64" y="55" width="32" height="7" rx="3.5" fill="url(#c4_tr_bg)" stroke="#7E98B4" stroke-width="1.05"/><rect x="64" y="66" width="32" height="7" rx="3.5" fill="url(#c4_tr_bg)" stroke="#7E98B4" stroke-width="1.05"/><rect x="64" y="77" width="32" height="7" rx="3.5" fill="url(#c4_tr_bg)" stroke="#7E98B4" stroke-width="1.05"/><rect x="64" y="88" width="32" height="7" rx="3.5" fill="url(#c4_tr_bg)" stroke="#7E98B4" stroke-width="1.05"/><rect x="64" y="99" width="32" height="7" rx="3.5" fill="url(#c4_tr_bg)" stroke="#7E98B4" stroke-width="1.05"/><rect x="64" y="110" width="32" height="7" rx="3.5" fill="url(#c4_tr_bg)" stroke="#7E98B4" stroke-width="1.05"/><rect x="64" y="121" width="32" height="7" rx="3.5" fill="url(#c4_tr_bg)" stroke="#7E98B4" stroke-width="1.05"/><rect x="64" y="132" width="32" height="7" rx="3.5" fill="url(#c4_tr_bg)" stroke="#7E98B4" stroke-width="1.05"/>
+  </g>
+  <g id="glandula_tiroides">
+    <path d="M 64,68 C 58,48 44,44 38,58 C 32,74 36,104 50,112 C 60,118 68,106 70,96 C 74,94 86,94 90,96 C 92,106 100,118 110,112 C 124,104 128,74 122,58 C 116,44 102,48 96,68 C 92,76 86,78 80,78 C 74,78 68,76 64,68 Z" fill="url(#c4_thy_bg)" stroke="#A24A5C" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M 46,66 C 44,78 46,92 52,100" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.4"/>
+    <path d="M 114,66 C 116,78 114,92 108,100" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.32"/>
+  </g>
+</svg>

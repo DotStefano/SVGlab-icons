@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c11_co2_c" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#BCC8D8"/><stop offset="100%" stop-color="#5E6E82"/>
+    </radialGradient>
+    <radialGradient id="c11_co2_o" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FCE0E0"/><stop offset="100%" stop-color="#D96B74"/>
+    </radialGradient>
+  </defs>
+  <g id="dobles_enlaces_CO2" stroke="#788A9E" stroke-width="3.6" stroke-linecap="round">
+    <line x1="36" y1="74" x2="124" y2="74"/>
+    <line x1="36" y1="86" x2="124" y2="86"/>
+  </g>
+  <g id="atomos_CO2">
+    <circle cx="34" cy="80" r="20" fill="url(#c11_co2_o)" stroke="#A44652" stroke-width="1.35"/>
+    <circle cx="80" cy="80" r="22" fill="url(#c11_co2_c)" stroke="#445264" stroke-width="1.4"/>
+    <circle cx="126" cy="80" r="20" fill="url(#c11_co2_o)" stroke="#A44652" stroke-width="1.35"/>
+    <circle cx="28" cy="74" r="5" fill="#FFFFFF" opacity="0.4"/>
+    <circle cx="73" cy="73" r="5.5" fill="#FFFFFF" opacity="0.35"/>
+    <circle cx="120" cy="74" r="5" fill="#FFFFFF" opacity="0.4"/>
+  </g>
+</svg>

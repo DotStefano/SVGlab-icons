@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+
+  </defs>
+  <g id="diagrama_venn">
+    <circle cx="80" cy="58" r="34" fill="#88BCE8" fill-opacity="0.48" stroke="#4C7EAE" stroke-width="1.5"/>
+    <circle cx="58" cy="98" r="34" fill="#F0A4AE" fill-opacity="0.48" stroke="#B65E6A" stroke-width="1.5"/>
+    <circle cx="102" cy="98" r="34" fill="#90CEB2" fill-opacity="0.48" stroke="#468A6E" stroke-width="1.5"/>
+  </g>
+</svg>

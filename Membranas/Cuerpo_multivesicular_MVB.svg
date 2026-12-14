@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c7_mvb_bg" cx="38%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#EBF6FD"/>
+      <stop offset="70%" stop-color="#BDDDF4"/>
+      <stop offset="100%" stop-color="#8BB8DC"/>
+    </radialGradient>
+    <radialGradient id="c7_mvb_ilv" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FCE0E2"/><stop offset="100%" stop-color="#E294A0"/>
+    </radialGradient>
+  </defs>
+  <g id="membrana_MVB">
+    <circle cx="80" cy="80" r="54" fill="url(#c7_mvb_bg)" stroke="#5384B2" stroke-width="2.2"/>
+    <circle cx="80" cy="80" r="48" fill="#F6FAFE" stroke="#8EB8DC" stroke-width="1.0"/>
+  </g>
+  <g id="vesiculas_intraluminales">
+    <circle cx="60" cy="62" r="11" fill="url(#c7_mvb_ilv)" stroke="#B05D6C" stroke-width="1.15"/>
+    <circle cx="57" cy="59" r="2.6" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="92" cy="56" r="12" fill="url(#c7_mvb_ilv)" stroke="#B05D6C" stroke-width="1.15"/>
+    <circle cx="89" cy="53" r="2.6" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="104" cy="84" r="11" fill="url(#c7_mvb_ilv)" stroke="#B05D6C" stroke-width="1.15"/>
+    <circle cx="101" cy="81" r="2.6" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="82" cy="102" r="12" fill="url(#c7_mvb_ilv)" stroke="#B05D6C" stroke-width="1.15"/>
+    <circle cx="79" cy="99" r="2.6" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="56" cy="94" r="10.5" fill="url(#c7_mvb_ilv)" stroke="#B05D6C" stroke-width="1.15"/>
+    <circle cx="53" cy="91" r="2.6" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="78" cy="78" r="11.5" fill="url(#c7_mvb_ilv)" stroke="#B05D6C" stroke-width="1.15"/>
+    <circle cx="75" cy="75" r="2.6" fill="#FFFFFF" opacity="0.45"/>
+  </g>
+</svg>

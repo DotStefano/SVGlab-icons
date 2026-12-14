@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="c3_met_c" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FCD4D4"/>
+      <stop offset="100%" stop-color="#D96874"/>
+    </radialGradient>
+  </defs>
+  <g id="adn_CpG">
+    <line x1="18.7" y1="88.7" x2="18.7" y2="94.0" stroke="#E7938C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="18.7" y1="94.0" x2="18.7" y2="99.3" stroke="#78B8A8" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="28.1" y1="80.8" x2="28.1" y2="94.0" stroke="#88B6E4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="28.1" y1="94.0" x2="28.1" y2="107.2" stroke="#E6C16C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="37.6" y1="79.4" x2="37.6" y2="94.0" stroke="#E7938C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="37.6" y1="94.0" x2="37.6" y2="108.6" stroke="#78B8A8" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="47.0" y1="85.2" x2="47.0" y2="94.0" stroke="#88B6E4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="47.0" y1="94.0" x2="47.0" y2="102.8" stroke="#E6C16C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="65.9" y1="104.8" x2="65.9" y2="94.0" stroke="#88B6E4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="65.9" y1="94.0" x2="65.9" y2="83.2" stroke="#E6C16C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="75.3" y1="109.0" x2="75.3" y2="94.0" stroke="#E7938C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="75.3" y1="94.0" x2="75.3" y2="79.0" stroke="#78B8A8" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="84.7" y1="105.7" x2="84.7" y2="94.0" stroke="#88B6E4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="84.7" y1="94.0" x2="84.7" y2="82.3" stroke="#E6C16C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="94.1" y1="96.7" x2="94.1" y2="94.0" stroke="#E7938C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="94.1" y1="94.0" x2="94.1" y2="91.3" stroke="#78B8A8" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="103.6" y1="86.3" x2="103.6" y2="94.0" stroke="#88B6E4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="103.6" y1="94.0" x2="103.6" y2="101.7" stroke="#E6C16C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="113.0" y1="79.7" x2="113.0" y2="94.0" stroke="#E7938C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="113.0" y1="94.0" x2="113.0" y2="108.3" stroke="#78B8A8" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="122.4" y1="80.2" x2="122.4" y2="94.0" stroke="#88B6E4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="122.4" y1="94.0" x2="122.4" y2="107.8" stroke="#E6C16C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="131.9" y1="87.5" x2="131.9" y2="94.0" stroke="#E7938C" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="131.9" y1="94.0" x2="131.9" y2="100.5" stroke="#78B8A8" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="141.3" y1="98.0" x2="141.3" y2="94.0" stroke="#88B6E4" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="141.3" y1="94.0" x2="141.3" y2="90.0" stroke="#E6C16C" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 14.0,94.0 L 16.8,97.1 L 19.5,100.1 L 22.2,102.8 L 25.0,105.1 L 27.8,107.0 L 30.5,108.3 L 33.2,108.9 L 36.0,108.9 L 38.8,108.3 L 41.5,107.0 L 44.2,105.1 L 47.0,102.8 L 49.8,100.1 L 52.5,97.1 L 55.2,94.0 L 58.0,90.9 L 60.8,87.9 L 63.5,85.2 L 66.2,82.9 L 69.0,81.0 L 71.8,79.7 L 74.5,79.1 L 77.2,79.1 L 80.0,79.7 L 82.8,81.0 L 85.5,82.9 L 88.2,85.2 L 91.0,87.9 L 93.8,90.9 L 96.5,94.0 L 99.2,97.1 L 102.0,100.1 L 104.8,102.8 L 107.5,105.1 L 110.2,107.0 L 113.0,108.3 L 115.8,108.9 L 118.5,108.9 L 121.2,108.3 L 124.0,107.0 L 126.8,105.1 L 129.5,102.8 L 132.2,100.1 L 135.0,97.1 L 137.8,94.0 L 140.5,90.9 L 143.2,87.9 L 146.0,85.2" fill="none" stroke="#9685CC" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M 14.0,94.0 L 16.8,90.9 L 19.5,87.9 L 22.2,85.2 L 25.0,82.9 L 27.8,81.0 L 30.5,79.7 L 33.2,79.1 L 36.0,79.1 L 38.8,79.7 L 41.5,81.0 L 44.2,82.9 L 47.0,85.2 L 49.8,87.9 L 52.5,90.9 L 55.2,94.0 L 58.0,97.1 L 60.8,100.1 L 63.5,102.8 L 66.2,105.1 L 69.0,107.0 L 71.8,108.3 L 74.5,108.9 L 77.2,108.9 L 80.0,108.3 L 82.8,107.0 L 85.5,105.1 L 88.2,102.8 L 91.0,100.1 L 93.8,97.1 L 96.5,94.0 L 99.2,90.9 L 102.0,87.9 L 104.8,85.2 L 107.5,82.9 L 110.2,81.0 L 113.0,79.7 L 115.8,79.1 L 118.5,79.1 L 121.2,79.7 L 124.0,81.0 L 126.8,82.9 L 129.5,85.2 L 132.2,87.9 L 135.0,90.9 L 137.8,94.0 L 140.5,97.1 L 143.2,100.1 L 146.0,102.8" fill="none" stroke="#6293C8" stroke-width="4.6" stroke-linecap="round"/>
+  </g>
+  <g id="grupos_metilo">
+    <line x1="38" y1="78" x2="38" y2="48" stroke="#B55662" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="38" cy="44" r="9.2" fill="url(#c3_met_c)" stroke="#9C424E" stroke-width="1.2"/>
+    <circle cx="35.2" cy="41.2" r="2.6" fill="#FFFFFF" opacity="0.48"/>
+    <line x1="66" y1="78" x2="66" y2="48" stroke="#B55662" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="66" cy="44" r="9.2" fill="url(#c3_met_c)" stroke="#9C424E" stroke-width="1.2"/>
+    <circle cx="63.2" cy="41.2" r="2.6" fill="#FFFFFF" opacity="0.48"/>
+    <line x1="94" y1="78" x2="94" y2="48" stroke="#B55662" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="94" cy="44" r="9.2" fill="url(#c3_met_c)" stroke="#9C424E" stroke-width="1.2"/>
+    <circle cx="91.2" cy="41.2" r="2.6" fill="#FFFFFF" opacity="0.48"/>
+    <line x1="122" y1="78" x2="122" y2="48" stroke="#B55662" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="122" cy="44" r="9.2" fill="url(#c3_met_c)" stroke="#9C424E" stroke-width="1.2"/>
+    <circle cx="119.2" cy="41.2" r="2.6" fill="#FFFFFF" opacity="0.48"/>
+  </g>
+</svg>

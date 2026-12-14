@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c4_ear_bg" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#FCE4D2"/>
+      <stop offset="65%" stop-color="#EDB292"/>
+      <stop offset="100%" stop-color="#D48864"/>
+    </linearGradient>
+  </defs>
+  <g id="canales_semicirculares" fill="none" stroke="#C27B5A" stroke-width="7.5" stroke-linecap="round">
+    <path d="M 52,72 C 36,38 66,20 76,56"/>
+    <path d="M 46,78 C 20,66 24,38 56,54"/>
+    <path d="M 56,88 C 26,94 26,118 58,108"/>
+    <path d="M 52,72 C 36,38 66,20 76,56 M 46,78 C 20,66 24,38 56,54 M 56,88 C 26,94 26,118 58,108" stroke="#F8D2BC" stroke-width="3.2"/>
+  </g>
+  <g id="vestibulo_y_coclea">
+    <ellipse cx="66" cy="84" rx="20" ry="22" fill="url(#c4_ear_bg)" stroke="#B06544" stroke-width="1.35"/>
+    <path d="M 80,76 C 98,62 126,64 134,84 C 142,104 124,126 102,122 C 84,118 78,102 88,88 C 96,78 112,78 116,90 C 120,100 108,108 100,102 C 95,98 98,92 103,92" fill="url(#c4_ear_bg)" stroke="#B06544" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M 84,84 C 98,74 118,76 122,90 C 126,104 110,114 98,108 C 90,104 92,92 102,90" fill="none" stroke="#9C5438" stroke-width="1.6" stroke-linecap="round" opacity="0.65"/>
+  </g>
+</svg>

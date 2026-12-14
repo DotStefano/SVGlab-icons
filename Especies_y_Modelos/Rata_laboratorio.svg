@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c6_rat_bg" x1="20%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#EFECE6"/>
+      <stop offset="100%" stop-color="#D8D2C6"/>
+    </linearGradient>
+  </defs>
+  <g id="cola_rata">
+    <path d="M 38,98 C 20,98 14,88 18,74 C 22,60 12,50 18,44" fill="none" stroke="#E5A2A8" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="M 38,98 C 20,98 14,88 18,74 C 22,60 12,50 18,44" fill="none" stroke="#B87078" stroke-width="0.9" stroke-linecap="round" opacity="0.5"/>
+  </g>
+  <g id="patas_rata">
+    <path d="M 48,108 L 40,120 L 56,120" fill="none" stroke="#DF9CA4" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 96,108 L 96,120 L 110,120" fill="none" stroke="#DF9CA4" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="cuerpo_rata">
+    <path d="M 36,96 C 36,68 62,56 88,62 C 102,65 112,72 126,78 C 136,82 144,88 144,94 C 144,99 136,102 124,104 C 110,108 98,112 78,112 C 54,112 36,108 36,96 Z" fill="url(#c6_rat_bg)" stroke="#9A9488" stroke-width="1.4" stroke-linejoin="round"/>
+    <ellipse cx="106" cy="64" rx="8" ry="11" transform="rotate(-18 106 64)" fill="#F7D2D6" stroke="#B57B84" stroke-width="1.2"/>
+    <ellipse cx="106" cy="65" rx="4.5" ry="6.5" transform="rotate(-18 106 65)" fill="#E89FA8" opacity="0.65"/>
+    <circle cx="124" cy="84" r="2.8" fill="#D45A68"/>
+    <circle cx="123" cy="83" r="0.9" fill="#FFFFFF"/>
+    <circle cx="143" cy="92" r="2.8" fill="#E598A2"/>
+    <path d="M 138,96 L 150,94 M 138,99 L 150,101" stroke="#9A9488" stroke-width="0.9" stroke-linecap="round"/>
+  </g>
+</svg>

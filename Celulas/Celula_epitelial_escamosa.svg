@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="c1_squ_bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FBDAD8"/>
+      <stop offset="55%" stop-color="#EDA4A6"/>
+      <stop offset="100%" stop-color="#D78085"/>
+    </linearGradient>
+    <radialGradient id="c1_squ_nuc" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#C07E98"/>
+      <stop offset="100%" stop-color="#874762"/>
+    </radialGradient>
+  </defs>
+  <g id="lamina_basal">
+    <rect x="14" y="102" width="132" height="8" rx="4" fill="#DDE5EE" stroke="#B5C4D4" stroke-width="1.0"/>
+  </g>
+  <g id="celula_escamosa">
+    <path d="M 16,96 C 16,86 30,84 48,80 C 60,77 66,64 80,64 C 94,64 100,77 112,80 C 130,84 144,86 144,96 C 144,101 138,102 128,102 L 32,102 C 22,102 16,101 16,96 Z" fill="url(#c1_squ_bg)" stroke="#B5636B" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M 62,72 C 70,66 90,66 98,72" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.4"/>
+  </g>
+  <g id="nucleo_aplanado">
+    <ellipse cx="80" cy="84" rx="19" ry="9.2" fill="url(#c1_squ_nuc)" stroke="#70364F" stroke-width="1.1"/>
+    <ellipse cx="75" cy="81" rx="8" ry="3.0" fill="#E3B6C8" opacity="0.38"/>
+  </g>
+</svg>
