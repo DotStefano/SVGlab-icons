@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="tpl17_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7FAFE"/><stop offset="100%" stop-color="#EEF4FA"/>
+    </linearGradient>
+    <marker id="tpl17_arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0,1 L 10,5 L 0,9 z" fill="#4C7EA8"/>
+    </marker>
+  </defs>
+  <g id="background">
+    <rect width="960" height="540" rx="18" fill="url(#tpl17_bg)"/>
+    <rect x="22" y="18" width="916" height="62" rx="12" fill="#FFFFFF" stroke="#DCE6F2" stroke-width="1.5"/>
+    <rect x="22" y="18" width="6" height="62" rx="3" fill="#3C7EA8"/>
+    <text x="44" y="47" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1E293B">Chemical Synthesis, Purification &amp; Characterization</text>
+    <text x="44" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748B">Editable chemistry template: Reaction setup → Purification → Analytical readouts (UV-Vis, DLS &amp; HPLC)</text>
+    <rect x="721" y="34" width="201" height="28" rx="14" fill="#3C7EA8" opacity="0.14"/>
+    <text x="821.5" y="52" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#3C7EA8">Chemistry &amp; Materials</text>
+
+  </g>
+  <g id="chem_top_steps">
+    <!-- Step 1: Synthesis -->
+    <rect x="24" y="96" width="290" height="202" rx="15" fill="#FFFFFF" stroke="#CBE0F2" stroke-width="1.6"/>
+    <text x="44" y="124" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1C4670">1. Reaction &amp; Synthesis</text>
+    <!-- Round-bottom flask on heating mantle -->
+    <rect x="128" y="232" width="84" height="24" rx="6" fill="#DCE6F0" stroke="#7A94AE" stroke-width="1.5"/>
+    <circle cx="152" cy="244" r="4" fill="#DC7480"/><circle cx="170" cy="244" r="4" fill="#68B298"/>
+    <rect x="160" y="142" width="20" height="34" rx="3" fill="#F2F8FE" stroke="#6E94B8" stroke-width="1.5"/>
+    <circle cx="170" cy="202" r="32" fill="#F2F8FE" stroke="#6E94B8" stroke-width="1.6"/>
+    <path d="M 140,208 A 30,30 0 0,0 200,208 Z" fill="#94CCF0" opacity="0.85"/>
+    <rect x="160" y="220" width="20" height="5" rx="2.5" fill="#FFFFFF" stroke="#64748B" stroke-width="1.0"/>
+    <text x="170" y="280" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">80 °C · N₂ atm · 600 rpm · 4 h</text>
+
+    <line x1="318" y1="196" x2="338" y2="196" stroke="#4C7EA8" stroke-width="2.8" marker-end="url(#tpl17_arr)"/>
+
+    <!-- Step 2: Purification -->
+    <rect x="342" y="96" width="276" height="202" rx="15" fill="#FFFFFF" stroke="#C8E6DA" stroke-width="1.6"/>
+    <text x="362" y="124" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1A5440">2. Work-up &amp; Purification</text>
+    <!-- Chromatography column -->
+    <rect x="458" y="142" width="28" height="92" rx="6" fill="#F4FBF8" stroke="#5CA48A" stroke-width="1.6"/>
+    <rect x="460" y="160" width="24" height="12" fill="#E894A4" opacity="0.78"/>
+    <rect x="460" y="186" width="24" height="14" fill="#78B4E4" opacity="0.82"/>
+    <rect x="460" y="210" width="24" height="12" fill="#F2C87A" opacity="0.82"/>
+    <path d="M 468,234 L 476,234 L 474,248 L 470,248 Z" fill="#5CA48A"/>
+    <ellipse cx="472" cy="256" rx="18" ry="6" fill="#D8F0E6" stroke="#5CA48A" stroke-width="1.2"/>
+    <text x="480" y="280" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Silica Flash / Dialysis · Yield 86%</text>
+
+    <line x1="622" y1="196" x2="642" y2="196" stroke="#4C7EA8" stroke-width="2.8" marker-end="url(#tpl17_arr)"/>
+
+    <!-- Step 3: Target Product -->
+    <rect x="646" y="96" width="290" height="202" rx="15" fill="#FFFFFF" stroke="#DCD2F4" stroke-width="1.6"/>
+    <text x="666" y="124" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#46327C">3. Final Product Structure</text>
+    <!-- Benzene + Functional Group schematic -->
+    <polygon points="758,162 786,178 786,210 758,226 730,210 730,178" fill="#F3EFFC" stroke="#7862B8" stroke-width="2.2"/>
+    <circle cx="758" cy="194" r="16" fill="none" stroke="#7862B8" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <line x1="786" y1="178" x2="818" y2="162" stroke="#7862B8" stroke-width="2.2"/>
+    <text x="824" y="166" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B84A5E">OH</text>
+    <line x1="786" y1="210" x2="818" y2="226" stroke="#7862B8" stroke-width="2.2"/>
+    <text x="824" y="232" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#2A6698">NH–R</text>
+    <text x="791" y="280" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Purity &gt; 98% · Editable Formula</text>
+  </g>
+  <g id="analytical_spectra">
+    <!-- UV-Vis / FTIR -->
+    <rect x="24" y="316" width="292" height="202" rx="15" fill="#FFFFFF" stroke="#D8E3F2" stroke-width="1.6"/>
+    <text x="44" y="344" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">UV-Vis Absorption Spectrum</text>
+    <line x1="58" y1="364" x2="58" y2="480" stroke="#475569" stroke-width="1.5"/>
+    <line x1="58" y1="480" x2="294" y2="480" stroke="#475569" stroke-width="1.5"/>
+    <path d="M 62,476 C 102,474 128,468 148,434 C 164,404 174,376 186,376 C 198,376 212,452 240,472 C 260,478 278,478 290,478" fill="none" stroke="#4A86BC" stroke-width="2.8"/>
+    <text x="186" y="368" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2A5A8A">λmax = 524 nm</text>
+    <text x="176" y="504" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Wavelength (nm)</text>
+
+    <!-- DLS Size Distribution -->
+    <rect x="334" y="316" width="292" height="202" rx="15" fill="#FFFFFF" stroke="#D8E3F2" stroke-width="1.6"/>
+    <text x="354" y="344" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">DLS Hydrodynamic Size</text>
+    <line x1="368" y1="364" x2="368" y2="480" stroke="#475569" stroke-width="1.5"/>
+    <line x1="368" y1="480" x2="604" y2="480" stroke="#475569" stroke-width="1.5"/>
+    <path d="M 380,478 C 430,478 456,472 474,408 C 482,380 490,380 498,408 C 516,472 542,478 594,478" fill="#D4EFE4" stroke="#3F9678" stroke-width="2.6"/>
+    <text x="486" y="372" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B5E48">84 ± 6 nm (PDI 0.08)</text>
+    <text x="486" y="504" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Diameter (nm)</text>
+
+    <!-- HPLC Chromatogram -->
+    <rect x="644" y="316" width="292" height="202" rx="15" fill="#FFFFFF" stroke="#D8E3F2" stroke-width="1.6"/>
+    <text x="664" y="344" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">RP-HPLC Purity Profile</text>
+    <line x1="678" y1="364" x2="678" y2="480" stroke="#475569" stroke-width="1.5"/>
+    <line x1="678" y1="480" x2="914" y2="480" stroke="#475569" stroke-width="1.5"/>
+    <path d="M 684,478 L 728,478 L 734,462 L 740,478 L 814,478 L 824,376 L 834,478 L 908,478" fill="none" stroke="#C85E74" stroke-width="2.6" stroke-linejoin="round"/>
+    <text x="824" y="368" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#8C2E46">tR = 11.4 min (98.4%)</text>
+    <text x="796" y="504" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Retention Time (min)</text>
+  </g>
+</svg>

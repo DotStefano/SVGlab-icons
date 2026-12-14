@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="tpl9_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7FAFE"/><stop offset="100%" stop-color="#EEF3FB"/>
+    </linearGradient>
+    <radialGradient id="tpl9_pre" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#EAF4FE"/><stop offset="100%" stop-color="#C8E1FA"/>
+    </radialGradient>
+    <radialGradient id="tpl9_post" cx="50%" cy="65%" r="65%">
+      <stop offset="0%" stop-color="#F1ECFD"/><stop offset="100%" stop-color="#D7C8F6"/>
+    </radialGradient>
+    <marker id="tpl9_arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0,1 L 10,5 L 0,9 z" fill="#527CAE"/>
+    </marker>
+  </defs>
+  <g id="background">
+    <rect width="960" height="540" rx="18" fill="url(#tpl9_bg)"/>
+    <rect x="22" y="18" width="916" height="62" rx="12" fill="#FFFFFF" stroke="#DCE6F2" stroke-width="1.5"/>
+    <rect x="22" y="18" width="6" height="62" rx="3" fill="#6C7AC4"/>
+    <text x="44" y="47" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1E293B">Chemical Synapse &amp; Neurotransmission</text>
+    <text x="44" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748B">Editable neuroscience template: Action potential → Ca²⁺ influx → Vesicle exocytosis → Postsynaptic activation</text>
+    <rect x="812" y="34" width="110" height="28" rx="14" fill="#6C7AC4" opacity="0.14"/>
+    <text x="867.0" y="52" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#6C7AC4">Neuroscience</text>
+
+  </g>
+  <g id="synapse_canvas">
+    <rect x="24" y="96" width="632" height="422" rx="16" fill="#FFFFFF" stroke="#D8E3F2" stroke-width="1.6"/>
+    <!-- Presynaptic Terminal -->
+    <path d="M 276,98 L 276,136 C 234,158 214,202 222,250 C 228,286 258,300 344,300 C 430,300 462,286 468,250 C 476,202 454,158 412,136 L 412,98 Z" fill="url(#tpl9_pre)" stroke="#6294C8" stroke-width="2.2"/>
+    <!-- Action potential wave -->
+    <path d="M 332,110 L 340,126 L 348,108 L 356,128 L 364,116" fill="none" stroke="#E08444" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="344" y="148" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#234870">Presynaptic Axon Terminal</text>
+    <!-- Synaptic Vesicles -->
+    <circle cx="280" cy="186" r="18" fill="#FCE8EE" stroke="#C86D7C" stroke-width="1.5"/>
+    <circle cx="274" cy="182" r="2.8" fill="#DC7684"/><circle cx="285" cy="181" r="2.8" fill="#DC7684"/><circle cx="280" cy="189" r="2.8" fill="#DC7684"/><circle cx="275" cy="192" r="2.8" fill="#DC7684"/><circle cx="286" cy="191" r="2.8" fill="#DC7684"/>
+    <circle cx="344" cy="174" r="18" fill="#FCE8EE" stroke="#C86D7C" stroke-width="1.5"/>
+    <circle cx="338" cy="170" r="2.8" fill="#DC7684"/><circle cx="349" cy="169" r="2.8" fill="#DC7684"/><circle cx="344" cy="177" r="2.8" fill="#DC7684"/><circle cx="339" cy="180" r="2.8" fill="#DC7684"/><circle cx="350" cy="179" r="2.8" fill="#DC7684"/>
+    <circle cx="408" cy="190" r="18" fill="#FCE8EE" stroke="#C86D7C" stroke-width="1.5"/>
+    <circle cx="402" cy="186" r="2.8" fill="#DC7684"/><circle cx="413" cy="185" r="2.8" fill="#DC7684"/><circle cx="408" cy="193" r="2.8" fill="#DC7684"/><circle cx="403" cy="196" r="2.8" fill="#DC7684"/><circle cx="414" cy="195" r="2.8" fill="#DC7684"/>
+    <circle cx="312" cy="232" r="18" fill="#FCE8EE" stroke="#C86D7C" stroke-width="1.5"/>
+    <circle cx="306" cy="228" r="2.8" fill="#DC7684"/><circle cx="317" cy="227" r="2.8" fill="#DC7684"/><circle cx="312" cy="235" r="2.8" fill="#DC7684"/><circle cx="307" cy="238" r="2.8" fill="#DC7684"/><circle cx="318" cy="237" r="2.8" fill="#DC7684"/>
+    <circle cx="378" cy="234" r="18" fill="#FCE8EE" stroke="#C86D7C" stroke-width="1.5"/>
+    <circle cx="372" cy="230" r="2.8" fill="#DC7684"/><circle cx="383" cy="229" r="2.8" fill="#DC7684"/><circle cx="378" cy="237" r="2.8" fill="#DC7684"/><circle cx="373" cy="240" r="2.8" fill="#DC7684"/><circle cx="384" cy="239" r="2.8" fill="#DC7684"/>
+
+    <!-- Fusing vesicle at active zone -->
+    <path d="M 326,300 C 326,280 334,270 346,270 C 358,270 366,280 366,300" fill="#FCE8EE" stroke="#C86D7C" stroke-width="1.6"/>
+    <circle cx="342" cy="284" r="3.0" fill="#DC7684"/><circle cx="351" cy="292" r="3.0" fill="#DC7684"/>
+    <!-- Voltage-gated Ca2+ channel -->
+    <rect x="214" y="236" width="22" height="16" rx="5" fill="#F2C87A" stroke="#BA8834" stroke-width="1.4"/>
+    <line x1="176" y1="244" x2="250" y2="244" stroke="#BA8834" stroke-width="2.2" marker-end="url(#tpl9_arr)"/>
+    <text x="164" y="236" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#9A6B1C">Ca²⁺</text>
+    <text x="164" y="252" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Voltage-gated</text>
+    <!-- Synaptic Cleft & Neurotransmitters -->
+    <text x="536" y="330" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#64748B">Synaptic Cleft</text>
+    <text x="536" y="346" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#94A3B8">(~20–40 nm)</text>
+    <circle cx="312" cy="316" r="3.4" fill="#DC7684" stroke="#A64656" stroke-width="0.7"/>
+    <circle cx="336" cy="306" r="3.4" fill="#DC7684" stroke="#A64656" stroke-width="0.7"/>
+    <circle cx="350" cy="326" r="3.4" fill="#DC7684" stroke="#A64656" stroke-width="0.7"/>
+    <circle cx="368" cy="314" r="3.4" fill="#DC7684" stroke="#A64656" stroke-width="0.7"/>
+    <circle cx="386" cy="324" r="3.4" fill="#DC7684" stroke="#A64656" stroke-width="0.7"/>
+    <circle cx="294" cy="330" r="3.4" fill="#DC7684" stroke="#A64656" stroke-width="0.7"/>
+    <circle cx="402" cy="318" r="3.4" fill="#DC7684" stroke="#A64656" stroke-width="0.7"/>
+    <circle cx="340" cy="340" r="3.4" fill="#DC7684" stroke="#A64656" stroke-width="0.7"/>
+    <circle cx="366" cy="338" r="3.4" fill="#DC7684" stroke="#A64656" stroke-width="0.7"/>
+    <!-- Postsynaptic Dendritic Spine -->
+    <path d="M 224,380 C 232,354 276,348 344,348 C 412,348 456,354 464,380 C 474,416 446,458 408,472 L 408,516 L 280,516 L 280,472 C 242,458 214,416 224,380 Z" fill="url(#tpl9_post)" stroke="#846EC0" stroke-width="2.2"/>
+    <text x="344" y="454" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#43327A">Postsynaptic Dendritic Spine</text>
+    <text x="344" y="472" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">EPSP / Depolarization</text>
+    <!-- Postsynaptic Receptors (AMPA / NMDA) -->
+    <g id="receptors">
+      <rect x="274" y="338" width="12" height="28" rx="4" fill="#66A692" stroke="#3C7664" stroke-width="1.2"/>
+      <rect x="288" y="338" width="12" height="28" rx="4" fill="#66A692" stroke="#3C7664" stroke-width="1.2"/>
+      <rect x="336" y="336" width="12" height="28" rx="4" fill="#5E94C8" stroke="#3A6A9A" stroke-width="1.2"/>
+      <rect x="350" y="336" width="12" height="28" rx="4" fill="#5E94C8" stroke="#3A6A9A" stroke-width="1.2"/>
+      <rect x="398" y="338" width="12" height="28" rx="4" fill="#66A692" stroke="#3C7664" stroke-width="1.2"/>
+      <rect x="412" y="338" width="12" height="28" rx="4" fill="#66A692" stroke="#3C7664" stroke-width="1.2"/>
+      <line x1="287" y1="322" x2="287" y2="394" stroke="#3C7664" stroke-width="2.0" marker-end="url(#tpl9_arr)"/>
+      <line x1="349" y1="322" x2="349" y2="394" stroke="#3A6A9A" stroke-width="2.0" marker-end="url(#tpl9_arr)"/>
+      <text x="287" y="410" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2A6050">Na⁺ (AMPA)</text>
+      <text x="349" y="410" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#285480">Ca²⁺/Na⁺ (NMDA)</text>
+    </g>
+    <!-- Astrocyte Reuptake Process -->
+    <path d="M 52,320 C 86,296 124,284 166,298 C 194,308 214,322 198,342 C 180,362 142,356 112,374 C 86,390 66,410 46,386 C 34,370 36,334 52,320 Z" fill="#E4F6EE" stroke="#5CA88E" stroke-width="1.8"/>
+    <circle cx="92" cy="342" r="14" fill="#A6DCC6" stroke="#4C9076" stroke-width="1.3"/>
+    <text x="114" y="396" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1F5B48">Astrocyte</text>
+    <text x="114" y="411" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">EAAT Reuptake</text>
+    <path d="M 278,330 C 242,330 226,332 206,332" fill="none" stroke="#4C9076" stroke-width="2.0" stroke-dasharray="4 3" marker-end="url(#tpl9_arr)"/>
+  </g>
+  <g id="steps_sidebar">
+    <rect x="674" y="96" width="264" height="422" rx="16" fill="#FFFFFF" stroke="#D8E3F2" stroke-width="1.6"/>
+    <text x="694" y="128" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1E293B">Transmission Steps</text>
+    <rect x="692" y="144" width="228" height="62" rx="10" fill="#F2F8FE" stroke="#D2E4F8" stroke-width="1.2"/>
+    <text x="706" y="166" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#234870">1. Action Potential &amp; Ca²⁺</text>
+    <text x="706" y="184" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">Depolarization opens Caᵥ channels</text>
+    <text x="706" y="198" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">triggering SNARE fusion.</text>
+
+    <rect x="692" y="218" width="228" height="62" rx="10" fill="#FDF3F6" stroke="#F0D0DA" stroke-width="1.2"/>
+    <text x="706" y="240" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#8C3648">2. Neurotransmitter Release</text>
+    <text x="706" y="258" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">Glutamate / GABA diffuses across</text>
+    <text x="706" y="272" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">the synaptic cleft.</text>
+
+    <rect x="692" y="292" width="228" height="62" rx="10" fill="#F5F2FD" stroke="#DBD0F4" stroke-width="1.2"/>
+    <text x="706" y="314" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#43327A">3. Receptor Activation</text>
+    <text x="706" y="332" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">Ionotropic AMPA/NMDA opening</text>
+    <text x="706" y="346" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">drives postsynaptic EPSP.</text>
+
+    <rect x="692" y="366" width="228" height="62" rx="10" fill="#F0FAF6" stroke="#CAEADE" stroke-width="1.2"/>
+    <text x="706" y="388" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1F5B48">4. Clearance &amp; Recycling</text>
+    <text x="706" y="406" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">Astrocytic reuptake &amp; clathrin</text>
+    <text x="706" y="420" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">endocytosis reset the synapse.</text>
+
+    <rect x="692" y="444" width="228" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <circle cx="710" cy="464" r="5" fill="#DC7684"/><text x="722" y="468" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">Neurotransmitter</text>
+    <rect x="814" y="458" width="12" height="12" rx="3" fill="#66A692"/><text x="832" y="468" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">AMPA</text>
+    <rect x="704" y="479" width="12" height="12" rx="3" fill="#5E94C8"/><text x="722" y="489" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">NMDA</text>
+    <rect x="814" y="479" width="12" height="12" rx="3" fill="#F2C87A"/><text x="832" y="489" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">Caᵥ</text>
+  </g>
+</svg>

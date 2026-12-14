@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="tpl14_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F9FE"/><stop offset="100%" stop-color="#EEF2FA"/>
+    </linearGradient>
+    <marker id="tpl14_arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0,1 L 10,5 L 0,9 z" fill="#5C74B8"/>
+    </marker>
+  </defs>
+  <g id="background">
+    <rect width="960" height="540" rx="18" fill="url(#tpl14_bg)"/>
+    <rect x="22" y="18" width="916" height="62" rx="12" fill="#FFFFFF" stroke="#DCE6F2" stroke-width="1.5"/>
+    <rect x="22" y="18" width="6" height="62" rx="3" fill="#5B74BA"/>
+    <text x="44" y="47" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1E293B">RNA-seq Transcriptomics &amp; Bioinformatics Pipeline</text>
+    <text x="44" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748B">Editable genomics template: Sample Prep → Library → NGS → QC/Alignment → Multi-plot Downstream Analysis</text>
+    <rect x="756" y="34" width="166" height="28" rx="14" fill="#5B74BA" opacity="0.14"/>
+    <text x="839.0" y="52" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#5B74BA">Genomics &amp; Omics</text>
+
+  </g>
+  <g id="pipeline_top">
+    <!-- 4 horizontal boxes -->
+    <rect x="24" y="96" width="206" height="162" rx="14" fill="#FFFFFF" stroke="#CFDDF4" stroke-width="1.6"/>
+    <circle cx="52" cy="124" r="14" fill="#5E94C8"/><text x="52" y="129" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="74" y="129" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E3A5F">RNA Extraction</text>
+    <path d="M 62,174 C 84,158 106,190 128,174 C 150,158 172,190 194,174" fill="none" stroke="#DC7486" stroke-width="3.4" stroke-linecap="round"/>
+    <text x="127" y="216" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Total RNA / Poly-A</text>
+    <text x="127" y="236" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">RIN &gt; 8.0 QC</text>
+
+    <line x1="234" y1="177" x2="254" y2="177" stroke="#5C74B8" stroke-width="2.8" marker-end="url(#tpl14_arr)"/>
+
+    <rect x="258" y="96" width="206" height="162" rx="14" fill="#FFFFFF" stroke="#C8E6DA" stroke-width="1.6"/>
+    <circle cx="286" cy="124" r="14" fill="#4C9C80"/><text x="286" y="129" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="308" y="129" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#195440">cDNA Library</text>
+    <rect x="296" y="162" width="24" height="10" rx="3" fill="#8C74BC"/>
+    <rect x="322" y="162" width="76" height="10" rx="3" fill="#68B298"/>
+    <rect x="400" y="162" width="24" height="10" rx="3" fill="#E894A4"/>
+    <rect x="296" y="180" width="24" height="10" rx="3" fill="#8C74BC"/>
+    <rect x="322" y="180" width="76" height="10" rx="3" fill="#6AA0D4"/>
+    <rect x="400" y="180" width="24" height="10" rx="3" fill="#E894A4"/>
+    <text x="361" y="216" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Adapter Ligation</text>
+    <text x="361" y="236" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">PCR Barcoding</text>
+
+    <line x1="468" y1="177" x2="488" y2="177" stroke="#5C74B8" stroke-width="2.8" marker-end="url(#tpl14_arr)"/>
+
+    <rect x="492" y="96" width="206" height="162" rx="14" fill="#FFFFFF" stroke="#DCD2F4" stroke-width="1.6"/>
+    <circle cx="520" cy="124" r="14" fill="#7E68BA"/><text x="520" y="129" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="542" y="129" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#423078">NGS Sequencing</text>
+    <rect x="542" y="152" width="106" height="44" rx="8" fill="#F1EEFB" stroke="#8C76C8" stroke-width="1.5"/>
+    <rect x="554" y="162" width="44" height="24" rx="4" fill="#3B82F6" opacity="0.22"/>
+    <circle cx="622" cy="174" r="9" fill="#A690DC"/>
+    <text x="595" y="216" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Paired-End 150 bp</text>
+    <text x="595" y="236" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">FASTQ (~30M reads)</text>
+
+    <line x1="702" y1="177" x2="722" y2="177" stroke="#5C74B8" stroke-width="2.8" marker-end="url(#tpl14_arr)"/>
+
+    <rect x="726" y="96" width="212" height="162" rx="14" fill="#FFFFFF" stroke="#F0D8BE" stroke-width="1.6"/>
+    <circle cx="754" cy="124" r="14" fill="#D89248"/><text x="754" y="129" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="776" y="129" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#7A4814">Align &amp; Count</text>
+    <line x1="752" y1="164" x2="910" y2="164" stroke="#64748B" stroke-width="3"/>
+    <line x1="760" y1="178" x2="820" y2="178" stroke="#5E94C8" stroke-width="3.2"/>
+    <line x1="794" y1="188" x2="862" y2="188" stroke="#5E94C8" stroke-width="3.2"/>
+    <line x1="840" y1="178" x2="904" y2="178" stroke="#5E94C8" stroke-width="3.2"/>
+    <text x="832" y="216" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">STAR / Salmon</text>
+    <text x="832" y="236" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">DESeq2 Matrix</text>
+  </g>
+  <g id="downstream_plots">
+    <!-- Plot 1: Volcano Plot -->
+    <rect x="24" y="278" width="292" height="240" rx="16" fill="#FFFFFF" stroke="#D8E3F2" stroke-width="1.6"/>
+    <text x="44" y="306" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">5A · Volcano Plot (DEGs)</text>
+    <line x1="60" y1="326" x2="60" y2="478" stroke="#475569" stroke-width="1.5"/>
+    <line x1="60" y1="478" x2="292" y2="478" stroke="#475569" stroke-width="1.5"/>
+    <line x1="60" y1="428" x2="292" y2="428" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <line x1="146" y1="326" x2="146" y2="478" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <line x1="206" y1="326" x2="206" y2="478" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <!-- Grey NS dots -->
+    <circle cx="164" cy="462" r="3" fill="#CBD5E1"/><circle cx="176" cy="454" r="3" fill="#CBD5E1"/><circle cx="188" cy="466" r="3" fill="#CBD5E1"/>
+    <circle cx="158" cy="446" r="3" fill="#CBD5E1"/><circle cx="192" cy="444" r="3" fill="#CBD5E1"/><circle cx="174" cy="438" r="3" fill="#CBD5E1"/>
+    <!-- Downregulated blue dots -->
+    <circle cx="118" cy="402" r="4" fill="#5E94C8"/><circle cx="102" cy="382" r="4" fill="#5E94C8"/><circle cx="88" cy="356" r="4.5" fill="#3D74AE"/><circle cx="126" cy="376" r="3.5" fill="#5E94C8"/>
+    <!-- Upregulated rose dots -->
+    <circle cx="228" cy="400" r="4" fill="#E07286"/><circle cx="246" cy="374" r="4.5" fill="#DC5870"/><circle cx="268" cy="348" r="4.5" fill="#DC5870"/><circle cx="236" cy="360" r="3.5" fill="#E07286"/>
+    <text x="176" y="502" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">log₂ Fold Change</text>
+    <text x="42" y="404" text-anchor="middle" transform="rotate(-90 42 404)" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">-log₁₀(p-adj)</text>
+
+    <!-- Plot 2: Expression Heatmap -->
+    <rect x="334" y="278" width="292" height="240" rx="16" fill="#FFFFFF" stroke="#D8E3F2" stroke-width="1.6"/>
+    <text x="354" y="306" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">5B · Clustered Heatmap</text>
+    <text x="418" y="338" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#3D74AE">Control (n=3)</text>
+    <text x="514" y="338" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#C44E64">Treated (n=3)</text>
+    <rect x="370" y="352" width="32" height="20" rx="3" fill="#6AA4D8"/>
+    <rect x="406" y="352" width="32" height="20" rx="3" fill="#9EC8EA"/>
+    <rect x="442" y="352" width="32" height="20" rx="3" fill="#EBF3FA"/>
+    <rect x="478" y="352" width="32" height="20" rx="3" fill="#F6B4C0"/>
+    <rect x="514" y="352" width="32" height="20" rx="3" fill="#E27488"/>
+    <rect x="370" y="376" width="32" height="20" rx="3" fill="#86B6E2"/>
+    <rect x="406" y="376" width="32" height="20" rx="3" fill="#B8D8F2"/>
+    <rect x="442" y="376" width="32" height="20" rx="3" fill="#F4F7FB"/>
+    <rect x="478" y="376" width="32" height="20" rx="3" fill="#F2A2B0"/>
+    <rect x="514" y="376" width="32" height="20" rx="3" fill="#DC6278"/>
+    <rect x="370" y="400" width="32" height="20" rx="3" fill="#F4A6B4"/>
+    <rect x="406" y="400" width="32" height="20" rx="3" fill="#E67C8E"/>
+    <rect x="442" y="400" width="32" height="20" rx="3" fill="#F4F7FB"/>
+    <rect x="478" y="400" width="32" height="20" rx="3" fill="#94C2E8"/>
+    <rect x="514" y="400" width="32" height="20" rx="3" fill="#5E96CC"/>
+    <rect x="370" y="424" width="32" height="20" rx="3" fill="#E88294"/>
+    <rect x="406" y="424" width="32" height="20" rx="3" fill="#DC687C"/>
+    <rect x="442" y="424" width="32" height="20" rx="3" fill="#EBF3FA"/>
+    <rect x="478" y="424" width="32" height="20" rx="3" fill="#7CB0DE"/>
+    <rect x="514" y="424" width="32" height="20" rx="3" fill="#4E84BC"/>
+
+    <text x="562" y="366" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">Gene A</text>
+    <text x="562" y="390" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">Gene B</text>
+    <text x="562" y="414" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">Gene C</text>
+    <text x="562" y="438" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">Gene D</text>
+    <text x="480" y="492" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Row Z-Score (Low · Blue → High · Coral)</text>
+
+    <!-- Plot 3: GO / Pathway Enrichment -->
+    <rect x="644" y="278" width="294" height="240" rx="16" fill="#FFFFFF" stroke="#D8E3F2" stroke-width="1.6"/>
+    <text x="664" y="306" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">5C · Pathway Enrichment</text>
+    <rect x="664" y="334" width="218" height="22" rx="6" fill="#7AC2A8"/><text x="674" y="349" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#144836">Immune Response</text>
+    <rect x="664" y="368" width="182" height="22" rx="6" fill="#7EB2E2"/><text x="674" y="383" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1A426A">Cytokine Signaling</text>
+    <rect x="664" y="402" width="148" height="22" rx="6" fill="#B29CE2"/><text x="674" y="417" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#3C2A70">Cell Cycle Control</text>
+    <rect x="664" y="436" width="118" height="22" rx="6" fill="#F2BA82"/><text x="674" y="451" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#703E12">Oxidative Stress</text>
+    <text x="790" y="496" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Normalized Enrichment Score (NES)</text>
+  </g>
+</svg>

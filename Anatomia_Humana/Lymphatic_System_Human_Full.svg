@@ -112,7 +112,7 @@
     C 242 134, 229 130, 214 125
     C 200 120, 195 113, 194 101
     Z" fill="url(#sv2_525_skinFill)" stroke="#94A3B8" stroke-width="1.3" stroke-linejoin="round"/>
-  <!-- Soft BioRender volume shading along neck, torso sides & inner thighs -->
+  <!-- Soft scientific volume shading along neck, torso sides & inner thighs -->
   <path d="M 166 102 C 171 111, 189 111, 194 102 C 193 114, 187 124, 180 129 C 173 124, 167 114, 166 102 Z" fill="url(#sv2_525_neckSh)"/>
   <path d="M 134 170 C 141 188, 144 206, 145 222 C 142 238, 138 258, 138 286 C 140 318, 144 352, 146 382 L 143 386 C 139 354, 134 316, 135 270 C 138 242, 142 222, 139 196 Z" fill="#CBD5E1" opacity="0.28"/>
   <path d="M 226 170 C 219 188, 216 206, 215 222 C 218 238, 222 258, 222 286 C 220 318, 216 352, 214 382 L 217 386 C 221 354, 226 316, 225 270 C 222 242, 218 222, 221 196 Z" fill="#CBD5E1" opacity="0.28"/>

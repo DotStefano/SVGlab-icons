@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="tpl4_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFD"/><stop offset="100%" stop-color="#EEF5FA"/>
+    </linearGradient>
+    <marker id="tpl4_arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0,1 L 10,5 L 0,9 z" fill="#5A82B0"/>
+    </marker>
+  </defs>
+  <g id="header">
+    <rect width="960" height="540" rx="18" fill="url(#tpl4_bg)"/>
+    <text x="36" y="46" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1E293B">CAR-T Cell Therapy — Manufacturing to Tumor Eradication</text>
+    <text x="36" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">4-stage translational immunotherapy template (editable labels, vectors &amp; cell states)</text>
+  </g>
+  <g id="stage_1_isolation">
+    <rect x="28" y="96" width="206" height="404" rx="16" fill="#FFFFFF" stroke="#C8DCF2" stroke-width="1.6"/>
+    <rect x="28" y="96" width="206" height="44" rx="16" fill="#E6F2FC"/>
+    <text x="131" y="123" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E3A5F">1. T-Cell Isolation</text>
+    <!-- Blood bag + T cells -->
+    <rect x="92" y="176" width="78" height="96" rx="16" fill="#FCE4E8" stroke="#B85C6C" stroke-width="1.8"/>
+    <path d="M 94,218 L 168,218 L 168,256 C 168,264 162,270 154,270 L 108,270 C 100,270 94,264 94,256 Z" fill="#E47A8A"/>
+    <circle cx="106" cy="340" r="24" fill="#B8E4CE" stroke="#448E6E" stroke-width="1.6"/><circle cx="108" cy="340" r="12" fill="#7AB89C"/>
+    <circle cx="158" cy="346" r="22" fill="#B8E4CE" stroke="#448E6E" stroke-width="1.6"/><circle cx="160" cy="346" r="11" fill="#7AB89C"/>
+    <text x="131" y="420" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">Leukapheresis</text>
+    <text x="131" y="440" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Autologous T-cell</text>
+    <text x="131" y="456" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">enrichment</text>
+  </g>
+  <line x1="238" y1="296" x2="258" y2="296" stroke="#5A82B0" stroke-width="3.2" marker-end="url(#tpl4_arr)"/>
+  <g id="stage_2_engineering">
+    <rect x="262" y="96" width="206" height="404" rx="16" fill="#FFFFFF" stroke="#D8CCF0" stroke-width="1.6"/>
+    <rect x="262" y="96" width="206" height="44" rx="16" fill="#F0EAFB"/>
+    <text x="365" y="123" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#462A7A">2. CAR Transduction</text>
+    <!-- Lentivirus + CAR-T -->
+    <circle cx="365" cy="204" r="28" fill="#E2D6F8" stroke="#7A62B0" stroke-width="2.0"/>
+    <polygon points="356,192 374,192 370,218 360,218" fill="#76BCA8" stroke="#448270" stroke-width="1.2"/>
+    <line x1="365" y1="236" x2="365" y2="266" stroke="#7A62B0" stroke-width="2.6" marker-end="url(#tpl4_arr)"/>
+    <circle cx="365" cy="322" r="42" fill="#B8E4CE" stroke="#448E6E" stroke-width="1.8"/>
+    <circle cx="365" cy="322" r="22" fill="#7AB89C"/>
+    <rect x="359" y="266" width="12" height="18" rx="4" fill="#538AC0" stroke="#366294" stroke-width="1.2"/>
+    <rect x="404" y="316" width="18" height="12" rx="4" fill="#538AC0" stroke="#366294" stroke-width="1.2"/>
+    <rect x="308" y="316" width="18" height="12" rx="4" fill="#538AC0" stroke="#366294" stroke-width="1.2"/>
+    <text x="365" y="420" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">Lentiviral Vector</text>
+    <text x="365" y="440" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Surface CAR</text>
+    <text x="365" y="456" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">expression</text>
+  </g>
+  <line x1="472" y1="296" x2="492" y2="296" stroke="#5A82B0" stroke-width="3.2" marker-end="url(#tpl4_arr)"/>
+  <g id="stage_3_expansion">
+    <rect x="496" y="96" width="206" height="404" rx="16" fill="#FFFFFF" stroke="#C8E6D8" stroke-width="1.6"/>
+    <rect x="496" y="96" width="206" height="44" rx="16" fill="#E6F7EF"/>
+    <text x="599" y="123" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B4D3E">3. Ex Vivo Expansion</text>
+    <!-- Bioreactor / culture cluster -->
+    <rect x="540" y="180" width="118" height="114" rx="16" fill="#F2F9FC" stroke="#6C8CA8" stroke-width="1.6"/>
+    <rect x="542" y="220" width="114" height="72" rx="14" fill="#FCE2E6" opacity="0.72"/>
+    <circle cx="576" cy="248" r="14" fill="#A6DFC8" stroke="#448E6E" stroke-width="1.3"/>
+    <circle cx="614" cy="242" r="14" fill="#A6DFC8" stroke="#448E6E" stroke-width="1.3"/>
+    <circle cx="596" cy="270" r="14" fill="#A6DFC8" stroke="#448E6E" stroke-width="1.3"/>
+    <circle cx="632" cy="268" r="12" fill="#A6DFC8" stroke="#448E6E" stroke-width="1.3"/>
+    <text x="599" y="420" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">Bioreactor Culture</text>
+    <text x="599" y="440" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Cytokine-driven</text>
+    <text x="599" y="456" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">proliferation &amp; QC</text>
+  </g>
+  <line x1="706" y1="296" x2="726" y2="296" stroke="#5A82B0" stroke-width="3.2" marker-end="url(#tpl4_arr)"/>
+  <g id="stage_4_lysis">
+    <rect x="730" y="96" width="206" height="404" rx="16" fill="#FFFFFF" stroke="#F0CCD4" stroke-width="1.6"/>
+    <rect x="730" y="96" width="206" height="44" rx="16" fill="#FCEBF0"/>
+    <text x="833" y="123" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#682234">4. Tumor Lysis</text>
+    <!-- CAR-T engaging lysing tumor cell -->
+    <circle cx="833" cy="212" r="34" fill="#B8E4CE" stroke="#448E6E" stroke-width="1.8"/>
+    <circle cx="833" cy="212" r="17" fill="#7AB89C"/>
+    <rect x="827" y="244" width="12" height="22" rx="4" fill="#538AC0" stroke="#366294" stroke-width="1.2"/>
+    <circle cx="833" cy="272" r="7" fill="#F4C868" stroke="#B68420" stroke-width="1.1"/>
+    <path d="M 792,294 C 818,274 854,274 876,294 C 888,318 874,352 833,354 C 792,352 778,318 792,294 Z" fill="#F4A8B2" stroke="#B65464" stroke-width="1.8" stroke-dasharray="6 4"/>
+    <circle cx="833" cy="322" r="15" fill="#8C4258"/>
+    <text x="833" y="420" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">Infusion &amp; Killing</text>
+    <text x="833" y="440" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Perforin / Granzyme</text>
+    <text x="833" y="456" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">tumor apoptosis</text>
+  </g>
+</svg>

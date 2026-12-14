@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="tpl3_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF9FE"/><stop offset="100%" stop-color="#F1F6FC"/>
+    </linearGradient>
+    <marker id="tpl3_arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0,1 L 10,5 L 0,9 z" fill="#5A7EA8"/>
+    </marker>
+  </defs>
+  <g id="background">
+    <rect width="960" height="540" rx="18" fill="url(#tpl3_bg)"/>
+    <text x="36" y="44" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1E293B">Adaptive Immune Response — Antigen Presentation &amp; Effector Activation</text>
+    <text x="36" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">Editable immunology diagram: Dendritic Cell (APC) → Helper T Cell → Cytotoxic CD8⁺ &amp; Humoral B-Cell Branches</text>
+  </g>
+  <g id="celula_dendritica_APC">
+    <path d="M 110,240 C 80,210 92,174 128,196 C 148,164 190,170 188,208 C 224,200 236,242 204,264 C 232,292 214,332 178,318 C 166,354 124,354 118,318 C 82,328 70,290 102,268 C 78,256 86,232 110,240 Z" fill="#D8C8F2" stroke="#7A62B0" stroke-width="2.0" stroke-linejoin="round"/>
+    <circle cx="152" cy="264" r="24" fill="#9E82CC" stroke="#624A94" stroke-width="1.4"/>
+    <text x="152" y="376" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#3B2A68">Dendritic Cell (APC)</text>
+    <text x="152" y="394" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Antigen uptake &amp; MHC-II</text>
+  </g>
+  <g id="sinapsis_MHC_TCR">
+    <rect x="218" y="254" width="38" height="16" rx="5" fill="#7EB4E6" stroke="#4474A4" stroke-width="1.3"/>
+    <circle cx="264" cy="262" r="8" fill="#E87A88" stroke="#A63E4E" stroke-width="1.2"/>
+    <rect x="272" y="254" width="38" height="16" rx="5" fill="#76BCA8" stroke="#448270" stroke-width="1.3"/>
+    <text x="264" y="242" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#475569">MHC-II / TCR</text>
+  </g>
+  <g id="linfocito_T_helper">
+    <circle cx="378" cy="264" r="64" fill="#B8E4CE" stroke="#448E6E" stroke-width="2.0"/>
+    <circle cx="384" cy="264" r="36" fill="#7AB89C" stroke="#3B7A5E" stroke-width="1.4"/>
+    <text x="378" y="354" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B4D3E">CD4⁺ T Helper Cell</text>
+    <text x="378" y="372" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Cytokine secretion (IL-2, IFN-γ)</text>
+    <!-- Cytokine dots -->
+    <circle cx="468" cy="212" r="6" fill="#F29EA8"/><circle cx="484" cy="198" r="5" fill="#FCE07A"/>
+    <circle cx="468" cy="316" r="6" fill="#88BCE8"/><circle cx="486" cy="328" r="5" fill="#C4B0E8"/>
+  </g>
+  <g id="ramas_efectoras">
+    <path d="M 454,234 C 504,200 546,184 590,184" fill="none" stroke="#5A7EA8" stroke-width="3.2" marker-end="url(#tpl3_arr)"/>
+    <path d="M 454,294 C 504,328 546,356 590,356" fill="none" stroke="#5A7EA8" stroke-width="3.2" marker-end="url(#tpl3_arr)"/>
+    <!-- Top Branch: CD8+ Cytotoxic T cell killing target -->
+    <rect x="600" y="102" width="328" height="176" rx="14" fill="#FFFFFF" stroke="#C8E6D8" stroke-width="1.6"/>
+    <text x="620" y="128" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B4D3E">Cellular Immunity (CD8⁺ CTL)</text>
+    <circle cx="676" cy="202" r="42" fill="#A6DFC8" stroke="#448E6E" stroke-width="1.8"/>
+    <circle cx="680" cy="202" r="22" fill="#6AA88C"/>
+    <line x1="726" y1="202" x2="774" y2="202" stroke="#D46C78" stroke-width="2.6" stroke-dasharray="5 4" marker-end="url(#tpl3_arr)"/>
+    <path d="M 808,166 C 836,154 878,170 874,202 C 878,236 838,248 808,236 C 786,226 786,178 808,166 Z" fill="#F6B8BE" stroke="#B65866" stroke-width="1.8" stroke-dasharray="6 3"/>
+    <circle cx="834" cy="202" r="14" fill="#9E4E64"/>
+    <text x="834" y="262" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Target cell lysis</text>
+    <!-- Bottom Branch: B cell -> Plasma cell -> Antibodies -->
+    <rect x="600" y="298" width="328" height="196" rx="14" fill="#FFFFFF" stroke="#C8DCF2" stroke-width="1.6"/>
+    <text x="620" y="324" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1E3A5F">Humoral Immunity (B Cell → IgG)</text>
+    <circle cx="676" cy="404" r="42" fill="#B8D8F8" stroke="#487AA8" stroke-width="1.8"/>
+    <circle cx="680" cy="404" r="22" fill="#76A6D4"/>
+    <line x1="726" y1="404" x2="774" y2="404" stroke="#5A7EA8" stroke-width="2.6" marker-end="url(#tpl3_arr)"/>
+    <!-- 3 Y antibodies -->
+    <g transform="translate(806,368) scale(0.9)" stroke="#4C7EAE" stroke-width="5" stroke-linecap="round" fill="none">
+      <path d="M 16,32 L 16,14 L 4,2 M 16,14 L 28,2"/>
+    </g>
+    <g transform="translate(854,394) scale(0.9)" stroke="#8A6EB8" stroke-width="5" stroke-linecap="round" fill="none">
+      <path d="M 16,32 L 16,14 L 4,2 M 16,14 L 28,2"/>
+    </g>
+    <g transform="translate(806,416) scale(0.9)" stroke="#4C7EAE" stroke-width="5" stroke-linecap="round" fill="none">
+      <path d="M 16,32 L 16,14 L 4,2 M 16,14 L 28,2"/>
+    </g>
+    <text x="842" y="476" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Neutralizing antibodies</text>
+  </g>
+</svg>

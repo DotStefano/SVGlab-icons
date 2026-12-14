@@ -7,13 +7,43 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-2563eb.svg)](https://creativecommons.org/licenses/by/4.0/)
 ![Icons: 1044 SVG](https://img.shields.io/badge/Icons-1044_SVG-10b981.svg)
+![Templates: 18 SVG](https://img.shields.io/badge/Templates-18_SVG-0ea5e9.svg)
 ![Format: Editable Vector](https://img.shields.io/badge/Format-Editable_SVG-8b5cf6.svg)
 
-[Gallery](#️-full-gallery) · [Structure](#️-repository-structure-1044-svg-icons) · [Features](#-key-features) · [License](#-license--attribution)
+[Templates](#-diagram-templates-18) · [Gallery](#️-full-gallery) · [Structure](#️-repository-structure-1044-svg-icons) · [Features](#-key-features) · [License](#-license--attribution)
 
 </div>
 
-**Open-source collection of 1044 editable scientific SVG icons** spanning all major life-science illustration domains: cell biology, immunology, proteins, membrane proteins, receptors, antibodies, nucleic acids & DNA conformations, membranes, organelles, epithelium, lipids & carbs, chemistry, human & animal anatomy (male/female front & lateral models, lymphatic, circulatory & skeletal systems), model species, laboratory tools & equipment, data graphs, pathway arrows, botany and Biomoji. Search, filter, copy the SVG code or export to PNG (1024 px) in the [live catalog](https://dotstefano.github.io/SVGlab-icons/).
+**Open-source collection of 1044 editable scientific SVG icons and 18 ready-to-edit 16:9 diagram templates** spanning all major life-science illustration domains: cell biology, immunology, proteins, membrane proteins, receptors, antibodies, nucleic acids & DNA conformations, membranes, organelles, epithelium, lipids & carbs, chemistry, human & animal anatomy (male/female front & lateral models, lymphatic, circulatory & skeletal systems), model species, laboratory tools & equipment, data graphs, pathway arrows, botany and Biomoji. Search, filter, copy the SVG code or export to PNG (1024 px) in the [live catalog](https://dotstefano.github.io/SVGlab-icons/).
+
+## 📐 Diagram Templates (18)
+
+Ready-to-customize `960×540` (16:9) vector templates with editable `<text>` labels and semantic `<g>` layers. Click any template to open its SVG.
+
+<details open>
+<summary><b>📐 Editable 16:9 Diagram Templates</b> (18)</summary>
+<br>
+<p>
+<a href="Templates/Ciclo_celular_y_apoptosis.svg"><img src="Templates/Ciclo_celular_y_apoptosis.svg" width="280" alt="Ciclo celular y apoptosis" title="Ciclo celular y apoptosis"></a>
+<a href="Templates/Comparacion_sano_vs_patologia.svg"><img src="Templates/Comparacion_sano_vs_patologia.svg" width="280" alt="Comparacion sano vs patologia" title="Comparacion sano vs patologia"></a>
+<a href="Templates/Diseno_ensayo_clinico_fases.svg"><img src="Templates/Diseno_ensayo_clinico_fases.svg" width="280" alt="Diseno ensayo clinico fases" title="Diseno ensayo clinico fases"></a>
+<a href="Templates/Edicion_genica_CRISPR_Cas9.svg"><img src="Templates/Edicion_genica_CRISPR_Cas9.svg" width="280" alt="Edicion genica CRISPR Cas9" title="Edicion genica CRISPR Cas9"></a>
+<a href="Templates/Eje_intestino_microbiota_cerebro.svg"><img src="Templates/Eje_intestino_microbiota_cerebro.svg" width="280" alt="Eje intestino microbiota cerebro" title="Eje intestino microbiota cerebro"></a>
+<a href="Templates/Farmacocinetica_ADME_liberacion.svg"><img src="Templates/Farmacocinetica_ADME_liberacion.svg" width="280" alt="Farmacocinetica ADME liberacion" title="Farmacocinetica ADME liberacion"></a>
+<a href="Templates/Flujo_RNAseq_bioinformatica.svg"><img src="Templates/Flujo_RNAseq_bioinformatica.svg" width="280" alt="Flujo RNAseq bioinformatica" title="Flujo RNAseq bioinformatica"></a>
+<a href="Templates/Flujo_Western_Blot_ELISA.svg"><img src="Templates/Flujo_Western_Blot_ELISA.svg" width="280" alt="Flujo Western Blot ELISA" title="Flujo Western Blot ELISA"></a>
+<a href="Templates/Flujo_experimental_in_vivo.svg"><img src="Templates/Flujo_experimental_in_vivo.svg" width="280" alt="Flujo experimental in vivo" title="Flujo experimental in vivo"></a>
+<a href="Templates/Mecanismo_vacuna_ARNm_LNP.svg"><img src="Templates/Mecanismo_vacuna_ARNm_LNP.svg" width="280" alt="Mecanismo vacuna ARNm LNP" title="Mecanismo vacuna ARNm LNP"></a>
+<a href="Templates/Microambiente_tumoral_TME.svg"><img src="Templates/Microambiente_tumoral_TME.svg" width="280" alt="Microambiente tumoral TME" title="Microambiente tumoral TME"></a>
+<a href="Templates/Protocolo_cultivo_ELISA_FACS.svg"><img src="Templates/Protocolo_cultivo_ELISA_FACS.svg" width="280" alt="Protocolo cultivo ELISA FACS" title="Protocolo cultivo ELISA FACS"></a>
+<a href="Templates/Respuesta_inmune_activacion_T.svg"><img src="Templates/Respuesta_inmune_activacion_T.svg" width="280" alt="Respuesta inmune activacion T" title="Respuesta inmune activacion T"></a>
+<a href="Templates/Resumen_grafico_3_pasos.svg"><img src="Templates/Resumen_grafico_3_pasos.svg" width="280" alt="Resumen grafico 3 pasos" title="Resumen grafico 3 pasos"></a>
+<a href="Templates/Senalizacion_celular_membrana.svg"><img src="Templates/Senalizacion_celular_membrana.svg" width="280" alt="Senalizacion celular membrana" title="Senalizacion celular membrana"></a>
+<a href="Templates/Sinapsis_quimica_neurotransmision.svg"><img src="Templates/Sinapsis_quimica_neurotransmision.svg" width="280" alt="Sinapsis quimica neurotransmision" title="Sinapsis quimica neurotransmision"></a>
+<a href="Templates/Sintesis_quimica_y_caracterizacion.svg"><img src="Templates/Sintesis_quimica_y_caracterizacion.svg" width="280" alt="Sintesis quimica y caracterizacion" title="Sintesis quimica y caracterizacion"></a>
+<a href="Templates/Terapia_CAR_T_lisis_tumoral.svg"><img src="Templates/Terapia_CAR_T_lisis_tumoral.svg" width="280" alt="Terapia CAR T lisis tumoral" title="Terapia CAR T lisis tumoral"></a>
+</p>
+</details>
 
 ## 🖼️ Full Gallery
 
@@ -1214,6 +1244,7 @@ Open a category to see every icon. Click one to open its SVG.
 
 ```text
 SVGlab-icons/
+├── Templates/                (18 editable 16:9 diagram templates)
 ├── Celulas/                  (131 icons)
 ├── Proteinas/                (33 icons)
 ├── Receptores/               (54 icons)

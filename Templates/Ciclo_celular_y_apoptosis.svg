@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="tpl12_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFE"/><stop offset="100%" stop-color="#F2F0FA"/>
+    </linearGradient>
+    <marker id="tpl12_arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0,1 L 10,5 L 0,9 z" fill="#5C6C8C"/>
+    </marker>
+  </defs>
+  <g id="background">
+    <rect width="960" height="540" rx="18" fill="url(#tpl12_bg)"/>
+    <rect x="22" y="18" width="916" height="62" rx="12" fill="#FFFFFF" stroke="#DCE6F2" stroke-width="1.5"/>
+    <rect x="22" y="18" width="6" height="62" rx="3" fill="#7A64B8"/>
+    <text x="44" y="47" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1E293B">Cell Cycle Regulation &amp; Intrinsic Apoptosis</text>
+    <text x="44" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748B">Editable cell biology template: G1 / S / G2 / M checkpoints paired with mitochondrial caspase cascade</text>
+    <rect x="812" y="34" width="110" height="28" rx="14" fill="#7A64B8" opacity="0.14"/>
+    <text x="867.0" y="52" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7A64B8">Cell Biology</text>
+
+  </g>
+  <g id="cell_cycle_left">
+    <rect x="24" y="96" width="494" height="422" rx="16" fill="#FFFFFF" stroke="#DDD6F0" stroke-width="1.6"/>
+    <text x="48" y="128" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#2E2656">Eukaryotic Cell Cycle &amp; Checkpoints</text>
+    <!-- 4 Colored Ring Arcs centered at (270, 318), r=112 -->
+    <!-- G1 (Top-Right): -90 to 25 deg -->
+    <path d="M 270,206 A 112,112 0 0,1 371,365" fill="none" stroke="#8AC2EE" stroke-width="34"/>
+    <!-- S (Bottom): 28 to 150 deg -->
+    <path d="M 368,370 A 112,112 0 0,1 173,374" fill="none" stroke="#8AD0B8" stroke-width="34"/>
+    <!-- G2 (Top-Left): 153 to 228 deg -->
+    <path d="M 170,368 A 112,112 0 0,1 195,235" fill="none" stroke="#F4CA86" stroke-width="34"/>
+    <!-- M (Top): 232 to 266 deg -->
+    <path d="M 200,230 A 112,112 0 0,1 264,206" fill="none" stroke="#E894A8" stroke-width="34"/>
+    <!-- Inner white core -->
+    <circle cx="270" cy="318" r="68" fill="#FAFBFD" stroke="#E2E8F0" stroke-width="1.4"/>
+    <text x="270" y="313" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">Cell Cycle</text>
+    <text x="270" y="331" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Cyclin / CDK</text>
+    <!-- Phase labels -->
+    <text x="364" y="274" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#18426A">G1</text>
+    <text x="270" y="434" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#164E3C">S (DNA Rep.)</text>
+    <text x="164" y="308" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#7C4E14">G2</text>
+    <text x="234" y="218" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#7E243C">M</text>
+    <!-- G0 Quiescence Exit -->
+    <path d="M 358,242 C 394,218 418,196 444,196" fill="none" stroke="#5C8BB8" stroke-width="2.4" stroke-dasharray="4 3" marker-end="url(#tpl12_arr)"/>
+    <circle cx="468" cy="196" r="24" fill="#EBF4FC" stroke="#5C8BB8" stroke-width="1.6"/>
+    <text x="468" y="201" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#234870">G0</text>
+    <text x="468" y="234" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Quiescence</text>
+    <!-- Checkpoint pills -->
+    <rect x="378" y="376" width="118" height="42" rx="9" fill="#FDF2F4" stroke="#E496A8" stroke-width="1.4"/>
+    <text x="437" y="394" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#8E2E46">G1/S Checkpoint</text>
+    <text x="437" y="410" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">p53 · p21 · Rb/E2F</text>
+
+    <rect x="44" y="182" width="122" height="42" rx="9" fill="#FDF6EA" stroke="#E4B870" stroke-width="1.4"/>
+    <text x="105" y="200" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#825014">G2/M Checkpoint</text>
+    <text x="105" y="216" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">ATM/ATR · CHK1/2</text>
+
+    <text x="48" y="494" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Severe DNA damage arrests progression → diverts cell to apoptosis →</text>
+  </g>
+  <g id="apoptosis_right">
+    <rect x="536" y="96" width="402" height="422" rx="16" fill="#FFFFFF" stroke="#F0D2DC" stroke-width="1.6"/>
+    <text x="560" y="128" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#7A243C">Intrinsic (Mitochondrial) Apoptosis</text>
+    <!-- Step 1: Cellular Stress / p53 -->
+    <rect x="616" y="146" width="242" height="46" rx="11" fill="#FDF2F4" stroke="#E698AA" stroke-width="1.5"/>
+    <text x="737" y="166" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#862640">DNA Damage / Stress → p53</text>
+    <text x="737" y="182" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">BAX / BAK activation · BCL-2 inhibition</text>
+    <line x1="737" y1="194" x2="737" y2="216" stroke="#8C4860" stroke-width="2.4" marker-end="url(#tpl12_arr)"/>
+    <!-- Step 2: Mitochondrion MOMP -->
+    <ellipse cx="737" cy="252" rx="92" ry="30" fill="#FCE0D4" stroke="#C87458" stroke-width="2.0"/>
+    <path d="M 664,252 Q 684,236 704,252 T 744,252 T 784,252 T 810,252" fill="none" stroke="#B65E42" stroke-width="2.2"/>
+    <text x="737" y="298" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#8C422A">MOMP &amp; Cytochrome c Release</text>
+    <circle cx="696" cy="312" r="4" fill="#DC6474"/><circle cx="718" cy="316" r="4" fill="#DC6474"/>
+    <circle cx="756" cy="316" r="4" fill="#DC6474"/><circle cx="778" cy="312" r="4" fill="#DC6474"/>
+    <line x1="737" y1="306" x2="737" y2="332" stroke="#8C4860" stroke-width="2.4" marker-end="url(#tpl12_arr)"/>
+    <!-- Step 3: Apoptosome & Caspase Cascade -->
+    <rect x="616" y="338" width="242" height="50" rx="11" fill="#F4EFFD" stroke="#B8A4E4" stroke-width="1.5"/>
+    <text x="737" y="360" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4A3482">Apoptosome (Apaf-1 + Casp-9)</text>
+    <text x="737" y="377" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Cleaves Executioner Caspase-3 / 7</text>
+    <line x1="737" y1="390" x2="737" y2="414" stroke="#8C4860" stroke-width="2.4" marker-end="url(#tpl12_arr)"/>
+    <!-- Step 4: Apoptotic Bodies -->
+    <rect x="572" y="420" width="330" height="80" rx="12" fill="#FFF8FA" stroke="#EED0DA" stroke-width="1.4"/>
+    <g id="apoptotic_bodies">
+      <circle cx="622" cy="460" r="18" fill="#F8D2DC" stroke="#C2647C" stroke-width="1.5"/>
+      <circle cx="648" cy="446" r="11" fill="#F8D2DC" stroke="#C2647C" stroke-width="1.4"/>
+      <circle cx="652" cy="472" r="9" fill="#F8D2DC" stroke="#C2647C" stroke-width="1.4"/>
+      <circle cx="600" cy="444" r="8" fill="#F8D2DC" stroke="#C2647C" stroke-width="1.4"/>
+    </g>
+    <text x="682" y="450" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#7A243C">Apoptotic Bodies</text>
+    <text x="682" y="468" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">• Membrane blebbing &amp; PS exposure</text>
+    <text x="682" y="485" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">• Efferocytosis by macrophages</text>
+  </g>
+</svg>

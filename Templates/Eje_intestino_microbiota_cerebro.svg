@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="tpl16_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7FBFA"/><stop offset="100%" stop-color="#F3F2FA"/>
+    </linearGradient>
+    <marker id="tpl16_arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0,1 L 10,5 L 0,9 z" fill="#548A78"/>
+    </marker>
+    <marker id="tpl16_arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0,1 L 10,5 L 0,9 z" fill="#7864B6"/>
+    </marker>
+  </defs>
+  <g id="background">
+    <rect width="960" height="540" rx="18" fill="url(#tpl16_bg)"/>
+    <rect x="22" y="18" width="916" height="62" rx="12" fill="#FFFFFF" stroke="#DCE6F2" stroke-width="1.5"/>
+    <rect x="22" y="18" width="6" height="62" rx="3" fill="#4E947E"/>
+    <text x="44" y="47" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1E293B">Bidirectional Gut–Microbiota–Brain Axis</text>
+    <text x="44" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748B">Editable physiology template: Intestinal microbiota &amp; SCFAs ↔ Vagal, immune &amp; endocrine routes ↔ CNS</text>
+    <rect x="826" y="34" width="96" height="28" rx="14" fill="#4E947E" opacity="0.14"/>
+    <text x="874.0" y="52" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#4E947E">Physiology</text>
+
+  </g>
+  <g id="gut_panel">
+    <rect x="24" y="96" width="296" height="422" rx="16" fill="#FFFFFF" stroke="#EED8C4" stroke-width="1.6"/>
+    <rect x="24" y="96" width="296" height="40" rx="16" fill="#FDF1E4"/>
+    <rect x="24" y="122" width="296" height="14" fill="#FDF1E4"/>
+    <text x="172" y="121" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#824E1E">Gut Lumen &amp; Microbiota</text>
+    <!-- Mucus & Commensal Bacteria -->
+    <rect x="46" y="156" width="252" height="156" rx="12" fill="#F4FBF8" stroke="#CBE8DC" stroke-width="1.3"/>
+    <text x="172" y="178" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1D5C48">Commensal Microbiota</text>
+    <!-- Bacilli & Cocci -->
+    <rect x="74" y="198" width="38" height="14" rx="7" transform="rotate(-18 93 205)" fill="#78C2A8" stroke="#3D846C" stroke-width="1.3"/>
+    <rect x="148" y="212" width="40" height="14" rx="7" transform="rotate(14 168 219)" fill="#88B6E4" stroke="#4878A8" stroke-width="1.3"/>
+    <rect x="218" y="196" width="36" height="14" rx="7" transform="rotate(-10 236 203)" fill="#B69EE2" stroke="#6E56A4" stroke-width="1.3"/>
+    <circle cx="114" cy="246" r="8" fill="#F2BA7E" stroke="#BA8244" stroke-width="1.2"/>
+    <circle cx="128" cy="248" r="8" fill="#F2BA7E" stroke="#BA8244" stroke-width="1.2"/>
+    <circle cx="204" cy="248" r="8" fill="#E894A4" stroke="#B45466" stroke-width="1.2"/>
+    <text x="172" y="286" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#475569">SCFAs (Butyrate · Propionate)</text>
+    <text x="172" y="302" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Tryptophan / Serotonin (5-HT)</text>
+    <!-- Mucus layer -->
+    <rect x="46" y="320" width="252" height="18" rx="6" fill="#DCF2EA"/>
+    <text x="172" y="333" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#2A6C56">Protective Mucus Layer</text>
+    <!-- Epithelial monolayer -->
+    <rect x="56" y="346" width="38" height="68" rx="8" fill="#FBE8D6" stroke="#C89468" stroke-width="1.4"/>
+    <ellipse cx="75" cy="390" rx="10" ry="12" fill="#D8A67C"/>
+    <rect x="98" y="346" width="38" height="68" rx="8" fill="#FBE8D6" stroke="#C89468" stroke-width="1.4"/>
+    <ellipse cx="117" cy="390" rx="10" ry="12" fill="#D8A67C"/>
+    <rect x="140" y="346" width="38" height="68" rx="8" fill="#FBE8D6" stroke="#C89468" stroke-width="1.4"/>
+    <ellipse cx="159" cy="390" rx="10" ry="12" fill="#D8A67C"/>
+    <rect x="182" y="346" width="38" height="68" rx="8" fill="#FBE8D6" stroke="#C89468" stroke-width="1.4"/>
+    <ellipse cx="201" cy="390" rx="10" ry="12" fill="#D8A67C"/>
+    <rect x="224" y="346" width="38" height="68" rx="8" fill="#FBE8D6" stroke="#C89468" stroke-width="1.4"/>
+    <ellipse cx="243" cy="390" rx="10" ry="12" fill="#D8A67C"/>
+    <rect x="266" y="346" width="38" height="68" rx="8" fill="#FBE8D6" stroke="#C89468" stroke-width="1.4"/>
+    <ellipse cx="285" cy="390" rx="10" ry="12" fill="#D8A67C"/>
+
+    <text x="172" y="438" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#824E1E">Intestinal Epithelial Barrier</text>
+    <text x="172" y="458" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Enteroendocrine &amp; Mucosal Immune</text>
+    <text x="172" y="476" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Cells (Lamina Propria)</text>
+  </g>
+
+  <!-- Center Signaling Highways -->
+  <g id="signaling_routes">
+    <rect x="342" y="114" width="276" height="114" rx="14" fill="#FFFFFF" stroke="#C8E6DC" stroke-width="1.6"/>
+    <text x="480" y="140" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D5C48">1. Neural Route (Vagus Nerve)</text>
+    <path d="M 366,168 L 594,168" stroke="#548A78" stroke-width="3.2" marker-end="url(#tpl16_arr)"/>
+    <path d="M 594,186 L 366,186" stroke="#7864B6" stroke-width="2.6" stroke-dasharray="5 3" marker-end="url(#tpl16_arr2)"/>
+    <text x="480" y="212" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">Afferent sensory &amp; efferent autonomic</text>
+
+    <rect x="342" y="248" width="276" height="114" rx="14" fill="#FFFFFF" stroke="#F0D0DA" stroke-width="1.6"/>
+    <text x="480" y="274" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#882E46">2. Immune &amp; Cytokine Route</text>
+    <path d="M 366,302 L 594,302" stroke="#D26C80" stroke-width="3.2" marker-end="url(#tpl16_arr)"/>
+    <text x="480" y="328" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">IL-6 · TNF-α · Treg signaling</text>
+    <text x="480" y="346" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Modulates microglia &amp; BBB integrity</text>
+
+    <rect x="342" y="382" width="276" height="118" rx="14" fill="#FFFFFF" stroke="#D2DEF4" stroke-width="1.6"/>
+    <text x="480" y="408" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E4670">3. Endocrine &amp; Metabolites</text>
+    <path d="M 366,436 L 594,436" stroke="#5A8CC0" stroke-width="3.2" marker-end="url(#tpl16_arr)"/>
+    <path d="M 594,454 L 366,454" stroke="#7864B6" stroke-width="2.6" stroke-dasharray="5 3" marker-end="url(#tpl16_arr2)"/>
+    <text x="480" y="482" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">HPA Axis (Cortisol) · GLP-1 · SCFAs</text>
+  </g>
+
+  <g id="brain_panel">
+    <rect x="640" y="96" width="296" height="422" rx="16" fill="#FFFFFF" stroke="#DCD2F4" stroke-width="1.6"/>
+    <rect x="640" y="96" width="296" height="40" rx="16" fill="#F2ECFD"/>
+    <rect x="640" y="122" width="296" height="14" fill="#F2ECFD"/>
+    <text x="788" y="121" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#46327C">Central Nervous System (CNS)</text>
+    <!-- Stylized Brain -->
+    <g id="brain_graphic">
+      <path d="M 730,248 C 708,244 698,220 712,202 C 708,180 732,162 758,168 C 774,154 812,156 828,172 C 854,174 868,196 862,218 C 870,238 852,262 826,260 C 814,274 794,276 782,266 L 784,296 L 766,296 L 766,262 C 750,264 738,256 730,248 Z" fill="#E6DCFA" stroke="#7C64BA" stroke-width="2.0"/>
+      <path d="M 744,196 C 758,186 776,196 788,188 M 740,224 C 760,214 784,228 806,216 M 804,194 C 822,190 834,204 838,218" fill="none" stroke="#9A84D0" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <rect x="664" y="318" width="248" height="84" rx="10" fill="#F7F4FE" stroke="#E0D6F6" stroke-width="1.2"/>
+    <text x="680" y="342" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#46327C">CNS Outcomes</text>
+    <text x="680" y="362" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">• Neuroinflammation &amp; microglia</text>
+    <text x="680" y="380" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">• Synaptic plasticity &amp; BDNF</text>
+    <text x="680" y="396" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">• Mood, stress &amp; cognition</text>
+
+    <rect x="664" y="416" width="248" height="80" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="680" y="440" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">Top-Down Feedback</text>
+    <text x="680" y="460" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">• Gut motility &amp; mucus secretion</text>
+    <text x="680" y="478" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">• Barrier permeability &amp; dysbiosis</text>
+  </g>
+</svg>

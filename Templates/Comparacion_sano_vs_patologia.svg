@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="tpl8_ok" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F2FBF7"/><stop offset="100%" stop-color="#E4F5EE"/>
+    </linearGradient>
+    <linearGradient id="tpl8_dis" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FEF6F7"/><stop offset="100%" stop-color="#FCE8EC"/>
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <rect width="960" height="540" rx="18" fill="#F8FAFD"/>
+    <text x="36" y="44" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1E293B">Side-by-Side Comparison — Healthy Homeostasis vs. Pathology</text>
+    <text x="36" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">Editable 2-panel comparison template for mucosal barriers, inflammation, or control vs. treated conditions</text>
+  </g>
+  <g id="panel_izquierdo_sano">
+    <rect x="28" y="88" width="442" height="422" rx="16" fill="url(#tpl8_ok)" stroke="#A6D9C4" stroke-width="1.8"/>
+    <rect x="28" y="88" width="442" height="44" rx="16" fill="#CBEFE0"/>
+    <text x="249" y="116" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#16523E">Healthy / Intact Barrier</text>
+    <!-- Mucus + microbiota -->
+    <rect x="64" y="164" width="368" height="54" rx="10" fill="#D4F2E6" opacity="0.8"/>
+    <rect x="96" y="180" width="28" height="11" rx="5.5" transform="rotate(-12 110 185)" fill="#88BCE8" stroke="#487AA8" stroke-width="1.2"/>
+    <rect x="220" y="178" width="28" height="11" rx="5.5" transform="rotate(10 234 184)" fill="#92CEB8" stroke="#488A76" stroke-width="1.2"/>
+    <rect x="334" y="182" width="28" height="11" rx="5.5" transform="rotate(-8 348 188)" fill="#B8A4E2" stroke="#6E5AA6" stroke-width="1.2"/>
+    <rect x="64" y="220" width="58" height="94" rx="10" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.5"/><ellipse cx="93" cy="284" rx="12" ry="16" fill="#9E6278"/><rect x="126" y="220" width="58" height="94" rx="10" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.5"/><ellipse cx="155" cy="284" rx="12" ry="16" fill="#9E6278"/><rect x="188" y="220" width="58" height="94" rx="10" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.5"/><ellipse cx="217" cy="284" rx="12" ry="16" fill="#9E6278"/><rect x="250" y="220" width="58" height="94" rx="10" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.5"/><ellipse cx="279" cy="284" rx="12" ry="16" fill="#9E6278"/><rect x="312" y="220" width="58" height="94" rx="10" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.5"/><ellipse cx="341" cy="284" rx="12" ry="16" fill="#9E6278"/><rect x="374" y="220" width="58" height="94" rx="10" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.5"/><ellipse cx="403" cy="284" rx="12" ry="16" fill="#9E6278"/>
+    <rect x="60" y="314" width="376" height="14" rx="5" fill="#DCE6F0" stroke="#98AEC6" stroke-width="1.2"/>
+    <rect x="52" y="356" width="394" height="128" rx="12" fill="#FFFFFF" stroke="#C2E6D8" stroke-width="1.3"/>
+    <text x="72" y="384" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#16523E">Homeostatic Features</text>
+    <text x="72" y="408" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Intact tight junctions &amp; thick mucus layer</text>
+    <text x="72" y="430" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Balanced commensal microbiota</text>
+    <text x="72" y="452" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Tolerogenic immune surveillance</text>
+  </g>
+  <g id="panel_derecho_patologia">
+    <rect x="490" y="88" width="442" height="422" rx="16" fill="url(#tpl8_dis)" stroke="#ECB8C2" stroke-width="1.8"/>
+    <rect x="490" y="88" width="442" height="44" rx="16" fill="#FAD8E0"/>
+    <text x="711" y="116" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#6E1E32">Inflammation / Barrier Disruption</text>
+    <!-- Thin damaged mucus + invading pathogens -->
+    <rect x="524" y="196" width="330" height="22" rx="6" fill="#F6DCE0" opacity="0.72"/>
+    <rect x="524" y="220" width="58" height="94" rx="10" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.5"/><ellipse cx="553" cy="284" rx="12" ry="16" fill="#9E6278"/><rect x="586" y="220" width="58" height="94" rx="10" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.5"/><ellipse cx="615" cy="284" rx="12" ry="16" fill="#9E6278"/><rect x="734" y="220" width="58" height="94" rx="10" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.5"/><ellipse cx="763" cy="284" rx="12" ry="16" fill="#9E6278"/><rect x="796" y="220" width="58" height="94" rx="10" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.5"/><ellipse cx="825" cy="284" rx="12" ry="16" fill="#9E6278"/>
+    <rect x="520" y="314" width="340" height="14" rx="5" fill="#DCE6F0" stroke="#98AEC6" stroke-width="1.2"/>
+    <!-- Invading pathogens & inflammatory cytokines -->
+    <rect x="674" y="168" width="28" height="11" rx="5.5" transform="rotate(34 688 174)" fill="#DC6876" stroke="#9E3846" stroke-width="1.2"/>
+    <rect x="676" y="238" width="28" height="11" rx="5.5" transform="rotate(-22 690 244)" fill="#DC6876" stroke="#9E3846" stroke-width="1.2"/>
+    <circle cx="688" cy="286" r="8" fill="#E88492" stroke="#B04856" stroke-width="1.2"/>
+    <circle cx="674" cy="306" r="5" fill="#F4A878"/><circle cx="704" cy="302" r="5" fill="#F4A878"/>
+    <rect x="514" y="356" width="394" height="128" rx="12" fill="#FFFFFF" stroke="#F0CCD4" stroke-width="1.3"/>
+    <text x="534" y="384" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#6E1E32">Pathological Hallmarks</text>
+    <text x="534" y="408" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Tight-junction breakdown &amp; increased permeability</text>
+    <text x="534" y="430" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Pathogen translocation into lamina propria</text>
+    <text x="534" y="452" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Pro-inflammatory cytokine release (TNF-α, IL-6)</text>
+  </g>
+</svg>

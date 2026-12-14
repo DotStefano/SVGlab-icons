@@ -26,7 +26,7 @@
     <radialGradient id="sv2_474_boneG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="60%" stop-color="#F5EFE0"/><stop offset="100%" stop-color="#D6CBB3"/></radialGradient>
     <filter id="sv2_474_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
   </defs>
-<!-- Clean BioRender Lateral Human Head & Neck Profile -->
+<!-- Clean scientific Lateral Human Head & Neck Profile -->
   <path d="
     M 122 204
     C 122 188, 120 176, 114 166

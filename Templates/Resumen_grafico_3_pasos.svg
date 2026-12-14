@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="tpl1_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFD"/><stop offset="100%" stop-color="#EEF4FA"/>
+    </linearGradient>
+    <marker id="tpl1_arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0,1 L 10,5 L 0,9 z" fill="#5A82B0"/>
+    </marker>
+  </defs>
+  <g id="background">
+    <rect width="960" height="540" rx="18" fill="url(#tpl1_bg)"/>
+    <rect x="24" y="20" width="912" height="64" rx="12" fill="#FFFFFF" stroke="#DCE6F2" stroke-width="1.5"/>
+    <text x="48" y="50" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1E293B">Graphical Abstract — 3-Step Experimental Workflow</text>
+    <text x="48" y="72" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">Editable 3-panel layout: Sample Preparation → Molecular Mechanism → Quantitative Outcome</text>
+  </g>
+  <g id="panel_1_preparation">
+    <rect x="28" y="106" width="276" height="398" rx="16" fill="#FFFFFF" stroke="#C8DCF0" stroke-width="1.8"/>
+    <rect x="28" y="106" width="276" height="46" rx="16" fill="#E6F2FC"/>
+    <rect x="28" y="136" width="276" height="16" fill="#E6F2FC"/>
+    <circle cx="58" cy="129" r="14" fill="#5E94C8"/>
+    <text x="58" y="134" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="82" y="134" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1E3A5F">Treatment &amp; Formulation</text>
+    <!-- Editable illustration: LNP + Vial + Syringe -->
+    <circle cx="122" cy="242" r="46" fill="#EBF6FD" stroke="#6FA6D6" stroke-width="2.2" stroke-dasharray="6 4"/>
+    <circle cx="122" cy="242" r="34" fill="#CBE6F8" stroke="#538AC0" stroke-width="1.6"/>
+    <path d="M 104,238 C 112,226 122,250 132,238 C 138,230 142,240 144,244" fill="none" stroke="#DC747C" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M 106,252 C 116,244 126,260 138,250" fill="none" stroke="#8C74BC" stroke-width="3.0" stroke-linecap="round"/>
+    <!-- Vial -->
+    <path d="M 206,216 L 236,216 L 236,226 L 246,236 L 246,284 C 246,290 241,294 235,294 L 207,294 C 201,294 196,290 196,284 L 196,236 L 206,226 Z" fill="#F4FAFE" stroke="#6C8CA8" stroke-width="1.6"/>
+    <path d="M 198,256 L 244,256 L 244,284 C 244,288 240,292 235,292 L 207,292 C 202,292 198,288 198,284 Z" fill="#9ED6F0" opacity="0.88"/>
+    <rect x="202" y="200" width="38" height="16" rx="4" fill="#E68894" stroke="#B04C5C" stroke-width="1.4"/>
+    <rect x="52" y="346" width="228" height="132" rx="10" fill="#F6FAFE" stroke="#DCE8F4" stroke-width="1.2"/>
+    <text x="68" y="374" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3A5F">Key Parameters</text>
+    <text x="68" y="398" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Therapeutic payload / drug</text>
+    <text x="68" y="420" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Dose &amp; buffer conditions</text>
+    <text x="68" y="442" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Target cohort or cell line</text>
+    <text x="68" y="464" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Timepoint: 0 – 24 h</text>
+  </g>
+  <g id="arrow_1_to_2">
+    <line x1="308" y1="304" x2="336" y2="304" stroke="#5A82B0" stroke-width="4" marker-end="url(#tpl1_arr)"/>
+  </g>
+  <g id="panel_2_mechanism">
+    <rect x="342" y="106" width="276" height="398" rx="16" fill="#FFFFFF" stroke="#C6E4D8" stroke-width="1.8"/>
+    <rect x="342" y="106" width="276" height="46" rx="16" fill="#E4F6EE"/>
+    <rect x="342" y="136" width="276" height="16" fill="#E4F6EE"/>
+    <circle cx="372" cy="129" r="14" fill="#4E9E84"/>
+    <text x="372" y="134" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="396" y="134" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B4D3E">Cellular Mechanism</text>
+    <!-- Target cell + receptor + internal cascade -->
+    <circle cx="480" cy="250" r="68" fill="#E6F5EF" stroke="#5CA88E" stroke-width="2.0"/>
+    <circle cx="486" cy="258" r="30" fill="#D2C4EE" stroke="#7A64B0" stroke-width="1.6"/>
+    <circle cx="492" cy="260" r="9" fill="#684E9E" opacity="0.6"/>
+    <!-- Ligand + Receptor on cell surface -->
+    <rect x="424" y="196" width="12" height="30" rx="5" transform="rotate(-42 430 211)" fill="#6C9ED2" stroke="#4270A0" stroke-width="1.3"/>
+    <circle cx="412" cy="192" r="10" fill="#F29EA8" stroke="#B65462" stroke-width="1.3"/>
+    <path d="M 444,226 C 454,234 460,242 466,246" fill="none" stroke="#4E9E84" stroke-width="2.4" stroke-dasharray="4 3" marker-end="url(#tpl1_arr)"/>
+    <rect x="366" y="346" width="228" height="132" rx="10" fill="#F4FBF8" stroke="#D2ECE2" stroke-width="1.2"/>
+    <text x="382" y="374" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B4D3E">Pathway Activation</text>
+    <text x="382" y="398" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Selective receptor binding</text>
+    <text x="382" y="420" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Intracellular internalization</text>
+    <text x="382" y="442" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Transcriptional regulation</text>
+    <text x="382" y="464" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Downstream effector output</text>
+  </g>
+  <g id="arrow_2_to_3">
+    <line x1="622" y1="304" x2="650" y2="304" stroke="#5A82B0" stroke-width="4" marker-end="url(#tpl1_arr)"/>
+  </g>
+  <g id="panel_3_outcome">
+    <rect x="656" y="106" width="276" height="398" rx="16" fill="#FFFFFF" stroke="#ECD0D8" stroke-width="1.8"/>
+    <rect x="656" y="106" width="276" height="46" rx="16" fill="#FCEBF0"/>
+    <rect x="656" y="136" width="276" height="16" fill="#FCEBF0"/>
+    <circle cx="686" cy="129" r="14" fill="#CC6A80"/>
+    <text x="686" y="134" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="710" y="134" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#642236">Quantitative Readout</text>
+    <!-- Mini bar chart with error bars -->
+    <polyline points="704,186 704,306 894,306" fill="none" stroke="#536884" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="724" y="256" width="38" height="50" rx="5" fill="#A6CEF0" stroke="#4E7EA8" stroke-width="1.3"/>
+    <line x1="743" y1="246" x2="743" y2="262" stroke="#3E5470" stroke-width="1.8"/><line x1="736" y1="246" x2="750" y2="246" stroke="#3E5470" stroke-width="1.8"/>
+    <rect x="780" y="220" width="38" height="86" rx="5" fill="#92CEB8" stroke="#468A72" stroke-width="1.3"/>
+    <line x1="799" y1="208" x2="799" y2="228" stroke="#3E5470" stroke-width="1.8"/><line x1="792" y1="208" x2="806" y2="208" stroke="#3E5470" stroke-width="1.8"/>
+    <rect x="836" y="192" width="38" height="114" rx="5" fill="#F0A4B2" stroke="#B6586A" stroke-width="1.3"/>
+    <line x1="855" y1="180" x2="855" y2="200" stroke="#3E5470" stroke-width="1.8"/><line x1="848" y1="180" x2="862" y2="180" stroke="#3E5470" stroke-width="1.8"/>
+    <text x="743" y="324" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Ctrl</text>
+    <text x="799" y="324" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Low</text>
+    <text x="855" y="324" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">High</text>
+    <rect x="680" y="346" width="228" height="132" rx="10" fill="#FDF6F8" stroke="#F2DCE2" stroke-width="1.2"/>
+    <text x="696" y="374" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#642236">Main Findings</text>
+    <text x="696" y="398" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Statistically significant response</text>
+    <text x="696" y="420" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Dose-dependent efficacy</text>
+    <text x="696" y="442" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• Improved survival / biomarker</text>
+    <text x="696" y="464" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">• p &lt; 0.001 (n = 6 / group)</text>
+  </g>
+</svg>
