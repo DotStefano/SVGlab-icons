@@ -23,11 +23,14 @@
     <path d="M 88,78 L 88,92 M 88,92 L 78,100 M 88,92 L 98,102" fill="none" stroke="#FAD694" stroke-width="1.8" stroke-linecap="round"/>
   </g>
   <g id="secondary_ab_navy">
-    <path d="M 98,42 L 98,60 M 98,60 L 86,74 M 98,60 L 110,74" fill="none" stroke="#3B5080" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 98,42 L 98,60" fill="none" stroke="#58B6DC" stroke-width="5.2" stroke-linecap="round"/>
-    <!-- Enzymatic substrate -> chemiluminescent starburst -->
-    <circle cx="80" cy="24" r="4.5" fill="#A855C8" stroke="#6E2E8C" stroke-width="1.1"/>
-    <path d="M 84,30 C 94,40 106,40 116,28" fill="none" stroke="#64748B" stroke-width="1.5" stroke-linecap="round"/>
-    <polygon points="118,12 121,18 128,16 124,22 130,26 123,28 124,35 118,30 112,35 113,28 106,26 112,22 108,16 115,18" fill="url(#rf5_star)" stroke="#6E2E8C" stroke-width="1.1"/>
+    <path d="M 100,46 L 100,62 M 100,62 L 88,76 M 100,62 L 112,76" fill="none" stroke="#3B5080" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 100,46 L 100,62" fill="none" stroke="#58B6DC" stroke-width="5.2" stroke-linecap="round"/>
+  </g>
+  <g id="enzyme_conjugate">
+    <circle cx="100" cy="40" r="7" fill="#A855C8" stroke="#6E2E8C" stroke-width="1.3"/>
+  </g>
+  <g id="chemiluminescent_signal">
+    <path d="M 107,34 Q 114,32 117,28" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/>
+    <polygon points="124,6 127,13 134,10 130,17 137,21 130,23 131,30 124,26 119,31 118,23 111,21 117,17 113,10 121,13" fill="url(#rf5_star)" stroke="#6E2E8C" stroke-width="1.1" stroke-linejoin="round"/>
   </g>
 </svg>
