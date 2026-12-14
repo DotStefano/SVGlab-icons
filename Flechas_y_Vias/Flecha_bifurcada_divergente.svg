@@ -1,8 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(-10.852 -10.852) scale(1.136)" stroke-width="0.5">
-  <defs>
-
-  </defs>
   <g id="flecha_bifurcada">
     <path d="M 20,80 L 66,80 C 82,80 90,46 118,46" fill="none" stroke="#537AA6" stroke-width="3.4" stroke-linecap="round"/>
     <path d="M 66,80 C 82,80 90,114 118,114" fill="none" stroke="#537AA6" stroke-width="3.4" stroke-linecap="round"/>

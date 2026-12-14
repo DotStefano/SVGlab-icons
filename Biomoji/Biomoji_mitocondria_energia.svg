@@ -2,17 +2,17 @@
 <g transform="translate(-16.644 0.268) scale(1.208)" stroke-width="0.626">
   <defs>
     <linearGradient id="c15_mit" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FCE0CC"/><stop offset="100%" stop-color="#E69274"/>
+      <stop offset="0%" stop-color="#FCE0CC"/><stop offset="100%" stop-color="#EA945B"/>
     </linearGradient>
   </defs>
   <g id="rayo_powerhouse">
-    <polygon points="118,16 106,38 115,38 110,56 128,32 119,32" fill="#FCE072" stroke="#C0841C" stroke-width="0.752" stroke-linejoin="round"/>
+    <polygon points="118,16 106,38 115,38 110,56 128,32 119,32" fill="#FAD77B" stroke="#C0841C" stroke-width="0.752" stroke-linejoin="round"/>
   </g>
   <g id="mitocondria_feliz">
     <rect x="22" y="48" width="116" height="68" rx="34" fill="url(#c15_mit)" stroke="#AE583E" stroke-width="0.94"/>
-    <path d="M 38,82 C 44,64 54,64 56,82 M 104,82 C 106,64 116,64 122,82" fill="none" stroke="#C46E54" stroke-width="1.378" stroke-linecap="round" opacity="0.55"/>
-    <circle cx="68" cy="78" r="4.8" fill="#462C28"/><circle cx="92" cy="78" r="4.8" fill="#462C28"/>
-    <path d="M 72,92 C 77,98 83,98 88,92" fill="none" stroke="#462C28" stroke-width="2.005" stroke-linecap="round"/>
+    <path d="M 38,82 C 44,64 54,64 56,82 M 104,82 C 106,64 116,64 122,82" fill="none" stroke="#BD6A41" stroke-width="1.378" stroke-linecap="round" opacity="0.55"/>
+    <circle cx="68" cy="78" r="4.8" fill="#3A333C"/><circle cx="92" cy="78" r="4.8" fill="#3A333C"/>
+    <path d="M 72,92 C 77,98 83,98 88,92" fill="none" stroke="#3A333C" stroke-width="2.005" stroke-linecap="round"/>
   </g>
 </g>
 </svg>

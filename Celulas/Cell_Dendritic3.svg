@@ -2,10 +2,10 @@
 <g transform="translate(-16.234 -5.922) scale(1.77)" fill="none" stroke-width="0.5">
   <defs>
     <radialGradient id="sv2_092_cg" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FAF5FF"/><stop offset="55%" stop-color="#F3E8FF"/><stop offset="100%" stop-color="#D8B4FE"/></radialGradient>
-    <radialGradient id="sv2_092_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#D8B4FE"/><stop offset="55%" stop-color="#A855F7"/><stop offset="100%" stop-color="#7E22CE"/></radialGradient>
-    <filter id="sv2_092_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
+    <radialGradient id="sv2_092_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#D8B4FE"/><stop offset="55%" stop-color="#9C77D6"/><stop offset="100%" stop-color="#7E5CB6"/></radialGradient>
+    
   </defs>
-  <path d="M 87.5 50.67 C 87.65 53.73, 66.87 54.6, 62.84 59.42 C 58.81 64.24, 65.46 78.79, 63.33 79.58 C 61.19 80.38, 55.09 62.75, 50.02 64.18 C 44.94 65.61, 35.27 88.77, 32.86 88.17 C 30.46 87.56, 37.52 66.84, 35.59 60.56 C 33.66 54.27, 20.68 53.49, 21.27 50.46 C 21.86 47.42, 37.31 49.24, 39.14 42.33 C 40.97 35.42, 30.33 10.63, 32.24 9 C 34.14 7.38, 45.68 29.8, 50.57 32.57 C 55.46 35.35, 59.68 24.24, 61.58 25.66 C 63.47 27.07, 57.62 36.9, 61.94 41.07 C 66.26 45.24, 87.35 47.62, 87.5 50.67 Z" fill="url(#sv2_092_cg)" stroke="#581C87" stroke-width="1.05" filter="url(#sv2_092_sh)"/>
-  <circle cx="50" cy="50" r="11" fill="url(#sv2_092_ng)" stroke="#581C87" stroke-width="0.8"/>
+  <path d="M 87.5 50.67 C 87.65 53.73, 66.87 54.6, 62.84 59.42 C 58.81 64.24, 65.46 78.79, 63.33 79.58 C 61.19 80.38, 55.09 62.75, 50.02 64.18 C 44.94 65.61, 35.27 88.77, 32.86 88.17 C 30.46 87.56, 37.52 66.84, 35.59 60.56 C 33.66 54.27, 20.68 53.49, 21.27 50.46 C 21.86 47.42, 37.31 49.24, 39.14 42.33 C 40.97 35.42, 30.33 10.63, 32.24 9 C 34.14 7.38, 45.68 29.8, 50.57 32.57 C 55.46 35.35, 59.68 24.24, 61.58 25.66 C 63.47 27.07, 57.62 36.9, 61.94 41.07 C 66.26 45.24, 87.35 47.62, 87.5 50.67 Z" fill="url(#sv2_092_cg)" stroke="#654797" stroke-width="1.05"/>
+  <circle cx="50" cy="50" r="11" fill="url(#sv2_092_ng)" stroke="#654797" stroke-width="0.8"/>
 </g>
 </svg>

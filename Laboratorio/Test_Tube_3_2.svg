@@ -5,11 +5,11 @@
     <linearGradient id="sv2_440_glassV" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="50%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#CBD5E1"/></linearGradient>
     <linearGradient id="sv2_440_liq" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#BAE6FD"/><stop offset="50%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#0284C7"/></linearGradient>
     <radialGradient id="sv2_440_wellG" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#94A3B8"/></radialGradient>
-    <filter id="sv2_440_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
+    
   </defs>
-  <path d="M 18 16 L 18 110 A 12 12 0 0 0 42 110 L 42 16 Z" fill="url(#sv2_440_glass)" stroke="#334155" stroke-width="1.05" filter="url(#sv2_440_sh)"/>
-  <rect x="19.5" y="50" width="21" height="22" fill="#5EEAD4" opacity="0.85"/>
-  <rect x="19.5" y="72" width="21" height="8" fill="#A855F7" opacity="0.9"/>
-  <path d="M 19.5 80 L 19.5 110 A 10.5 10.5 0 0 0 40.5 110 L 40.5 80 Z" fill="#0D9488" opacity="0.85"/>
+  <path d="M 18 16 L 18 110 A 12 12 0 0 0 42 110 L 42 16 Z" fill="url(#sv2_440_glass)" stroke="#334155" stroke-width="1.05"/>
+  <rect x="19.5" y="50" width="21" height="22" fill="#82E3CC" opacity="0.85"/>
+  <rect x="19.5" y="72" width="21" height="8" fill="#9C77D6" opacity="0.9"/>
+  <path d="M 19.5 80 L 19.5 110 A 10.5 10.5 0 0 0 40.5 110 L 40.5 80 Z" fill="#7CA69D" opacity="0.85"/>
 </g>
 </svg>

@@ -2,26 +2,26 @@
 <g transform="translate(-18.95 3.858) scale(1.002)" fill="none">
   <defs>
     <radialGradient id="sv2_529_bodyG" cx="40%" cy="25%" r="75%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#CBD5E1"/></radialGradient>
-    <radialGradient id="sv2_529_lymphG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#4ADE80"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
+    <radialGradient id="sv2_529_lymphG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#6CBD94"/><stop offset="100%" stop-color="#307E54"/></radialGradient>
     <radialGradient id="sv2_529_boneG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="55%" stop-color="#F5EFE0"/><stop offset="100%" stop-color="#D6CBB3"/></radialGradient>
-    <radialGradient id="sv2_529_marG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></radialGradient>
-    <radialGradient id="sv2_529_artG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#FB7185"/><stop offset="100%" stop-color="#E11D48"/></radialGradient>
-    <radialGradient id="sv2_529_veinG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DBEAFE"/><stop offset="55%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient>
-    <filter id="sv2_529_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.6" stdDeviation="2.2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+    <radialGradient id="sv2_529_marG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#D25E67"/><stop offset="100%" stop-color="#9C3442"/></radialGradient>
+    <radialGradient id="sv2_529_artG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#E7747F"/><stop offset="100%" stop-color="#C25059"/></radialGradient>
+    <radialGradient id="sv2_529_veinG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DBEAFE"/><stop offset="55%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#3558B5"/></radialGradient>
+    
   </defs>
   <!-- Glass tube -->
-  <path d="M 28 16 L 28 118 A 18 18 0 0 0 64 118 L 64 16 Z" fill="#F8FAFC" stroke="#334155" stroke-width="2.2" filter="url(#sv2_529_sh)"/>
+  <path d="M 28 16 L 28 118 A 18 18 0 0 0 64 118 L 64 16 Z" fill="#F8FAFC" stroke="#334155" stroke-width="2.2"/>
   <!-- Plasma 55% -->
-  <rect x="30" y="34" width="32" height="50" fill="#FEF08A" stroke="#CA8A04" stroke-width="0.8"/>
+  <rect x="30" y="34" width="32" height="50" fill="#FFE28B" stroke="#D38B23" stroke-width="0.8"/>
   <!-- Buffy coat <1% -->
   <rect x="30" y="84" width="32" height="6" fill="#E2E8F0" stroke="#475569" stroke-width="0.8"/>
   <!-- Erythrocytes 45% -->
-  <path d="M 30 90 L 30 118 A 16 16 0 0 0 62 118 L 62 90 Z" fill="#DC2626"/>
+  <path d="M 30 90 L 30 118 A 16 16 0 0 0 62 118 L 62 90 Z" fill="#BC3C2F"/>
   <!-- Labels -->
   <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700">
-    <line x1="68" y1="58" x2="84" y2="58" stroke="#CA8A04" stroke-width="1.6"/><text x="88" y="62" fill="#854D0E">Plasma (55%)</text>
+    <line x1="68" y1="58" x2="84" y2="58" stroke="#D38B23" stroke-width="1.6"/><text x="88" y="62" fill="#854D0E">Plasma (55%)</text>
     <line x1="68" y1="87" x2="84" y2="87" stroke="#475569" stroke-width="1.6"/><text x="88" y="91" fill="#334155">Buffy coat (&lt;1%)</text>
-    <line x1="68" y1="114" x2="84" y2="114" stroke="#B91C1C" stroke-width="1.6"/><text x="88" y="118" fill="#991B1B">RBCs (45%)</text>
+    <line x1="68" y1="114" x2="84" y2="114" stroke="#AB2B22" stroke-width="1.6"/><text x="88" y="118" fill="#991B1B">RBCs (45%)</text>
   </g>
 </g>
 </svg>

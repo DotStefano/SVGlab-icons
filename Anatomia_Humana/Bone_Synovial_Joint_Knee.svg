@@ -2,21 +2,21 @@
 <g transform="translate(15.67 0.825) scale(0.99)" fill="none" stroke-width="0.643">
   <defs>
     <radialGradient id="sv2_542_bodyG" cx="40%" cy="25%" r="75%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#CBD5E1"/></radialGradient>
-    <radialGradient id="sv2_542_lymphG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#4ADE80"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
+    <radialGradient id="sv2_542_lymphG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#6CBD94"/><stop offset="100%" stop-color="#307E54"/></radialGradient>
     <radialGradient id="sv2_542_boneG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="55%" stop-color="#F5EFE0"/><stop offset="100%" stop-color="#D6CBB3"/></radialGradient>
-    <radialGradient id="sv2_542_marG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></radialGradient>
-    <radialGradient id="sv2_542_artG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#FB7185"/><stop offset="100%" stop-color="#E11D48"/></radialGradient>
-    <radialGradient id="sv2_542_veinG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DBEAFE"/><stop offset="55%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient>
-    <filter id="sv2_542_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.6" stdDeviation="2.2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+    <radialGradient id="sv2_542_marG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#D25E67"/><stop offset="100%" stop-color="#9C3442"/></radialGradient>
+    <radialGradient id="sv2_542_artG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#E7747F"/><stop offset="100%" stop-color="#C25059"/></radialGradient>
+    <radialGradient id="sv2_542_veinG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DBEAFE"/><stop offset="55%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#3558B5"/></radialGradient>
+    
   </defs>
   <!-- Joint capsule & synovial fluid cavity -->
-  <ellipse cx="65" cy="80" rx="46" ry="34" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.415" stroke-dasharray="5 3"/>
+  <ellipse cx="65" cy="80" rx="46" ry="34" fill="#EFF6FF" stroke="#4166C5" stroke-width="1.415" stroke-dasharray="5 3"/>
   <!-- Upper Femur condyle -->
-  <path d="M 48 10 L 82 10 L 86 58 C 92 70 76 76 65 72 C 54 76 38 70 44 58 Z" fill="url(#sv2_542_boneG)" stroke="#5C4D3B" stroke-width="1.415" filter="url(#sv2_542_sh)"/>
+  <path d="M 48 10 L 82 10 L 86 58 C 92 70 76 76 65 72 C 54 76 38 70 44 58 Z" fill="url(#sv2_542_boneG)" stroke="#4C4C51" stroke-width="1.415"/>
   <!-- Articular cartilage (smooth ice blue) -->
   <path d="M 42 64 C 52 76 78 76 88 64" stroke="#38BDF8" stroke-width="3.536" stroke-linecap="round"/>
   <!-- Lower Tibia plateau -->
-  <path d="M 40 94 C 54 88 76 88 90 94 L 84 150 L 46 150 Z" fill="url(#sv2_542_boneG)" stroke="#5C4D3B" stroke-width="1.415" filter="url(#sv2_542_sh)"/>
+  <path d="M 40 94 C 54 88 76 88 90 94 L 84 150 L 46 150 Z" fill="url(#sv2_542_boneG)" stroke="#4C4C51" stroke-width="1.415"/>
   <path d="M 42 92 C 54 86 76 86 88 92" stroke="#38BDF8" stroke-width="3.536" stroke-linecap="round"/>
   <!-- Meniscus wedges -->
   <polygon points="34,76 52,82 36,88" fill="#60A5FA" stroke="#1E3A8A" stroke-width="0.836"/>

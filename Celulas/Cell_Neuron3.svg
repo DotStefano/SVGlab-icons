@@ -2,11 +2,11 @@
 <g transform="translate(-5.587 -18.293) scale(1.07)" fill="none" stroke-width="0.595">
   <defs>
     <radialGradient id="sv2_112_cg" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#F0F9FF"/><stop offset="55%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#7DD3FC"/></radialGradient>
-    <radialGradient id="sv2_112_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#7DD3FC"/><stop offset="55%" stop-color="#0EA5E9"/><stop offset="100%" stop-color="#0369A1"/></radialGradient>
-    <filter id="sv2_112_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
+    <radialGradient id="sv2_112_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#7DD3FC"/><stop offset="55%" stop-color="#4BA0D9"/><stop offset="100%" stop-color="#0369A1"/></radialGradient>
+    
   </defs>
   <path d="M 14 26 L 30 40 L 14 54 M 22 40 L 62 40 M 98 40 L 138 40 M 146 26 L 130 40 L 146 54" stroke="#0C4A6E" stroke-width="1.547" stroke-linecap="round" stroke-linejoin="round"/>
-  <ellipse cx="80" cy="40" rx="18" ry="13" fill="url(#sv2_112_cg)" stroke="#0C4A6E" stroke-width="1.309" filter="url(#sv2_112_sh)"/>
+  <ellipse cx="80" cy="40" rx="18" ry="13" fill="url(#sv2_112_cg)" stroke="#0C4A6E" stroke-width="1.309"/>
   <circle cx="80" cy="40" r="6.5" fill="url(#sv2_112_ng)" stroke="#0C4A6E" stroke-width="0.833"/>
 </g>
 </svg>

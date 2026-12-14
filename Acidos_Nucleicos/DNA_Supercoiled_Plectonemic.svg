@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 65" width="160" height="65">
 <g transform="translate(-2.43 -13.294) scale(0.916)" fill="none" stroke-width="0.5">
   <defs>
-    <linearGradient id="sv2_296_strA" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#2563EB"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
-    <linearGradient id="sv2_296_strB" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#0D9488"/><stop offset="100%" stop-color="#134E4A"/></linearGradient>
-    <linearGradient id="sv2_296_strR" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#E11D48"/><stop offset="100%" stop-color="#881337"/></linearGradient>
-    <linearGradient id="sv2_296_strV" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="50%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient>
-    <radialGradient id="sv2_296_hisG" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="55%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#6D28D9"/></radialGradient>
-    <radialGradient id="sv2_296_kIon" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
-    <filter id="sv2_296_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+    <linearGradient id="sv2_296_strA" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#4166C5"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
+    <linearGradient id="sv2_296_strB" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#82E3CC"/><stop offset="50%" stop-color="#7CA69D"/><stop offset="100%" stop-color="#14636C"/></linearGradient>
+    <linearGradient id="sv2_296_strR" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#C25059"/><stop offset="100%" stop-color="#8D2F44"/></linearGradient>
+    <linearGradient id="sv2_296_strV" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="50%" stop-color="#7053B6"/><stop offset="100%" stop-color="#4E338D"/></linearGradient>
+    <radialGradient id="sv2_296_hisG" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="55%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#6549A9"/></radialGradient>
+    <radialGradient id="sv2_296_kIon" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F49D33"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
+    
   </defs>
   <!-- Interwound supercoiled double loops -->
-  <path d="M 16 50 C 16 20 48 20 62 50 C 76 80 104 80 118 50 C 132 20 164 20 164 50 C 164 80 132 80 118 50 C 104 20 76 20 62 50 C 48 80 16 80 16 50 Z" stroke="#1E3A8A" stroke-width="4.25" stroke-linecap="round" opacity="0.22" filter="url(#sv2_296_sh)"/>
+  <path d="M 16 50 C 16 20 48 20 62 50 C 76 80 104 80 118 50 C 132 20 164 20 164 50 C 164 80 132 80 118 50 C 104 20 76 20 62 50 C 48 80 16 80 16 50 Z" stroke="#1E3A8A" stroke-width="4.25" stroke-linecap="round" opacity="0.22"/>
   <path d="M 16 50 C 16 20 48 20 62 50 C 76 80 104 80 118 50 C 132 20 164 20 164 50" stroke="url(#sv2_296_strA)" stroke-width="2.6" stroke-linecap="round"/>
   <path d="M 164 50 C 164 80 132 80 118 50 C 104 20 76 20 62 50 C 48 80 16 80 16 50" stroke="url(#sv2_296_strB)" stroke-width="2.6" stroke-linecap="round"/>
   <!-- Inner fine helical accent -->

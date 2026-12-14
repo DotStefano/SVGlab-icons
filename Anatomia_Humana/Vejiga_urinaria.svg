@@ -3,18 +3,18 @@
   <defs>
     <radialGradient id="c4_bl_bg" cx="38%" cy="32%" r="72%">
       <stop offset="0%" stop-color="#FCE2D4"/>
-      <stop offset="68%" stop-color="#ECA68E"/>
-      <stop offset="100%" stop-color="#CE7C66"/>
+      <stop offset="68%" stop-color="#E4B69E"/>
+      <stop offset="100%" stop-color="#C57348"/>
     </radialGradient>
   </defs>
-  <g id="ureteres" fill="none" stroke="#DFA48A" stroke-width="3.25" stroke-linecap="round">
+  <g id="ureteres" fill="none" stroke="#DCB29A" stroke-width="3.25" stroke-linecap="round">
     <path d="M 44,18 C 46,42 52,58 60,70"/>
     <path d="M 116,18 C 114,42 108,58 100,70"/>
   </g>
   <g id="vejiga">
     <path d="M 42,74 C 42,48 60,40 80,40 C 100,40 118,48 118,74 C 118,98 102,114 88,120 L 88,142 L 72,142 L 72,120 C 58,114 42,98 42,74 Z" fill="url(#c4_bl_bg)" stroke="#AD5F4C" stroke-width="0.7" stroke-linejoin="round"/>
     <path d="M 56,56 C 66,48 84,46 96,52" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" opacity="0.42"/>
-    <path d="M 68,78 L 92,78 L 80,104 Z" fill="#FBECE4" stroke="#C5826E" stroke-width="0.525" opacity="0.55"/>
+    <path d="M 68,78 L 92,78 L 80,104 Z" fill="#FBECE4" stroke="#C27549" stroke-width="0.525" opacity="0.55"/>
   </g>
 </g>
 </svg>

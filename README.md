@@ -1318,11 +1318,11 @@ SVGlab-icons/
 ## ➕ Adding icons
 
 1. Put the `.svg` files in a category folder (a new folder becomes a new category).
-2. Follow the house style in [`STYLE.md`](STYLE.md) (palette, 1.4 outlines, no shadows) and check it with `python3 scripts/check_style.py Folder/Icon.svg`. Agents such as Antigravity pick up these rules from [`AGENTS.md`](AGENTS.md).
+2. Optionally follow the recommended house style in [`STYLE.md`](STYLE.md) (palette, 1.4 outlines, no shadows) and check it with `python3 scripts/check_style.py Folder/Icon.svg`. Agents such as Antigravity pick up these rules from [`AGENTS.md`](AGENTS.md).
 3. Run `python3 scripts/build_catalog.py`. It checks every SVG (well-formed, `viewBox`, no scripts, event handlers, external links, raster images or `paint-order`, and no clashing gradient/filter ids) and regenerates `index.html`, this README and the banner counts.
 4. Edit titles and search tags in [`docs/catalog.json`](docs/catalog.json) if needed and run the script again.
 
-Every push and pull request runs the same checks on GitHub Actions; new or changed icons must also pass the style check.
+Every push and pull request runs the same checks on GitHub Actions. The style check only gives advice: diverse styles are welcome.
 
 ---
 

@@ -17,22 +17,22 @@
     <radialGradient id="sv2_513_neckSh" cx="50%" cy="28%" r="62%">
       <stop offset="0%" stop-color="#C5CCD6" stop-opacity="0.72"/><stop offset="100%" stop-color="#C5CCD6" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="sv2_513_roseG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#FB7185"/><stop offset="100%" stop-color="#BE123C"/></radialGradient>
+    <radialGradient id="sv2_513_roseG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#E7747F"/><stop offset="100%" stop-color="#AF404B"/></radialGradient>
     <radialGradient id="sv2_513_pinkG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FDF2F8"/><stop offset="55%" stop-color="#F472B6"/><stop offset="100%" stop-color="#BE185D"/></radialGradient>
-    <radialGradient id="sv2_513_orangeG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FB923C"/><stop offset="100%" stop-color="#C2410C"/></radialGradient>
-    <radialGradient id="sv2_513_greenG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#22C55E"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
-    <radialGradient id="sv2_513_amberG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
+    <radialGradient id="sv2_513_orangeG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FB923C"/><stop offset="100%" stop-color="#B14E15"/></radialGradient>
+    <radialGradient id="sv2_513_greenG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#5BAC81"/><stop offset="100%" stop-color="#307E54"/></radialGradient>
+    <radialGradient id="sv2_513_amberG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F49D33"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
     <linearGradient id="sv2_513_trachBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#6B82B8"/><stop offset="50%" stop-color="#9EB1DB"/><stop offset="100%" stop-color="#586FA3"/></linearGradient>
     <radialGradient id="sv2_513_boneG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="60%" stop-color="#F5EFE0"/><stop offset="100%" stop-color="#D6CBB3"/></radialGradient>
-    <filter id="sv2_513_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
+    
   </defs>
   <!-- Gingiva (Gums) -->
-  <path d="M 14 78 Q 30 68 42 74 L 88 74 Q 100 68 116 78 L 116 120 L 14 120 Z" fill="#FECDD3" stroke="#BE123C" stroke-width="1.146"/>
+  <path d="M 14 78 Q 30 68 42 74 L 88 74 Q 100 68 116 78 L 116 120 L 14 120 Z" fill="#FECDD3" stroke="#AF404B" stroke-width="1.146"/>
   <!-- Outer Enamel Crown & Roots -->
-  <path d="M 32 58 C 24 32, 42 14, 58 24 C 64 28, 66 28, 72 24 C 88 14, 106 32, 98 58 C 92 78, 96 106, 86 136 C 78 142, 72 114, 65 98 C 58 114, 52 142, 44 136 C 34 106, 38 78, 32 58 Z" fill="url(#sv2_513_boneG)" stroke="#5C4D3B" stroke-width="1.575" filter="url(#sv2_513_sh)"/>
+  <path d="M 32 58 C 24 32, 42 14, 58 24 C 64 28, 66 28, 72 24 C 88 14, 106 32, 98 58 C 92 78, 96 106, 86 136 C 78 142, 72 114, 65 98 C 58 114, 52 142, 44 136 C 34 106, 38 78, 32 58 Z" fill="url(#sv2_513_boneG)" stroke="#4C4C51" stroke-width="1.575"/>
   <!-- Inner Dentin -->
-  <path d="M 40 56 C 35 38, 48 26, 65 34 C 82 26, 95 38, 90 56 C 85 74, 88 104, 81 124 C 75 110, 70 90, 65 90 C 60 90, 55 110, 49 124 C 42 104, 45 74, 40 56 Z" fill="#FEF3C7" stroke="#CA8A04" stroke-width="0.859"/>
+  <path d="M 40 56 C 35 38, 48 26, 65 34 C 82 26, 95 38, 90 56 C 85 74, 88 104, 81 124 C 75 110, 70 90, 65 90 C 60 90, 55 110, 49 124 C 42 104, 45 74, 40 56 Z" fill="#FEF3C7" stroke="#D38B23" stroke-width="0.859"/>
   <!-- Pulp Chamber + Vessels -->
-  <path d="M 52 62 C 50 48, 60 44, 65 50 C 70 44, 80 48, 78 62 C 74 74, 78 106, 76 124 M 52 62 C 56 74, 52 106, 54 124" fill="#FDA4AF" stroke="#BE123C" stroke-width="1.146"/>
+  <path d="M 52 62 C 50 48, 60 44, 65 50 C 70 44, 80 48, 78 62 C 74 74, 78 106, 76 124 M 52 62 C 56 74, 52 106, 54 124" fill="#FDA4AF" stroke="#AF404B" stroke-width="1.146"/>
 </g>
 </svg>

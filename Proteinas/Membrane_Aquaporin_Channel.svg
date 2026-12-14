@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(4.261 20.477) scale(0.763)" fill="none" stroke-width="1.668">
   <defs>
-    <radialGradient id="sv2_300_lipH" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FCD34D"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
-    <linearGradient id="sv2_300_pBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></linearGradient>
-    <linearGradient id="sv2_300_pTeal" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#14B8A6"/><stop offset="100%" stop-color="#0F766E"/></linearGradient>
-    <linearGradient id="sv2_300_pViol" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#DDD6FE"/><stop offset="50%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#5B21B6"/></linearGradient>
-    <linearGradient id="sv2_300_pRose" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></linearGradient>
-    <linearGradient id="sv2_300_pAmb" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FEF08A"/><stop offset="50%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></linearGradient>
-    <linearGradient id="sv2_300_pGrn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#86EFAC"/><stop offset="50%" stop-color="#22C55E"/><stop offset="100%" stop-color="#15803D"/></linearGradient>
-    <filter id="sv2_300_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+    <radialGradient id="sv2_300_lipH" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F6CC6D"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
+    <linearGradient id="sv2_300_pBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#4F7BDA"/><stop offset="100%" stop-color="#3558B5"/></linearGradient>
+    <linearGradient id="sv2_300_pTeal" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#82E3CC"/><stop offset="50%" stop-color="#8DBFB4"/><stop offset="100%" stop-color="#287E83"/></linearGradient>
+    <linearGradient id="sv2_300_pViol" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#DDD6FE"/><stop offset="50%" stop-color="#7F63C7"/><stop offset="100%" stop-color="#593D9C"/></linearGradient>
+    <linearGradient id="sv2_300_pRose" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#D25E67"/><stop offset="100%" stop-color="#9C3442"/></linearGradient>
+    <linearGradient id="sv2_300_pAmb" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFE28B"/><stop offset="50%" stop-color="#F49D33"/><stop offset="100%" stop-color="#B45309"/></linearGradient>
+    <linearGradient id="sv2_300_pGrn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#81CDA7"/><stop offset="50%" stop-color="#5BAC81"/><stop offset="100%" stop-color="#307E54"/></linearGradient>
+    
   </defs>
   <path d="M 8.4 65 Q 7.4 71 8.6 76.5" stroke="#B45309" stroke-width="1.835" opacity="0.6"/>
   <path d="M 11.6 65 Q 12.6 71 11.4 76.5" stroke="#B45309" stroke-width="1.835" opacity="0.6"/>
@@ -83,8 +83,8 @@
   <circle cx="188.5" cy="61" r="4.2" fill="url(#sv2_300_lipH)" stroke="#92400E" stroke-width="1.334"/>
   <circle cx="188.5" cy="95" r="4.2" fill="url(#sv2_300_lipH)" stroke="#92400E" stroke-width="1.334"/>
 
-  <path d="M 70 46 Q 94 78 70 110 L 88 110 Q 98 78 88 46 Z" fill="url(#sv2_300_pTeal)" stroke="#134E4A" stroke-width="3.002" filter="url(#sv2_300_sh)"/>
-  <path d="M 130 46 Q 106 78 130 110 L 112 110 Q 102 78 112 46 Z" fill="url(#sv2_300_pTeal)" stroke="#134E4A" stroke-width="3.002" filter="url(#sv2_300_sh)"/>
+  <path d="M 70 46 Q 94 78 70 110 L 88 110 Q 98 78 88 46 Z" fill="url(#sv2_300_pTeal)" stroke="#14636C" stroke-width="3.002"/>
+  <path d="M 130 46 Q 106 78 130 110 L 112 110 Q 102 78 112 46 Z" fill="url(#sv2_300_pTeal)" stroke="#14636C" stroke-width="3.002"/>
   <!-- Single-file H2O water molecules -->
   <g fill="#38BDF8" stroke="#0369A1" stroke-width="2.001">
     <circle cx="100" cy="24" r="5.5"/><circle cx="100" cy="48" r="5.5"/><circle cx="100" cy="78" r="5.5"/><circle cx="100" cy="108" r="5.5"/><circle cx="100" cy="132" r="5.5"/>

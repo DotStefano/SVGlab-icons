@@ -17,21 +17,21 @@
     <radialGradient id="sv2_493_neckSh" cx="50%" cy="28%" r="62%">
       <stop offset="0%" stop-color="#C5CCD6" stop-opacity="0.72"/><stop offset="100%" stop-color="#C5CCD6" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="sv2_493_roseG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#FB7185"/><stop offset="100%" stop-color="#BE123C"/></radialGradient>
+    <radialGradient id="sv2_493_roseG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#E7747F"/><stop offset="100%" stop-color="#AF404B"/></radialGradient>
     <radialGradient id="sv2_493_pinkG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FDF2F8"/><stop offset="55%" stop-color="#F472B6"/><stop offset="100%" stop-color="#BE185D"/></radialGradient>
-    <radialGradient id="sv2_493_orangeG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FB923C"/><stop offset="100%" stop-color="#C2410C"/></radialGradient>
-    <radialGradient id="sv2_493_greenG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#22C55E"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
-    <radialGradient id="sv2_493_amberG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
+    <radialGradient id="sv2_493_orangeG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FB923C"/><stop offset="100%" stop-color="#B14E15"/></radialGradient>
+    <radialGradient id="sv2_493_greenG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#5BAC81"/><stop offset="100%" stop-color="#307E54"/></radialGradient>
+    <radialGradient id="sv2_493_amberG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F49D33"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
     <linearGradient id="sv2_493_trachBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#6B82B8"/><stop offset="50%" stop-color="#9EB1DB"/><stop offset="100%" stop-color="#586FA3"/></linearGradient>
     <radialGradient id="sv2_493_boneG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="60%" stop-color="#F5EFE0"/><stop offset="100%" stop-color="#D6CBB3"/></radialGradient>
-    <filter id="sv2_493_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
+    
   </defs>
   <!-- Ureters entering from kidneys -->
-  <path d="M 30 14 C 34 38, 42 54, 52 64 M 110 14 C 106 38, 98 54, 88 64" stroke="#F59E0B" stroke-width="3.278" stroke-linecap="round"/>
+  <path d="M 30 14 C 34 38, 42 54, 52 64 M 110 14 C 106 38, 98 54, 88 64" stroke="#F49D33" stroke-width="3.278" stroke-linecap="round"/>
   <path d="M 30 14 C 34 38, 42 54, 52 64 M 110 14 C 106 38, 98 54, 88 64" stroke="#FEF3C7" stroke-width="1.311" stroke-linecap="round"/>
   <!-- Muscular Bladder Wall & Urethra -->
-  <path d="M 70 36 C 36 36, 24 64, 34 90 C 42 108, 60 112, 64 118 L 64 132 L 76 132 L 76 118 C 80 112, 98 108, 106 90 C 116 64, 104 36, 70 36 Z" fill="url(#sv2_493_orangeG)" stroke="#9A3412" stroke-width="1.11" filter="url(#sv2_493_sh)"/>
+  <path d="M 70 36 C 36 36, 24 64, 34 90 C 42 108, 60 112, 64 118 L 64 132 L 76 132 L 76 118 C 80 112, 98 108, 106 90 C 116 64, 104 36, 70 36 Z" fill="url(#sv2_493_orangeG)" stroke="#9A3412" stroke-width="1.11"/>
   <!-- Inner lumen cutaway -->
-  <path d="M 70 46 C 46 46, 38 68, 45 88 C 50 100, 62 104, 70 106 C 78 104, 90 100, 95 88 C 102 68, 94 46, 70 46 Z" fill="#FFF7ED" stroke="#EA580C" stroke-width="0.656"/>
+  <path d="M 70 46 C 46 46, 38 68, 45 88 C 50 100, 62 104, 70 106 C 78 104, 90 100, 95 88 C 102 68, 94 46, 70 46 Z" fill="#FFF7ED" stroke="#DC7627" stroke-width="0.656"/>
 </g>
 </svg>

@@ -8,8 +8,8 @@
     </radialGradient>
     <radialGradient id="plsm-nuc" cx="38%" cy="34%" r="68%">
       <stop offset="0%" stop-color="#A695F5" />
-      <stop offset="55%" stop-color="#654EC4" />
-      <stop offset="100%" stop-color="#3A278A" />
+      <stop offset="55%" stop-color="#6751B4" />
+      <stop offset="100%" stop-color="#443188" />
     </radialGradient>
   </defs>
   <!-- Secreted Antibodies floating out right/top -->
@@ -33,9 +33,9 @@
   <ellipse id="golgi-halo" cx="76" cy="80" rx="13" ry="18" fill="#F2F9FF" opacity="0.65" />
   <!-- Eccentric Clock-Face Cartwheel Nucleus -->
   <g id="cartwheel-nucleus">
-    <circle cx="51" cy="80" r="22" fill="url(#plsm-nuc)" stroke="#2A1C6B" stroke-width="1.066" />
+    <circle cx="51" cy="80" r="22" fill="url(#plsm-nuc)" stroke="#362774" stroke-width="1.066" />
     <!-- Heterochromatin clock-face spokes -->
-    <g fill="#2C1B70" opacity="0.72">
+    <g fill="#382777" opacity="0.72">
       <circle cx="51" cy="80" r="4.5" />
       <circle cx="51" cy="64" r="3.4" />
       <circle cx="64" cy="72" r="3.4" />

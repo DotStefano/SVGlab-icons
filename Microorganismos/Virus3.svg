@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(0.53 0.53) scale(1.589)" fill="none" stroke-width="0.678">
   <defs>
-    <radialGradient id="sv2_008_vg" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#ECFDF5"/><stop offset="55%" stop-color="#6EE7B7"/><stop offset="100%" stop-color="#10B981"/></radialGradient>
-    <filter id="sv2_008_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+    <radialGradient id="sv2_008_vg" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#ECFDF5"/><stop offset="55%" stop-color="#89DFBD"/><stop offset="100%" stop-color="#4EA883"/></radialGradient>
+    
   </defs>
-  <line x1="50" y1="26" x2="50" y2="10" stroke="#064E3B" stroke-width="1.491" stroke-linecap="round"/>
-  <circle cx="50" cy="10" r="4.2" fill="#047857" stroke="#064E3B" stroke-width="0.881"/>
-  <line x1="70.78" y1="38" x2="84.64" y2="30" stroke="#064E3B" stroke-width="1.491" stroke-linecap="round"/>
-  <circle cx="84.64" cy="30" r="4.2" fill="#047857" stroke="#064E3B" stroke-width="0.881"/>
-  <line x1="70.78" y1="62" x2="84.64" y2="70" stroke="#064E3B" stroke-width="1.491" stroke-linecap="round"/>
-  <circle cx="84.64" cy="70" r="4.2" fill="#047857" stroke="#064E3B" stroke-width="0.881"/>
-  <line x1="50" y1="74" x2="50" y2="90" stroke="#064E3B" stroke-width="1.491" stroke-linecap="round"/>
-  <circle cx="50" cy="90" r="4.2" fill="#047857" stroke="#064E3B" stroke-width="0.881"/>
-  <line x1="29.22" y1="62" x2="15.36" y2="70" stroke="#064E3B" stroke-width="1.491" stroke-linecap="round"/>
-  <circle cx="15.36" cy="70" r="4.2" fill="#047857" stroke="#064E3B" stroke-width="0.881"/>
-  <line x1="29.22" y1="38" x2="15.36" y2="30" stroke="#064E3B" stroke-width="1.491" stroke-linecap="round"/>
-  <circle cx="15.36" cy="30" r="4.2" fill="#047857" stroke="#064E3B" stroke-width="0.881"/>
-  <polygon points="50,24 72.52,37 72.52,63 50,76 27.48,63 27.48,37" fill="url(#sv2_008_vg)" stroke="#064E3B" stroke-width="1.491" stroke-linejoin="round" filter="url(#sv2_008_sh)"/>
+  <line x1="50" y1="26" x2="50" y2="10" stroke="#115641" stroke-width="1.491" stroke-linecap="round"/>
+  <circle cx="50" cy="10" r="4.2" fill="#047857" stroke="#115641" stroke-width="0.881"/>
+  <line x1="70.78" y1="38" x2="84.64" y2="30" stroke="#115641" stroke-width="1.491" stroke-linecap="round"/>
+  <circle cx="84.64" cy="30" r="4.2" fill="#047857" stroke="#115641" stroke-width="0.881"/>
+  <line x1="70.78" y1="62" x2="84.64" y2="70" stroke="#115641" stroke-width="1.491" stroke-linecap="round"/>
+  <circle cx="84.64" cy="70" r="4.2" fill="#047857" stroke="#115641" stroke-width="0.881"/>
+  <line x1="50" y1="74" x2="50" y2="90" stroke="#115641" stroke-width="1.491" stroke-linecap="round"/>
+  <circle cx="50" cy="90" r="4.2" fill="#047857" stroke="#115641" stroke-width="0.881"/>
+  <line x1="29.22" y1="62" x2="15.36" y2="70" stroke="#115641" stroke-width="1.491" stroke-linecap="round"/>
+  <circle cx="15.36" cy="70" r="4.2" fill="#047857" stroke="#115641" stroke-width="0.881"/>
+  <line x1="29.22" y1="38" x2="15.36" y2="30" stroke="#115641" stroke-width="1.491" stroke-linecap="round"/>
+  <circle cx="15.36" cy="30" r="4.2" fill="#047857" stroke="#115641" stroke-width="0.881"/>
+  <polygon points="50,24 72.52,37 72.52,63 50,76 27.48,63 27.48,37" fill="url(#sv2_008_vg)" stroke="#115641" stroke-width="1.491" stroke-linejoin="round"/>
   <polygon points="50,37 61.26,56.5 38.74,56.5" fill="#ECFDF5" opacity="0.5" stroke="#047857" stroke-width="0.813" stroke-linejoin="round"/>
   <line x1="50" y1="24" x2="50" y2="37" stroke="#047857" stroke-width="0.745"/>
   <line x1="72.5" y1="63" x2="61.2" y2="56.5" stroke="#047857" stroke-width="0.745"/>

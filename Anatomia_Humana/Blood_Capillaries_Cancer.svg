@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(1.81 14.972) scale(1.303)" fill="none" stroke-width="0.5">
   <defs>
-    <linearGradient id="sv2_177_av" x1="0%" y1="50%" x2="100%" y2="50%"><stop offset="0%" stop-color="#E11D48"/><stop offset="50%" stop-color="#9333EA"/><stop offset="100%" stop-color="#2563EB"/></linearGradient>
+    <linearGradient id="sv2_177_av" x1="0%" y1="50%" x2="100%" y2="50%"><stop offset="0%" stop-color="#C25059"/><stop offset="50%" stop-color="#8C68C5"/><stop offset="100%" stop-color="#4166C5"/></linearGradient>
   </defs>
   <g stroke="url(#sv2_177_av)" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M 8 54 C 18 48 24 26 38 22 C 52 18 54 44 68 34 C 82 24 88 18 98 34 C 104 44 106 50 112 50" stroke-width="3.25"/>
@@ -10,6 +10,6 @@
     <path d="M 28 66 C 46 42 62 66 84 30" stroke-width="1.6"/>
     <path d="M 46 24 C 42 36 52 44 48 54 M 72 34 C 78 46 68 58 76 74 M 58 48 C 66 44 68 54 60 58" stroke-width="1.2"/>
   </g>
-  <g fill="#E11D48" opacity="0.45"><circle cx="48" cy="18" r="3"/><circle cx="76" cy="82" r="2.8"/><circle cx="64" cy="24" r="2.5"/></g>
+  <g fill="#C25059" opacity="0.45"><circle cx="48" cy="18" r="3"/><circle cx="76" cy="82" r="2.8"/><circle cx="64" cy="24" r="2.5"/></g>
 </g>
 </svg>

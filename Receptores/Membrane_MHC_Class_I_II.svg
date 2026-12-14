@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(4.796 16.567) scale(0.654)" fill="none" stroke-width="1.946">
   <defs>
-    <radialGradient id="sv2_306_lipH" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FCD34D"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
-    <linearGradient id="sv2_306_pBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></linearGradient>
-    <linearGradient id="sv2_306_pTeal" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#14B8A6"/><stop offset="100%" stop-color="#0F766E"/></linearGradient>
-    <linearGradient id="sv2_306_pViol" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#DDD6FE"/><stop offset="50%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#5B21B6"/></linearGradient>
-    <linearGradient id="sv2_306_pRose" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></linearGradient>
-    <linearGradient id="sv2_306_pAmb" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FEF08A"/><stop offset="50%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></linearGradient>
-    <linearGradient id="sv2_306_pGrn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#86EFAC"/><stop offset="50%" stop-color="#22C55E"/><stop offset="100%" stop-color="#15803D"/></linearGradient>
-    <filter id="sv2_306_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+    <radialGradient id="sv2_306_lipH" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F6CC6D"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
+    <linearGradient id="sv2_306_pBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#4F7BDA"/><stop offset="100%" stop-color="#3558B5"/></linearGradient>
+    <linearGradient id="sv2_306_pTeal" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#82E3CC"/><stop offset="50%" stop-color="#8DBFB4"/><stop offset="100%" stop-color="#287E83"/></linearGradient>
+    <linearGradient id="sv2_306_pViol" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#DDD6FE"/><stop offset="50%" stop-color="#7F63C7"/><stop offset="100%" stop-color="#593D9C"/></linearGradient>
+    <linearGradient id="sv2_306_pRose" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#D25E67"/><stop offset="100%" stop-color="#9C3442"/></linearGradient>
+    <linearGradient id="sv2_306_pAmb" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFE28B"/><stop offset="50%" stop-color="#F49D33"/><stop offset="100%" stop-color="#B45309"/></linearGradient>
+    <linearGradient id="sv2_306_pGrn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#81CDA7"/><stop offset="50%" stop-color="#5BAC81"/><stop offset="100%" stop-color="#307E54"/></linearGradient>
+    
   </defs>
   <path d="M 8.4 93 Q 7.4 99 8.6 104.5" stroke="#B45309" stroke-width="2.141" opacity="0.6"/>
   <path d="M 11.6 93 Q 12.6 99 11.4 104.5" stroke="#B45309" stroke-width="2.141" opacity="0.6"/>
@@ -85,16 +85,16 @@
 
   <!-- MHC Class I (Left: α1-3 chain + β2m + short peptide) -->
   <rect x="60" y="74" width="10" height="58" rx="5" fill="url(#sv2_306_pBlue)" stroke="#1E3A8A" stroke-width="3.114"/>
-  <path d="M 42 40 L 52 40 L 52 58 L 78 58 L 78 40 L 88 40 L 88 76 L 42 76 Z" fill="url(#sv2_306_pBlue)" stroke="#1E3A8A" stroke-width="3.503" stroke-linejoin="round" filter="url(#sv2_306_sh)"/>
+  <path d="M 42 40 L 52 40 L 52 58 L 78 58 L 78 40 L 88 40 L 88 76 L 42 76 Z" fill="url(#sv2_306_pBlue)" stroke="#1E3A8A" stroke-width="3.503" stroke-linejoin="round"/>
   <circle cx="48" cy="84" r="9" fill="#93C5FD" stroke="#1E3A8A" stroke-width="2.919"/>
-  <rect x="54" y="42" width="22" height="10" rx="5" fill="url(#sv2_306_pRose)" stroke="#881337" stroke-width="2.53"/>
+  <rect x="54" y="42" width="22" height="10" rx="5" fill="url(#sv2_306_pRose)" stroke="#8D2F44" stroke-width="2.53"/>
   <text x="65" y="152" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="800" fill="#1E3A8A">MHC I</text>
   <!-- MHC Class II (Right: dual transmembrane α & β chains + longer peptide) -->
-  <rect x="158" y="68" width="10" height="64" rx="5" fill="url(#sv2_306_pTeal)" stroke="#134E4A" stroke-width="3.114"/>
-  <rect x="182" y="68" width="10" height="64" rx="5" fill="url(#sv2_306_pGrn)" stroke="#14532D" stroke-width="3.114"/>
-  <path d="M 148 40 L 160 40 L 160 56 L 175 56 L 175 74 L 148 74 Z" fill="url(#sv2_306_pTeal)" stroke="#134E4A" stroke-width="3.309" stroke-linejoin="round"/>
-  <path d="M 202 40 L 190 40 L 190 56 L 175 56 L 175 74 L 202 74 Z" fill="url(#sv2_306_pGrn)" stroke="#14532D" stroke-width="3.309" stroke-linejoin="round"/>
-  <rect x="155" y="42" width="40" height="10" rx="5" fill="url(#sv2_306_pRose)" stroke="#881337" stroke-width="2.53"/>
-  <text x="175" y="152" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="800" fill="#134E4A">MHC II</text>
+  <rect x="158" y="68" width="10" height="64" rx="5" fill="url(#sv2_306_pTeal)" stroke="#14636C" stroke-width="3.114"/>
+  <rect x="182" y="68" width="10" height="64" rx="5" fill="url(#sv2_306_pGrn)" stroke="#195A3A" stroke-width="3.114"/>
+  <path d="M 148 40 L 160 40 L 160 56 L 175 56 L 175 74 L 148 74 Z" fill="url(#sv2_306_pTeal)" stroke="#14636C" stroke-width="3.309" stroke-linejoin="round"/>
+  <path d="M 202 40 L 190 40 L 190 56 L 175 56 L 175 74 L 202 74 Z" fill="url(#sv2_306_pGrn)" stroke="#195A3A" stroke-width="3.309" stroke-linejoin="round"/>
+  <rect x="155" y="42" width="40" height="10" rx="5" fill="url(#sv2_306_pRose)" stroke="#8D2F44" stroke-width="2.53"/>
+  <text x="175" y="152" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="800" fill="#14636C">MHC II</text>
 </g>
 </svg>

@@ -9,7 +9,7 @@
     <radialGradient id="mac-nuc" cx="35%" cy="35%" r="68%">
       <stop offset="0%" stop-color="#8A6FD6" />
       <stop offset="55%" stop-color="#583FA3" />
-      <stop offset="100%" stop-color="#362270" />
+      <stop offset="100%" stop-color="#3D2B78" />
     </radialGradient>
     <radialGradient id="mac-lyso" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#FFE499" />
@@ -26,17 +26,17 @@
   <!-- Kidney-shaped Nucleus -->
   <g id="macrophage-nucleus">
     <path d="M 67 60 C 83 54, 101 66, 98 85 C 95 103, 76 112, 62 103 C 54 98, 57 88, 64 83 C 70 79, 60 73, 60 67 C 60 63, 63 61, 67 60 Z"
-          fill="url(#mac-nuc)" stroke="#2A195C" stroke-width="2" />
+          fill="url(#mac-nuc)" stroke="#35256C" stroke-width="2" />
     <path d="M 73 66 C 83 66, 90 73, 91 82" fill="none" stroke="#D5C7FF" stroke-width="2.4" stroke-linecap="round" opacity="0.4" />
   </g>
   <!-- Phagosomes & Lysosomes -->
   <g id="phagolysosomes">
     <circle cx="109" cy="54" r="7" fill="url(#mac-lyso)" stroke="#8F530C" stroke-width="1.5" />
     <circle cx="107" cy="52" r="2" fill="#FFFFFF" opacity="0.55" />
-    <circle cx="118" cy="86" r="5.5" fill="#F28A72" stroke="#993A26" stroke-width="1.4" />
+    <circle cx="118" cy="86" r="5.5" fill="#E58379" stroke="#993A26" stroke-width="1.4" />
     <circle cx="51" cy="111" r="6" fill="url(#mac-lyso)" stroke="#8F530C" stroke-width="1.4" />
-    <circle cx="94" cy="117" r="4.8" fill="#6ED6E3" stroke="#1E7385" stroke-width="1.3" />
-    <circle cx="42" cy="77" r="4.2" fill="#F28A72" stroke="#993A26" stroke-width="1.3" />
+    <circle cx="94" cy="117" r="4.8" fill="#6ED6E3" stroke="#297B8B" stroke-width="1.3" />
+    <circle cx="42" cy="77" r="4.2" fill="#E58379" stroke="#993A26" stroke-width="1.3" />
     <circle cx="102" cy="100" r="3.2" fill="url(#mac-lyso)" stroke="#8F530C" stroke-width="1.2" />
   </g>
 </g>

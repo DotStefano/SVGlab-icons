@@ -3,18 +3,18 @@
   <defs>
     <radialGradient id="mem-head" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#FFE599" />
-      <stop offset="55%" stop-color="#F2B441" />
+      <stop offset="55%" stop-color="#F7AE49" />
       <stop offset="100%" stop-color="#C98018" />
     </radialGradient>
     <linearGradient id="mem-chan" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#70DAE8" />
+      <stop offset="0%" stop-color="#75D1DF" />
       <stop offset="55%" stop-color="#32A2B8" />
-      <stop offset="100%" stop-color="#1E6F84" />
+      <stop offset="100%" stop-color="#29798A" />
     </linearGradient>
     <linearGradient id="mem-lumen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#175263" />
-      <stop offset="50%" stop-color="#9BEAF5" />
-      <stop offset="100%" stop-color="#175263" />
+      <stop offset="0%" stop-color="#196675" />
+      <stop offset="50%" stop-color="#8FDCEA" />
+      <stop offset="100%" stop-color="#196675" />
     </linearGradient>
   </defs>
   <rect id="hydrophobic-core" x="14" y="59" width="132" height="42" rx="6" fill="#FFF7E0" opacity="0.7" />
@@ -107,16 +107,16 @@
     <rect x="75" y="42" width="10" height="76" rx="4" fill="url(#mem-lumen)" opacity="0.85" />
     <!-- Left subunit -->
     <path d="M 65 44 C 65 37, 77 37, 77 44 L 77 116 C 77 123, 65 123, 65 116 C 63 96, 63 64, 65 44 Z"
-          fill="url(#mem-chan)" stroke="#155163" stroke-width="1.471" />
+          fill="url(#mem-chan)" stroke="#275D7C" stroke-width="1.471" />
     <path d="M 68 47 L 68 112" stroke="#FFFFFF" stroke-width="1.913" stroke-linecap="round" opacity="0.45" />
     <!-- Right subunit -->
     <path d="M 83 44 C 83 37, 95 37, 95 44 C 97 64, 97 96, 95 116 C 95 123, 83 123, 83 116 Z"
-          fill="url(#mem-chan)" stroke="#155163" stroke-width="1.471" />
+          fill="url(#mem-chan)" stroke="#275D7C" stroke-width="1.471" />
     <path d="M 86 47 L 86 112" stroke="#FFFFFF" stroke-width="1.766" stroke-linecap="round" opacity="0.35" />
     <!-- Transported ions -->
-    <circle cx="80" cy="28" r="3.6" fill="#7C63D9" stroke="#3F2D8C" stroke-width="0.883" />
-    <circle cx="80" cy="80" r="3.2" fill="#7C63D9" stroke="#3F2D8C" stroke-width="0.883" />
-    <circle cx="80" cy="133" r="3.6" fill="#7C63D9" stroke="#3F2D8C" stroke-width="0.883" />
+    <circle cx="80" cy="28" r="3.6" fill="#7A62C6" stroke="#46348B" stroke-width="0.883" />
+    <circle cx="80" cy="80" r="3.2" fill="#7A62C6" stroke="#46348B" stroke-width="0.883" />
+    <circle cx="80" cy="133" r="3.6" fill="#7A62C6" stroke="#46348B" stroke-width="0.883" />
   </g>
 </g>
 </svg>

@@ -1,9 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(-21.189 -15.351) scale(1.946)" fill="none" stroke-width="0.5">
-  <defs>
-    <filter id="sv2_331_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
-  </defs>
-  
   <polygon points="16,28 32,16 88,16 88,70 72,82 16,82" fill="none" stroke="#475569" stroke-width="1" stroke-linejoin="round"/>
   <line x1="16" y1="28" x2="72" y2="28" stroke="#475569" stroke-width="1"/>
   <line x1="72" y1="28" x2="72" y2="82" stroke="#475569" stroke-width="1"/>

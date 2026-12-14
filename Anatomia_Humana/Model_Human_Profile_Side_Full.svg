@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 160" width="40" height="160">
-<g transform="translate(-7.831 -1.333) scale(0.3)" fill="none" stroke-width="2">
+<g transform="translate(-7.831 -1.333) scale(0.3)" fill="none" stroke-width="4.242">
   <defs>
     <linearGradient id="sv2_479_skinFill" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E2E6EC"/>
@@ -47,13 +47,13 @@
     </linearGradient>
     <radialGradient id="sv2_479_heartG" cx="38%" cy="32%" r="72%">
       <stop offset="0%" stop-color="#FCA5A5"/>
-      <stop offset="55%" stop-color="#DC2626"/>
-      <stop offset="100%" stop-color="#881337"/>
+      <stop offset="55%" stop-color="#BC3C2F"/>
+      <stop offset="100%" stop-color="#8D2F44"/>
     </radialGradient>
     <radialGradient id="sv2_479_liverG" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#D98A7C"/>
       <stop offset="55%" stop-color="#9E4A3E"/>
-      <stop offset="100%" stop-color="#6E2E26"/>
+      <stop offset="100%" stop-color="#79281F"/>
     </radialGradient>
     <radialGradient id="sv2_479_stomG" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#FDE2C4"/>
@@ -61,14 +61,14 @@
       <stop offset="100%" stop-color="#B86B46"/>
     </radialGradient>
     <radialGradient id="sv2_479_salivG" cx="38%" cy="32%" r="72%">
-      <stop offset="0%" stop-color="#FDE68A"/>
-      <stop offset="60%" stop-color="#F59E0B"/>
+      <stop offset="0%" stop-color="#FDDE89"/>
+      <stop offset="60%" stop-color="#F49D33"/>
       <stop offset="100%" stop-color="#D97706"/>
     </radialGradient>
     <radialGradient id="sv2_479_lymphG" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#DCFCE7"/>
-      <stop offset="55%" stop-color="#4ADE80"/>
-      <stop offset="100%" stop-color="#15803D"/>
+      <stop offset="55%" stop-color="#6CBD94"/>
+      <stop offset="100%" stop-color="#307E54"/>
     </radialGradient>
   </defs>
   <!-- Standing Human Lateral Profile (Facing Left, Neutral Medical Style) -->
@@ -100,11 +100,11 @@
     C 79 220, 74 204, 72 184
     C 70 164, 71 144, 76 130
     C 81 120, 86 112, 86 102 Z"
-    fill="url(#sv2_479_sideSkin)" stroke="#94A3B8" stroke-width="2.7" stroke-linejoin="round"/>
+    fill="url(#sv2_479_sideSkin)" stroke="#94A3B8" stroke-width="5.727" stroke-linejoin="round"/>
   <!-- Hair & Ear in Profile -->
-  <path d="M 79 44 C 84 33, 96 30, 106 34 C 115 39, 118 52, 116 66 C 115 76, 110 82, 106 86 C 104 82, 104 74, 102 68 C 98 64, 94 64, 92 70 C 90 60, 88 50, 79 44 Z" fill="url(#sv2_479_hairG)" stroke="#8B94A0" stroke-width="2.2"/>
-  <path d="M 94 67 C 96 62, 100 62, 101 67 C 102 72, 99 77, 96 77" fill="#EEF0F4" stroke="#94A3B8" stroke-width="2.2"/>
-  <path d="M 77 62 L 82 62" stroke="#7B8492" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 79 44 C 84 33, 96 30, 106 34 C 115 39, 118 52, 116 66 C 115 76, 110 82, 106 86 C 104 82, 104 74, 102 68 C 98 64, 94 64, 92 70 C 90 60, 88 50, 79 44 Z" fill="url(#sv2_479_hairG)" stroke="#8B94A0" stroke-width="4.667"/>
+  <path d="M 94 67 C 96 62, 100 62, 101 67 C 102 72, 99 77, 96 77" fill="#EEF0F4" stroke="#94A3B8" stroke-width="4.667"/>
+  <path d="M 77 62 L 82 62" stroke="#7B8492" stroke-width="5.091" stroke-linecap="round"/>
   <!-- Resting Lateral Arm & Hand Overlay -->
   <path d="
     M 98 134
@@ -119,8 +119,8 @@
     C 89 260, 91 242, 93 224
     C 92 204, 90 184, 90 164
     C 90 148, 92 138, 98 134 Z"
-    fill="url(#sv2_479_sideSkin)" stroke="#94A3B8" stroke-width="2.5" stroke-linejoin="round"/>
+    fill="url(#sv2_479_sideSkin)" stroke="#94A3B8" stroke-width="5.303" stroke-linejoin="round"/>
   <!-- Subtle anatomical side landmarks (pectoral, knee, calf) -->
-  <path d="M 73 168 C 80 174, 88 174, 92 170 M 85 378 C 88 386, 89 394, 87 400 M 114 402 C 117 420, 116 438, 110 456" stroke="#B4BCC8" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+  <path d="M 73 168 C 80 174, 88 174, 92 170 M 85 378 C 88 386, 89 394, 87 400 M 114 402 C 117 420, 116 438, 110 456" stroke="#B4BCC8" stroke-width="4.03" stroke-linecap="round" fill="none"/>
 </g>
 </svg>

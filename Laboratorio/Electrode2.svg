@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 83 160" width="83" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 83 160" width="83" height="160"><defs><linearGradient id="as_laboelectrode2_0" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#9FB3FD"/><stop offset="100%" stop-color="#4F7BDA"/></linearGradient></defs>
 <g transform="translate(-55.274 -16.774) scale(1.935)" fill="none" stroke-width="0.5">
   <path d="M 38 14 L 38 56 L 45 86 M 62 14 L 62 56 L 55 86" stroke="#1E293B" stroke-width="1.2" stroke-linecap="round"/>
-  <rect x="34" y="28" width="32" height="14" rx="3" fill="#3B82F6" stroke="#1E3A8A" stroke-width="0.9"/>
+  <rect x="34" y="28" width="32" height="14" rx="3" fill="url(#as_laboelectrode2_0)" stroke="#1E3A8A" stroke-width="0.9"/>
 </g>
 </svg>

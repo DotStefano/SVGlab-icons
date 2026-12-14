@@ -3,20 +3,20 @@
   <defs>
     <radialGradient id="sv2_031_headG" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#F0FDFA"/>
-      <stop offset="55%" stop-color="#5EEAD4"/>
-      <stop offset="100%" stop-color="#0F766E"/>
+      <stop offset="55%" stop-color="#82E3CC"/>
+      <stop offset="100%" stop-color="#287E83"/>
     </radialGradient>
   </defs>
   <!-- Top angular tails -->
-  <polyline points="22,20 20.5,25 23.5,29 22,33.5" stroke="#0F766E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-  <polyline points="28,20 29.5,25 26.5,29 29.5,33.5" stroke="#0F766E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="22,20 20.5,25 23.5,29 22,33.5" stroke="#287E83" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="28,20 29.5,25 26.5,29 29.5,33.5" stroke="#287E83" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
   <!-- Bottom angular tails -->
-  <polyline points="22,50 20.5,45 23.5,41 22,36.5" stroke="#0F766E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-  <polyline points="28,50 29.5,45 26.5,41 29.5,36.5" stroke="#0F766E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="22,50 20.5,45 23.5,41 22,36.5" stroke="#287E83" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="28,50 29.5,45 26.5,41 29.5,36.5" stroke="#287E83" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
   <!-- Top & bottom heads -->
-  <circle cx="25" cy="14" r="7.2" fill="url(#sv2_031_headG)" stroke="#134E4A" stroke-width="0.75"/>
+  <circle cx="25" cy="14" r="7.2" fill="url(#sv2_031_headG)" stroke="#14636C" stroke-width="0.75"/>
   <ellipse cx="22.8" cy="11.5" rx="2.4" ry="1.4" fill="#FFFFFF" opacity="0.5" transform="rotate(-28 22.8 11.5)"/>
-  <circle cx="25" cy="56" r="7.2" fill="url(#sv2_031_headG)" stroke="#134E4A" stroke-width="0.75"/>
+  <circle cx="25" cy="56" r="7.2" fill="url(#sv2_031_headG)" stroke="#14636C" stroke-width="0.75"/>
   <ellipse cx="22.8" cy="53.5" rx="2.4" ry="1.4" fill="#FFFFFF" opacity="0.5" transform="rotate(-28 22.8 53.5)"/>
 </g>
 </svg>

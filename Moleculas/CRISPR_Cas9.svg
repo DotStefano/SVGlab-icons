@@ -11,14 +11,14 @@
       <stop offset="100%" stop-color="#2D6EB0" />
     </linearGradient>
     <linearGradient id="cas-grna" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFB38A" />
-      <stop offset="100%" stop-color="#DF6838" />
+      <stop offset="0%" stop-color="#F2BA8F" />
+      <stop offset="100%" stop-color="#CC6933" />
     </linearGradient>
   </defs>
   <!-- Bilobed Cas9 protein body -->
   <g id="cas9-protein">
     <path d="M 38 72 C 33 44, 58 24, 86 28 C 112 31, 132 50, 129 76 C 127 94, 134 114, 118 128 C 98 144, 62 142, 44 126 C 28 111, 41 90, 38 72 Z"
-          fill="url(#cas-lobe1)" stroke="#483294" stroke-width="1.616" opacity="0.92" />
+          fill="url(#cas-lobe1)" stroke="#4D3892" stroke-width="1.616" opacity="0.92" />
     <!-- Glossy 2.5D sheen on Cas9 -->
     <path d="M 48 56 C 54 40, 74 34, 96 36" fill="none" stroke="#FFFFFF" stroke-width="2.693" stroke-linecap="round" opacity="0.45" />
     <!-- Inner catalytic pocket shadow -->
@@ -33,7 +33,7 @@
           stroke="url(#cas-dna)" stroke-width="2.424" />
     <!-- Bottom DNA strand (target strand) -->
     <path d="M 14 88 L 46 88 C 58 88, 62 104, 82 104 C 102 104, 106 88, 118 88 L 146 88"
-          stroke="#155769" stroke-width="4.376" />
+          stroke="#1B6979" stroke-width="4.376" />
     <path d="M 14 88 L 46 88 C 58 88, 62 104, 82 104 C 102 104, 106 88, 118 88 L 146 88"
           stroke="#46B8CC" stroke-width="2.424" />
     <!-- Base-pair ticks outside bubble -->
@@ -46,7 +46,7 @@
       <line x1="141" y1="80" x2="141" y2="86" />
     </g>
     <!-- PAM site highlight -->
-    <rect x="115" y="74" width="12" height="18" rx="3" fill="#F4B942" stroke="#9A660F" stroke-width="0.943" />
+    <rect x="115" y="74" width="12" height="18" rx="3" fill="#FAB14D" stroke="#9A660F" stroke-width="0.943" />
   </g>
   <!-- Guide RNA (sgRNA) hybridizing with bottom strand + hairpin loop -->
   <g id="sgrna" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -65,7 +65,7 @@
           stroke="url(#cas-grna)" stroke-width="2.154" />
   </g>
   <!-- Cleavage cut indicators (small crimson triangles) -->
-  <g id="cleavage-sites" fill="#E54D42" stroke="#851E17" stroke-width="0.808">
+  <g id="cleavage-sites" fill="#CA4D3F" stroke="#851E17" stroke-width="0.808">
     <polygon points="98,53 103,61 93,61" />
     <polygon points="98,113 103,105 93,105" />
   </g>

@@ -2,9 +2,9 @@
 <g transform="translate(-0.576 -0.576) scale(0.576)" fill="none" stroke-width="1.431">
   <defs>
     <radialGradient id="sv2_063_cytoG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#FFF7ED"/><stop offset="100%" stop-color="#FFEDD5"/></radialGradient>
-    <radialGradient id="sv2_063_rimG" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFEDD5"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#F97316"/></radialGradient>
-    <radialGradient id="sv2_063_nucG" cx="38%" cy="34%" r="68%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#C2410C"/></radialGradient>
-    <filter id="sv2_063_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.1"/></filter>
+    <radialGradient id="sv2_063_rimG" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFEDD5"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#EC8430"/></radialGradient>
+    <radialGradient id="sv2_063_nucG" cx="38%" cy="34%" r="68%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#B14E15"/></radialGradient>
+    
   </defs>
   <circle cx="140" cy="140" r="124" fill="url(#sv2_063_cytoG)" stroke="#7C2D12" stroke-width="3.148"/>
   <circle cx="140" cy="140" r="118" fill="none" stroke="#FDBA74" stroke-width="1.717" opacity="0.8"/>

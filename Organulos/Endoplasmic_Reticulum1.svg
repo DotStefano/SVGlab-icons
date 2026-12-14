@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
-<g transform="translate(-26.374 -33.164) scale(2.263)" fill="none" stroke-width="0.5">
+<g transform="translate(-26.374 -33.164) scale(2.263)" fill="none" stroke-width="0.295">
   <defs>
-    <radialGradient id="sv2_206_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="55%" stop-color="#93C5FD"/><stop offset="100%" stop-color="#3B82F6"/></radialGradient>
-    <radialGradient id="sv2_206_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="55%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient>
-    <linearGradient id="sv2_206_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="50%" stop-color="#93C5FD"/><stop offset="100%" stop-color="#3B82F6"/></linearGradient>
-    <filter id="sv2_206_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
+    <radialGradient id="sv2_206_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="55%" stop-color="#93C5FD"/><stop offset="100%" stop-color="#4F7BDA"/></radialGradient>
+    <radialGradient id="sv2_206_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="55%" stop-color="#4F7BDA"/><stop offset="100%" stop-color="#3558B5"/></radialGradient>
+    <linearGradient id="sv2_206_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="50%" stop-color="#93C5FD"/><stop offset="100%" stop-color="#4F7BDA"/></linearGradient>
+    
   </defs>
-  <path d="M 20 20 C 48 16 74 28 74 50 C 74 72 48 84 20 80 C 34 74 58 66 58 50 C 58 34 34 26 20 20 Z" fill="url(#sv2_206_g1)" stroke="#1E3A8A" stroke-width="1.05" filter="url(#sv2_206_sh)"/>
-  <path d="M 32 30 C 50 28 64 38 64 50 C 64 62 50 72 32 70 C 44 64 50 58 50 50 C 50 42 44 36 32 30 Z" fill="url(#sv2_206_g1)" stroke="#1E3A8A" stroke-width="1.05"/>
+  <path d="M 20 20 C 48 16 74 28 74 50 C 74 72 48 84 20 80 C 34 74 58 66 58 50 C 58 34 34 26 20 20 Z" fill="url(#sv2_206_g1)" stroke="#1E3A8A" stroke-width="0.619"/>
+  <path d="M 32 30 C 50 28 64 38 64 50 C 64 62 50 72 32 70 C 44 64 50 58 50 50 C 50 42 44 36 32 30 Z" fill="url(#sv2_206_g1)" stroke="#1E3A8A" stroke-width="0.619"/>
 </g>
 </svg>

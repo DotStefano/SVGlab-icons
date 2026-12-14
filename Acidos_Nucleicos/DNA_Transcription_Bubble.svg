@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(2.995 37.326) scale(0.642)" fill="none">
   <defs>
-    <linearGradient id="sv2_297_strA" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#2563EB"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
-    <linearGradient id="sv2_297_strB" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#0D9488"/><stop offset="100%" stop-color="#134E4A"/></linearGradient>
-    <linearGradient id="sv2_297_strR" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#E11D48"/><stop offset="100%" stop-color="#881337"/></linearGradient>
-    <linearGradient id="sv2_297_strV" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="50%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient>
-    <radialGradient id="sv2_297_hisG" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="55%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#6D28D9"/></radialGradient>
-    <radialGradient id="sv2_297_kIon" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
-    <filter id="sv2_297_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+    <linearGradient id="sv2_297_strA" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#4166C5"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
+    <linearGradient id="sv2_297_strB" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#82E3CC"/><stop offset="50%" stop-color="#7CA69D"/><stop offset="100%" stop-color="#14636C"/></linearGradient>
+    <linearGradient id="sv2_297_strR" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#C25059"/><stop offset="100%" stop-color="#8D2F44"/></linearGradient>
+    <linearGradient id="sv2_297_strV" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="50%" stop-color="#7053B6"/><stop offset="100%" stop-color="#4E338D"/></linearGradient>
+    <radialGradient id="sv2_297_hisG" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="55%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#6549A9"/></radialGradient>
+    <radialGradient id="sv2_297_kIon" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F49D33"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
+    
   </defs>
   <!-- Left & right closed duplexes -->
   <g stroke="#94A3B8" stroke-width="1.8">
@@ -15,17 +15,17 @@
     <line x1="186" y1="54" x2="186" y2="70"/><line x1="198" y1="54" x2="198" y2="70"/><line x1="210" y1="54" x2="210" y2="70"/><line x1="222" y1="54" x2="222" y2="70"/>
   </g>
   <!-- RNA Polymerase translucent oval -->
-  <ellipse cx="120" cy="62" rx="60" ry="42" fill="#EDE9FE" fill-opacity="0.72" stroke="#6D28D9" stroke-width="2" stroke-dasharray="5 3" filter="url(#sv2_297_sh)"/>
+  <ellipse cx="120" cy="62" rx="60" ry="42" fill="#EDE9FE" fill-opacity="0.72" stroke="#6549A9" stroke-width="2" stroke-dasharray="5 3"/>
   <!-- Top coding strand -->
   <path d="M 10 54 L 64 54 C 84 26 156 26 176 54 L 230 54" stroke="url(#sv2_297_strA)" stroke-width="4.4" stroke-linecap="round"/>
   <!-- Bottom template strand -->
   <path d="M 10 70 L 64 70 C 84 98 156 98 176 70 L 230 70" stroke="url(#sv2_297_strB)" stroke-width="4.4" stroke-linecap="round"/>
   <!-- Emerging mRNA strand (coral) -->
   <path d="M 152 74 C 134 86 106 82 90 92 C 74 102 52 114 30 112" stroke="url(#sv2_297_strR)" stroke-width="4" stroke-linecap="round"/>
-  <g stroke="#E11D48" stroke-width="1.8">
+  <g stroke="#C25059" stroke-width="1.8">
     <line x1="142" y1="78" x2="142" y2="87"/><line x1="130" y1="82" x2="130" y2="91"/><line x1="118" y1="83" x2="118" y2="92"/><line x1="106" y1="85" x2="106" y2="93"/>
   </g>
-  <text x="120" y="18" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#5B21B6">RNA Polymerase</text>
-  <text x="20" y="122" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#BE123C">5′ mRNA</text>
+  <text x="120" y="18" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#593D9C">RNA Polymerase</text>
+  <text x="20" y="122" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#AF404B">5′ mRNA</text>
 </g>
 </svg>

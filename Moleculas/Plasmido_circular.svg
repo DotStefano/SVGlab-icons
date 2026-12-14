@@ -2,20 +2,20 @@
 <g transform="translate(-16.921 -1.635) scale(1.134)" stroke-width="0.5">
   <defs>
     <linearGradient id="pls-gene" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6CDCE8" />
+      <stop offset="0%" stop-color="#74D2DF" />
       <stop offset="100%" stop-color="#238DA3" />
     </linearGradient>
     <linearGradient id="pls-amp" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#B8A4F7" />
-      <stop offset="100%" stop-color="#6B52C2" />
+      <stop offset="100%" stop-color="#6B54B7" />
     </linearGradient>
     <linearGradient id="pls-ori" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#8AE0B0" />
-      <stop offset="100%" stop-color="#359E66" />
+      <stop offset="100%" stop-color="#44976E" />
     </linearGradient>
     <linearGradient id="pls-prom" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFB88A" />
-      <stop offset="100%" stop-color="#E06C3A" />
+      <stop offset="100%" stop-color="#DD7938" />
     </linearGradient>
   </defs>
   <!-- Plasmid double-stranded backbone ring -->
@@ -30,10 +30,10 @@
     <path d="M 53.6 44.3 A 46 46 0 0 1 78.4 36.0" stroke="#8F3918" stroke-width="7.25" />
     <path d="M 53.6 44.3 A 46 46 0 0 1 78.4 36.0" stroke="url(#pls-prom)" stroke-width="5.25" />
     <!-- Gene of Interest (top-right) -->
-    <path d="M 89.6 37.0 A 46 46 0 0 1 125.0 91.6" stroke="#165C6B" stroke-width="7.5" />
+    <path d="M 89.6 37.0 A 46 46 0 0 1 125.0 91.6" stroke="#1E6C7B" stroke-width="7.5" />
     <path d="M 89.6 37.0 A 46 46 0 0 1 125.0 91.6" stroke="url(#pls-gene)" stroke-width="5.5" />
     <!-- Antibiotic resistance (bottom) -->
-    <path d="M 110.8 116.2 A 46 46 0 0 1 53.6 119.7" stroke="#3E2A82" stroke-width="7.25" />
+    <path d="M 110.8 116.2 A 46 46 0 0 1 53.6 119.7" stroke="#443184" stroke-width="7.25" />
     <path d="M 110.8 116.2 A 46 46 0 0 1 53.6 119.7" stroke="url(#pls-amp)" stroke-width="5.25" />
     <!-- Origin of Replication (left) -->
     <path d="M 38.3 101.4 A 46 46 0 0 1 38.3 62.6" stroke="#1E663F" stroke-width="7.25" />

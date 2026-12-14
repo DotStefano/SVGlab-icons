@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Neutrófilo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Neutrófilo"><defs><linearGradient id="as_celuneutrofilo_0" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#EFC9D6"/><stop offset="100%" stop-color="#D4A3B4"/></linearGradient><linearGradient id="as_celuneutrofilo_1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#D5A7BA"/><stop offset="100%" stop-color="#A36982"/></linearGradient></defs>
 <g transform="translate(-38.336 -38.336) scale(1.479)" stroke-width="0.757">
-  <circle id="cell-membrane" cx="80" cy="80" r="48" fill="#D4A3B4" stroke="#8C5267" stroke-width="1.022" />
-  <g fill="#7A3D53" opacity="0.68">
+  <circle id="cell-membrane" cx="80" cy="80" r="48" fill="url(#as_celuneutrofilo_0)" stroke="#8C5267" stroke-width="1.022" />
+  <g fill="#894154" opacity="0.68">
     <circle cx="56" cy="52" r="1.6" />
     <circle cx="74" cy="44" r="1.5" />
     <circle cx="94" cy="48" r="1.7" />
@@ -16,6 +16,6 @@
     <circle cx="76" cy="84" r="1.4" />
   </g>
   <path id="nucleus" d="M 70 50 C 78 46, 86 55, 80 65 C 74 75, 76 86, 84 91 C 92 96, 98 85, 107 87 C 115 89, 116 101, 106 107 C 95 113, 74 114, 62 104 C 52 96, 52 80, 56 68 C 59 58, 63 53, 70 50 Z"
-        fill="#A36982" stroke="#753E56" stroke-width="0.871" stroke-linejoin="round" />
+        fill="url(#as_celuneutrofilo_1)" stroke="#753E56" stroke-width="0.871" stroke-linejoin="round" />
 </g>
 </svg>

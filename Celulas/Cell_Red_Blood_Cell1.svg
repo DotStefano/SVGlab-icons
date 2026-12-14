@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(-11.603 -15.267) scale(1.832)" fill="none" stroke-width="0.5">
   <defs>
-    <radialGradient id="sv2_119_rbc1" cx="38%" cy="32%" r="70%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="55%" stop-color="#E11D48"/><stop offset="100%" stop-color="#9F1239"/></radialGradient>
-    <radialGradient id="sv2_119_dimp" cx="55%" cy="55%" r="65%"><stop offset="0%" stop-color="#881337"/><stop offset="55%" stop-color="#BE123C"/><stop offset="100%" stop-color="#FB7185"/></radialGradient>
-    <filter id="sv2_119_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.8" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.16"/></filter>
+    <radialGradient id="sv2_119_rbc1" cx="38%" cy="32%" r="70%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="55%" stop-color="#C25059"/><stop offset="100%" stop-color="#9C3442"/></radialGradient>
+    <radialGradient id="sv2_119_dimp" cx="55%" cy="55%" r="65%"><stop offset="0%" stop-color="#8D2F44"/><stop offset="55%" stop-color="#AF404B"/><stop offset="100%" stop-color="#E7747F"/></radialGradient>
+    
   </defs>
-  <ellipse cx="50" cy="52" rx="38" ry="25" fill="url(#sv2_119_rbc1)" stroke="#881337" stroke-width="1.1" filter="url(#sv2_119_sh)"/>
+  <ellipse cx="50" cy="52" rx="38" ry="25" fill="url(#sv2_119_rbc1)" stroke="#8D2F44" stroke-width="1.1"/>
   <ellipse cx="50" cy="49" rx="22" ry="11" fill="url(#sv2_119_dimp)" opacity="0.72"/>
   <path d="M 24 44 C 32 34 62 32 76 42" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" opacity="0.45"/>
 </g>

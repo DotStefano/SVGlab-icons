@@ -2,7 +2,7 @@
 <g transform="translate(-2.286 -2.286) scale(1.029)" stroke-width="0.5">
   <defs>
     <radialGradient id="br2-his-c" cx="38%" cy="30%" r="72%">
-      <stop offset="0%" stop-color="#FFE8DF" /><stop offset="55%" stop-color="#F2B49E" /><stop offset="100%" stop-color="#D6876E" />
+      <stop offset="0%" stop-color="#FFE8DF" /><stop offset="55%" stop-color="#EDBDA7" /><stop offset="100%" stop-color="#CC7A4D" />
     </radialGradient>
     <linearGradient id="br2-his-d" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#96C8F2" /><stop offset="50%" stop-color="#609AD6" /><stop offset="100%" stop-color="#96C8F2" />
@@ -12,9 +12,9 @@
     <path d="M 14 96 C 28 96, 36 86, 46 78 M 114 78 C 124 70, 134 62, 146 62" stroke="#4D7EB5" stroke-width="3.6" />
     <path d="M 14 96 C 28 96, 36 86, 46 78 M 114 78 C 124 70, 134 62, 146 62" stroke="#96C8F2" stroke-width="2.3" />
   </g>
-  <g stroke="#BA705B" stroke-width="0.625">
+  <g stroke="#B76940" stroke-width="0.625">
     <ellipse cx="80" cy="80" rx="37" ry="41" fill="url(#br2-his-c)" />
-    <ellipse cx="80" cy="56" rx="34" ry="13" fill="#FFF0E8" stroke="#CC8872" stroke-width="0.5" />
+    <ellipse cx="80" cy="56" rx="34" ry="13" fill="#FFF0E8" stroke="#C7794C" stroke-width="0.5" />
   </g>
   <g fill="none" stroke-linecap="round">
     <path d="M 41 72 C 45 86, 115 86, 119 72" stroke="#4675AD" stroke-width="4" />

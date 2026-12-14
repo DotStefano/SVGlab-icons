@@ -7,8 +7,8 @@
       <stop offset="100%" stop-color="#22558C" />
     </linearGradient>
     <linearGradient id="pd1-lig" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFB69E" />
-      <stop offset="55%" stop-color="#E56850" />
+      <stop offset="0%" stop-color="#F4C2AA" />
+      <stop offset="55%" stop-color="#D56B63" />
       <stop offset="100%" stop-color="#AD3421" />
     </linearGradient>
   </defs>
@@ -17,7 +17,7 @@
   <text x="80" y="25" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" fill="#8C3650">Célula tumoral</text>
   <!-- Bottom T-Cell Membrane -->
   <path id="tcell-membrane" d="M 14 134 Q 80 122 146 134 L 146 146 L 14 146 Z" fill="#C9F0F7" stroke="#287F94" stroke-width="1.307" />
-  <text x="80" y="142" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" fill="#185C6E">Linfocito T</text>
+  <text x="80" y="142" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" fill="#1F6C7C">Linfocito T</text>
   <!-- PD-L1 Ligand (top) -->
   <g id="pdl1-ligand">
     <rect x="75" y="30" width="10" height="22" rx="4" fill="url(#pd1-lig)" stroke="#8A2616" stroke-width="1.111" />
@@ -33,7 +33,7 @@
     <text x="80" y="102" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">PD-1</text>
   </g>
   <!-- Inhibitory Signal Indicator -->
-  <g id="inhibitory-signal" stroke="#D9483B" stroke-width="1.568" stroke-linecap="round">
+  <g id="inhibitory-signal" stroke="#C4483A" stroke-width="1.568" stroke-linecap="round">
     <line x1="122" y1="74" x2="122" y2="100" />
     <line x1="114" y1="100" x2="130" y2="100" />
   </g>

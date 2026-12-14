@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(-13.264 -16.062) scale(1.865)" fill="none" stroke-width="0.5">
   <defs>
-    <radialGradient id="sv2_208_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="55%" stop-color="#93C5FD"/><stop offset="100%" stop-color="#3B82F6"/></radialGradient>
-    <radialGradient id="sv2_208_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="55%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient>
-    <linearGradient id="sv2_208_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="50%" stop-color="#93C5FD"/><stop offset="100%" stop-color="#3B82F6"/></linearGradient>
-    <filter id="sv2_208_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
+    <radialGradient id="sv2_208_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="55%" stop-color="#93C5FD"/><stop offset="100%" stop-color="#4F7BDA"/></radialGradient>
+    <radialGradient id="sv2_208_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="55%" stop-color="#4F7BDA"/><stop offset="100%" stop-color="#3558B5"/></radialGradient>
+    <linearGradient id="sv2_208_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="50%" stop-color="#93C5FD"/><stop offset="100%" stop-color="#4F7BDA"/></linearGradient>
+    
   </defs>
-  <g fill="url(#sv2_208_g1)" stroke="#1E3A8A" stroke-width="1" filter="url(#sv2_208_sh)">
+  <g fill="url(#sv2_208_g1)" stroke="#1E3A8A" stroke-width="1">
     <path d="M 16 22 Q 50 12 84 22 Q 88 28 82 32 Q 50 24 18 32 Q 12 28 16 22 Z"/>
     <path d="M 14 40 Q 50 32 86 40 Q 90 46 84 50 Q 50 44 16 50 Q 10 46 14 40 Z"/>
     <path d="M 16 58 Q 50 52 84 58 Q 88 64 82 68 Q 50 62 18 68 Q 12 64 16 58 Z"/>

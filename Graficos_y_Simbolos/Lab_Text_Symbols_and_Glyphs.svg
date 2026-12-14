@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 60" width="160" height="60">
-<g transform="translate(8.5 8) scale(0.275)" fill="none" stroke-width="2">
-  <rect x="0" y="0" width="520" height="160" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="3.2"/>
+<g transform="translate(8.5 8) scale(0.275)" fill="none" stroke-width="3.636">
+  <rect x="0" y="0" width="520" height="160" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="5.818"/>
   <text x="20" y="34" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#475569">LABORATORY UNITS, SYMBOLS &amp; BADGES</text>
-  <text x="20" y="66" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" fill="#0F172A" letter-spacing="6">µL  mL  µM  mM  °C  ×g  rpm  pH  nm  kDa  bp  kb</text>
-  <text x="20" y="102" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" fill="#1D4ED8" letter-spacing="8">α β γ δ ε λ μ σ ω Δ ± ≤ ≥ ≈ → ↔ ↑ ↓</text>
+  <text x="20" y="66" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" fill="#131E30" letter-spacing="6">µL  mL  µM  mM  °C  ×g  rpm  pH  nm  kDa  bp  kb</text>
+  <text x="20" y="102" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" fill="#3558B5" letter-spacing="8">α β γ δ ε λ μ σ ω Δ ± ≤ ≥ ≈ → ↔ ↑ ↓</text>
   <g transform="translate(24,122)">
-    <rect x="0" y="0" width="66" height="22" rx="11" fill="#DCFCE7" stroke="#16A34A" stroke-width="2.8"/><text x="33" y="15" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#166534">Control</text>
-    <rect x="78" y="0" width="66" height="22" rx="11" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.8"/><text x="111" y="15" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1E3A8A">Treated</text>
-    <rect x="156" y="0" width="66" height="22" rx="11" fill="#FEF3C7" stroke="#D97706" stroke-width="2.8"/><text x="189" y="15" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#92400E">p &lt; 0.05</text>
-    <rect x="234" y="0" width="74" height="22" rx="11" fill="#FFE4E6" stroke="#E11D48" stroke-width="2.8"/><text x="271" y="15" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9F1239">p &lt; 0.001</text>
+    <rect x="0" y="0" width="66" height="22" rx="11" fill="#DCFCE7" stroke="#46966B" stroke-width="5.091"/><text x="33" y="15" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#206942">Control</text>
+    <rect x="78" y="0" width="66" height="22" rx="11" fill="#DBEAFE" stroke="#4166C5" stroke-width="5.091"/><text x="111" y="15" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1E3A8A">Treated</text>
+    <rect x="156" y="0" width="66" height="22" rx="11" fill="#FEF3C7" stroke="#D97706" stroke-width="5.091"/><text x="189" y="15" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#92400E">p &lt; 0.05</text>
+    <rect x="234" y="0" width="74" height="22" rx="11" fill="#FFE4E6" stroke="#C25059" stroke-width="5.091"/><text x="271" y="15" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9C3442">p &lt; 0.001</text>
   </g>
 </g>
 </svg>

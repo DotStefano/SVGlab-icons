@@ -2,7 +2,7 @@
 <g transform="translate(3.072 8) scale(0.962)">
   <defs>
     <radialGradient id="c16_sec_g" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#84F2AE" stop-opacity="0.92"/><stop offset="100%" stop-color="#84F2AE" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#82CFA9" stop-opacity="0.92"/><stop offset="100%" stop-color="#82CFA9" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="anticuerpo_primario">
@@ -13,7 +13,7 @@
   <g id="anticuerpo_secundario_fluor">
     <path d="M 60,72 L 76,50 L 76,26 M 100,72 L 84,50 L 84,26" fill="none" stroke="#AE96DC" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/>
     <circle cx="80" cy="22" r="20" fill="url(#c16_sec_g)"/>
-    <circle cx="80" cy="22" r="8.5" fill="#5CE092" stroke="#328E58" stroke-width="1.25"/>
+    <circle cx="80" cy="22" r="8.5" fill="#88D6B0" stroke="#3B8B61" stroke-width="1.25"/>
     <circle cx="77" cy="19" r="2.4" fill="#FFFFFF" opacity="0.55"/>
   </g>
 </g>

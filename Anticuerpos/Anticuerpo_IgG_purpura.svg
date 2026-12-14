@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Anticuerpo IgG">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Anticuerpo IgG"><defs><linearGradient id="as_antianticuerpoiggpurpura_0" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#BF9EE1"/><stop offset="100%" stop-color="#825AB0"/></linearGradient><linearGradient id="as_antianticuerpoiggpurpura_1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#B795D8"/><stop offset="100%" stop-color="#734BA1"/></linearGradient><linearGradient id="as_antianticuerpoiggpurpura_2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#BD9BDE"/><stop offset="100%" stop-color="#7D54AB"/></linearGradient><linearGradient id="as_antianticuerpoiggpurpura_3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#D4BCFC"/><stop offset="100%" stop-color="#A98CE0"/></linearGradient><linearGradient id="as_antianticuerpoiggpurpura_4" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#E990C1"/><stop offset="100%" stop-color="#B53E88"/></linearGradient><linearGradient id="as_antianticuerpoiggpurpura_5" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFA4DC"/><stop offset="100%" stop-color="#E664B4"/></linearGradient></defs>
 <g transform="translate(-19.185 -24.636) scale(1.24)">
   <!-- Hinge Disulfide Bonds -->
   <g id="disulfide-bonds" stroke="#64748B" stroke-width="1.6" stroke-linecap="round">
@@ -12,26 +12,26 @@
   </g>
   <!-- Fc Heavy Chain Stem (Deep Purple) -->
   <g id="fc-stem" stroke="#53327D" stroke-width="1.2">
-    <rect x="68" y="88" width="9" height="23" rx="3" fill="#825AB0" />
-    <rect x="68" y="114" width="9" height="24" rx="3" fill="#734BA1" />
-    <rect x="83" y="88" width="9" height="23" rx="3" fill="#825AB0" />
-    <rect x="83" y="114" width="9" height="24" rx="3" fill="#734BA1" />
+    <rect x="68" y="88" width="9" height="23" rx="3" fill="url(#as_antianticuerpoiggpurpura_0)" />
+    <rect x="68" y="114" width="9" height="24" rx="3" fill="url(#as_antianticuerpoiggpurpura_1)" />
+    <rect x="83" y="88" width="9" height="23" rx="3" fill="url(#as_antianticuerpoiggpurpura_0)" />
+    <rect x="83" y="114" width="9" height="24" rx="3" fill="url(#as_antianticuerpoiggpurpura_1)" />
   </g>
   <!-- Left Fab Arm (CH1 Purple, VH Lavender, CL Magenta, VL Pink) -->
   <g id="fab-left" transform="rotate(-38 71 78)">
     <line x1="62" y1="68" x2="68" y2="68" stroke="#64748B" stroke-width="1.5" />
-    <rect x="67" y="49" width="9" height="24" rx="3" fill="#7D54AB" stroke="#53327D" stroke-width="1.2" />
-    <rect x="67" y="22" width="9" height="24" rx="3" fill="#A98CE0" stroke="#6F51A8" stroke-width="1.2" />
-    <rect x="54" y="49" width="9" height="24" rx="3" fill="#B53E88" stroke="#7A2259" stroke-width="1.2" />
-    <rect x="54" y="22" width="9" height="24" rx="3" fill="#E664B4" stroke="#A3377A" stroke-width="1.2" />
+    <rect x="67" y="49" width="9" height="24" rx="3" fill="url(#as_antianticuerpoiggpurpura_2)" stroke="#53327D" stroke-width="1.2" />
+    <rect x="67" y="22" width="9" height="24" rx="3" fill="url(#as_antianticuerpoiggpurpura_3)" stroke="#6F51A8" stroke-width="1.2" />
+    <rect x="54" y="49" width="9" height="24" rx="3" fill="url(#as_antianticuerpoiggpurpura_4)" stroke="#7A2259" stroke-width="1.2" />
+    <rect x="54" y="22" width="9" height="24" rx="3" fill="url(#as_antianticuerpoiggpurpura_5)" stroke="#A3377A" stroke-width="1.2" />
   </g>
   <!-- Right Fab Arm -->
   <g id="fab-right" transform="rotate(38 89 78)">
     <line x1="92" y1="68" x2="98" y2="68" stroke="#64748B" stroke-width="1.5" />
-    <rect x="84" y="49" width="9" height="24" rx="3" fill="#7D54AB" stroke="#53327D" stroke-width="1.2" />
-    <rect x="84" y="22" width="9" height="24" rx="3" fill="#A98CE0" stroke="#6F51A8" stroke-width="1.2" />
-    <rect x="97" y="49" width="9" height="24" rx="3" fill="#B53E88" stroke="#7A2259" stroke-width="1.2" />
-    <rect x="97" y="22" width="9" height="24" rx="3" fill="#E664B4" stroke="#A3377A" stroke-width="1.2" />
+    <rect x="84" y="49" width="9" height="24" rx="3" fill="url(#as_antianticuerpoiggpurpura_2)" stroke="#53327D" stroke-width="1.2" />
+    <rect x="84" y="22" width="9" height="24" rx="3" fill="url(#as_antianticuerpoiggpurpura_3)" stroke="#6F51A8" stroke-width="1.2" />
+    <rect x="97" y="49" width="9" height="24" rx="3" fill="url(#as_antianticuerpoiggpurpura_4)" stroke="#7A2259" stroke-width="1.2" />
+    <rect x="97" y="22" width="9" height="24" rx="3" fill="url(#as_antianticuerpoiggpurpura_5)" stroke="#A3377A" stroke-width="1.2" />
   </g>
 </g>
 </svg>

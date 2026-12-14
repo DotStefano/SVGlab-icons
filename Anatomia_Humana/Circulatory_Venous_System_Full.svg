@@ -47,13 +47,13 @@
     </linearGradient>
     <radialGradient id="sv2_536_heartG" cx="38%" cy="32%" r="72%">
       <stop offset="0%" stop-color="#FCA5A5"/>
-      <stop offset="55%" stop-color="#DC2626"/>
-      <stop offset="100%" stop-color="#881337"/>
+      <stop offset="55%" stop-color="#BC3C2F"/>
+      <stop offset="100%" stop-color="#8D2F44"/>
     </radialGradient>
     <radialGradient id="sv2_536_liverG" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#D98A7C"/>
       <stop offset="55%" stop-color="#9E4A3E"/>
-      <stop offset="100%" stop-color="#6E2E26"/>
+      <stop offset="100%" stop-color="#79281F"/>
     </radialGradient>
     <radialGradient id="sv2_536_stomG" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#FDE2C4"/>
@@ -61,14 +61,14 @@
       <stop offset="100%" stop-color="#B86B46"/>
     </radialGradient>
     <radialGradient id="sv2_536_salivG" cx="38%" cy="32%" r="72%">
-      <stop offset="0%" stop-color="#FDE68A"/>
-      <stop offset="60%" stop-color="#F59E0B"/>
+      <stop offset="0%" stop-color="#FDDE89"/>
+      <stop offset="60%" stop-color="#F49D33"/>
       <stop offset="100%" stop-color="#D97706"/>
     </radialGradient>
     <radialGradient id="sv2_536_lymphG" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#DCFCE7"/>
-      <stop offset="55%" stop-color="#4ADE80"/>
-      <stop offset="100%" stop-color="#15803D"/>
+      <stop offset="55%" stop-color="#6CBD94"/>
+      <stop offset="100%" stop-color="#307E54"/>
     </radialGradient>
   </defs>
 <!-- Sculpted bilateral anatomical male silhouette (deltoid, bicep/forearm taper, iliac, quad, calf, 5-fingered hands, articulated feet) -->
@@ -190,7 +190,7 @@
   <path d="M 178 84 Q 180 86.5 182 84" stroke="#94A3B8" stroke-width="2.1" stroke-linecap="round"/>
   <path d="M 174 93.5 Q 180 95.5 186 93.5" stroke="#8B94A0" stroke-width="2.3" stroke-linecap="round"/>
   <!-- Complete Systemic Venous Tree (Cobalt Blue Only) -->
-  <g stroke="#2563EB" stroke-linecap="round" fill="none">
+  <g stroke="#4166C5" stroke-linecap="round" fill="none">
     <!-- Superior & Inferior Vena Cava -->
     <path d="M 182 292 L 182 148" stroke-width="6.8"/>
     <!-- Internal & External Jugular veins -->
@@ -210,6 +210,6 @@
     <path d="M 196 316 C 196 352, 198 394, 196 438 L 196 490" stroke-width="2.8"/>
   </g>
   <!-- Heart -->
-  <path d="M 183 166 C 174 160, 168 172, 175 184 C 181 192, 189 196, 194 190 C 200 181, 197 164, 183 166 Z" fill="url(#sv2_536_heartG)" stroke="#881337" stroke-width="3.2"/>
+  <path d="M 183 166 C 174 160, 168 172, 175 184 C 181 192, 189 196, 194 190 C 200 181, 197 164, 183 166 Z" fill="url(#sv2_536_heartG)" stroke="#8D2F44" stroke-width="3.2"/>
 </g>
 </svg>

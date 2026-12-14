@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" width="160" height="40">
 <g transform="translate(4.423 -5.962) scale(0.577)" fill="none" stroke-width="0.758">
   <defs>
-    <linearGradient id="sv2_286_strA" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#2563EB"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
-    <linearGradient id="sv2_286_strB" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#0D9488"/><stop offset="100%" stop-color="#134E4A"/></linearGradient>
-    <linearGradient id="sv2_286_strR" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#E11D48"/><stop offset="100%" stop-color="#881337"/></linearGradient>
-    <linearGradient id="sv2_286_strV" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="50%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient>
-    <radialGradient id="sv2_286_hisG" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="55%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#6D28D9"/></radialGradient>
-    <radialGradient id="sv2_286_kIon" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
-    <filter id="sv2_286_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+    <linearGradient id="sv2_286_strA" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#4166C5"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
+    <linearGradient id="sv2_286_strB" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#82E3CC"/><stop offset="50%" stop-color="#7CA69D"/><stop offset="100%" stop-color="#14636C"/></linearGradient>
+    <linearGradient id="sv2_286_strR" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#C25059"/><stop offset="100%" stop-color="#8D2F44"/></linearGradient>
+    <linearGradient id="sv2_286_strV" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="50%" stop-color="#7053B6"/><stop offset="100%" stop-color="#4E338D"/></linearGradient>
+    <radialGradient id="sv2_286_hisG" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="55%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#6549A9"/></radialGradient>
+    <radialGradient id="sv2_286_kIon" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F49D33"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
+    
   </defs>
   <!-- Linker DNA connecting nucleosomes -->
-  <path d="M 8 54 Q 24 60 36 46 M 64 44 Q 82 28 96 44 M 124 46 Q 142 62 156 46 M 184 44 Q 202 28 216 44 M 244 46 L 254 54" stroke="#1D4ED8" stroke-width="2.73" stroke-linecap="round"/>
+  <path d="M 8 54 Q 24 60 36 46 M 64 44 Q 82 28 96 44 M 124 46 Q 142 62 156 46 M 184 44 Q 202 28 216 44 M 244 46 L 254 54" stroke="#3558B5" stroke-width="2.73" stroke-linecap="round"/>
   <!-- 4 Histone Octamers wrapped twice by DNA -->
-  <g filter="url(#sv2_286_sh)">
-    <circle cx="50" cy="45" r="16" fill="url(#sv2_286_hisG)" stroke="#4C1D95" stroke-width="1.365"/>
-    <circle cx="110" cy="45" r="16" fill="url(#sv2_286_hisG)" stroke="#4C1D95" stroke-width="1.365"/>
-    <circle cx="170" cy="45" r="16" fill="url(#sv2_286_hisG)" stroke="#4C1D95" stroke-width="1.365"/>
-    <circle cx="230" cy="45" r="16" fill="url(#sv2_286_hisG)" stroke="#4C1D95" stroke-width="1.365"/>
+  <g>
+    <circle cx="50" cy="45" r="16" fill="url(#sv2_286_hisG)" stroke="#4E338D" stroke-width="1.365"/>
+    <circle cx="110" cy="45" r="16" fill="url(#sv2_286_hisG)" stroke="#4E338D" stroke-width="1.365"/>
+    <circle cx="170" cy="45" r="16" fill="url(#sv2_286_hisG)" stroke="#4E338D" stroke-width="1.365"/>
+    <circle cx="230" cy="45" r="16" fill="url(#sv2_286_hisG)" stroke="#4E338D" stroke-width="1.365"/>
   </g>
-  <g stroke="#2563EB" stroke-width="2.427" stroke-linecap="round">
+  <g stroke="#4166C5" stroke-width="2.427" stroke-linecap="round">
     <path d="M 34 39 C 44 48 56 48 66 39"/><path d="M 34 50 C 44 59 56 59 66 50"/>
     <path d="M 94 39 C 104 48 116 48 126 39"/><path d="M 94 50 C 104 59 116 59 126 50"/>
     <path d="M 154 39 C 164 48 176 48 186 39"/><path d="M 154 50 C 164 59 176 59 186 50"/>

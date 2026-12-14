@@ -2,8 +2,8 @@
 <g transform="translate(-0.093 -2.189) scale(0.98)" fill="none">
   <defs>
     <radialGradient id="sv2_110_cg" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="55%" stop-color="#DBEAFE"/><stop offset="100%" stop-color="#93C5FD"/></radialGradient>
-    <radialGradient id="sv2_110_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="55%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient>
-    <filter id="sv2_110_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
+    <radialGradient id="sv2_110_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="55%" stop-color="#4F7BDA"/><stop offset="100%" stop-color="#3558B5"/></radialGradient>
+    
   </defs>
   <!-- Dendrites -->
   <path d="M 32 34 L 16 18 M 22 24 L 12 28 M 26 28 L 26 12 M 28 40 L 10 40 M 32 46 L 16 62 M 22 56 L 12 52 M 26 52 L 26 68" stroke="#1E3A8A" stroke-width="2.4" stroke-linecap="round"/>
@@ -19,8 +19,8 @@
   <circle cx="150" cy="40" r="3.5" fill="url(#sv2_110_ng)" stroke="#1E3A8A" stroke-width="1.3"/>
   <circle cx="148" cy="57" r="3.5" fill="url(#sv2_110_ng)" stroke="#1E3A8A" stroke-width="1.3"/>
   <!-- Soma -->
-  <path d="M 28 28 Q 40 34 52 40 Q 40 46 28 52 Q 32 40 28 28 Z" fill="url(#sv2_110_cg)" stroke="#1E3A8A" stroke-width="2" filter="url(#sv2_110_sh)"/>
-  <circle cx="38" cy="40" r="14" fill="url(#sv2_110_cg)" stroke="#1E3A8A" stroke-width="2.2" filter="url(#sv2_110_sh)"/>
+  <path d="M 28 28 Q 40 34 52 40 Q 40 46 28 52 Q 32 40 28 28 Z" fill="url(#sv2_110_cg)" stroke="#1E3A8A" stroke-width="2"/>
+  <circle cx="38" cy="40" r="14" fill="url(#sv2_110_cg)" stroke="#1E3A8A" stroke-width="2.2"/>
   <circle cx="38" cy="40" r="6.5" fill="url(#sv2_110_ng)" stroke="#1E3A8A" stroke-width="1.4"/>
 </g>
 </svg>

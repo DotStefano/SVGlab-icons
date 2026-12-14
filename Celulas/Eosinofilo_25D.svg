@@ -4,24 +4,24 @@
     <radialGradient id="eos-cyto" cx="38%" cy="32%" r="68%">
       <stop offset="0%" stop-color="#FFF2EC" />
       <stop offset="58%" stop-color="#FAC7B8" />
-      <stop offset="100%" stop-color="#E08F79" />
+      <stop offset="100%" stop-color="#D38052" />
     </radialGradient>
     <radialGradient id="eos-nuc" cx="35%" cy="32%" r="68%">
       <stop offset="0%" stop-color="#A68AF2" />
-      <stop offset="55%" stop-color="#6246B8" />
-      <stop offset="100%" stop-color="#37227A" />
+      <stop offset="55%" stop-color="#634BAC" />
+      <stop offset="100%" stop-color="#3F2C7E" />
     </radialGradient>
     <radialGradient id="eos-gran" cx="35%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#FFB899" />
-      <stop offset="55%" stop-color="#E55C3E" />
+      <stop offset="0%" stop-color="#F5C3A7" />
+      <stop offset="55%" stop-color="#CC5540" />
       <stop offset="100%" stop-color="#A82D18" />
     </radialGradient>
   </defs>
   <g id="eosinophil-body">
-    <circle cx="80" cy="80" r="54" fill="url(#eos-cyto)" stroke="#A34933" stroke-width="2.4" />
-    <path d="M 42 58 C 49 38, 69 30, 92 32" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.55" />
+    <circle cx="80" cy="80" r="54" fill="url(#eos-cyto)" stroke="#A34933" stroke-width="1.204" />
+    <path d="M 42 58 C 49 38, 69 30, 92 32" fill="none" stroke="#FFFFFF" stroke-width="1.805" stroke-linecap="round" opacity="0.55" />
   </g>
-  <g id="eosinophilic-granules" stroke="#9E3320" stroke-width="1.2">
+  <g id="eosinophilic-granules" stroke="#9E3320" stroke-width="0.602">
     <circle cx="46" cy="56" r="4.4" fill="url(#eos-gran)" />
     <circle cx="44.8" cy="54.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
     <circle cx="58" cy="45" r="4.0" fill="url(#eos-gran)" />
@@ -65,9 +65,9 @@
   </g>
   <!-- Classic Bilobed Nucleus -->
   <g id="bilobed-nucleus">
-    <path d="M 66 78 C 74 73, 86 73, 94 78" fill="none" stroke="#3C2582" stroke-width="5.5" stroke-linecap="round" />
-    <ellipse cx="60" cy="79" rx="14.5" ry="18" transform="rotate(-15 60 79)" fill="url(#eos-nuc)" stroke="#2A1963" stroke-width="2" />
-    <ellipse cx="100" cy="79" rx="14.5" ry="18" transform="rotate(15 100 79)" fill="url(#eos-nuc)" stroke="#2A1963" stroke-width="2" />
+    <path d="M 66 78 C 74 73, 86 73, 94 78" fill="none" stroke="#432F84" stroke-width="2.758" stroke-linecap="round" />
+    <ellipse cx="60" cy="79" rx="14.5" ry="18" transform="rotate(-15 60 79)" fill="url(#eos-nuc)" stroke="#35256F" stroke-width="1.003" />
+    <ellipse cx="100" cy="79" rx="14.5" ry="18" transform="rotate(15 100 79)" fill="url(#eos-nuc)" stroke="#35256F" stroke-width="1.003" />
     <circle cx="56" cy="73" r="3" fill="#FFFFFF" opacity="0.32" />
     <circle cx="96" cy="73" r="3" fill="#FFFFFF" opacity="0.32" />
   </g>

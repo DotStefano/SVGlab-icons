@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(6.115 19.929) scale(0.673)" fill="none" stroke-width="1.891">
   <defs>
-    <radialGradient id="sv2_304_lipH" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FCD34D"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
-    <linearGradient id="sv2_304_pBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></linearGradient>
-    <linearGradient id="sv2_304_pTeal" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#14B8A6"/><stop offset="100%" stop-color="#0F766E"/></linearGradient>
-    <linearGradient id="sv2_304_pViol" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#DDD6FE"/><stop offset="50%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#5B21B6"/></linearGradient>
-    <linearGradient id="sv2_304_pRose" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></linearGradient>
-    <linearGradient id="sv2_304_pAmb" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FEF08A"/><stop offset="50%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></linearGradient>
-    <linearGradient id="sv2_304_pGrn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#86EFAC"/><stop offset="50%" stop-color="#22C55E"/><stop offset="100%" stop-color="#15803D"/></linearGradient>
-    <filter id="sv2_304_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+    <radialGradient id="sv2_304_lipH" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F6CC6D"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
+    <linearGradient id="sv2_304_pBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#4F7BDA"/><stop offset="100%" stop-color="#3558B5"/></linearGradient>
+    <linearGradient id="sv2_304_pTeal" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#82E3CC"/><stop offset="50%" stop-color="#8DBFB4"/><stop offset="100%" stop-color="#287E83"/></linearGradient>
+    <linearGradient id="sv2_304_pViol" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#DDD6FE"/><stop offset="50%" stop-color="#7F63C7"/><stop offset="100%" stop-color="#593D9C"/></linearGradient>
+    <linearGradient id="sv2_304_pRose" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#D25E67"/><stop offset="100%" stop-color="#9C3442"/></linearGradient>
+    <linearGradient id="sv2_304_pAmb" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFE28B"/><stop offset="50%" stop-color="#F49D33"/><stop offset="100%" stop-color="#B45309"/></linearGradient>
+    <linearGradient id="sv2_304_pGrn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#81CDA7"/><stop offset="50%" stop-color="#5BAC81"/><stop offset="100%" stop-color="#307E54"/></linearGradient>
+    
   </defs>
   <!-- ECM Collagen Fiber (Top) -->
   <path d="M 14 22 Q 110 10 206 24" stroke="#C8B294" stroke-width="11.343" stroke-linecap="round"/>
@@ -110,10 +110,10 @@
   <circle cx="209.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
 
   <!-- Alpha & Beta Integrin subunits -->
-  <path d="M 96 134 L 96 66 C 96 42, 82 28, 102 24 C 114 22, 114 40, 106 54 L 106 134 Z" fill="url(#sv2_304_pBlue)" stroke="#1E3A8A" stroke-width="3.403" filter="url(#sv2_304_sh)"/>
-  <path d="M 124 134 L 124 66 C 124 42, 138 28, 118 24 C 106 22, 106 40, 114 54 L 114 134 Z" fill="url(#sv2_304_pGrn)" stroke="#14532D" stroke-width="3.403" filter="url(#sv2_304_sh)"/>
+  <path d="M 96 134 L 96 66 C 96 42, 82 28, 102 24 C 114 22, 114 40, 106 54 L 106 134 Z" fill="url(#sv2_304_pBlue)" stroke="#1E3A8A" stroke-width="3.403"/>
+  <path d="M 124 134 L 124 66 C 124 42, 138 28, 118 24 C 106 22, 106 40, 114 54 L 114 134 Z" fill="url(#sv2_304_pGrn)" stroke="#195A3A" stroke-width="3.403"/>
   <!-- Intracellular Talin & Actin Cytoskeleton -->
   <ellipse cx="110" cy="144" rx="22" ry="9" fill="url(#sv2_304_pAmb)" stroke="#78350F" stroke-width="2.836"/>
-  <path d="M 24 162 Q 110 148 196 162" stroke="#E11D48" stroke-width="8.507" stroke-linecap="round" stroke-dasharray="6 3"/>
+  <path d="M 24 162 Q 110 148 196 162" stroke="#C25059" stroke-width="8.507" stroke-linecap="round" stroke-dasharray="6 3"/>
 </g>
 </svg>

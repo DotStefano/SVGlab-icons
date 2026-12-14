@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(-14.092 -16.798) scale(1.936)" fill="none" stroke-width="0.5">
   <defs>
-    <radialGradient id="sv2_207_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#F0F9FF"/><stop offset="55%" stop-color="#7DD3FC"/><stop offset="100%" stop-color="#0EA5E9"/></radialGradient>
-    <radialGradient id="sv2_207_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#7DD3FC"/><stop offset="55%" stop-color="#0EA5E9"/><stop offset="100%" stop-color="#0369A1"/></radialGradient>
-    <linearGradient id="sv2_207_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F0F9FF"/><stop offset="50%" stop-color="#7DD3FC"/><stop offset="100%" stop-color="#0EA5E9"/></linearGradient>
-    <filter id="sv2_207_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
+    <radialGradient id="sv2_207_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#F0F9FF"/><stop offset="55%" stop-color="#7DD3FC"/><stop offset="100%" stop-color="#4BA0D9"/></radialGradient>
+    <radialGradient id="sv2_207_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#7DD3FC"/><stop offset="55%" stop-color="#4BA0D9"/><stop offset="100%" stop-color="#0369A1"/></radialGradient>
+    <linearGradient id="sv2_207_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F0F9FF"/><stop offset="50%" stop-color="#7DD3FC"/><stop offset="100%" stop-color="#4BA0D9"/></linearGradient>
+    
   </defs>
-  <path d="M 16 24 C 38 14 78 24 84 48 C 90 72 56 88 22 78 C 12 75 18 64 32 66 C 54 68 70 60 66 46 C 62 34 34 34 20 38 C 12 40 10 27 16 24 Z" fill="url(#sv2_207_g1)" stroke="#0C4A6E" stroke-width="1.1" filter="url(#sv2_207_sh)"/>
+  <path d="M 16 24 C 38 14 78 24 84 48 C 90 72 56 88 22 78 C 12 75 18 64 32 66 C 54 68 70 60 66 46 C 62 34 34 34 20 38 C 12 40 10 27 16 24 Z" fill="url(#sv2_207_g1)" stroke="#0C4A6E" stroke-width="1.1"/>
   <g fill="#0C4A6E"><circle cx="28" cy="24" r="2.2"/><circle cx="48" cy="21" r="2.2"/><circle cx="68" cy="28" r="2.2"/><circle cx="81" cy="46" r="2.2"/><circle cx="72" cy="68" r="2.2"/><circle cx="48" cy="79" r="2.2"/><circle cx="26" cy="76" r="2.2"/></g>
 </g>
 </svg>

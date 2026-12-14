@@ -47,13 +47,13 @@
     </linearGradient>
     <radialGradient id="sv2_533_heartG" cx="38%" cy="32%" r="72%">
       <stop offset="0%" stop-color="#FCA5A5"/>
-      <stop offset="55%" stop-color="#DC2626"/>
-      <stop offset="100%" stop-color="#881337"/>
+      <stop offset="55%" stop-color="#BC3C2F"/>
+      <stop offset="100%" stop-color="#8D2F44"/>
     </radialGradient>
     <radialGradient id="sv2_533_liverG" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#D98A7C"/>
       <stop offset="55%" stop-color="#9E4A3E"/>
-      <stop offset="100%" stop-color="#6E2E26"/>
+      <stop offset="100%" stop-color="#79281F"/>
     </radialGradient>
     <radialGradient id="sv2_533_stomG" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#FDE2C4"/>
@@ -61,14 +61,14 @@
       <stop offset="100%" stop-color="#B86B46"/>
     </radialGradient>
     <radialGradient id="sv2_533_salivG" cx="38%" cy="32%" r="72%">
-      <stop offset="0%" stop-color="#FDE68A"/>
-      <stop offset="60%" stop-color="#F59E0B"/>
+      <stop offset="0%" stop-color="#FDDE89"/>
+      <stop offset="60%" stop-color="#F49D33"/>
       <stop offset="100%" stop-color="#D97706"/>
     </radialGradient>
     <radialGradient id="sv2_533_lymphG" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#DCFCE7"/>
-      <stop offset="55%" stop-color="#4ADE80"/>
-      <stop offset="100%" stop-color="#15803D"/>
+      <stop offset="55%" stop-color="#6CBD94"/>
+      <stop offset="100%" stop-color="#307E54"/>
     </radialGradient>
   </defs>
 <!-- Sculpted bilateral anatomical male silhouette (deltoid, bicep/forearm taper, iliac, quad, calf, 5-fingered hands, articulated feet) -->
@@ -190,7 +190,7 @@
   <path d="M 178 84 Q 180 86.5 182 84" stroke="#94A3B8" stroke-width="2.1" stroke-linecap="round"/>
   <path d="M 174 93.5 Q 180 95.5 186 93.5" stroke="#8B94A0" stroke-width="2.3" stroke-linecap="round"/>
   <!-- Complete Systemic Arterial Tree (Crimson Red Only) -->
-  <g stroke="#DC2626" stroke-linecap="round" fill="none">
+  <g stroke="#BC3C2F" stroke-linecap="round" fill="none">
     <!-- Aortic arch & descending abdominal aorta -->
     <path d="M 178 292 L 178 154 C 178 140, 186 138, 188 150" stroke-width="6.8"/>
     <!-- Carotid arteries branching cleanly into head -->
@@ -210,6 +210,6 @@
     <path d="M 206 336 C 214 356, 214 382, 212 408 M 207 414 C 200 442, 198 468, 198 492" stroke-width="2.6"/>
   </g>
   <!-- Heart -->
-  <path d="M 183 166 C 174 160, 168 172, 175 184 C 181 192, 189 196, 194 190 C 200 181, 197 164, 183 166 Z" fill="url(#sv2_533_heartG)" stroke="#881337" stroke-width="3.2"/>
+  <path d="M 183 166 C 174 160, 168 172, 175 184 C 181 192, 189 196, 194 190 C 200 181, 197 164, 183 166 Z" fill="url(#sv2_533_heartG)" stroke="#8D2F44" stroke-width="3.2"/>
 </g>
 </svg>

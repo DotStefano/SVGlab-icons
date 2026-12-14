@@ -1,15 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" width="160" height="40">
 <g transform="translate(2.128 -6.809) scale(0.638)" fill="none" stroke-width="1.371">
-  <defs>
-    <filter id="sv2_375_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
-  </defs>
-  <polygon points="10,24 78,24 90,42 78,60 10,60" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2.193"/>
-  <polygon points="84,24 152,24 164,42 152,60 84,60 96,42" fill="#CCFBF1" stroke="#0F766E" stroke-width="2.193"/>
-  <polygon points="158,24 222,24 234,42 222,60 158,60 170,42" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2.193"/>
+  <polygon points="10,24 78,24 90,42 78,60 10,60" fill="#DBEAFE" stroke="#3558B5" stroke-width="2.193"/>
+  <polygon points="84,24 152,24 164,42 152,60 84,60 96,42" fill="#CCFBF1" stroke="#287E83" stroke-width="2.193"/>
+  <polygon points="158,24 222,24 234,42 222,60 158,60 170,42" fill="#EDE9FE" stroke="#6549A9" stroke-width="2.193"/>
   <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="700" text-anchor="middle">
     <text x="46" y="40" fill="#1E3A8A">Tumoroid</text><text x="46" y="50" fill="#1E3A8A">formation</text>
-    <text x="124" y="40" fill="#134E4A">Drug</text><text x="124" y="50" fill="#134E4A">treatment</text>
-    <text x="196" y="40" fill="#4C1D95">Post-drug</text><text x="196" y="50" fill="#4C1D95">analysis</text>
+    <text x="124" y="40" fill="#14636C">Drug</text><text x="124" y="50" fill="#14636C">treatment</text>
+    <text x="196" y="40" fill="#4E338D">Post-drug</text><text x="196" y="50" fill="#4E338D">analysis</text>
   </g>
 </g>
 </svg>

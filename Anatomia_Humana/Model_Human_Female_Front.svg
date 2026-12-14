@@ -21,11 +21,11 @@
       <stop offset="0%" stop-color="#C5CCD6" stop-opacity="0.72"/>
       <stop offset="100%" stop-color="#C5CCD6" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="sv2_469_lungG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#E11D48"/></radialGradient>
-    <radialGradient id="sv2_469_heartG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></radialGradient>
-    <radialGradient id="sv2_469_liverG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FEE2E2"/><stop offset="55%" stop-color="#B91C1C"/><stop offset="100%" stop-color="#7F1D1D"/></radialGradient>
-    <radialGradient id="sv2_469_stomG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#EA580C"/></radialGradient>
-    <radialGradient id="sv2_469_lymphG" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#4ADE80"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
+    <radialGradient id="sv2_469_lungG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#C25059"/></radialGradient>
+    <radialGradient id="sv2_469_heartG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#D25E67"/><stop offset="100%" stop-color="#9C3442"/></radialGradient>
+    <radialGradient id="sv2_469_liverG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FEE2E2"/><stop offset="55%" stop-color="#AB2B22"/><stop offset="100%" stop-color="#7F1D1D"/></radialGradient>
+    <radialGradient id="sv2_469_stomG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#DC7627"/></radialGradient>
+    <radialGradient id="sv2_469_lymphG" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#6CBD94"/><stop offset="100%" stop-color="#307E54"/></radialGradient>
     <radialGradient id="sv2_469_boneG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="55%" stop-color="#F5EFE0"/><stop offset="100%" stop-color="#D6CBB3"/></radialGradient>
   </defs>
   <!-- Flowing shoulder-framing hair behind neck & shoulders -->

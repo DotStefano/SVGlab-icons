@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
-<g transform="translate(-0.409 2.745) scale(1.051)" stroke-width="0.5">
-  <defs>
+<g transform="translate(-0.409 2.745) scale(1.051)" stroke-width="1.158">
+  <defs><linearGradient id="as_quimmoleculapequenafarmaco_0" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFC5CC"/><stop offset="100%" stop-color="#F29EA8"/></linearGradient><linearGradient id="as_quimmoleculapequenafarmaco_1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#B4DBFA"/><stop offset="100%" stop-color="#82BCE6"/></linearGradient><linearGradient id="as_quimmoleculapequenafarmaco_2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#B2E0B1"/><stop offset="100%" stop-color="#82C284"/></linearGradient><linearGradient id="as_quimmoleculapequenafarmaco_3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFE4A7"/><stop offset="100%" stop-color="#F6D07C"/></linearGradient><linearGradient id="as_quimmoleculapequenafarmaco_4" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#E1D1FB"/><stop offset="100%" stop-color="#C4B0E8"/></linearGradient>
 
   </defs>
-  <g id="estructura_farmaco" fill="none" stroke="#536E92" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="estructura_farmaco" fill="none" stroke="#536E92" stroke-width="3.475" stroke-linecap="round" stroke-linejoin="round">
     <polygon points="52.0,62.0 72.8,74.0 72.8,98.0 52.0,110.0 31.2,98.0 31.2,74.0" fill="#EBF4FC"/>
     <polygon points="94.0,38.0 114.8,50.0 114.8,74.0 94.0,86.0 73.2,74.0 73.2,50.0" fill="#EBF7F2"/>
     <line x1="52" y1="62" x2="52" y2="40"/>
@@ -12,11 +12,11 @@
     <line x1="31" y1="98" x2="16" y2="108"/>
   </g>
   <g id="heteroatomos">
-    <circle cx="52" cy="36" r="7.5" fill="#F29EA8" stroke="#B0505C" stroke-width="0.575"/>
-    <circle cx="73" cy="74" r="7.5" fill="#82BCE6" stroke="#467CA8" stroke-width="0.575"/>
-    <circle cx="136" cy="86" r="7.5" fill="#82C284" stroke="#48844A" stroke-width="0.575"/>
-    <circle cx="136" cy="112" r="6.5" fill="#F6D07C" stroke="#BC8E28" stroke-width="0.55"/>
-    <circle cx="16" cy="108" r="6.5" fill="#C4B0E8" stroke="#7A62AE" stroke-width="0.55"/>
+    <circle cx="52" cy="36" r="7.5" fill="url(#as_quimmoleculapequenafarmaco_0)" stroke="#B0505C" stroke-width="1.332"/>
+    <circle cx="73" cy="74" r="7.5" fill="url(#as_quimmoleculapequenafarmaco_1)" stroke="#467CA8" stroke-width="1.332"/>
+    <circle cx="136" cy="86" r="7.5" fill="url(#as_quimmoleculapequenafarmaco_2)" stroke="#48844A" stroke-width="1.332"/>
+    <circle cx="136" cy="112" r="6.5" fill="url(#as_quimmoleculapequenafarmaco_3)" stroke="#CC8D31" stroke-width="1.274"/>
+    <circle cx="16" cy="108" r="6.5" fill="url(#as_quimmoleculapequenafarmaco_4)" stroke="#7A62AE" stroke-width="1.274"/>
   </g>
 </g>
 </svg>

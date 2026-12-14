@@ -1,38 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(0.923 20.692) scale(0.395)" fill="none" stroke-width="1.967">
   <defs>
-    <linearGradient id="sv2_281_wall" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#BBF7D0"/><stop offset="50%" stop-color="#4ADE80"/><stop offset="100%" stop-color="#15803D"/></linearGradient>
+    <linearGradient id="sv2_281_wall" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#BBF7D0"/><stop offset="50%" stop-color="#6CBD94"/><stop offset="100%" stop-color="#307E54"/></linearGradient>
     <radialGradient id="sv2_281_pcyto" cx="42%" cy="38%" r="72%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F0FDF4"/><stop offset="100%" stop-color="#DCFCE7"/></radialGradient>
     <radialGradient id="sv2_281_vac" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#F0F9FF"/><stop offset="55%" stop-color="#BAE6FD"/><stop offset="100%" stop-color="#38BDF8"/></radialGradient>
-    <radialGradient id="sv2_281_nuc" cx="38%" cy="32%" r="70%"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="55%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#6D28D9"/></radialGradient>
-    <radialGradient id="sv2_281_chlo" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#22C55E"/><stop offset="100%" stop-color="#166534"/></radialGradient>
-    <radialGradient id="sv2_281_mito" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FB923C"/><stop offset="100%" stop-color="#C2410C"/></radialGradient>
-    <filter id="sv2_281_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2.5" stdDeviation="3.5" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+    <radialGradient id="sv2_281_nuc" cx="38%" cy="32%" r="70%"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="55%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#6549A9"/></radialGradient>
+    <radialGradient id="sv2_281_chlo" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#5BAC81"/><stop offset="100%" stop-color="#206942"/></radialGradient>
+    <radialGradient id="sv2_281_mito" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FB923C"/><stop offset="100%" stop-color="#B14E15"/></radialGradient>
+    
   </defs>
   <!-- Rigid Cellulose Cell Wall & Plasma Membrane -->
-  <polygon points="74,20 326,20 380,150 326,280 74,280 20,150" fill="url(#sv2_281_wall)" stroke="#14532D" stroke-width="6.295" stroke-linejoin="round" filter="url(#sv2_281_sh)"/>
-  <polygon points="84,32 316,32 364,150 316,268 84,268 36,150" fill="url(#sv2_281_pcyto)" stroke="#16A34A" stroke-width="4.328" stroke-linejoin="round"/>
+  <polygon points="74,20 326,20 380,150 326,280 74,280 20,150" fill="url(#sv2_281_wall)" stroke="#195A3A" stroke-width="6.295" stroke-linejoin="round"/>
+  <polygon points="84,32 316,32 364,150 316,268 84,268 36,150" fill="url(#sv2_281_pcyto)" stroke="#46966B" stroke-width="4.328" stroke-linejoin="round"/>
   <!-- Large Central Vacuole -->
   <path d="M 164 66 C 218 52 318 68 326 146 C 334 218 272 246 206 238 C 148 230 144 196 154 156 C 162 122 132 78 164 66 Z" fill="url(#sv2_281_vac)" stroke="#0284C7" stroke-width="4.328" opacity="0.9"/>
   <ellipse cx="224" cy="112" rx="34" ry="14" fill="#FFFFFF" opacity="0.45" transform="rotate(-18 224 112)"/>
   <!-- Nucleus -->
-  <circle cx="114" cy="136" r="36" fill="url(#sv2_281_nuc)" stroke="#4C1D95" stroke-width="4.721"/>
-  <circle cx="122" cy="130" r="11" fill="#4C1D95" opacity="0.78"/>
+  <circle cx="114" cy="136" r="36" fill="url(#sv2_281_nuc)" stroke="#4E338D" stroke-width="4.721"/>
+  <circle cx="122" cy="130" r="11" fill="#4E338D" opacity="0.78"/>
   <!-- Chloroplasts with thylakoid grana x4 -->
   <g transform="translate(114,70) rotate(-18)">
-    <ellipse cx="0" cy="0" rx="24" ry="12" fill="url(#sv2_281_chlo)" stroke="#14532D" stroke-width="3.541"/>
-    <g fill="#14532D" opacity="0.55"><rect x="-13" y="-5" width="7" height="3" rx="1"/><rect x="-13" y="-1" width="7" height="3" rx="1"/><rect x="-13" y="3" width="7" height="3" rx="1"/><rect x="4" y="-5" width="7" height="3" rx="1"/><rect x="4" y="-1" width="7" height="3" rx="1"/><rect x="4" y="3" width="7" height="3" rx="1"/></g>
+    <ellipse cx="0" cy="0" rx="24" ry="12" fill="url(#sv2_281_chlo)" stroke="#195A3A" stroke-width="3.541"/>
+    <g fill="#195A3A" opacity="0.55"><rect x="-13" y="-5" width="7" height="3" rx="1"/><rect x="-13" y="-1" width="7" height="3" rx="1"/><rect x="-13" y="3" width="7" height="3" rx="1"/><rect x="4" y="-5" width="7" height="3" rx="1"/><rect x="4" y="-1" width="7" height="3" rx="1"/><rect x="4" y="3" width="7" height="3" rx="1"/></g>
   </g>
   <g transform="translate(298,66) rotate(22)">
-    <ellipse cx="0" cy="0" rx="22" ry="11" fill="url(#sv2_281_chlo)" stroke="#14532D" stroke-width="3.541"/>
-    <g fill="#14532D" opacity="0.55"><rect x="-11" y="-4" width="6" height="3" rx="1"/><rect x="-11" y="0" width="6" height="3" rx="1"/><rect x="4" y="-4" width="6" height="3" rx="1"/><rect x="4" y="0" width="6" height="3" rx="1"/></g>
+    <ellipse cx="0" cy="0" rx="22" ry="11" fill="url(#sv2_281_chlo)" stroke="#195A3A" stroke-width="3.541"/>
+    <g fill="#195A3A" opacity="0.55"><rect x="-11" y="-4" width="6" height="3" rx="1"/><rect x="-11" y="0" width="6" height="3" rx="1"/><rect x="4" y="-4" width="6" height="3" rx="1"/><rect x="4" y="0" width="6" height="3" rx="1"/></g>
   </g>
   <g transform="translate(108,218) rotate(28)">
-    <ellipse cx="0" cy="0" rx="23" ry="11" fill="url(#sv2_281_chlo)" stroke="#14532D" stroke-width="3.541"/>
-    <g fill="#14532D" opacity="0.55"><rect x="-12" y="-4" width="7" height="3" rx="1"/><rect x="-12" y="0" width="7" height="3" rx="1"/><rect x="4" y="-4" width="7" height="3" rx="1"/><rect x="4" y="0" width="7" height="3" rx="1"/></g>
+    <ellipse cx="0" cy="0" rx="23" ry="11" fill="url(#sv2_281_chlo)" stroke="#195A3A" stroke-width="3.541"/>
+    <g fill="#195A3A" opacity="0.55"><rect x="-12" y="-4" width="7" height="3" rx="1"/><rect x="-12" y="0" width="7" height="3" rx="1"/><rect x="4" y="-4" width="7" height="3" rx="1"/><rect x="4" y="0" width="7" height="3" rx="1"/></g>
   </g>
   <g transform="translate(306,232) rotate(-25)">
-    <ellipse cx="0" cy="0" rx="22" ry="11" fill="url(#sv2_281_chlo)" stroke="#14532D" stroke-width="3.541"/>
+    <ellipse cx="0" cy="0" rx="22" ry="11" fill="url(#sv2_281_chlo)" stroke="#195A3A" stroke-width="3.541"/>
   </g>
   <!-- Mitochondrion & Golgi -->
   <g transform="translate(154,244) rotate(8)">
@@ -40,7 +40,7 @@
     <path d="M -13 0 Q -8 -5 -3 0 T 7 0 T 14 0" stroke="#7C2D12" stroke-width="2.754"/>
   </g>
   <g transform="translate(76,174) rotate(-68)">
-    <path d="M -16 -6 Q 0 -12 16 -6 M -18 2 Q 0 -4 18 2 M -14 10 Q 0 5 14 10" stroke="#14B8A6" stroke-width="8.262" stroke-linecap="round"/>
+    <path d="M -16 -6 Q 0 -12 16 -6 M -18 2 Q 0 -4 18 2 M -14 10 Q 0 5 14 10" stroke="#8DBFB4" stroke-width="8.262" stroke-linecap="round"/>
   </g>
 </g>
 </svg>

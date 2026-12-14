@@ -2,9 +2,9 @@
 <g transform="translate(-12.322 -14.583) scale(1.154)">
   <defs>
     <linearGradient id="igm-h" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6FE0ED" />
+      <stop offset="0%" stop-color="#77D4E2" />
       <stop offset="55%" stop-color="#2FA3BA" />
-      <stop offset="100%" stop-color="#196B7D" />
+      <stop offset="100%" stop-color="#257686" />
     </linearGradient>
     <linearGradient id="igm-l" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#8AC4F7" />
@@ -12,7 +12,7 @@
     </linearGradient>
     <radialGradient id="igm-j" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#FFE694" />
-      <stop offset="55%" stop-color="#F2B43A" />
+      <stop offset="55%" stop-color="#F7AD47" />
       <stop offset="100%" stop-color="#BD7C12" />
     </radialGradient>
   </defs>
@@ -21,76 +21,76 @@
   <g id="igm-monomers">
     <g transform="rotate(0 80 80)">
       <!-- Fc stem pointing radially outward from center -->
-      <rect x="74" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
-      <rect x="80.8" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+      <rect x="74" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
+      <rect x="80.8" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
       <!-- Left Fab arm -->
       <g transform="rotate(-34 76.5 46)">
-        <rect x="74" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+        <rect x="74" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
         <rect x="67.5" y="21" width="5" height="20" rx="2.5" fill="url(#igm-l)" stroke="#1E4B7A" stroke-width="1.2" />
       </g>
       <!-- Right Fab arm -->
       <g transform="rotate(34 83.5 46)">
-        <rect x="80.8" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+        <rect x="80.8" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
         <rect x="87.5" y="21" width="5" height="20" rx="2.5" fill="url(#igm-l)" stroke="#1E4B7A" stroke-width="1.2" />
       </g>
     </g>
     <g transform="rotate(72 80 80)">
       <!-- Fc stem pointing radially outward from center -->
-      <rect x="74" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
-      <rect x="80.8" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+      <rect x="74" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
+      <rect x="80.8" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
       <!-- Left Fab arm -->
       <g transform="rotate(-34 76.5 46)">
-        <rect x="74" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+        <rect x="74" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
         <rect x="67.5" y="21" width="5" height="20" rx="2.5" fill="url(#igm-l)" stroke="#1E4B7A" stroke-width="1.2" />
       </g>
       <!-- Right Fab arm -->
       <g transform="rotate(34 83.5 46)">
-        <rect x="80.8" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+        <rect x="80.8" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
         <rect x="87.5" y="21" width="5" height="20" rx="2.5" fill="url(#igm-l)" stroke="#1E4B7A" stroke-width="1.2" />
       </g>
     </g>
     <g transform="rotate(144 80 80)">
       <!-- Fc stem pointing radially outward from center -->
-      <rect x="74" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
-      <rect x="80.8" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+      <rect x="74" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
+      <rect x="80.8" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
       <!-- Left Fab arm -->
       <g transform="rotate(-34 76.5 46)">
-        <rect x="74" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+        <rect x="74" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
         <rect x="67.5" y="21" width="5" height="20" rx="2.5" fill="url(#igm-l)" stroke="#1E4B7A" stroke-width="1.2" />
       </g>
       <!-- Right Fab arm -->
       <g transform="rotate(34 83.5 46)">
-        <rect x="80.8" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+        <rect x="80.8" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
         <rect x="87.5" y="21" width="5" height="20" rx="2.5" fill="url(#igm-l)" stroke="#1E4B7A" stroke-width="1.2" />
       </g>
     </g>
     <g transform="rotate(216 80 80)">
       <!-- Fc stem pointing radially outward from center -->
-      <rect x="74" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
-      <rect x="80.8" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+      <rect x="74" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
+      <rect x="80.8" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
       <!-- Left Fab arm -->
       <g transform="rotate(-34 76.5 46)">
-        <rect x="74" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+        <rect x="74" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
         <rect x="67.5" y="21" width="5" height="20" rx="2.5" fill="url(#igm-l)" stroke="#1E4B7A" stroke-width="1.2" />
       </g>
       <!-- Right Fab arm -->
       <g transform="rotate(34 83.5 46)">
-        <rect x="80.8" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+        <rect x="80.8" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
         <rect x="87.5" y="21" width="5" height="20" rx="2.5" fill="url(#igm-l)" stroke="#1E4B7A" stroke-width="1.2" />
       </g>
     </g>
     <g transform="rotate(288 80 80)">
       <!-- Fc stem pointing radially outward from center -->
-      <rect x="74" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
-      <rect x="80.8" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+      <rect x="74" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
+      <rect x="80.8" y="45" width="5.2" height="22" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
       <!-- Left Fab arm -->
       <g transform="rotate(-34 76.5 46)">
-        <rect x="74" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+        <rect x="74" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
         <rect x="67.5" y="21" width="5" height="20" rx="2.5" fill="url(#igm-l)" stroke="#1E4B7A" stroke-width="1.2" />
       </g>
       <!-- Right Fab arm -->
       <g transform="rotate(34 83.5 46)">
-        <rect x="80.8" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#164E63" stroke-width="1.3" />
+        <rect x="80.8" y="21" width="5.2" height="24" rx="2.6" fill="url(#igm-h)" stroke="#1A4D6C" stroke-width="1.3" />
         <rect x="87.5" y="21" width="5" height="20" rx="2.5" fill="url(#igm-l)" stroke="#1E4B7A" stroke-width="1.2" />
       </g>
     </g>

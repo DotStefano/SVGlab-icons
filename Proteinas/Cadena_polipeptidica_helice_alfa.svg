@@ -2,7 +2,7 @@
 <g transform="translate(-21.584 -8.078) scale(1.188)" stroke-width="0.5">
   <defs>
     <linearGradient id="c2_hel_f" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9BD4DC"/>
+      <stop offset="0%" stop-color="#8ECED9"/>
       <stop offset="50%" stop-color="#D2F0F4"/>
       <stop offset="100%" stop-color="#6EB2C0"/>
     </linearGradient>
@@ -11,7 +11,7 @@
       <stop offset="100%" stop-color="#7EB7C4"/>
     </linearGradient>
     <linearGradient id="c2_sh_arr" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F7C7C0"/>
+      <stop offset="0%" stop-color="#F9A5A4"/>
       <stop offset="100%" stop-color="#DE8A82"/>
     </linearGradient>
   </defs>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(-15 -15.294) scale(1.176)" stroke-width="0.541">
-  <defs>
+  <defs><linearGradient id="as_lipiglicolipidomembrana_0" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFE3A6"/><stop offset="100%" stop-color="#F2CE7A"/></linearGradient><linearGradient id="as_lipiglicolipidomembrana_1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#B2E0B1"/><stop offset="100%" stop-color="#82C284"/></linearGradient><linearGradient id="as_lipiglicolipidomembrana_2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#B2D6FC"/><stop offset="100%" stop-color="#7EB4E6"/></linearGradient><linearGradient id="as_lipiglicolipidomembrana_3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#E4C4FA"/><stop offset="100%" stop-color="#C49AE2"/></linearGradient>
 
   </defs>
   <g id="colas_ceramida" fill="none" stroke="#C8A26A" stroke-width="2.38" stroke-linecap="round">
@@ -11,10 +11,10 @@
     <line x1="80" y1="84" x2="80" y2="54" stroke="#687C94" stroke-width="1.19"/>
     <line x1="80" y1="54" x2="58" y2="34" stroke="#687C94" stroke-width="1.19"/>
     <line x1="80" y1="54" x2="102" y2="34" stroke="#687C94" stroke-width="1.19"/>
-    <circle cx="80" cy="84" r="11" fill="#F2CE7A" stroke="#BA8D2C" stroke-width="0.703"/>
-    <circle cx="80" cy="54" r="9.5" fill="#82C284" stroke="#48844A" stroke-width="0.676"/>
-    <circle cx="58" cy="34" r="8.5" fill="#7EB4E6" stroke="#4474A6" stroke-width="0.649"/>
-    <polygon points="102,22 112,34 102,46 92,34" fill="#C49AE2" stroke="#7E52A4" stroke-width="0.649" stroke-linejoin="round"/>
+    <circle cx="80" cy="84" r="11" fill="url(#as_lipiglicolipidomembrana_0)" stroke="#B98839" stroke-width="0.703"/>
+    <circle cx="80" cy="54" r="9.5" fill="url(#as_lipiglicolipidomembrana_1)" stroke="#48844A" stroke-width="0.676"/>
+    <circle cx="58" cy="34" r="8.5" fill="url(#as_lipiglicolipidomembrana_2)" stroke="#4474A6" stroke-width="0.649"/>
+    <polygon points="102,22 112,34 102,46 92,34" fill="url(#as_lipiglicolipidomembrana_3)" stroke="#7E52A4" stroke-width="0.649" stroke-linejoin="round"/>
   </g>
 </g>
 </svg>

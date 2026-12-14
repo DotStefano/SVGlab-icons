@@ -8,12 +8,12 @@
   <!-- Left TLR Monomer (Horseshoe LRR + TM Stalk + TIR Domain) -->
   <g id="tlr-left">
     <path d="M 38 64 C 24 58, 22 36, 36 24 C 50 13, 72 18, 79 34 L 79 114 C 82 122, 78 138, 66 138 C 56 138, 52 127, 58 120 C 62 115, 68 114, 68 106 L 68 68 C 60 66, 56 54, 60 44 C 52 38, 44 43, 45 53 C 46 58, 44 64, 38 64 Z"
-          fill="url(#br-tlr-f)" stroke="#751D32" stroke-width="0.976" stroke-linejoin="round" />
+          fill="url(#br-tlr-f)" stroke="#822C39" stroke-width="0.976" stroke-linejoin="round" />
   </g>
   <!-- Right TLR Monomer (Mirror) -->
   <g id="tlr-right" transform="translate(160 0) scale(-1 1)">
     <path d="M 38 64 C 24 58, 22 36, 36 24 C 50 13, 72 18, 79 34 L 79 114 C 82 122, 78 138, 66 138 C 56 138, 52 127, 58 120 C 62 115, 68 114, 68 106 L 68 68 C 60 66, 56 54, 60 44 C 52 38, 44 43, 45 53 C 46 58, 44 64, 38 64 Z"
-          fill="url(#br-tlr-f)" stroke="#751D32" stroke-width="0.976" stroke-linejoin="round" />
+          fill="url(#br-tlr-f)" stroke="#822C39" stroke-width="0.976" stroke-linejoin="round" />
   </g>
   <!-- Subtle LRR horseshoe inner highlight -->
   <g fill="none" stroke="#F59AB0" stroke-width="1.394" stroke-linecap="round" opacity="0.45">

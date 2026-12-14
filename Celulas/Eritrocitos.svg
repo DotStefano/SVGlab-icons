@@ -2,12 +2,12 @@
 <g transform="translate(-3.606 -11.478) scale(1.09)">
   <defs>
     <radialGradient id="sp-rbc-top" cx="35%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#E83B3E" />
-      <stop offset="55%" stop-color="#C71E23" />
+      <stop offset="0%" stop-color="#C7463B" />
+      <stop offset="55%" stop-color="#B23128" />
       <stop offset="100%" stop-color="#9E1115" />
     </radialGradient>
     <radialGradient id="sp-rbc-dimple" cx="65%" cy="65%" r="65%">
-      <stop offset="0%" stop-color="#BF1B20" />
+      <stop offset="0%" stop-color="#AE2D25" />
       <stop offset="65%" stop-color="#9E1216" />
       <stop offset="100%" stop-color="#7D0A0D" />
     </radialGradient>

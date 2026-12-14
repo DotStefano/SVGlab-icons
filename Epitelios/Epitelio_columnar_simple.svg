@@ -10,13 +10,13 @@
   </g>
   <g id="epitelio_columnar">
     <path d="M 20,46 Q 23,38 26,46 Q 29,38 32,46 Q 35,38 38,46 Q 41,38 44,46  L 50,46 L 50,112 C 50,116 46,118 42,118 L 28,118 C 24,118 20,116 20,112 Z" fill="url(#c9_cl_c)" stroke="#B57B48" stroke-width="1.25" stroke-linejoin="round"/>
-    <ellipse cx="35" cy="96" rx="7.2" ry="11.5" fill="#A6667C" stroke="#784256" stroke-width="1.0"/>
+    <ellipse cx="35" cy="96" rx="7.2" ry="11.5" fill="#A6667C" stroke="#894556" stroke-width="1.0"/>
     <path d="M 50,46 Q 53,38 56,46 Q 59,38 62,46 Q 65,38 68,46 Q 71,38 74,46  L 80,46 L 80,112 C 80,116 76,118 72,118 L 58,118 C 54,118 50,116 50,112 Z" fill="url(#c9_cl_c)" stroke="#B57B48" stroke-width="1.25" stroke-linejoin="round"/>
-    <ellipse cx="65" cy="96" rx="7.2" ry="11.5" fill="#A6667C" stroke="#784256" stroke-width="1.0"/>
+    <ellipse cx="65" cy="96" rx="7.2" ry="11.5" fill="#A6667C" stroke="#894556" stroke-width="1.0"/>
     <path d="M 80,46 Q 83,38 86,46 Q 89,38 92,46 Q 95,38 98,46 Q 101,38 104,46  L 110,46 L 110,112 C 110,116 106,118 102,118 L 88,118 C 84,118 80,116 80,112 Z" fill="url(#c9_cl_c)" stroke="#B57B48" stroke-width="1.25" stroke-linejoin="round"/>
-    <ellipse cx="95" cy="96" rx="7.2" ry="11.5" fill="#A6667C" stroke="#784256" stroke-width="1.0"/>
+    <ellipse cx="95" cy="96" rx="7.2" ry="11.5" fill="#A6667C" stroke="#894556" stroke-width="1.0"/>
     <path d="M 110,46 Q 113,38 116,46 Q 119,38 122,46 Q 125,38 128,46 Q 131,38 134,46  L 140,46 L 140,112 C 140,116 136,118 132,118 L 118,118 C 114,118 110,116 110,112 Z" fill="url(#c9_cl_c)" stroke="#B57B48" stroke-width="1.25" stroke-linejoin="round"/>
-    <ellipse cx="125" cy="96" rx="7.2" ry="11.5" fill="#A6667C" stroke="#784256" stroke-width="1.0"/>
+    <ellipse cx="125" cy="96" rx="7.2" ry="11.5" fill="#A6667C" stroke="#894556" stroke-width="1.0"/>
   </g>
 </g>
 </svg>

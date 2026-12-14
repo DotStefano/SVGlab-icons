@@ -2,38 +2,38 @@
 <g transform="translate(-5.554 0.387) scale(1.633)" fill="none" stroke-width="0.635">
   <defs>
     <radialGradient id="sv2_228_nrm" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF9F2"/><stop offset="55%" stop-color="#E7D9C4"/><stop offset="100%" stop-color="#C8B294"/></radialGradient>
-    <radialGradient id="sv2_228_cnc" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#FB7185"/><stop offset="100%" stop-color="#BE123C"/></radialGradient>
-    <radialGradient id="sv2_228_imm1" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#CCFBF1"/><stop offset="55%" stop-color="#2DD4BF"/><stop offset="100%" stop-color="#0F766E"/></radialGradient>
-    <radialGradient id="sv2_228_imm2" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="55%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#6D28D9"/></radialGradient>
-    <filter id="sv2_228_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#0F172A" flood-opacity="0.12"/></filter>
+    <radialGradient id="sv2_228_cnc" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#E7747F"/><stop offset="100%" stop-color="#AF404B"/></radialGradient>
+    <radialGradient id="sv2_228_imm1" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#CCFBF1"/><stop offset="55%" stop-color="#6DD0BA"/><stop offset="100%" stop-color="#287E83"/></radialGradient>
+    <radialGradient id="sv2_228_imm2" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="55%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#6549A9"/></radialGradient>
+    
   </defs>
-  <ellipse cx="20" cy="28" rx="11" ry="10" fill="url(#sv2_228_nrm)" stroke="#5C4D3B" stroke-width="0.826"/>
-  <circle cx="20" cy="28" r="4.2" fill="#8E795E"/>
-  <ellipse cx="40" cy="28" rx="11" ry="10" fill="url(#sv2_228_nrm)" stroke="#5C4D3B" stroke-width="0.826"/>
-  <circle cx="40" cy="28" r="4.2" fill="#8E795E"/>
-  <ellipse cx="60" cy="28" rx="11" ry="10" fill="url(#sv2_228_nrm)" stroke="#5C4D3B" stroke-width="0.826"/>
-  <circle cx="60" cy="28" r="4.2" fill="#8E795E"/>
-  <ellipse cx="80" cy="28" rx="11" ry="10" fill="url(#sv2_228_nrm)" stroke="#5C4D3B" stroke-width="0.826"/>
-  <circle cx="80" cy="28" r="4.2" fill="#8E795E"/>
-  <ellipse cx="25" cy="50" rx="11" ry="10" fill="url(#sv2_228_nrm)" stroke="#5C4D3B" stroke-width="0.826"/>
-  <circle cx="25" cy="50" r="4.2" fill="#8E795E"/>
-  <ellipse cx="45" cy="50" rx="11" ry="10" fill="url(#sv2_228_nrm)" stroke="#5C4D3B" stroke-width="0.826"/>
-  <circle cx="45" cy="50" r="4.2" fill="#8E795E"/>
-  <ellipse cx="65" cy="50" rx="11" ry="10" fill="url(#sv2_228_nrm)" stroke="#5C4D3B" stroke-width="0.826"/>
-  <circle cx="65" cy="50" r="4.2" fill="#8E795E"/>
-  <path d="M 55.44 39 C 55.63 41.3, 55.75 44.74, 54.18 46.4 C 52.6 48.05, 48.51 49.13, 46 48.94 C 43.49 48.74, 40.83 46.87, 39.13 45.22 C 37.43 43.56, 35.92 41.18, 35.8 39 C 35.68 36.82, 36.7 33.84, 38.4 32.12 C 40.1 30.41, 43.56 28.62, 46 28.71 C 48.44 28.79, 51.48 30.9, 53.05 32.62 C 54.62 34.34, 55.25 36.7, 55.44 39 Z" fill="url(#sv2_228_cnc)" stroke="#881337" stroke-width="0.889" filter="url(#sv2_228_sh)"/>
-  <ellipse cx="46" cy="39" rx="4.8" ry="3.8" fill="#881337" opacity="0.75"/>
-  <path d="M 85.54 52 C 85.44 54.47, 85.49 57.73, 83.9 59.15 C 82.31 60.57, 78.56 60.6, 76 60.54 C 73.44 60.47, 70.65 60.16, 68.55 58.74 C 66.45 57.32, 63.15 54.01, 63.41 52 C 63.67 49.99, 68.03 48.26, 70.13 46.69 C 72.22 45.11, 73.61 42.95, 76 42.55 C 78.39 42.16, 82.88 42.76, 84.47 44.33 C 86.06 45.91, 85.63 49.53, 85.54 52 Z" fill="url(#sv2_228_cnc)" stroke="#881337" stroke-width="0.889" filter="url(#sv2_228_sh)"/>
-  <ellipse cx="76" cy="52" rx="4.8" ry="3.8" fill="#881337" opacity="0.75"/>
-  <path d="M 46.57 63 C 46.78 65.31, 46.87 68.84, 45.28 70.49 C 43.68 72.13, 39.48 73.12, 37 72.87 C 34.52 72.62, 32.17 70.61, 30.41 68.96 C 28.65 67.32, 26.63 65.16, 26.43 63 C 26.24 60.84, 27.48 57.63, 29.24 55.98 C 31 54.33, 34.53 52.99, 37 53.09 C 39.47 53.2, 42.47 54.95, 44.07 56.61 C 45.66 58.26, 46.37 60.69, 46.57 63 Z" fill="url(#sv2_228_cnc)" stroke="#881337" stroke-width="0.889" filter="url(#sv2_228_sh)"/>
-  <ellipse cx="37" cy="63" rx="4.8" ry="3.8" fill="#881337" opacity="0.75"/>
-  <path d="M 71.88 26 C 71.91 28.22, 70.26 31.41, 68.45 32.74 C 66.63 34.06, 63.71 33.75, 61 33.96 C 58.29 34.17, 53.96 35.31, 52.18 33.98 C 50.4 32.65, 49.86 28.25, 50.31 26 C 50.76 23.75, 53.09 22.21, 54.87 20.46 C 56.65 18.7, 58.76 15.65, 61 15.48 C 63.24 15.3, 66.49 17.64, 68.3 19.39 C 70.12 21.15, 71.86 23.78, 71.88 26 Z" fill="url(#sv2_228_cnc)" stroke="#881337" stroke-width="0.889" filter="url(#sv2_228_sh)"/>
-  <ellipse cx="61" cy="26" rx="4.8" ry="3.8" fill="#881337" opacity="0.75"/>
-  <path d="M 80.84 73 C 81.22 75.32, 81.46 79.52, 79.82 80.98 C 78.18 82.44, 73.63 82.04, 71 81.76 C 68.37 81.48, 65.84 80.77, 64.02 79.31 C 62.21 77.85, 60.17 75.16, 60.11 73 C 60.05 70.84, 61.84 68.1, 63.65 66.35 C 65.47 64.61, 68.68 62.4, 71 62.52 C 73.32 62.64, 75.91 65.33, 77.55 67.07 C 79.19 68.82, 80.46 70.68, 80.84 73 Z" fill="url(#sv2_228_cnc)" stroke="#881337" stroke-width="0.889" filter="url(#sv2_228_sh)"/>
-  <ellipse cx="71" cy="73" rx="4.8" ry="3.8" fill="#881337" opacity="0.75"/>
-  <path d="M 38.4 42 C 38.22 44.1, 35.31 46.25, 33.41 47.8 C 31.51 49.35, 29.51 50.97, 27 51.31 C 24.49 51.65, 19.92 51.4, 18.33 49.84 C 16.74 48.29, 17.19 44.38, 17.45 42 C 17.71 39.62, 18.3 37.19, 19.9 35.57 C 21.49 33.95, 24.56 32.34, 27 32.27 C 29.44 32.21, 32.62 33.58, 34.52 35.2 C 36.42 36.82, 38.59 39.9, 38.4 42 Z" fill="url(#sv2_228_cnc)" stroke="#881337" stroke-width="0.889" filter="url(#sv2_228_sh)"/>
-  <ellipse cx="27" cy="42" rx="4.8" ry="3.8" fill="#881337" opacity="0.75"/>
-  <path d="M 95.73 36 C 96.12 38.08, 94.04 41.92, 92.09 43.32 C 90.13 44.71, 86.65 44.42, 84 44.38 C 81.35 44.34, 77.78 44.48, 76.17 43.08 C 74.57 41.68, 74.42 38.4, 74.38 36 C 74.33 33.6, 74.32 30.41, 75.92 28.69 C 77.53 26.98, 81.7 25.34, 84 25.7 C 86.3 26.05, 87.76 29.12, 89.71 30.83 C 91.67 32.55, 95.33 33.92, 95.73 36 Z" fill="url(#sv2_228_cnc)" stroke="#881337" stroke-width="0.889" filter="url(#sv2_228_sh)"/>
-  <ellipse cx="84" cy="36" rx="4.8" ry="3.8" fill="#881337" opacity="0.75"/>
+  <ellipse cx="20" cy="28" rx="11" ry="10" fill="url(#sv2_228_nrm)" stroke="#4C4C51" stroke-width="0.826"/>
+  <circle cx="20" cy="28" r="4.2" fill="#967C59"/>
+  <ellipse cx="40" cy="28" rx="11" ry="10" fill="url(#sv2_228_nrm)" stroke="#4C4C51" stroke-width="0.826"/>
+  <circle cx="40" cy="28" r="4.2" fill="#967C59"/>
+  <ellipse cx="60" cy="28" rx="11" ry="10" fill="url(#sv2_228_nrm)" stroke="#4C4C51" stroke-width="0.826"/>
+  <circle cx="60" cy="28" r="4.2" fill="#967C59"/>
+  <ellipse cx="80" cy="28" rx="11" ry="10" fill="url(#sv2_228_nrm)" stroke="#4C4C51" stroke-width="0.826"/>
+  <circle cx="80" cy="28" r="4.2" fill="#967C59"/>
+  <ellipse cx="25" cy="50" rx="11" ry="10" fill="url(#sv2_228_nrm)" stroke="#4C4C51" stroke-width="0.826"/>
+  <circle cx="25" cy="50" r="4.2" fill="#967C59"/>
+  <ellipse cx="45" cy="50" rx="11" ry="10" fill="url(#sv2_228_nrm)" stroke="#4C4C51" stroke-width="0.826"/>
+  <circle cx="45" cy="50" r="4.2" fill="#967C59"/>
+  <ellipse cx="65" cy="50" rx="11" ry="10" fill="url(#sv2_228_nrm)" stroke="#4C4C51" stroke-width="0.826"/>
+  <circle cx="65" cy="50" r="4.2" fill="#967C59"/>
+  <path d="M 55.44 39 C 55.63 41.3, 55.75 44.74, 54.18 46.4 C 52.6 48.05, 48.51 49.13, 46 48.94 C 43.49 48.74, 40.83 46.87, 39.13 45.22 C 37.43 43.56, 35.92 41.18, 35.8 39 C 35.68 36.82, 36.7 33.84, 38.4 32.12 C 40.1 30.41, 43.56 28.62, 46 28.71 C 48.44 28.79, 51.48 30.9, 53.05 32.62 C 54.62 34.34, 55.25 36.7, 55.44 39 Z" fill="url(#sv2_228_cnc)" stroke="#8D2F44" stroke-width="0.889"/>
+  <ellipse cx="46" cy="39" rx="4.8" ry="3.8" fill="#8D2F44" opacity="0.75"/>
+  <path d="M 85.54 52 C 85.44 54.47, 85.49 57.73, 83.9 59.15 C 82.31 60.57, 78.56 60.6, 76 60.54 C 73.44 60.47, 70.65 60.16, 68.55 58.74 C 66.45 57.32, 63.15 54.01, 63.41 52 C 63.67 49.99, 68.03 48.26, 70.13 46.69 C 72.22 45.11, 73.61 42.95, 76 42.55 C 78.39 42.16, 82.88 42.76, 84.47 44.33 C 86.06 45.91, 85.63 49.53, 85.54 52 Z" fill="url(#sv2_228_cnc)" stroke="#8D2F44" stroke-width="0.889"/>
+  <ellipse cx="76" cy="52" rx="4.8" ry="3.8" fill="#8D2F44" opacity="0.75"/>
+  <path d="M 46.57 63 C 46.78 65.31, 46.87 68.84, 45.28 70.49 C 43.68 72.13, 39.48 73.12, 37 72.87 C 34.52 72.62, 32.17 70.61, 30.41 68.96 C 28.65 67.32, 26.63 65.16, 26.43 63 C 26.24 60.84, 27.48 57.63, 29.24 55.98 C 31 54.33, 34.53 52.99, 37 53.09 C 39.47 53.2, 42.47 54.95, 44.07 56.61 C 45.66 58.26, 46.37 60.69, 46.57 63 Z" fill="url(#sv2_228_cnc)" stroke="#8D2F44" stroke-width="0.889"/>
+  <ellipse cx="37" cy="63" rx="4.8" ry="3.8" fill="#8D2F44" opacity="0.75"/>
+  <path d="M 71.88 26 C 71.91 28.22, 70.26 31.41, 68.45 32.74 C 66.63 34.06, 63.71 33.75, 61 33.96 C 58.29 34.17, 53.96 35.31, 52.18 33.98 C 50.4 32.65, 49.86 28.25, 50.31 26 C 50.76 23.75, 53.09 22.21, 54.87 20.46 C 56.65 18.7, 58.76 15.65, 61 15.48 C 63.24 15.3, 66.49 17.64, 68.3 19.39 C 70.12 21.15, 71.86 23.78, 71.88 26 Z" fill="url(#sv2_228_cnc)" stroke="#8D2F44" stroke-width="0.889"/>
+  <ellipse cx="61" cy="26" rx="4.8" ry="3.8" fill="#8D2F44" opacity="0.75"/>
+  <path d="M 80.84 73 C 81.22 75.32, 81.46 79.52, 79.82 80.98 C 78.18 82.44, 73.63 82.04, 71 81.76 C 68.37 81.48, 65.84 80.77, 64.02 79.31 C 62.21 77.85, 60.17 75.16, 60.11 73 C 60.05 70.84, 61.84 68.1, 63.65 66.35 C 65.47 64.61, 68.68 62.4, 71 62.52 C 73.32 62.64, 75.91 65.33, 77.55 67.07 C 79.19 68.82, 80.46 70.68, 80.84 73 Z" fill="url(#sv2_228_cnc)" stroke="#8D2F44" stroke-width="0.889"/>
+  <ellipse cx="71" cy="73" rx="4.8" ry="3.8" fill="#8D2F44" opacity="0.75"/>
+  <path d="M 38.4 42 C 38.22 44.1, 35.31 46.25, 33.41 47.8 C 31.51 49.35, 29.51 50.97, 27 51.31 C 24.49 51.65, 19.92 51.4, 18.33 49.84 C 16.74 48.29, 17.19 44.38, 17.45 42 C 17.71 39.62, 18.3 37.19, 19.9 35.57 C 21.49 33.95, 24.56 32.34, 27 32.27 C 29.44 32.21, 32.62 33.58, 34.52 35.2 C 36.42 36.82, 38.59 39.9, 38.4 42 Z" fill="url(#sv2_228_cnc)" stroke="#8D2F44" stroke-width="0.889"/>
+  <ellipse cx="27" cy="42" rx="4.8" ry="3.8" fill="#8D2F44" opacity="0.75"/>
+  <path d="M 95.73 36 C 96.12 38.08, 94.04 41.92, 92.09 43.32 C 90.13 44.71, 86.65 44.42, 84 44.38 C 81.35 44.34, 77.78 44.48, 76.17 43.08 C 74.57 41.68, 74.42 38.4, 74.38 36 C 74.33 33.6, 74.32 30.41, 75.92 28.69 C 77.53 26.98, 81.7 25.34, 84 25.7 C 86.3 26.05, 87.76 29.12, 89.71 30.83 C 91.67 32.55, 95.33 33.92, 95.73 36 Z" fill="url(#sv2_228_cnc)" stroke="#8D2F44" stroke-width="0.889"/>
+  <ellipse cx="84" cy="36" rx="4.8" ry="3.8" fill="#8D2F44" opacity="0.75"/>
 </g>
 </svg>

@@ -2,8 +2,8 @@
 <g transform="translate(-12.072 -12.072) scale(1.841)" fill="none" stroke-width="0.5">
   <defs>
     <radialGradient id="sv2_145_sg" cx="34%" cy="28%" r="72%"><stop offset="0%" stop-color="#FDF4F6"/><stop offset="55%" stop-color="#E5B8C6"/><stop offset="100%" stop-color="#C06C84"/></radialGradient>
-    <filter id="sv2_145_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.8" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
+    
   </defs>
-  <polygon points="50,12 72.34,19.26 86.14,38.26 86.14,61.74 72.34,80.74 50,88 27.66,80.74 13.86,61.74 13.86,38.26 27.66,19.26" fill="url(#sv2_145_sg)" stroke="#592434" stroke-width="1.1" stroke-linejoin="round" filter="url(#sv2_145_sh)"/>
+  <polygon points="50,12 72.34,19.26 86.14,38.26 86.14,61.74 72.34,80.74 50,88 27.66,80.74 13.86,61.74 13.86,38.26 27.66,19.26" fill="url(#sv2_145_sg)" stroke="#752E3E" stroke-width="1.1" stroke-linejoin="round"/>
 </g>
 </svg>

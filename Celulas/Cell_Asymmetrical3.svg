@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(-5.247 -2.758) scale(1.659)" fill="none" stroke-width="0.5">
   <defs>
-    <radialGradient id="sv2_081_cg" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFBEB"/><stop offset="55%" stop-color="#FEF3C7"/><stop offset="100%" stop-color="#FCD34D"/></radialGradient>
-    <radialGradient id="sv2_081_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#FCD34D"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
-    <filter id="sv2_081_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
+    <radialGradient id="sv2_081_cg" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFBEB"/><stop offset="55%" stop-color="#FEF3C7"/><stop offset="100%" stop-color="#F6CC6D"/></radialGradient>
+    <radialGradient id="sv2_081_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#F6CC6D"/><stop offset="55%" stop-color="#F49D33"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
+    
   </defs>
-  <path d="M 93.66 50 C 93.47 54.3, 86.06 58.74, 82.12 62.69 C 78.17 66.64, 75.34 71.64, 69.99 73.69 C 64.64 75.74, 56.55 75.13, 50 74.99 C 43.45 74.85, 35.51 75.12, 30.72 72.85 C 25.93 70.58, 23.97 65.16, 21.27 61.35 C 18.57 57.54, 16.45 54.54, 14.53 50 C 12.61 45.46, 7.21 38.1, 9.75 34.1 C 12.29 30.11, 23.07 27.52, 29.77 26.03 C 36.48 24.54, 44.14 24.09, 50 25.13 C 55.86 26.18, 59.4 30.34, 64.94 32.3 C 70.48 34.25, 78.46 33.92, 83.25 36.87 C 88.04 39.82, 93.85 45.7, 93.66 50 Z" fill="url(#sv2_081_cg)" stroke="#78350F" stroke-width="1.1" filter="url(#sv2_081_sh)"/>
+  <path d="M 93.66 50 C 93.47 54.3, 86.06 58.74, 82.12 62.69 C 78.17 66.64, 75.34 71.64, 69.99 73.69 C 64.64 75.74, 56.55 75.13, 50 74.99 C 43.45 74.85, 35.51 75.12, 30.72 72.85 C 25.93 70.58, 23.97 65.16, 21.27 61.35 C 18.57 57.54, 16.45 54.54, 14.53 50 C 12.61 45.46, 7.21 38.1, 9.75 34.1 C 12.29 30.11, 23.07 27.52, 29.77 26.03 C 36.48 24.54, 44.14 24.09, 50 25.13 C 55.86 26.18, 59.4 30.34, 64.94 32.3 C 70.48 34.25, 78.46 33.92, 83.25 36.87 C 88.04 39.82, 93.85 45.7, 93.66 50 Z" fill="url(#sv2_081_cg)" stroke="#78350F" stroke-width="1.1"/>
   <circle cx="46" cy="52" r="11" fill="url(#sv2_081_ng)" stroke="#78350F" stroke-width="0.8"/>
   <ellipse cx="42" cy="48" rx="4" ry="2.2" fill="#FFFFFF" opacity="0.45" transform="rotate(-25 42 48)"/>
 </g>

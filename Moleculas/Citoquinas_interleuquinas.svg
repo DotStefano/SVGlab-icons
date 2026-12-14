@@ -12,18 +12,18 @@
     </radialGradient>
     <radialGradient id="cyt-coral" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#FFC2AD" />
-      <stop offset="55%" stop-color="#EB7158" />
+      <stop offset="55%" stop-color="#DA7169" />
       <stop offset="100%" stop-color="#B03A24" />
     </radialGradient>
     <radialGradient id="cyt-purp" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#CABBF7" />
-      <stop offset="55%" stop-color="#7B62D1" />
-      <stop offset="100%" stop-color="#452E94" />
+      <stop offset="55%" stop-color="#7961C4" />
+      <stop offset="100%" stop-color="#4B3791" />
     </radialGradient>
     <radialGradient id="cyt-teal" cx="35%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#94ECF5" />
+      <stop offset="0%" stop-color="#8CDDEA" />
       <stop offset="55%" stop-color="#32ABC0" />
-      <stop offset="100%" stop-color="#196A7A" />
+      <stop offset="100%" stop-color="#257584" />
     </radialGradient>
   </defs>
   <!-- Soft Signaling Diffusion Glow -->
@@ -45,15 +45,15 @@
   </g>
   <!-- Smaller Signaling Chemokine / Cytokine Spheres -->
   <g id="cytokine-spheres">
-    <circle cx="84" cy="112" r="11" fill="url(#cyt-purp)" stroke="#38247D" stroke-width="1.7" />
+    <circle cx="84" cy="112" r="11" fill="url(#cyt-purp)" stroke="#402E80" stroke-width="1.7" />
     <circle cx="80.5" cy="108.5" r="3" fill="#FFFFFF" opacity="0.45" />
-    <circle cx="117" cy="105" r="8.5" fill="url(#cyt-teal)" stroke="#155766" stroke-width="1.5" />
+    <circle cx="117" cy="105" r="8.5" fill="url(#cyt-teal)" stroke="#1B6977" stroke-width="1.5" />
     <circle cx="114.5" cy="102.5" r="2.2" fill="#FFFFFF" opacity="0.5" />
-    <circle cx="62" cy="40" r="8" fill="url(#cyt-purp)" stroke="#38247D" stroke-width="1.5" />
+    <circle cx="62" cy="40" r="8" fill="url(#cyt-purp)" stroke="#402E80" stroke-width="1.5" />
     <circle cx="59.5" cy="37.5" r="2.1" fill="#FFFFFF" opacity="0.5" />
     <circle cx="48" cy="119" r="7" fill="url(#cyt-coral)" stroke="#8F2E1B" stroke-width="1.4" />
-    <circle cx="129" cy="84" r="5.5" fill="#F4B942" stroke="#96610E" stroke-width="1.3" />
-    <circle cx="34" cy="60" r="5" fill="#7ED9A4" stroke="#1E6640" stroke-width="1.2" />
+    <circle cx="129" cy="84" r="5.5" fill="#FAB14D" stroke="#96610E" stroke-width="1.3" />
+    <circle cx="34" cy="60" r="5" fill="#89D5AF" stroke="#1E6640" stroke-width="1.2" />
   </g>
 </g>
 </svg>

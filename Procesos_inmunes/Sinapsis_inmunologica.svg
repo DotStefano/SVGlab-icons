@@ -19,8 +19,8 @@
   </g>
   <!-- Bottom T-Cell Membrane Dome -->
   <g id="t-cell">
-    <path d="M 14 146 L 146 146 L 146 118 Q 80 98 14 118 Z" fill="url(#syn-tcell)" stroke="#165C6E" stroke-width="2.2" />
-    <text x="80" y="135" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0F4654">Linfocito T</text>
+    <path d="M 14 146 L 146 146 L 146 118 Q 80 98 14 118 Z" fill="url(#syn-tcell)" stroke="#1E6C7C" stroke-width="2.2" />
+    <text x="80" y="135" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0B5E6C">Linfocito T</text>
   </g>
   <!-- Central MHC-II + Peptide + TCR Complex -->
   <g id="mhc-tcr-pair">
@@ -28,20 +28,20 @@
     <rect x="70" y="48" width="8" height="26" rx="4" fill="#3E82C6" stroke="#1C4978" stroke-width="1.6" />
     <rect x="82" y="48" width="8" height="26" rx="4" fill="#3E82C6" stroke="#1C4978" stroke-width="1.6" />
     <!-- Antigenic Peptide -->
-    <circle cx="80" cy="78" r="6" fill="#E55C48" stroke="#8C2216" stroke-width="1.6" />
+    <circle cx="80" cy="78" r="6" fill="#CD5544" stroke="#8C2216" stroke-width="1.6" />
     <!-- TCR on T-cell -->
-    <rect x="70" y="83" width="8" height="28" rx="4" fill="#7661CE" stroke="#392582" stroke-width="1.6" />
-    <rect x="82" y="83" width="8" height="28" rx="4" fill="#7661CE" stroke="#392582" stroke-width="1.6" />
+    <rect x="70" y="83" width="8" height="28" rx="4" fill="#7661CE" stroke="#422F83" stroke-width="1.6" />
+    <rect x="82" y="83" width="8" height="28" rx="4" fill="#7661CE" stroke="#422F83" stroke-width="1.6" />
   </g>
   <!-- Co-stimulation Pair (CD80/86 - CD28) on Left -->
   <g id="costim-pair">
-    <path d="M 41 47 L 41 72 C 41 77, 49 77, 49 72 L 49 47 Z" fill="#43B076" stroke="#1B663E" stroke-width="1.6" />
-    <path d="M 41 113 L 41 85 C 41 80, 49 80, 49 85 L 49 113 Z" fill="#F29B79" stroke="#993F22" stroke-width="1.6" />
+    <path d="M 41 47 L 41 72 C 41 77, 49 77, 49 72 L 49 47 Z" fill="#51A47C" stroke="#1B663E" stroke-width="1.6" />
+    <path d="M 41 113 L 41 85 C 41 80, 49 80, 49 85 L 49 113 Z" fill="#F39C62" stroke="#993F22" stroke-width="1.6" />
   </g>
   <!-- Adhesion Pair (ICAM-1 - LFA-1) on Right -->
   <g id="adhesion-pair">
     <rect x="111" y="47" width="8" height="30" rx="4" fill="#5D9BE0" stroke="#1F4E80" stroke-width="1.5" />
-    <rect x="111" y="83" width="8" height="30" rx="4" fill="#8D75E3" stroke="#3E2A85" stroke-width="1.5" />
+    <rect x="111" y="83" width="8" height="30" rx="4" fill="#8871D1" stroke="#453286" stroke-width="1.5" />
   </g>
 </g>
 </svg>

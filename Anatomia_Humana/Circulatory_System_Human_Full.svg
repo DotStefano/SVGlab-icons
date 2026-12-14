@@ -21,11 +21,11 @@
       <stop offset="0%" stop-color="#C5CCD6" stop-opacity="0.72"/>
       <stop offset="100%" stop-color="#C5CCD6" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="sv2_535_lungG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#E11D48"/></radialGradient>
-    <radialGradient id="sv2_535_heartG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></radialGradient>
-    <radialGradient id="sv2_535_liverG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FEE2E2"/><stop offset="55%" stop-color="#B91C1C"/><stop offset="100%" stop-color="#7F1D1D"/></radialGradient>
-    <radialGradient id="sv2_535_stomG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#EA580C"/></radialGradient>
-    <radialGradient id="sv2_535_lymphG" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#4ADE80"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
+    <radialGradient id="sv2_535_lungG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#C25059"/></radialGradient>
+    <radialGradient id="sv2_535_heartG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#D25E67"/><stop offset="100%" stop-color="#9C3442"/></radialGradient>
+    <radialGradient id="sv2_535_liverG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FEE2E2"/><stop offset="55%" stop-color="#AB2B22"/><stop offset="100%" stop-color="#7F1D1D"/></radialGradient>
+    <radialGradient id="sv2_535_stomG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#DC7627"/></radialGradient>
+    <radialGradient id="sv2_535_lymphG" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#6CBD94"/><stop offset="100%" stop-color="#307E54"/></radialGradient>
     <radialGradient id="sv2_535_boneG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="55%" stop-color="#F5EFE0"/><stop offset="100%" stop-color="#D6CBB3"/></radialGradient>
   </defs>
   <!-- Sculpted bilateral anatomical male silhouette (deltoid, bicep/forearm taper, iliac, quad, calf, 5-fingered hands, articulated feet) -->
@@ -147,7 +147,7 @@
   <path d="M 178 84 Q 180 86.5 182 84" stroke="#94A3B8" stroke-width="2.1" stroke-linecap="round"/>
   <path d="M 174 93.5 Q 180 95.5 186 93.5" stroke="#8B94A0" stroke-width="2.3" stroke-linecap="round"/>
   <!-- Arterial Tree (Crimson Red) -->
-  <g stroke="#DC2626" stroke-width="5" stroke-linecap="round" fill="none">
+  <g stroke="#BC3C2F" stroke-width="5" stroke-linecap="round" fill="none">
     <!-- Aorta & carotid branches along neck sides (not crossing face!) -->
     <path d="M 176 286 L 176 154 C 176 142, 184 140, 184 152"/>
     <path d="M 176 148 Q 173 128 172 108"/><path d="M 184 148 Q 186 128 187 108"/>
@@ -159,7 +159,7 @@
     <path d="M 176 286 C 194 298, 203 314, 206 342 C 208 374, 206 406, 204 440 L 203 488"/>
   </g>
   <!-- Venous Tree (Cobalt Blue) -->
-  <g stroke="#2563EB" stroke-width="5" stroke-linecap="round" fill="none">
+  <g stroke="#4166C5" stroke-width="5" stroke-linecap="round" fill="none">
     <path d="M 183 288 L 183 154"/>
     <path d="M 180 148 Q 169 128 168 108"/><path d="M 186 148 Q 191 128 192 108"/>
     <path d="M 183 155 C 158 152, 138 154, 129 167 C 119 192, 108 217, 98 235 C 88 255, 80 270, 72 284"/>
@@ -168,6 +168,6 @@
     <path d="M 183 288 C 198 302, 206 318, 211 345 C 213 376, 211 408, 209 442 L 208 488"/>
   </g>
   <!-- Heart -->
-  <path d="M 182 166 C 173 160, 167 172, 174 184 C 180 192, 188 196, 193 190 C 199 181, 196 164, 182 166 Z" fill="url(#sv2_535_heartG)" stroke="#881337" stroke-width="3.6"/>
+  <path d="M 182 166 C 173 160, 167 172, 174 184 C 180 192, 188 196, 193 190 C 199 181, 196 164, 182 166 Z" fill="url(#sv2_535_heartG)" stroke="#8D2F44" stroke-width="3.6"/>
 </g>
 </svg>

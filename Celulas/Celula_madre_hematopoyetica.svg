@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Célula madre hematopoyética (HSC)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Célula madre hematopoyética (HSC)"><defs><linearGradient id="as_celucelulamadrehematopoyetica_0" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#EFD2F3"/><stop offset="100%" stop-color="#D9B2DE"/></linearGradient><linearGradient id="as_celucelulamadrehematopoyetica_1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#E3BDE8"/><stop offset="100%" stop-color="#C08EC7"/></linearGradient></defs>
 <g transform="translate(-35.954 -35.954) scale(1.449)" stroke-width="0.788">
-  <circle id="cell-membrane" cx="80" cy="80" r="49" fill="#D9B2DE" stroke="#9B6BA3" stroke-width="1.064" />
-  <circle id="nucleus" cx="80" cy="80" r="36" fill="#C08EC7" stroke="#96639E" stroke-width="0.867" />
+  <circle id="cell-membrane" cx="80" cy="80" r="49" fill="url(#as_celucelulamadrehematopoyetica_0)" stroke="#9B6BA3" stroke-width="1.064" />
+  <circle id="nucleus" cx="80" cy="80" r="36" fill="url(#as_celucelulamadrehematopoyetica_1)" stroke="#96639E" stroke-width="0.867" />
 </g>
 </svg>

@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(-25.882 -36.471) scale(2.118)" fill="none" stroke-width="0.5">
   <defs>
-    <radialGradient id="sv2_250_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#F43F5E"/></radialGradient>
-    <radialGradient id="sv2_250_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="55%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#BE123C"/></radialGradient>
-    <linearGradient id="sv2_250_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="50%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#F43F5E"/></linearGradient>
-    <filter id="sv2_250_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
+    <radialGradient id="sv2_250_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#D25E67"/></radialGradient>
+    <radialGradient id="sv2_250_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="55%" stop-color="#D25E67"/><stop offset="100%" stop-color="#AF404B"/></radialGradient>
+    <linearGradient id="sv2_250_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="50%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#D25E67"/></linearGradient>
+    
   </defs>
-  <path d="M 24 38 L 36 38 L 36 54 L 64 54 L 64 38 L 76 38 L 76 66 L 56 66 L 56 88 L 44 88 L 44 66 L 24 66 Z" fill="url(#sv2_250_g1)" stroke="#881337" stroke-width="1" stroke-linejoin="round"/>
-  <rect x="38" y="22" width="24" height="28" rx="8" fill="url(#sv2_250_g2)" stroke="#881337" stroke-width="1"/>
+  <path d="M 24 38 L 36 38 L 36 54 L 64 54 L 64 38 L 76 38 L 76 66 L 56 66 L 56 88 L 44 88 L 44 66 L 24 66 Z" fill="url(#sv2_250_g1)" stroke="#8D2F44" stroke-width="1" stroke-linejoin="round"/>
+  <rect x="38" y="22" width="24" height="28" rx="8" fill="url(#sv2_250_g2)" stroke="#8D2F44" stroke-width="1"/>
 </g>
 </svg>

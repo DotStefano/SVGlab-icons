@@ -21,11 +21,11 @@
       <stop offset="0%" stop-color="#C5CCD6" stop-opacity="0.72"/>
       <stop offset="100%" stop-color="#C5CCD6" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="sv2_483_lungG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#E11D48"/></radialGradient>
-    <radialGradient id="sv2_483_heartG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></radialGradient>
-    <radialGradient id="sv2_483_liverG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FEE2E2"/><stop offset="55%" stop-color="#B91C1C"/><stop offset="100%" stop-color="#7F1D1D"/></radialGradient>
-    <radialGradient id="sv2_483_stomG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#EA580C"/></radialGradient>
-    <radialGradient id="sv2_483_lymphG" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#4ADE80"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
+    <radialGradient id="sv2_483_lungG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#C25059"/></radialGradient>
+    <radialGradient id="sv2_483_heartG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#D25E67"/><stop offset="100%" stop-color="#9C3442"/></radialGradient>
+    <radialGradient id="sv2_483_liverG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FEE2E2"/><stop offset="55%" stop-color="#AB2B22"/><stop offset="100%" stop-color="#7F1D1D"/></radialGradient>
+    <radialGradient id="sv2_483_stomG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#DC7627"/></radialGradient>
+    <radialGradient id="sv2_483_lymphG" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#6CBD94"/><stop offset="100%" stop-color="#307E54"/></radialGradient>
     <radialGradient id="sv2_483_boneG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="55%" stop-color="#F5EFE0"/><stop offset="100%" stop-color="#D6CBB3"/></radialGradient>
   </defs>
   <!-- Sculpted bilateral anatomical male silhouette (deltoid, bicep/forearm taper, iliac, quad, calf, 5-fingered hands, articulated feet) -->
@@ -148,13 +148,13 @@
   <path d="M 174 93.5 Q 180 95.5 186 93.5" stroke="#8B94A0" stroke-width="2.3" stroke-linecap="round"/>
   <g opacity="0.94">
     <rect x="176" y="124" width="8" height="32" rx="3" fill="#CBD5E1" stroke="#475569" stroke-width="2.4"/>
-    <path d="M 175 148 C 154 146, 141 166, 144 196 C 146 208, 165 210, 175 202 Z" fill="url(#sv2_483_lungG)" stroke="#9F1239" stroke-width="2.8"/>
-    <path d="M 185 148 C 206 146, 219 166, 216 196 C 214 208, 195 210, 185 202 Z" fill="url(#sv2_483_lungG)" stroke="#9F1239" stroke-width="2.8"/>
-    <path d="M 183 168 C 174 162, 168 174, 175 186 C 181 194, 189 198, 194 192 C 200 183, 197 166, 183 168 Z" fill="url(#sv2_483_heartG)" stroke="#881337" stroke-width="3"/>
+    <path d="M 175 148 C 154 146, 141 166, 144 196 C 146 208, 165 210, 175 202 Z" fill="url(#sv2_483_lungG)" stroke="#9C3442" stroke-width="2.8"/>
+    <path d="M 185 148 C 206 146, 219 166, 216 196 C 214 208, 195 210, 185 202 Z" fill="url(#sv2_483_lungG)" stroke="#9C3442" stroke-width="2.8"/>
+    <path d="M 183 168 C 174 162, 168 174, 175 186 C 181 194, 189 198, 194 192 C 200 183, 197 166, 183 168 Z" fill="url(#sv2_483_heartG)" stroke="#8D2F44" stroke-width="3"/>
     <path d="M 144 212 C 148 202, 176 204, 188 214 C 176 226, 155 231, 144 225 Z" fill="url(#sv2_483_liverG)" stroke="#7F1D1D" stroke-width="2.6"/>
-    <path d="M 186 214 C 206 211, 216 227, 203 238 C 192 246, 176 239, 182 227 Z" fill="url(#sv2_483_stomG)" stroke="#C2410C" stroke-width="2.6"/>
-    <rect x="148" y="246" width="64" height="44" rx="14" fill="#FED7AA" stroke="#C2410C" stroke-width="3.2"/>
-    <path d="M 157 258 Q 180 252 203 258 M 157 268 Q 180 262 203 268 M 157 278 Q 180 272 203 278" stroke="#EA580C" stroke-width="5.6" stroke-linecap="round"/>
+    <path d="M 186 214 C 206 211, 216 227, 203 238 C 192 246, 176 239, 182 227 Z" fill="url(#sv2_483_stomG)" stroke="#B14E15" stroke-width="2.6"/>
+    <rect x="148" y="246" width="64" height="44" rx="14" fill="#FED7AA" stroke="#B14E15" stroke-width="3.2"/>
+    <path d="M 157 258 Q 180 252 203 258 M 157 268 Q 180 262 203 268 M 157 278 Q 180 272 203 278" stroke="#DC7627" stroke-width="5.6" stroke-linecap="round"/>
   </g>
 </g>
 </svg>

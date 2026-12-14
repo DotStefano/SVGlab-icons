@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(4.635 23.348) scale(0.687)" fill="none" stroke-width="1.853">
   <defs>
-    <radialGradient id="sv2_307_lipH" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FCD34D"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
-    <linearGradient id="sv2_307_pBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></linearGradient>
-    <linearGradient id="sv2_307_pTeal" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#14B8A6"/><stop offset="100%" stop-color="#0F766E"/></linearGradient>
-    <linearGradient id="sv2_307_pViol" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#DDD6FE"/><stop offset="50%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#5B21B6"/></linearGradient>
-    <linearGradient id="sv2_307_pRose" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></linearGradient>
-    <linearGradient id="sv2_307_pAmb" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FEF08A"/><stop offset="50%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></linearGradient>
-    <linearGradient id="sv2_307_pGrn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#86EFAC"/><stop offset="50%" stop-color="#22C55E"/><stop offset="100%" stop-color="#15803D"/></linearGradient>
-    <filter id="sv2_307_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+    <radialGradient id="sv2_307_lipH" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F6CC6D"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
+    <linearGradient id="sv2_307_pBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#4F7BDA"/><stop offset="100%" stop-color="#3558B5"/></linearGradient>
+    <linearGradient id="sv2_307_pTeal" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#82E3CC"/><stop offset="50%" stop-color="#8DBFB4"/><stop offset="100%" stop-color="#287E83"/></linearGradient>
+    <linearGradient id="sv2_307_pViol" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#DDD6FE"/><stop offset="50%" stop-color="#7F63C7"/><stop offset="100%" stop-color="#593D9C"/></linearGradient>
+    <linearGradient id="sv2_307_pRose" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#D25E67"/><stop offset="100%" stop-color="#9C3442"/></linearGradient>
+    <linearGradient id="sv2_307_pAmb" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFE28B"/><stop offset="50%" stop-color="#F49D33"/><stop offset="100%" stop-color="#B45309"/></linearGradient>
+    <linearGradient id="sv2_307_pGrn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#81CDA7"/><stop offset="50%" stop-color="#5BAC81"/><stop offset="100%" stop-color="#307E54"/></linearGradient>
+    
   </defs>
   <path d="M 8.4 69 Q 7.4 75 8.6 80.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
   <path d="M 11.6 69 Q 12.6 75 11.4 80.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
@@ -84,17 +84,17 @@
   <circle cx="209.5" cy="99" r="4.2" fill="url(#sv2_307_lipH)" stroke="#92400E" stroke-width="1.483"/>
 
   <!-- Left & Right RTK Monomers -->
-  <path d="M 76 26 C 76 48, 102 48, 102 26 L 102 48 Q 102 58 92 58 L 92 146 Q 86 154 80 146 L 80 58 Q 76 58 76 48 Z" fill="url(#sv2_307_pTeal)" stroke="#134E4A" stroke-width="3.336" filter="url(#sv2_307_sh)"/>
-  <path d="M 118 26 C 118 48, 144 48, 144 26 L 144 48 Q 144 58 140 58 L 140 146 Q 134 154 128 146 L 128 58 Q 118 58 118 48 Z" fill="url(#sv2_307_pTeal)" stroke="#134E4A" stroke-width="3.336" filter="url(#sv2_307_sh)"/>
+  <path d="M 76 26 C 76 48, 102 48, 102 26 L 102 48 Q 102 58 92 58 L 92 146 Q 86 154 80 146 L 80 58 Q 76 58 76 48 Z" fill="url(#sv2_307_pTeal)" stroke="#14636C" stroke-width="3.336"/>
+  <path d="M 118 26 C 118 48, 144 48, 144 26 L 144 48 Q 144 58 140 58 L 140 146 Q 134 154 128 146 L 128 58 Q 118 58 118 48 Z" fill="url(#sv2_307_pTeal)" stroke="#14636C" stroke-width="3.336"/>
   <!-- Dimeric Growth Factor Ligand -->
-  <circle cx="96" cy="26" r="11" fill="url(#sv2_307_pRose)" stroke="#881337" stroke-width="2.965"/>
-  <circle cx="124" cy="26" r="11" fill="url(#sv2_307_pRose)" stroke="#881337" stroke-width="2.965"/>
+  <circle cx="96" cy="26" r="11" fill="url(#sv2_307_pRose)" stroke="#8D2F44" stroke-width="2.965"/>
+  <circle cx="124" cy="26" r="11" fill="url(#sv2_307_pRose)" stroke="#8D2F44" stroke-width="2.965"/>
   <!-- Phosphotyrosine P badges -->
   <g>
-    <circle cx="66" cy="120" r="8" fill="#FEF08A" stroke="#A16207" stroke-width="2.595"/><text x="66" y="123.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="800" fill="#713F12">P</text>
-    <circle cx="66" cy="140" r="8" fill="#FEF08A" stroke="#A16207" stroke-width="2.595"/><text x="66" y="143.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="800" fill="#713F12">P</text>
-    <circle cx="154" cy="120" r="8" fill="#FEF08A" stroke="#A16207" stroke-width="2.595"/><text x="154" y="123.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="800" fill="#713F12">P</text>
-    <circle cx="154" cy="140" r="8" fill="#FEF08A" stroke="#A16207" stroke-width="2.595"/><text x="154" y="143.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="800" fill="#713F12">P</text>
+    <circle cx="66" cy="120" r="8" fill="#FFE28B" stroke="#A16207" stroke-width="2.595"/><text x="66" y="123.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="800" fill="#713F12">P</text>
+    <circle cx="66" cy="140" r="8" fill="#FFE28B" stroke="#A16207" stroke-width="2.595"/><text x="66" y="143.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="800" fill="#713F12">P</text>
+    <circle cx="154" cy="120" r="8" fill="#FFE28B" stroke="#A16207" stroke-width="2.595"/><text x="154" y="123.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="800" fill="#713F12">P</text>
+    <circle cx="154" cy="140" r="8" fill="#FFE28B" stroke="#A16207" stroke-width="2.595"/><text x="154" y="143.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="800" fill="#713F12">P</text>
   </g>
 </g>
 </svg>

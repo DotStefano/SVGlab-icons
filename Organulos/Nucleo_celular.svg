@@ -13,13 +13,13 @@
     </radialGradient>
     <radialGradient id="nuc-core" cx="35%" cy="32%" r="65%">
       <stop offset="0%" stop-color="#6B52BD" />
-      <stop offset="60%" stop-color="#473194" />
-      <stop offset="100%" stop-color="#2B1A66" />
+      <stop offset="60%" stop-color="#4C3892" />
+      <stop offset="100%" stop-color="#362671" />
     </radialGradient>
   </defs>
   <!-- Main Nuclear Envelope -->
   <g id="nuclear-envelope">
-    <circle cx="80" cy="80" r="58" fill="url(#nuc-env)" stroke="#38257A" stroke-width="2.4" />
+    <circle cx="80" cy="80" r="58" fill="url(#nuc-env)" stroke="#402E7E" stroke-width="2.4" />
     <path d="M 38 56 C 46 36, 66 28, 86 28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.38" />
   </g>
   <!-- Cutaway Section (bottom-right quadrant) -->
@@ -33,11 +33,11 @@
       <path d="M 88 55 C 94 58, 92 66, 98 69" />
     </g>
     <!-- Nucleolus peeking out at center -->
-    <circle id="nucleolus" cx="80" cy="80" r="20" fill="url(#nuc-core)" stroke="#291A61" stroke-width="1.9" />
+    <circle id="nucleolus" cx="80" cy="80" r="20" fill="url(#nuc-core)" stroke="#35256E" stroke-width="1.9" />
     <circle cx="74" cy="74" r="4.5" fill="#FFFFFF" opacity="0.3" />
   </g>
   <!-- Nuclear Pore Complexes on outer surface -->
-  <g id="nuclear-pores" fill="#DDD3FF" stroke="#3B2782" stroke-width="1.4">
+  <g id="nuclear-pores" fill="#DDD3FF" stroke="#423084" stroke-width="1.4">
     <ellipse cx="52" cy="48" rx="5.5" ry="4" transform="rotate(-35 52 48)" />
     <ellipse cx="38" cy="76" rx="4.2" ry="5.5" transform="rotate(-10 38 76)" />
     <ellipse cx="48" cy="108" rx="5.5" ry="4" transform="rotate(35 48 108)" />

@@ -2,20 +2,20 @@
 <g transform="translate(-14.423 -17.927) scale(1.172)" stroke-width="0.5">
   <defs>
     <radialGradient id="liv-lobe" cx="35%" cy="30%" r="72%">
-      <stop offset="0%" stop-color="#EB8E75" />
+      <stop offset="0%" stop-color="#D88152" />
       <stop offset="52%" stop-color="#C2543E" />
       <stop offset="100%" stop-color="#872D1E" />
     </radialGradient>
     <radialGradient id="liv-gall" cx="35%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#8CE6B2" />
-      <stop offset="58%" stop-color="#3DA86E" />
+      <stop offset="0%" stop-color="#94E0BA" />
+      <stop offset="58%" stop-color="#4C9E76" />
       <stop offset="100%" stop-color="#1E6B41" />
     </radialGradient>
   </defs>
   <!-- Gallbladder peeking underneath right lobe -->
   <g id="gallbladder">
     <path d="M 70 98 C 66 106, 56 112, 57 120 C 58 127, 67 129, 74 124 C 80 119, 80 108, 78 99 Z"
-          fill="url(#liv-gall)" stroke="#165231" stroke-width="1" stroke-linejoin="round" />
+          fill="url(#liv-gall)" stroke="#1A593C" stroke-width="1" stroke-linejoin="round" />
     <circle cx="64" cy="117" r="2.2" fill="#FFFFFF" opacity="0.45" />
   </g>
   <!-- Main Liver Right & Left Lobes -->

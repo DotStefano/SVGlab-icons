@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62 160" width="62" height="160">
 <g transform="translate(-56.591 -7.591) scale(1.752)" fill="none" stroke-width="0.5">
   <defs>
-    <radialGradient id="sv2_191_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#F0F9FF"/><stop offset="55%" stop-color="#7DD3FC"/><stop offset="100%" stop-color="#0EA5E9"/></radialGradient>
-    <radialGradient id="sv2_191_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#7DD3FC"/><stop offset="55%" stop-color="#0EA5E9"/><stop offset="100%" stop-color="#0369A1"/></radialGradient>
-    <linearGradient id="sv2_191_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F0F9FF"/><stop offset="50%" stop-color="#7DD3FC"/><stop offset="100%" stop-color="#0EA5E9"/></linearGradient>
-    <filter id="sv2_191_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
+    <radialGradient id="sv2_191_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#F0F9FF"/><stop offset="55%" stop-color="#7DD3FC"/><stop offset="100%" stop-color="#4BA0D9"/></radialGradient>
+    <radialGradient id="sv2_191_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#7DD3FC"/><stop offset="55%" stop-color="#4BA0D9"/><stop offset="100%" stop-color="#0369A1"/></radialGradient>
+    <linearGradient id="sv2_191_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F0F9FF"/><stop offset="50%" stop-color="#7DD3FC"/><stop offset="100%" stop-color="#4BA0D9"/></linearGradient>
+    
   </defs>
-  <rect x="38" y="10" width="24" height="32" rx="12" fill="url(#sv2_191_g1)" stroke="#0C4A6E" stroke-width="1.1" filter="url(#sv2_191_sh)"/>
-  <rect x="38" y="48" width="24" height="42" rx="12" fill="url(#sv2_191_g1)" stroke="#0C4A6E" stroke-width="1.1" filter="url(#sv2_191_sh)"/>
+  <rect x="38" y="10" width="24" height="32" rx="12" fill="url(#sv2_191_g1)" stroke="#0C4A6E" stroke-width="1.1"/>
+  <rect x="38" y="48" width="24" height="42" rx="12" fill="url(#sv2_191_g1)" stroke="#0C4A6E" stroke-width="1.1"/>
   <ellipse cx="50" cy="45" rx="9" ry="5" fill="url(#sv2_191_g2)" stroke="#0C4A6E" stroke-width="0.9"/>
   <g fill="#0369A1" opacity="0.65">
     <rect x="40" y="20" width="20" height="4" rx="1"/><rect x="40" y="30" width="20" height="3.5" rx="1"/>

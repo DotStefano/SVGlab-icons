@@ -10,11 +10,11 @@
   </g>
   <g id="cuerpo_bacteria_feliz">
     <rect x="34" y="48" width="96" height="64" rx="32" fill="url(#c15_bac)" stroke="#447A3E" stroke-width="0.75"/>
-    <circle cx="72" cy="76" r="5.0" fill="#2E4630"/><circle cx="70.5" cy="74.5" r="1.6" fill="#FFFFFF"/>
-    <circle cx="102" cy="76" r="5.0" fill="#2E4630"/><circle cx="100.5" cy="74.5" r="1.6" fill="#FFFFFF"/>
+    <circle cx="72" cy="76" r="5.0" fill="#27562C"/><circle cx="70.5" cy="74.5" r="1.6" fill="#FFFFFF"/>
+    <circle cx="102" cy="76" r="5.0" fill="#27562C"/><circle cx="100.5" cy="74.5" r="1.6" fill="#FFFFFF"/>
     <ellipse cx="62" cy="86" rx="6" ry="3.5" fill="#F29EA8" opacity="0.65"/>
     <ellipse cx="112" cy="86" rx="6" ry="3.5" fill="#F29EA8" opacity="0.65"/>
-    <path d="M 78,88 C 83,95 91,95 96,88" fill="none" stroke="#2E4630" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M 78,88 C 83,95 91,95 96,88" fill="none" stroke="#27562C" stroke-width="1.6" stroke-linecap="round"/>
   </g>
 </g>
 </svg>

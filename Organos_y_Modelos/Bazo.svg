@@ -4,11 +4,11 @@
     <radialGradient id="spl-body" cx="35%" cy="32%" r="72%">
       <stop offset="0%" stop-color="#D47D99" />
       <stop offset="52%" stop-color="#9A3B5D" />
-      <stop offset="100%" stop-color="#5E1C36" />
+      <stop offset="100%" stop-color="#752A3E" />
     </radialGradient>
     <linearGradient id="spl-art" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FF8C7E" />
-      <stop offset="100%" stop-color="#C9382E" />
+      <stop offset="0%" stop-color="#ED8681" />
+      <stop offset="100%" stop-color="#B93C2F" />
     </linearGradient>
     <linearGradient id="spl-vein" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#7AB8F2" />
@@ -27,7 +27,7 @@
   <!-- Bean-shaped Curved Spleen Organ -->
   <g id="spleen-body">
     <path d="M 88 26 C 118 24, 138 52, 134 86 C 130 118, 108 138, 82 136 C 64 134, 54 120, 58 106 C 61 96, 68 91, 69 81 C 70 71, 62 65, 62 53 C 62 37, 72 27, 88 26 Z"
-          fill="url(#spl-body)" stroke="#471327" stroke-width="1.2" stroke-linejoin="round" />
+          fill="url(#spl-body)" stroke="#692134" stroke-width="1.2" stroke-linejoin="round" />
     <!-- Specular curved sheen along convex outer border -->
     <path d="M 96 36 C 114 40, 124 60, 123 86 C 122 104, 114 118, 102 125" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.32" />
     <!-- Subtle Hilum Indentation Highlight -->

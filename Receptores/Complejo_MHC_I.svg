@@ -8,12 +8,12 @@
     </linearGradient>
     <linearGradient id="mhc1-b2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFE494" />
-      <stop offset="55%" stop-color="#F2B43A" />
+      <stop offset="55%" stop-color="#F7AD47" />
       <stop offset="100%" stop-color="#C28115" />
     </linearGradient>
     <linearGradient id="mhc1-pep" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFA694" />
-      <stop offset="100%" stop-color="#D9483B" />
+      <stop offset="0%" stop-color="#F29590" />
+      <stop offset="100%" stop-color="#C4483A" />
     </linearGradient>
   </defs>
   <!-- Cell Membrane Strip -->

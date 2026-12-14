@@ -3,7 +3,7 @@
   <defs>
     <linearGradient id="car-vh" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#B8A4F7" />
-      <stop offset="100%" stop-color="#644CC2" />
+      <stop offset="100%" stop-color="#6650B2" />
     </linearGradient>
     <linearGradient id="car-vl" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#78C2F5" />
@@ -11,23 +11,23 @@
     </linearGradient>
     <linearGradient id="car-costim" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#87E3B4" />
-      <stop offset="100%" stop-color="#329964" />
+      <stop offset="100%" stop-color="#3F936B" />
     </linearGradient>
     <linearGradient id="car-cd3z" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFB899" />
-      <stop offset="100%" stop-color="#E06243" />
+      <stop offset="0%" stop-color="#F5C3A7" />
+      <stop offset="100%" stop-color="#CA6637" />
     </linearGradient>
   </defs>
   <!-- T-Cell Membrane -->
   <rect id="car-membrane" x="14" y="74" width="132" height="22" rx="6" fill="#FFF3D6" stroke="#E0B253" stroke-width="1.12" />
   <!-- Hinge & Transmembrane Domain -->
-  <rect x="75" y="54" width="10" height="48" rx="4" fill="#63C5DA" stroke="#165C6B" stroke-width="1.26" />
+  <rect x="75" y="54" width="10" height="48" rx="4" fill="#63C5DA" stroke="#1E6C7B" stroke-width="1.26" />
   <!-- Extracellular scFv (VH + Linker + VL) -->
   <g id="scfv-domain">
     <!-- Flexible peptide linker -->
     <path d="M 65 20 C 70 11, 90 11, 95 20" fill="none" stroke="#475569" stroke-width="2.099" stroke-linecap="round" />
     <!-- VH -->
-    <rect x="54" y="19" width="22" height="36" rx="11" fill="url(#car-vh)" stroke="#392582" stroke-width="1.399" />
+    <rect x="54" y="19" width="22" height="36" rx="11" fill="url(#car-vh)" stroke="#422F83" stroke-width="1.399" />
     <text x="65" y="40" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">VH</text>
     <!-- VL -->
     <rect x="84" y="19" width="22" height="36" rx="11" fill="url(#car-vl)" stroke="#1C4D80" stroke-width="1.399" />

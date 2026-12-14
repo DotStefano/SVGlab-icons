@@ -2,17 +2,17 @@
 <g transform="translate(1.053 1.053) scale(1.579)" fill="none" stroke-width="0.5">
   <defs>
     <radialGradient id="sv2_210_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FCF9F4"/><stop offset="55%" stop-color="#E7D9C4"/><stop offset="100%" stop-color="#C8B294"/></radialGradient>
-    <radialGradient id="sv2_210_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#E7D9C4"/><stop offset="55%" stop-color="#C8B294"/><stop offset="100%" stop-color="#8E795E"/></radialGradient>
+    <radialGradient id="sv2_210_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#E7D9C4"/><stop offset="55%" stop-color="#C8B294"/><stop offset="100%" stop-color="#967C59"/></radialGradient>
     <linearGradient id="sv2_210_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FCF9F4"/><stop offset="50%" stop-color="#E7D9C4"/><stop offset="100%" stop-color="#C8B294"/></linearGradient>
-    <filter id="sv2_210_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
+    
   </defs>
-  <g stroke="#8E795E" stroke-linecap="round">
+  <g stroke="#967C59" stroke-linecap="round">
     <path d="M 6 18 Q 50 28 94 14" stroke-width="1.4"/><path d="M 6 42 Q 50 32 94 46" stroke-width="1.6"/>
     <path d="M 6 68 Q 50 82 94 64" stroke-width="1.4"/><path d="M 6 88 Q 50 78 94 90" stroke-width="1.2"/>
     <path d="M 20 8 Q 30 50 16 92" stroke-width="1.1" opacity="0.75"/><path d="M 52 8 Q 44 50 56 92" stroke-width="1.1" opacity="0.75"/>
     <path d="M 82 8 Q 74 50 86 92" stroke-width="1.1" opacity="0.75"/>
   </g>
-  <g fill="#14B8A6" stroke="#0F766E" stroke-width="0.55">
+  <g fill="#8DBFB4" stroke="#287E83" stroke-width="0.55">
     <circle cx="24" cy="39" r="3.5"/><circle cx="50" cy="40" r="3.5"/><circle cx="79" cy="68" r="3.5"/><circle cx="54" cy="72" r="3.5"/>
   </g>
 </g>

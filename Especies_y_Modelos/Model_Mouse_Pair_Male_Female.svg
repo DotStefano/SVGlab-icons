@@ -47,13 +47,13 @@
     </linearGradient>
     <radialGradient id="sv2_489_heartG" cx="38%" cy="32%" r="72%">
       <stop offset="0%" stop-color="#FCA5A5"/>
-      <stop offset="55%" stop-color="#DC2626"/>
-      <stop offset="100%" stop-color="#881337"/>
+      <stop offset="55%" stop-color="#BC3C2F"/>
+      <stop offset="100%" stop-color="#8D2F44"/>
     </radialGradient>
     <radialGradient id="sv2_489_liverG" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#D98A7C"/>
       <stop offset="55%" stop-color="#9E4A3E"/>
-      <stop offset="100%" stop-color="#6E2E26"/>
+      <stop offset="100%" stop-color="#79281F"/>
     </radialGradient>
     <radialGradient id="sv2_489_stomG" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#FDE2C4"/>
@@ -61,17 +61,17 @@
       <stop offset="100%" stop-color="#B86B46"/>
     </radialGradient>
     <radialGradient id="sv2_489_salivG" cx="38%" cy="32%" r="72%">
-      <stop offset="0%" stop-color="#FDE68A"/>
-      <stop offset="60%" stop-color="#F59E0B"/>
+      <stop offset="0%" stop-color="#FDDE89"/>
+      <stop offset="60%" stop-color="#F49D33"/>
       <stop offset="100%" stop-color="#D97706"/>
     </radialGradient>
     <radialGradient id="sv2_489_lymphG" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#DCFCE7"/>
-      <stop offset="55%" stop-color="#4ADE80"/>
-      <stop offset="100%" stop-color="#15803D"/>
+      <stop offset="55%" stop-color="#6CBD94"/>
+      <stop offset="100%" stop-color="#307E54"/>
     </radialGradient>
   </defs>
-  <g stroke="#0EA5E9" stroke-width="3.922" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <g stroke="#4BA0D9" stroke-width="3.922" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <circle cx="18" cy="28" r="7.5"/><line x1="23.5" y1="22.5" x2="32" y2="14"/><polyline points="25,14 32,14 32,21"/>
   </g>
   <g transform="translate(22,4)">
@@ -82,7 +82,7 @@
     <path d="M 118 68 C 114 76, 106 80, 99 81 C 96 81, 96 78, 100 77 L 108 74" fill="url(#sv2_489_mousePink)" stroke="#B07A7A" stroke-width="1.798"/>
     <path d="M 64 68 C 58 75, 50 78, 43 78 C 40 78, 41 75, 45 74 L 54 71" fill="url(#sv2_489_mousePink)" stroke="#B07A7A" stroke-width="1.798"/>
     <!-- Far ear -->
-    <ellipse cx="64" cy="24" rx="8.5" ry="10.5" fill="#E8C2C2" stroke="#9E8B84" stroke-width="1.961" transform="rotate(-18 64 24)"/>
+    <ellipse cx="64" cy="24" rx="8.5" ry="10.5" fill="#E8C2C2" stroke="#A69281" stroke-width="1.961" transform="rotate(-18 64 24)"/>
     <!-- Sculpted Mouse Body (facing left) -->
     <path d="
       M 18 47
@@ -93,7 +93,7 @@
       C 114 74, 102 72, 86 72
       C 70 72, 54 70, 40 62
       C 28 56, 18 52, 18 47 Z"
-      fill="url(#sv2_489_mouseFur)" stroke="#9B928C" stroke-width="2.288" stroke-linejoin="round"/>
+      fill="url(#sv2_489_mouseFur)" stroke="#A59787" stroke-width="2.288" stroke-linejoin="round"/>
     <!-- Belly & haunch soft shading -->
     <path d="M 106 42 C 118 42, 134 48, 138 64 C 134 72, 118 72, 106 68 C 98 64, 96 48, 106 42 Z" fill="#D4CBC4" opacity="0.5"/>
     <path d="M 48 64 C 66 71, 96 72, 124 72" stroke="#C4BBB4" stroke-width="3.595" stroke-linecap="round" opacity="0.65"/>
@@ -102,19 +102,19 @@
     <!-- Near Front Paw -->
     <path d="M 68 65 C 65 73, 59 79, 51 80 L 45 80 C 43 80, 43 77, 46 76 L 53 75 C 57 72, 59 67, 60 64 Z" fill="url(#sv2_489_mousePink)" stroke="#A87474" stroke-width="1.961" stroke-linejoin="round"/>
     <!-- Near Ear (detailed shell) -->
-    <ellipse cx="72" cy="27" rx="9.5" ry="11.5" fill="#F0DFDA" stroke="#9B928C" stroke-width="2.124" transform="rotate(14 72 27)"/>
+    <ellipse cx="72" cy="27" rx="9.5" ry="11.5" fill="#F0DFDA" stroke="#A59787" stroke-width="2.124" transform="rotate(14 72 27)"/>
     <ellipse cx="71" cy="28" rx="6" ry="7.5" fill="url(#sv2_489_mousePink)" opacity="0.85" transform="rotate(14 71 28)"/>
     <!-- Eye with bright catchlight -->
     <circle cx="43" cy="39" r="3.4" fill="#1E293B"/>
     <circle cx="42" cy="38" r="1.1" fill="#FFFFFF"/>
     <!-- Pink Nose & Whiskers -->
     <ellipse cx="19" cy="46.5" rx="2.8" ry="2.2" fill="#E09A9A" stroke="#A87474" stroke-width="1.471"/>
-    <g stroke="#8E8680" stroke-width="1.307" stroke-linecap="round" opacity="0.75">
+    <g stroke="#81848C" stroke-width="1.307" stroke-linecap="round" opacity="0.75">
       <line x1="22" y1="48" x2="6" y2="44"/><line x1="23" y1="50" x2="5" y2="51"/><line x1="24" y1="52" x2="8" y2="58"/>
     </g>
   </g>
   <g transform="translate(0,82)">
-  <g stroke="#F43F5E" stroke-width="3.922" stroke-linecap="round" fill="none">
+  <g stroke="#D25E67" stroke-width="3.922" stroke-linecap="round" fill="none">
     <circle cx="19" cy="20" r="7.5"/><line x1="19" y1="27.5" x2="19" y2="39"/><line x1="13.5" y1="33.5" x2="24.5" y2="33.5"/>
   </g>
   <g transform="translate(22,4)">
@@ -125,7 +125,7 @@
     <path d="M 118 68 C 114 76, 106 80, 99 81 C 96 81, 96 78, 100 77 L 108 74" fill="url(#sv2_489_mousePink)" stroke="#B07A7A" stroke-width="1.798"/>
     <path d="M 64 68 C 58 75, 50 78, 43 78 C 40 78, 41 75, 45 74 L 54 71" fill="url(#sv2_489_mousePink)" stroke="#B07A7A" stroke-width="1.798"/>
     <!-- Far ear -->
-    <ellipse cx="64" cy="24" rx="8.5" ry="10.5" fill="#E8C2C2" stroke="#9E8B84" stroke-width="1.961" transform="rotate(-18 64 24)"/>
+    <ellipse cx="64" cy="24" rx="8.5" ry="10.5" fill="#E8C2C2" stroke="#A69281" stroke-width="1.961" transform="rotate(-18 64 24)"/>
     <!-- Sculpted Mouse Body (facing left) -->
     <path d="
       M 18 47
@@ -136,7 +136,7 @@
       C 114 74, 102 72, 86 72
       C 70 72, 54 70, 40 62
       C 28 56, 18 52, 18 47 Z"
-      fill="url(#sv2_489_mouseFur)" stroke="#9B928C" stroke-width="2.288" stroke-linejoin="round"/>
+      fill="url(#sv2_489_mouseFur)" stroke="#A59787" stroke-width="2.288" stroke-linejoin="round"/>
     <!-- Belly & haunch soft shading -->
     <path d="M 106 42 C 118 42, 134 48, 138 64 C 134 72, 118 72, 106 68 C 98 64, 96 48, 106 42 Z" fill="#D4CBC4" opacity="0.5"/>
     <path d="M 48 64 C 66 71, 96 72, 124 72" stroke="#C4BBB4" stroke-width="3.595" stroke-linecap="round" opacity="0.65"/>
@@ -145,14 +145,14 @@
     <!-- Near Front Paw -->
     <path d="M 68 65 C 65 73, 59 79, 51 80 L 45 80 C 43 80, 43 77, 46 76 L 53 75 C 57 72, 59 67, 60 64 Z" fill="url(#sv2_489_mousePink)" stroke="#A87474" stroke-width="1.961" stroke-linejoin="round"/>
     <!-- Near Ear (detailed shell) -->
-    <ellipse cx="72" cy="27" rx="9.5" ry="11.5" fill="#F0DFDA" stroke="#9B928C" stroke-width="2.124" transform="rotate(14 72 27)"/>
+    <ellipse cx="72" cy="27" rx="9.5" ry="11.5" fill="#F0DFDA" stroke="#A59787" stroke-width="2.124" transform="rotate(14 72 27)"/>
     <ellipse cx="71" cy="28" rx="6" ry="7.5" fill="url(#sv2_489_mousePink)" opacity="0.85" transform="rotate(14 71 28)"/>
     <!-- Eye with bright catchlight -->
     <circle cx="43" cy="39" r="3.4" fill="#1E293B"/>
     <circle cx="42" cy="38" r="1.1" fill="#FFFFFF"/>
     <!-- Pink Nose & Whiskers -->
     <ellipse cx="19" cy="46.5" rx="2.8" ry="2.2" fill="#E09A9A" stroke="#A87474" stroke-width="1.471"/>
-    <g stroke="#8E8680" stroke-width="1.307" stroke-linecap="round" opacity="0.75">
+    <g stroke="#81848C" stroke-width="1.307" stroke-linecap="round" opacity="0.75">
       <line x1="22" y1="48" x2="6" y2="44"/><line x1="23" y1="50" x2="5" y2="51"/><line x1="24" y1="52" x2="8" y2="58"/>
     </g>
   </g>

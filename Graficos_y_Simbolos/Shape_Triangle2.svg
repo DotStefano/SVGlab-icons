@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(-17.035 -17.035) scale(1.941)" fill="none" stroke-width="0.5">
   <defs>
-    <radialGradient id="sv2_169_sg" cx="34%" cy="28%" r="72%"><stop offset="0%" stop-color="#ECFDF5"/><stop offset="55%" stop-color="#6EE7B7"/><stop offset="100%" stop-color="#10B981"/></radialGradient>
-    <filter id="sv2_169_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.8" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
+    <radialGradient id="sv2_169_sg" cx="34%" cy="28%" r="72%"><stop offset="0%" stop-color="#ECFDF5"/><stop offset="55%" stop-color="#89DFBD"/><stop offset="100%" stop-color="#4EA883"/></radialGradient>
+    
   </defs>
-  <polygon points="14,18 86,50 14,82" fill="url(#sv2_169_sg)" stroke="#064E3B" stroke-width="1.1" stroke-linejoin="round" filter="url(#sv2_169_sh)"/>
+  <polygon points="14,18 86,50 14,82" fill="url(#sv2_169_sg)" stroke="#115641" stroke-width="1.1" stroke-linejoin="round"/>
 </g>
 </svg>

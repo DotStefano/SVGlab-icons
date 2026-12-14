@@ -8,8 +8,8 @@
     </radialGradient>
     <radialGradient id="dc-nuc" cx="38%" cy="34%" r="68%">
       <stop offset="0%" stop-color="#B09CF5" />
-      <stop offset="55%" stop-color="#6F56C7" />
-      <stop offset="100%" stop-color="#412C8F" />
+      <stop offset="55%" stop-color="#6F57BB" />
+      <stop offset="100%" stop-color="#48348D" />
     </radialGradient>
   </defs>
   <!-- Star-like Dendritic Processes -->
@@ -29,11 +29,11 @@
   <!-- Lobulated Nucleus -->
   <g id="dc-nucleus">
     <path d="M 75 64 C 89 61, 100 71, 98 84 C 96 96, 84 101, 73 97 C 61 93, 59 80, 65 71 C 68 67, 71 65, 75 64 Z"
-          fill="url(#dc-nuc)" stroke="#312073" stroke-width="1.9" />
+          fill="url(#dc-nuc)" stroke="#3B2A79" stroke-width="1.9" />
     <circle cx="76" cy="74" r="3" fill="#FFFFFF" opacity="0.32" />
   </g>
   <!-- Surface MHC-II Antigen Markers -->
-  <g id="dc-mhc-markers" fill="#32A2B8" stroke="#155363" stroke-width="1.2">
+  <g id="dc-mhc-markers" fill="#32A2B8" stroke="#186675" stroke-width="1.2">
     <circle cx="79" cy="17" r="3.2" />
     <circle cx="131" cy="31" r="3.2" />
     <circle cx="143" cy="79" r="3.2" />

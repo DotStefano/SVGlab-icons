@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
 <g transform="translate(-5.207 -5.207) scale(1.704)" fill="none" stroke-width="0.5">
   <line x1="10" y1="50" x2="42" y2="50" stroke="#1E293B" stroke-width="1.5"/>
-  <line x1="42" y1="22" x2="42" y2="78" stroke="#2563EB" stroke-width="2.25" stroke-linecap="round"/>
-  <line x1="58" y1="22" x2="58" y2="78" stroke="#2563EB" stroke-width="2.25" stroke-linecap="round"/>
+  <line x1="42" y1="22" x2="42" y2="78" stroke="#4166C5" stroke-width="2.25" stroke-linecap="round"/>
+  <line x1="58" y1="22" x2="58" y2="78" stroke="#4166C5" stroke-width="2.25" stroke-linecap="round"/>
   <line x1="58" y1="50" x2="90" y2="50" stroke="#1E293B" stroke-width="1.5"/>
 </g>
 </svg>

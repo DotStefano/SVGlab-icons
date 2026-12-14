@@ -3,17 +3,17 @@
   <defs>
     <linearGradient id="gol-c1" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFC2A6" />
-      <stop offset="55%" stop-color="#F2896B" />
-      <stop offset="100%" stop-color="#C9563B" />
+      <stop offset="55%" stop-color="#DB7F4F" />
+      <stop offset="100%" stop-color="#BF4F3A" />
     </linearGradient>
     <linearGradient id="gol-c2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFD1B3" />
-      <stop offset="55%" stop-color="#F59A73" />
-      <stop offset="100%" stop-color="#D16843" />
+      <stop offset="55%" stop-color="#F49B62" />
+      <stop offset="100%" stop-color="#C6673A" />
     </linearGradient>
     <radialGradient id="gol-ves" cx="35%" cy="32%" r="68%">
       <stop offset="0%" stop-color="#FFD9C4" />
-      <stop offset="55%" stop-color="#F28C6B" />
+      <stop offset="55%" stop-color="#EF9159" />
       <stop offset="100%" stop-color="#C24F35" />
     </radialGradient>
   </defs>

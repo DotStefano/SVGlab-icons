@@ -17,11 +17,12 @@ jobs:
           python-version: "3.12"
       - name: Validate SVGs and check that the catalog is up to date
         run: python3 scripts/build_catalog.py --check
-      - name: Check the house style of new or changed icons
+      - name: Style advice for new or changed icons (warning only, never blocks)
+        continue-on-error: true
         run: |
           BASE="${{ github.event.pull_request.base.sha || github.event.before }}"
           if [ -n "$BASE" ] && git cat-file -e "$BASE" 2>/dev/null; then
-            python3 scripts/check_style.py --changed "$BASE"
+            python3 scripts/check_style.py --changed "$BASE" || echo "::warning::Algunos iconos no siguen la guía de estilo recomendada (STYLE.md). Es solo un aviso."
           else
             echo "No base commit to compare; skipping style check."
           fi

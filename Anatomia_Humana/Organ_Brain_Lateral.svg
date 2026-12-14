@@ -4,26 +4,26 @@
     <radialGradient id="sv2_495_bodyG" cx="40%" cy="25%" r="75%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#CBD5E1"/></radialGradient>
     <radialGradient id="sv2_495_skinG" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FEF3E2"/><stop offset="55%" stop-color="#F5D0A9"/><stop offset="100%" stop-color="#E5AC7A"/></radialGradient>
     <radialGradient id="sv2_495_brainG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FDF2F8"/><stop offset="55%" stop-color="#F9A8D4"/><stop offset="100%" stop-color="#DB2777"/></radialGradient>
-    <radialGradient id="sv2_495_heartG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></radialGradient>
-    <radialGradient id="sv2_495_lungG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#E11D48"/></radialGradient>
-    <radialGradient id="sv2_495_liverG" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="#FEE2E2"/><stop offset="55%" stop-color="#B91C1C"/><stop offset="100%" stop-color="#7F1D1D"/></radialGradient>
-    <radialGradient id="sv2_495_stomG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#EA580C"/></radialGradient>
-    <radialGradient id="sv2_495_kidG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FCE7F3"/><stop offset="55%" stop-color="#BE123C"/><stop offset="100%" stop-color="#881337"/></radialGradient>
-    <radialGradient id="sv2_495_intG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FBBF24"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
+    <radialGradient id="sv2_495_heartG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#D25E67"/><stop offset="100%" stop-color="#9C3442"/></radialGradient>
+    <radialGradient id="sv2_495_lungG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#C25059"/></radialGradient>
+    <radialGradient id="sv2_495_liverG" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="#FEE2E2"/><stop offset="55%" stop-color="#AB2B22"/><stop offset="100%" stop-color="#7F1D1D"/></radialGradient>
+    <radialGradient id="sv2_495_stomG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#DC7627"/></radialGradient>
+    <radialGradient id="sv2_495_kidG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FCE7F3"/><stop offset="55%" stop-color="#AF404B"/><stop offset="100%" stop-color="#8D2F44"/></radialGradient>
+    <radialGradient id="sv2_495_intG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FFB24A"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
     <radialGradient id="sv2_495_mouseG" cx="38%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#94A3B8"/></radialGradient>
-    <radialGradient id="sv2_495_fishG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="55%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient>
-    <radialGradient id="sv2_495_lymphG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#4ADE80"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
-    <filter id="sv2_495_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.6" stdDeviation="2.2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+    <radialGradient id="sv2_495_fishG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="55%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#3558B5"/></radialGradient>
+    <radialGradient id="sv2_495_lymphG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#6CBD94"/><stop offset="100%" stop-color="#307E54"/></radialGradient>
+    
   </defs>
   <!-- Brainstem -->
-  <path d="M 72 78 L 80 110 L 66 112 L 58 84 Z" fill="#FBCFE8" stroke="#831843" stroke-width="1.088" stroke-linejoin="round"/>
+  <path d="M 72 78 L 80 110 L 66 112 L 58 84 Z" fill="#FBCFE8" stroke="#8A3049" stroke-width="1.088" stroke-linejoin="round"/>
   <!-- Cerebellum -->
-  <path d="M 74 70 C 98 68 110 82 100 94 C 90 102 74 96 72 86 Z" fill="#F472B6" stroke="#831843" stroke-width="1.088" filter="url(#sv2_495_sh)"/>
-  <g stroke="#831843" stroke-width="0.653" opacity="0.6"><path d="M 78 78 Q 92 78 102 82"/><path d="M 77 84 Q 90 85 100 88"/><path d="M 78 90 Q 88 91 96 93"/></g>
+  <path d="M 74 70 C 98 68 110 82 100 94 C 90 102 74 96 72 86 Z" fill="#F472B6" stroke="#8A3049" stroke-width="1.088"/>
+  <g stroke="#8A3049" stroke-width="0.653" opacity="0.6"><path d="M 78 78 Q 92 78 102 82"/><path d="M 77 84 Q 90 85 100 88"/><path d="M 78 90 Q 88 91 96 93"/></g>
   <!-- Cerebral cortex -->
-  <path d="M 24 62 C 16 42 30 16 62 14 C 96 12 122 30 120 56 C 118 72 104 78 88 76 C 78 75 72 82 60 80 C 44 78 30 76 24 62 Z" fill="url(#sv2_495_brainG)" stroke="#831843" stroke-width="1.306" filter="url(#sv2_495_sh)"/>
+  <path d="M 24 62 C 16 42 30 16 62 14 C 96 12 122 30 120 56 C 118 72 104 78 88 76 C 78 75 72 82 60 80 C 44 78 30 76 24 62 Z" fill="url(#sv2_495_brainG)" stroke="#8A3049" stroke-width="1.306"/>
   <!-- Cortical gyri & sulci -->
-  <g stroke="#831843" stroke-width="0.979" stroke-linecap="round" opacity="0.72">
+  <g stroke="#8A3049" stroke-width="0.979" stroke-linecap="round" opacity="0.72">
     <path d="M 34 46 C 44 34 62 36 66 50"/>
     <path d="M 52 24 C 66 28 74 38 72 52"/>
     <path d="M 78 24 C 92 28 104 38 98 54"/>

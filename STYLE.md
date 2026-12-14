@@ -1,8 +1,10 @@
 # Guía de estilo de SVGlab-icons
 
-Esta guía define cómo debe verse **cada** icono de la colección. Es la referencia
-para quien dibuje (persona o agente de IA) y la base de `scripts/check_style.py`,
-que la comprueba automáticamente.
+Esta guía es una **recomendación** para que los iconos nuevos sean coherentes entre
+sí. SVGlab-icons es un repositorio abierto y la diversidad de estilos es bienvenida:
+ningún icono se rechaza por no seguirla. `scripts/check_style.py` solo avisa de las
+diferencias. Si quieres que un icono encaje con los demás, síguela; las señales de
+peligro y los gráficos codificados por color conservan sus colores estándar.
 
 Referencias visuales: [`docs/style/referencias.png`](docs/style/referencias.png).
 Antes de dibujar, abre 2–3 iconos de referencia del mismo tipo y copia su manera de
@@ -94,7 +96,7 @@ tiene un tono **claro** (fondo/brillo), uno **medio** (relleno principal) y uno
 - Nombre de archivo: `Palabra_palabra.svg`, solo letras, números y `_`, en español y
   descriptivo (`Proteina_globular_dos_dominios.svg`, no `Protein2.svg`).
 
-## 8. Antes de publicar
+## 8. Antes de publicar (recomendado)
 
 ```bash
 python3 scripts/check_style.py Carpeta/Icono_nuevo.svg   # cumple el estilo

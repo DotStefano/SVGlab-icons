@@ -1,7 +1,8 @@
 # Instrucciones para agentes (Antigravity, etc.) — SVGlab-icons
 
-Este repositorio es una colección de iconos científicos SVG editables. Todo icono
-nuevo o modificado **debe** seguir la guía de estilo: @STYLE.md
+Este repositorio es una colección abierta de iconos científicos SVG editables. Cuando
+crees o edites iconos para Stefano, sigue la guía de estilo recomendada: @STYLE.md
+(es una recomendación para mantener la coherencia, no un requisito para aportar).
 
 ## Reglas que siempre aplican
 
@@ -27,8 +28,9 @@ python3 scripts/check_style.py <archivos nuevos o cambiados>
 python3 scripts/build_catalog.py
 ```
 
-Si `check_style.py` marca un problema, corrígelo en el SVG; no cambies las reglas ni
-la paleta para que pase. Para crear iconos usa el flujo `/nuevo-icono`.
+Si `check_style.py` avisa de algo en un icono que estás creando, corrígelo en el SVG
+en vez de cambiar las reglas o la paleta. `build_catalog.py` sí es obligatorio: sus
+errores (XML inválido, scripts, ids repetidos) impiden publicar. Para crear iconos usa el flujo `/nuevo-icono`.
 
 No edites `index.html` ni las listas del README a mano: los genera `build_catalog.py`.
 Los títulos y etiquetas de búsqueda están en `docs/catalog.json`.

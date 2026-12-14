@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 74" width="160" height="74">
 <g transform="translate(-28.663 -28.105) scale(1.767)" fill="none" stroke-width="0.5">
-  <path d="M 22 48 C 22 14 94 14 94 42" stroke="#2563EB" stroke-width="1.25" stroke-linecap="round"/>
-  <polygon points="94,52 87,38 94,41 101,38" fill="#2563EB"/>
+  <path d="M 22 48 C 22 14 94 14 94 42" stroke="#4166C5" stroke-width="1.25" stroke-linecap="round"/>
+  <polygon points="94,52 87,38 94,41 101,38" fill="#4166C5"/>
 </g>
 </svg>

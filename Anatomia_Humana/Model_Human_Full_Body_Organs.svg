@@ -47,13 +47,13 @@
     </linearGradient>
     <radialGradient id="sv2_471_heartG" cx="38%" cy="32%" r="72%">
       <stop offset="0%" stop-color="#FCA5A5"/>
-      <stop offset="55%" stop-color="#DC2626"/>
-      <stop offset="100%" stop-color="#881337"/>
+      <stop offset="55%" stop-color="#BC3C2F"/>
+      <stop offset="100%" stop-color="#8D2F44"/>
     </radialGradient>
     <radialGradient id="sv2_471_liverG" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#D98A7C"/>
       <stop offset="55%" stop-color="#9E4A3E"/>
-      <stop offset="100%" stop-color="#6E2E26"/>
+      <stop offset="100%" stop-color="#79281F"/>
     </radialGradient>
     <radialGradient id="sv2_471_stomG" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#FDE2C4"/>
@@ -61,14 +61,14 @@
       <stop offset="100%" stop-color="#B86B46"/>
     </radialGradient>
     <radialGradient id="sv2_471_salivG" cx="38%" cy="32%" r="72%">
-      <stop offset="0%" stop-color="#FDE68A"/>
-      <stop offset="60%" stop-color="#F59E0B"/>
+      <stop offset="0%" stop-color="#FDDE89"/>
+      <stop offset="60%" stop-color="#F49D33"/>
       <stop offset="100%" stop-color="#D97706"/>
     </radialGradient>
     <radialGradient id="sv2_471_lymphG" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#DCFCE7"/>
-      <stop offset="55%" stop-color="#4ADE80"/>
-      <stop offset="100%" stop-color="#15803D"/>
+      <stop offset="55%" stop-color="#6CBD94"/>
+      <stop offset="100%" stop-color="#307E54"/>
     </radialGradient>
   </defs>
 <!-- Sculpted bilateral anatomical male silhouette (deltoid, bicep/forearm taper, iliac, quad, calf, 5-fingered hands, articulated feet) -->
@@ -197,10 +197,10 @@
     <path d="M 175 144 C 154 142, 141 164, 144 196 C 146 206, 164 206, 175 198 Z" fill="url(#sv2_471_lungRose)" stroke="#9F4D60" stroke-width="2.6"/>
     <path d="M 185 144 C 206 142, 219 164, 216 196 C 214 206, 196 206, 185 198 Z" fill="url(#sv2_471_lungRose)" stroke="#9F4D60" stroke-width="2.6"/>
     <!-- Heart -->
-    <path d="M 183 166 C 174 160, 168 172, 175 184 C 181 192, 189 196, 194 190 C 200 181, 197 164, 183 166 Z" fill="url(#sv2_471_heartG)" stroke="#881337" stroke-width="2.6"/>
+    <path d="M 183 166 C 174 160, 168 172, 175 184 C 181 192, 189 196, 194 190 C 200 181, 197 164, 183 166 Z" fill="url(#sv2_471_heartG)" stroke="#8D2F44" stroke-width="2.6"/>
     <!-- Liver & Gallbladder -->
-    <path d="M 144 208 C 148 198, 178 200, 190 209 C 178 220, 155 225, 144 219 Z" fill="url(#sv2_471_liverG)" stroke="#6E2E26" stroke-width="2.4"/>
-    <ellipse cx="164" cy="222" rx="4.5" ry="3" fill="#22C55E" stroke="#14532D" stroke-width="1.8"/>
+    <path d="M 144 208 C 148 198, 178 200, 190 209 C 178 220, 155 225, 144 219 Z" fill="url(#sv2_471_liverG)" stroke="#79281F" stroke-width="2.4"/>
+    <ellipse cx="164" cy="222" rx="4.5" ry="3" fill="#5BAC81" stroke="#195A3A" stroke-width="1.8"/>
     <!-- Stomach -->
     <path d="M 186 208 C 206 205, 216 222, 203 233 C 192 241, 176 234, 182 222 Z" fill="url(#sv2_471_stomG)" stroke="#B86B46" stroke-width="2.4"/>
     <!-- Small Intestine (Coiled) -->

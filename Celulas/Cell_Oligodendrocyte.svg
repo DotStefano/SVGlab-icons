@@ -2,15 +2,15 @@
 <g transform="translate(-0.019 -0.019) scale(1.6)" fill="none" stroke-width="0.5">
   <defs>
     <radialGradient id="sv2_116_cg" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#F5F3FF"/><stop offset="55%" stop-color="#EDE9FE"/><stop offset="100%" stop-color="#C4B5FD"/></radialGradient>
-    <radialGradient id="sv2_116_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="55%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#6D28D9"/></radialGradient>
-    <filter id="sv2_116_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
+    <radialGradient id="sv2_116_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="55%" stop-color="#7F63C7"/><stop offset="100%" stop-color="#6549A9"/></radialGradient>
+    
   </defs>
-  <path d="M 48 44 L 22 24 M 52 44 L 78 24 M 48 56 L 22 76 M 52 56 L 78 76" stroke="#4C1D95" stroke-width="1.5" stroke-linecap="round"/>
-  <rect x="8" y="16" width="22" height="12" rx="6" fill="url(#sv2_116_cg)" stroke="#4C1D95" stroke-width="0.9" transform="rotate(-24 19 22)"/>
-  <rect x="70" y="16" width="22" height="12" rx="6" fill="url(#sv2_116_cg)" stroke="#4C1D95" stroke-width="0.9" transform="rotate(24 81 22)"/>
-  <rect x="8" y="72" width="22" height="12" rx="6" fill="url(#sv2_116_cg)" stroke="#4C1D95" stroke-width="0.9" transform="rotate(24 19 78)"/>
-  <rect x="70" y="72" width="22" height="12" rx="6" fill="url(#sv2_116_cg)" stroke="#4C1D95" stroke-width="0.9" transform="rotate(-24 81 78)"/>
-  <circle cx="50" cy="50" r="16" fill="url(#sv2_116_cg)" stroke="#4C1D95" stroke-width="1.1" filter="url(#sv2_116_sh)"/>
-  <circle cx="50" cy="50" r="8" fill="url(#sv2_116_ng)" stroke="#4C1D95" stroke-width="0.75"/>
+  <path d="M 48 44 L 22 24 M 52 44 L 78 24 M 48 56 L 22 76 M 52 56 L 78 76" stroke="#4E338D" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="8" y="16" width="22" height="12" rx="6" fill="url(#sv2_116_cg)" stroke="#4E338D" stroke-width="0.9" transform="rotate(-24 19 22)"/>
+  <rect x="70" y="16" width="22" height="12" rx="6" fill="url(#sv2_116_cg)" stroke="#4E338D" stroke-width="0.9" transform="rotate(24 81 22)"/>
+  <rect x="8" y="72" width="22" height="12" rx="6" fill="url(#sv2_116_cg)" stroke="#4E338D" stroke-width="0.9" transform="rotate(24 19 78)"/>
+  <rect x="70" y="72" width="22" height="12" rx="6" fill="url(#sv2_116_cg)" stroke="#4E338D" stroke-width="0.9" transform="rotate(-24 81 78)"/>
+  <circle cx="50" cy="50" r="16" fill="url(#sv2_116_cg)" stroke="#4E338D" stroke-width="1.1"/>
+  <circle cx="50" cy="50" r="8" fill="url(#sv2_116_ng)" stroke="#4E338D" stroke-width="0.75"/>
 </g>
 </svg>

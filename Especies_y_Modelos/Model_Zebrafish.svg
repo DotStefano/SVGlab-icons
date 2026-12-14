@@ -4,29 +4,29 @@
     <radialGradient id="sv2_492_bodyG" cx="40%" cy="25%" r="75%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#CBD5E1"/></radialGradient>
     <radialGradient id="sv2_492_skinG" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FEF3E2"/><stop offset="55%" stop-color="#F5D0A9"/><stop offset="100%" stop-color="#E5AC7A"/></radialGradient>
     <radialGradient id="sv2_492_brainG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FDF2F8"/><stop offset="55%" stop-color="#F9A8D4"/><stop offset="100%" stop-color="#DB2777"/></radialGradient>
-    <radialGradient id="sv2_492_heartG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></radialGradient>
-    <radialGradient id="sv2_492_lungG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#E11D48"/></radialGradient>
-    <radialGradient id="sv2_492_liverG" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="#FEE2E2"/><stop offset="55%" stop-color="#B91C1C"/><stop offset="100%" stop-color="#7F1D1D"/></radialGradient>
-    <radialGradient id="sv2_492_stomG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#EA580C"/></radialGradient>
-    <radialGradient id="sv2_492_kidG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FCE7F3"/><stop offset="55%" stop-color="#BE123C"/><stop offset="100%" stop-color="#881337"/></radialGradient>
-    <radialGradient id="sv2_492_intG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FBBF24"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
+    <radialGradient id="sv2_492_heartG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#D25E67"/><stop offset="100%" stop-color="#9C3442"/></radialGradient>
+    <radialGradient id="sv2_492_lungG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#C25059"/></radialGradient>
+    <radialGradient id="sv2_492_liverG" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="#FEE2E2"/><stop offset="55%" stop-color="#AB2B22"/><stop offset="100%" stop-color="#7F1D1D"/></radialGradient>
+    <radialGradient id="sv2_492_stomG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#DC7627"/></radialGradient>
+    <radialGradient id="sv2_492_kidG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FCE7F3"/><stop offset="55%" stop-color="#AF404B"/><stop offset="100%" stop-color="#8D2F44"/></radialGradient>
+    <radialGradient id="sv2_492_intG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FFB24A"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
     <radialGradient id="sv2_492_mouseG" cx="38%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#94A3B8"/></radialGradient>
-    <radialGradient id="sv2_492_fishG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="55%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient>
-    <radialGradient id="sv2_492_lymphG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#4ADE80"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
-    <filter id="sv2_492_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.6" stdDeviation="2.2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+    <radialGradient id="sv2_492_fishG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="55%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#3558B5"/></radialGradient>
+    <radialGradient id="sv2_492_lymphG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#6CBD94"/><stop offset="100%" stop-color="#307E54"/></radialGradient>
+    
   </defs>
   <!-- Fins -->
   <path d="M 148 45 L 184 22 Q 174 45 184 68 Z" fill="#DBEAFE" stroke="#1E3A8A" stroke-width="1.8" stroke-linejoin="round"/>
   <path d="M 92 30 Q 108 10 124 26 L 116 34 Z" fill="#DBEAFE" stroke="#1E3A8A" stroke-width="1.6"/>
   <path d="M 108 58 Q 124 78 140 62 L 130 56 Z" fill="#DBEAFE" stroke="#1E3A8A" stroke-width="1.6"/>
   <!-- Torpedo body -->
-  <path d="M 18 46 C 36 28 84 24 126 34 L 154 42 L 154 48 L 126 56 C 84 66 36 62 18 46 Z" fill="url(#sv2_492_fishG)" stroke="#1E3A8A" stroke-width="2" filter="url(#sv2_492_sh)"/>
+  <path d="M 18 46 C 36 28 84 24 126 34 L 154 42 L 154 48 L 126 56 C 84 66 36 62 18 46 Z" fill="url(#sv2_492_fishG)" stroke="#1E3A8A" stroke-width="2"/>
   <!-- Iconic longitudinal stripes -->
   <path d="M 52 38 Q 100 35 148 42" stroke="#1E3A8A" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M 48 45 Q 100 44 150 45" stroke="#FEF08A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 48 45 Q 100 44 150 45" stroke="#FFE28B" stroke-width="2.2" stroke-linecap="round"/>
   <path d="M 52 52 Q 100 53 148 48" stroke="#1E3A8A" stroke-width="2.5" stroke-linecap="round"/>
   <!-- Eye & gill -->
-  <circle cx="34" cy="43" r="5" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.4"/><circle cx="33" cy="43" r="2.6" fill="#0F172A"/>
+  <circle cx="34" cy="43" r="5" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.4"/><circle cx="33" cy="43" r="2.6" fill="#131E30"/>
   <path d="M 48 34 Q 53 46 48 56" stroke="#1E3A8A" stroke-width="1.5"/>
 </g>
 </svg>
