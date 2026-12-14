@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Célula eucariota">
+  <defs>
+    <radialGradient id="cell-cyto" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#F2FAFF" />
+      <stop offset="55%" stop-color="#C6E6FB" />
+      <stop offset="100%" stop-color="#8BC4EC" />
+    </radialGradient>
+    <radialGradient id="cell-nuc" cx="36%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#B09FF5" />
+      <stop offset="55%" stop-color="#7661CE" />
+      <stop offset="100%" stop-color="#4D3A9E" />
+    </radialGradient>
+    <radialGradient id="cell-nucl" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#5B46A8" />
+      <stop offset="100%" stop-color="#31226E" />
+    </radialGradient>
+    <linearGradient id="cell-er" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DDD1FF" />
+      <stop offset="100%" stop-color="#A890EB" />
+    </linearGradient>
+  </defs>
+  <g id="plasma-membrane">
+    <path d="M 80 18 C 115 17, 141 42, 142 78 C 143 113, 117 142, 81 142 C 45 142, 18 117, 18 81 C 18 44, 45 19, 80 18 Z"
+          fill="url(#cell-cyto)" stroke="#3B7BA8" stroke-width="2.4" />
+    <path d="M 33 65 C 37 42, 56 28, 82 26" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.65" />
+  </g>
+  <g id="endoplasmic-reticulum" fill="none" stroke-linecap="round">
+    <path d="M 85 45 C 102 52, 108 70, 99 88 C 94 97, 83 102, 71 102" stroke="#5A459E" stroke-width="6.5" />
+    <path d="M 85 45 C 102 52, 108 70, 99 88 C 94 97, 83 102, 71 102" stroke="url(#cell-er)" stroke-width="3.8" />
+    <path d="M 94 44 C 113 54, 118 75, 108 94 C 102 105, 89 111, 75 111" stroke="#5A459E" stroke-width="6" />
+    <path d="M 94 44 C 113 54, 118 75, 108 94 C 102 105, 89 111, 75 111" stroke="url(#cell-er)" stroke-width="3.4" />
+    <g fill="#453380">
+      <circle cx="101" cy="48" r="1.4" />
+      <circle cx="110" cy="59" r="1.4" />
+      <circle cx="114" cy="72" r="1.4" />
+      <circle cx="111" cy="86" r="1.4" />
+      <circle cx="103" cy="99" r="1.4" />
+      <circle cx="91" cy="108" r="1.4" />
+    </g>
+  </g>
+  <g id="nucleus">
+    <circle cx="69" cy="72" r="24" fill="url(#cell-nuc)" stroke="#3B2B80" stroke-width="2.1" />
+    <circle cx="69" cy="72" r="21" fill="none" stroke="#D9CEFF" stroke-width="1.3" stroke-dasharray="2.5 5.5" opacity="0.65" />
+    <circle cx="64" cy="68" r="8.5" fill="url(#cell-nucl)" stroke="#2A1C5E" stroke-width="1.2" />
+    <circle cx="61" cy="65" r="2.2" fill="#FFFFFF" opacity="0.45" />
+  </g>
+  <g id="golgi" fill="none" stroke-linecap="round">
+    <path d="M 38 103 C 46 111, 56 114, 65 112" stroke="#B64B37" stroke-width="5.2" />
+    <path d="M 38 103 C 46 111, 56 114, 65 112" stroke="#F69E88" stroke-width="2.8" />
+    <path d="M 34 109 C 43 118, 55 122, 66 119" stroke="#B64B37" stroke-width="5" />
+    <path d="M 34 109 C 43 118, 55 122, 66 119" stroke="#F69E88" stroke-width="2.6" />
+    <circle cx="33" cy="97" r="2.8" fill="#F69E88" stroke="#B64B37" stroke-width="1.2" />
+    <circle cx="71" cy="123" r="2.5" fill="#F69E88" stroke="#B64B37" stroke-width="1.2" />
+  </g>
+  <g id="cell-mitochondria">
+    <g transform="translate(120 62) rotate(55)">
+      <rect x="-11" y="-5.5" width="22" height="11" rx="5.5" fill="#E97B4A" stroke="#8C3316" stroke-width="1.4" />
+      <path d="M -7 0 Q -5 -3 -3 0 T 1 0 T 5 0 T 7 0" fill="none" stroke="#FFEAD5" stroke-width="1.3" stroke-linecap="round" />
+    </g>
+    <g transform="translate(105 119) rotate(-32)">
+      <rect x="-10.5" y="-5" width="21" height="10" rx="5" fill="#E97B4A" stroke="#8C3316" stroke-width="1.4" />
+      <path d="M -6.5 0 Q -4.5 -2.8 -2.5 0 T 1.5 0 T 6.5 0" fill="none" stroke="#FFEAD5" stroke-width="1.3" stroke-linecap="round" />
+    </g>
+  </g>
+</svg>

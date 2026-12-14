@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Eosinófilo">
+  <defs>
+    <radialGradient id="eos-cyto" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFF2EC" />
+      <stop offset="58%" stop-color="#FAC7B8" />
+      <stop offset="100%" stop-color="#E08F79" />
+    </radialGradient>
+    <radialGradient id="eos-nuc" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#A68AF2" />
+      <stop offset="55%" stop-color="#6246B8" />
+      <stop offset="100%" stop-color="#37227A" />
+    </radialGradient>
+    <radialGradient id="eos-gran" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFB899" />
+      <stop offset="55%" stop-color="#E55C3E" />
+      <stop offset="100%" stop-color="#A82D18" />
+    </radialGradient>
+  </defs>
+  <g id="eosinophil-body">
+    <circle cx="80" cy="80" r="54" fill="url(#eos-cyto)" stroke="#A34933" stroke-width="2.4" />
+    <path d="M 42 58 C 49 38, 69 30, 92 32" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.55" />
+  </g>
+  <g id="eosinophilic-granules" stroke="#9E3320" stroke-width="1.2">
+    <circle cx="46" cy="56" r="4.4" fill="url(#eos-gran)" />
+    <circle cx="44.8" cy="54.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="58" cy="45" r="4.0" fill="url(#eos-gran)" />
+    <circle cx="56.8" cy="43.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="74" cy="42" r="4.5" fill="url(#eos-gran)" />
+    <circle cx="72.8" cy="40.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="92" cy="44" r="4.2" fill="url(#eos-gran)" />
+    <circle cx="90.8" cy="42.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="108" cy="52" r="4.4" fill="url(#eos-gran)" />
+    <circle cx="106.8" cy="50.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="117" cy="67" r="4.1" fill="url(#eos-gran)" />
+    <circle cx="115.8" cy="65.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="118" cy="84" r="4.6" fill="url(#eos-gran)" />
+    <circle cx="116.8" cy="82.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="112" cy="100" r="4.2" fill="url(#eos-gran)" />
+    <circle cx="110.8" cy="98.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="98" cy="112" r="4.5" fill="url(#eos-gran)" />
+    <circle cx="96.8" cy="110.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="81" cy="116" r="4.3" fill="url(#eos-gran)" />
+    <circle cx="79.8" cy="114.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="63" cy="114" r="4.4" fill="url(#eos-gran)" />
+    <circle cx="61.8" cy="112.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="48" cy="103" r="4.1" fill="url(#eos-gran)" />
+    <circle cx="46.8" cy="101.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="42" cy="86" r="4.5" fill="url(#eos-gran)" />
+    <circle cx="40.8" cy="84.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="41" cy="70" r="4.0" fill="url(#eos-gran)" />
+    <circle cx="39.8" cy="68.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="78" cy="57" r="3.8" fill="url(#eos-gran)" />
+    <circle cx="76.8" cy="55.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="82" cy="101" r="3.9" fill="url(#eos-gran)" />
+    <circle cx="80.8" cy="99.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="66" cy="98" r="3.8" fill="url(#eos-gran)" />
+    <circle cx="64.8" cy="96.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="102" cy="74" r="3.8" fill="url(#eos-gran)" />
+    <circle cx="100.8" cy="72.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="54" cy="88" r="3.6" fill="url(#eos-gran)" />
+    <circle cx="52.8" cy="86.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="96" cy="62" r="3.7" fill="url(#eos-gran)" />
+    <circle cx="94.8" cy="60.8" r="1.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+  </g>
+  <!-- Classic Bilobed Nucleus -->
+  <g id="bilobed-nucleus">
+    <path d="M 66 78 C 74 73, 86 73, 94 78" fill="none" stroke="#3C2582" stroke-width="5.5" stroke-linecap="round" />
+    <ellipse cx="60" cy="79" rx="14.5" ry="18" transform="rotate(-15 60 79)" fill="url(#eos-nuc)" stroke="#2A1963" stroke-width="2" />
+    <ellipse cx="100" cy="79" rx="14.5" ry="18" transform="rotate(15 100 79)" fill="url(#eos-nuc)" stroke="#2A1963" stroke-width="2" />
+    <circle cx="56" cy="73" r="3" fill="#FFFFFF" opacity="0.32" />
+    <circle cx="96" cy="73" r="3" fill="#FFFFFF" opacity="0.32" />
+  </g>
+</svg>

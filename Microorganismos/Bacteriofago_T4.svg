@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Bacteriófago T4">
+  <defs>
+    <linearGradient id="phg-head1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9AC6F7" />
+      <stop offset="100%" stop-color="#4A86C9" />
+    </linearGradient>
+    <linearGradient id="phg-head2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6BA1DF" />
+      <stop offset="100%" stop-color="#2D5E96" />
+    </linearGradient>
+    <linearGradient id="phg-sheath" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#89E0EB" />
+      <stop offset="50%" stop-color="#3BAAC0" />
+      <stop offset="100%" stop-color="#1E7185" />
+    </linearGradient>
+  </defs>
+  <!-- Tail Fibers (6 jointed legs) -->
+  <g id="tail-fibers" fill="none" stroke="#224C7A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left outer -->
+    <polyline points="68,117 42,107 24,136" />
+    <!-- Left mid -->
+    <polyline points="71,119 52,122 44,144" />
+    <!-- Left inner -->
+    <polyline points="75,120 65,131 61,144" />
+    <!-- Right inner -->
+    <polyline points="85,120 95,131 99,144" />
+    <!-- Right mid -->
+    <polyline points="89,119 108,122 116,144" />
+    <!-- Right outer -->
+    <polyline points="92,117 118,107 136,136" />
+  </g>
+  <!-- Contractile Tail Sheath & Collar -->
+  <g id="tail-sheath">
+    <rect x="74" y="68" width="12" height="7" rx="2" fill="#B5D4F5" stroke="#244B78" stroke-width="1.5" />
+    <rect x="72" y="75.0" width="16" height="5.5" rx="2.7" fill="url(#phg-sheath)" stroke="#244B78" stroke-width="1.4" />
+    <rect x="72" y="81.5" width="16" height="5.5" rx="2.7" fill="url(#phg-sheath)" stroke="#244B78" stroke-width="1.4" />
+    <rect x="72" y="88.0" width="16" height="5.5" rx="2.7" fill="url(#phg-sheath)" stroke="#244B78" stroke-width="1.4" />
+    <rect x="72" y="94.5" width="16" height="5.5" rx="2.7" fill="url(#phg-sheath)" stroke="#244B78" stroke-width="1.4" />
+    <rect x="72" y="101.0" width="16" height="5.5" rx="2.7" fill="url(#phg-sheath)" stroke="#244B78" stroke-width="1.4" />
+    <rect x="72" y="107.5" width="16" height="5.5" rx="2.7" fill="url(#phg-sheath)" stroke="#244B78" stroke-width="1.4" />
+  </g>
+  <!-- Baseplate & Tail Pins -->
+  <g id="baseplate">
+    <polygon points="65,114 95,114 91,122 69,122" fill="#5D9BE0" stroke="#1E4673" stroke-width="1.8" stroke-linejoin="round" />
+    <line x1="72" y1="122" x2="72" y2="127" stroke="#1E4673" stroke-width="2" stroke-linecap="round" />
+    <line x1="80" y1="122" x2="80" y2="128" stroke="#1E4673" stroke-width="2" stroke-linecap="round" />
+    <line x1="88" y1="122" x2="88" y2="127" stroke="#1E4673" stroke-width="2" stroke-linecap="round" />
+  </g>
+  <!-- Icosahedral Capsid Head -->
+  <g id="capsid-head" stroke="#1D4470" stroke-width="2" stroke-linejoin="round">
+    <!-- Outer hexagon -->
+    <polygon points="80,14 106,30 106,56 80,71 54,56 54,30" fill="url(#phg-head1)" />
+    <!-- Shaded right/bottom facets for 3D icosahedron feel -->
+    <polygon points="80,14 106,30 80,43" fill="#B5D8FC" opacity="0.55" />
+    <polygon points="106,30 106,56 80,71 80,43" fill="url(#phg-head2)" />
+    <polygon points="54,56 80,71 80,43" fill="#467EC0" opacity="0.45" />
+    <!-- Facet edges -->
+    <line x1="54" y1="30" x2="80" y2="43" stroke="#1D4470" stroke-width="1.4" opacity="0.6" />
+    <line x1="106" y1="30" x2="80" y2="43" stroke="#1D4470" stroke-width="1.4" opacity="0.6" />
+    <line x1="80" y1="14" x2="80" y2="71" stroke="#1D4470" stroke-width="1.4" opacity="0.5" />
+    <!-- Coiled viral DNA visible faintly inside -->
+    <path d="M 68 38 C 74 32, 86 32, 90 40 C 93 47, 74 52, 71 45 C 68 39, 84 42, 86 48" fill="none" stroke="#FFE599" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+  </g>
+</svg>

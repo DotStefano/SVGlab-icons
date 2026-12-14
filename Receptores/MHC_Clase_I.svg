@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="MHC Clase I">
+  <defs>
+    <linearGradient id="br-m1-p" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7D437D" /><stop offset="100%" stop-color="#572657" />
+    </linearGradient>
+  </defs>
+  <!-- Alpha Chain (α1/α2 Peptide Groove + α3 + Transmembrane Stalk) -->
+  <g id="mhc-alpha-chain">
+    <path d="M 55 24 C 55 18, 67 18, 67 24 L 67 36 C 67 44, 73 48, 80 48 C 87 48, 93 44, 93 36 L 93 24 C 93 18, 105 18, 105 24 L 105 56 C 105 64, 98 68, 86 68 L 77 68 L 77 92 C 77 96, 73 99, 68 99 L 68 140 C 68 143, 64 143, 64 140 L 64 99 C 58 99, 55 95, 55 90 Z"
+          fill="url(#br-m1-p)" stroke="#3D173D" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <!-- Beta-2 Microglobulin Domain -->
+  <rect id="beta2-microglobulin" x="81" y="72" width="23" height="27" rx="6" fill="url(#br-m1-p)" stroke="#3D173D" stroke-width="1.4" />
+  <!-- Subtle Highlight Rim -->
+  <line x1="59" y1="26" x2="59" y2="88" stroke="#B882B8" stroke-width="1.6" stroke-linecap="round" opacity="0.35" />
+</svg>

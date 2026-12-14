@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Ganglio linfático">
+  <defs>
+    <radialGradient id="br-ln-g" cx="55%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#EDF5DF" />
+      <stop offset="70%" stop-color="#D4E6BC" />
+      <stop offset="100%" stop-color="#B0CC8E" />
+    </radialGradient>
+  </defs>
+  <!-- Afferent & Efferent Lymphatic Vessels -->
+  <g id="lymph-vessels" fill="#DFECCB" stroke="#759448" stroke-width="1.25" stroke-linejoin="round">
+    <!-- Top afferent -->
+    <path d="M 73 14 C 76 22, 75 30, 77 38 L 83 38 C 82 30, 82 22, 79 14 Z" />
+    <!-- Top-left afferent -->
+    <path d="M 33 43 C 40 48, 47 52, 54 57 L 57 52 C 50 47, 43 44, 36 39 Z" />
+    <!-- Bottom-left afferent -->
+    <path d="M 30 112 C 38 109, 45 106, 52 103 L 50 98 C 43 101, 36 104, 28 107 Z" />
+    <!-- Bottom afferent -->
+    <path d="M 80 124 L 86 122 C 89 130, 91 138, 94 146 L 88 147 C 86 139, 83 132, 80 124 Z" />
+    <!-- Right efferent exiting hilum -->
+    <path d="M 103 78 C 116 78, 129 77, 144 78 L 144 84 C 129 83, 116 84, 103 84 Z" />
+  </g>
+  <!-- Kidney-Shaped Pistachio Lymph Node Capsule -->
+  <g id="lymph-node-body">
+    <path d="M 77 32 C 98 31, 112 46, 111 63 C 110 71, 102 74, 102 81 C 102 88, 111 93, 110 103 C 109 120, 94 131, 76 130 C 55 129, 44 108, 45 81 C 46 54, 57 33, 77 32 Z"
+          fill="url(#br-ln-g)" stroke="#69873E" stroke-width="1.5" />
+    <!-- Characteristic darker green left-underside capsule shading -->
+    <path d="M 65 36 C 51 47, 46 68, 48 92 C 50 113, 62 126, 81 128 C 66 125, 56 111, 54 88 C 52 67, 56 48, 65 36 Z"
+          fill="#789948" opacity="0.55" />
+  </g>
+</svg>

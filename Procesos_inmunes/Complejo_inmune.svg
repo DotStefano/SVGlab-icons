@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Complejo inmune antígeno-anticuerpo">
+  <defs>
+    <radialGradient id="icx-ag" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFC2B0" />
+      <stop offset="55%" stop-color="#E56850" />
+      <stop offset="100%" stop-color="#A6301E" />
+    </radialGradient>
+    <linearGradient id="icx-ab" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#74B9F2" />
+      <stop offset="100%" stop-color="#2B6AB0" />
+    </linearGradient>
+  </defs>
+  <g id="bound-antibodies">
+    <g transform="rotate(-90 80 80)">
+      <!-- Fc stem outward -->
+      <rect x="75.5" y="12" width="4" height="20" rx="2" fill="url(#icx-ab)" stroke="#1B4878" stroke-width="1.3" />
+      <rect x="80.5" y="12" width="4" height="20" rx="2" fill="url(#icx-ab)" stroke="#1B4878" stroke-width="1.3" />
+      <!-- Left Fab gripping antigen -->
+      <g transform="rotate(-34 77.5 32)">
+        <rect x="75.5" y="31" width="4" height="20" rx="2" fill="url(#icx-ab)" stroke="#1B4878" stroke-width="1.3" />
+        <rect x="70" y="34" width="3.8" height="16" rx="1.9" fill="#63C5DA" stroke="#15596B" stroke-width="1.1" />
+      </g>
+      <!-- Right Fab gripping antigen -->
+      <g transform="rotate(34 82.5 32)">
+        <rect x="80.5" y="31" width="4" height="20" rx="2" fill="url(#icx-ab)" stroke="#1B4878" stroke-width="1.3" />
+        <rect x="86.2" y="34" width="3.8" height="16" rx="1.9" fill="#63C5DA" stroke="#15596B" stroke-width="1.1" />
+      </g>
+    </g>
+    <g transform="rotate(30 80 80)">
+      <!-- Fc stem outward -->
+      <rect x="75.5" y="12" width="4" height="20" rx="2" fill="url(#icx-ab)" stroke="#1B4878" stroke-width="1.3" />
+      <rect x="80.5" y="12" width="4" height="20" rx="2" fill="url(#icx-ab)" stroke="#1B4878" stroke-width="1.3" />
+      <!-- Left Fab gripping antigen -->
+      <g transform="rotate(-34 77.5 32)">
+        <rect x="75.5" y="31" width="4" height="20" rx="2" fill="url(#icx-ab)" stroke="#1B4878" stroke-width="1.3" />
+        <rect x="70" y="34" width="3.8" height="16" rx="1.9" fill="#63C5DA" stroke="#15596B" stroke-width="1.1" />
+      </g>
+      <!-- Right Fab gripping antigen -->
+      <g transform="rotate(34 82.5 32)">
+        <rect x="80.5" y="31" width="4" height="20" rx="2" fill="url(#icx-ab)" stroke="#1B4878" stroke-width="1.3" />
+        <rect x="86.2" y="34" width="3.8" height="16" rx="1.9" fill="#63C5DA" stroke="#15596B" stroke-width="1.1" />
+      </g>
+    </g>
+    <g transform="rotate(150 80 80)">
+      <!-- Fc stem outward -->
+      <rect x="75.5" y="12" width="4" height="20" rx="2" fill="url(#icx-ab)" stroke="#1B4878" stroke-width="1.3" />
+      <rect x="80.5" y="12" width="4" height="20" rx="2" fill="url(#icx-ab)" stroke="#1B4878" stroke-width="1.3" />
+      <!-- Left Fab gripping antigen -->
+      <g transform="rotate(-34 77.5 32)">
+        <rect x="75.5" y="31" width="4" height="20" rx="2" fill="url(#icx-ab)" stroke="#1B4878" stroke-width="1.3" />
+        <rect x="70" y="34" width="3.8" height="16" rx="1.9" fill="#63C5DA" stroke="#15596B" stroke-width="1.1" />
+      </g>
+      <!-- Right Fab gripping antigen -->
+      <g transform="rotate(34 82.5 32)">
+        <rect x="80.5" y="31" width="4" height="20" rx="2" fill="url(#icx-ab)" stroke="#1B4878" stroke-width="1.3" />
+        <rect x="86.2" y="34" width="3.8" height="16" rx="1.9" fill="#63C5DA" stroke="#15596B" stroke-width="1.1" />
+      </g>
+    </g>
+  </g>
+  <!-- Central Globular Antigen with Epitope Knobs -->
+  <g id="central-antigen">
+    <circle cx="80" cy="80" r="26" fill="url(#icx-ag)" stroke="#822214" stroke-width="2.3" />
+    <!-- Epitopes matching the 3 antibody Fab sites -->
+    <circle cx="80" cy="54" r="6" fill="#FF9E8A" stroke="#822214" stroke-width="1.6" />
+    <circle cx="102.5" cy="93" r="6" fill="#FF9E8A" stroke="#822214" stroke-width="1.6" />
+    <circle cx="57.5" cy="93" r="6" fill="#FF9E8A" stroke="#822214" stroke-width="1.6" />
+    <path d="M 65 72 C 69 63, 81 60, 91 65" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.45" />
+    <text x="80" y="84" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Ag</text>
+  </g>
+</svg>

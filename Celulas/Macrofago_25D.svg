@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Macrófago">
+  <defs>
+    <radialGradient id="mac-body" cx="40%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#EDE8FF" />
+      <stop offset="55%" stop-color="#BFAEEB" />
+      <stop offset="100%" stop-color="#8A72CF" />
+    </radialGradient>
+    <radialGradient id="mac-nuc" cx="35%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#8A6FD6" />
+      <stop offset="55%" stop-color="#583FA3" />
+      <stop offset="100%" stop-color="#362270" />
+    </radialGradient>
+    <radialGradient id="mac-lyso" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFE499" />
+      <stop offset="60%" stop-color="#F0A83C" />
+      <stop offset="100%" stop-color="#BD7215" />
+    </radialGradient>
+  </defs>
+  <!-- Amoeboid Cell Body with Pseudopods -->
+  <g id="macrophage-body">
+    <path d="M 66 25 C 80 18, 90 34, 104 30 C 122 25, 134 40, 124 56 C 117 67, 144 74, 140 91 C 136 108, 114 102, 112 117 C 110 135, 92 142, 78 130 C 68 121, 52 138, 38 127 C 25 117, 40 99, 28 89 C 14 78, 22 57, 39 58 C 52 59, 49 33, 66 25 Z"
+          fill="url(#mac-body)" stroke="#4C368F" stroke-width="2.4" stroke-linejoin="round" />
+    <path d="M 42 66 C 51 54, 62 39, 76 34" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.45" />
+  </g>
+  <!-- Kidney-shaped Nucleus -->
+  <g id="macrophage-nucleus">
+    <path d="M 67 60 C 83 54, 101 66, 98 85 C 95 103, 76 112, 62 103 C 54 98, 57 88, 64 83 C 70 79, 60 73, 60 67 C 60 63, 63 61, 67 60 Z"
+          fill="url(#mac-nuc)" stroke="#2A195C" stroke-width="2" />
+    <path d="M 73 66 C 83 66, 90 73, 91 82" fill="none" stroke="#D5C7FF" stroke-width="2.4" stroke-linecap="round" opacity="0.4" />
+  </g>
+  <!-- Phagosomes & Lysosomes -->
+  <g id="phagolysosomes">
+    <circle cx="109" cy="54" r="7" fill="url(#mac-lyso)" stroke="#8F530C" stroke-width="1.5" />
+    <circle cx="107" cy="52" r="2" fill="#FFFFFF" opacity="0.55" />
+    <circle cx="118" cy="86" r="5.5" fill="#F28A72" stroke="#993A26" stroke-width="1.4" />
+    <circle cx="51" cy="111" r="6" fill="url(#mac-lyso)" stroke="#8F530C" stroke-width="1.4" />
+    <circle cx="94" cy="117" r="4.8" fill="#6ED6E3" stroke="#1E7385" stroke-width="1.3" />
+    <circle cx="42" cy="77" r="4.2" fill="#F28A72" stroke="#993A26" stroke-width="1.3" />
+    <circle cx="102" cy="100" r="3.2" fill="url(#mac-lyso)" stroke="#8F530C" stroke-width="1.2" />
+  </g>
+</svg>

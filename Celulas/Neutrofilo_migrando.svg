@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Neutrófilo migrando (editable)">
+  <g id="cell-membrane">
+    <path d="M 30 112 C 18 111, 16 96, 19 82 C 24 61, 44 48, 67 51 C 88 54, 101 72, 114 83 C 123 90, 134 91, 140 97 C 145 102, 143 111, 134 112 Z" fill="#EDAAC8" stroke="#A3587D" stroke-width="1.35" stroke-linejoin="round" />
+  </g>
+  <g id="granules" fill="#9C4F75" opacity="0.55">
+    <circle cx="38" cy="65" r="1.5" />
+    <circle cx="56" cy="60" r="1.4" />
+    <circle cx="74" cy="64" r="1.5" />
+    <circle cx="94" cy="76" r="1.4" />
+    <circle cx="112" cy="92" r="1.5" />
+    <circle cx="128" cy="101" r="1.4" />
+    <circle cx="30" cy="86" r="1.4" />
+    <circle cx="104" cy="104" r="1.5" />
+    <circle cx="64" cy="74" r="1.4" />
+  </g>
+  <g id="multilobed-nucleus">
+    <path d="M 32 76 C 32 67, 42 66, 46 74 C 50 82, 49 91, 56 93 C 64 95, 72 93, 76 86 C 80 79, 89 79, 91 87 C 93 96, 84 104, 72 105 C 58 106, 44 104, 37 95 C 32 89, 32 82, 32 76 Z"
+          fill="#C46E97" stroke="#96496E" stroke-width="1.0" stroke-linejoin="round" />
+  </g>
+</svg>

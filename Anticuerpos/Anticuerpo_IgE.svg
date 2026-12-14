@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Anticuerpo IgE">
+  <defs>
+    <linearGradient id="ige-h" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D79FF5" />
+      <stop offset="55%" stop-color="#9A54C9" />
+      <stop offset="100%" stop-color="#662B91" />
+    </linearGradient>
+    <linearGradient id="ige-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFB8C9" />
+      <stop offset="55%" stop-color="#E56B8B" />
+      <stop offset="100%" stop-color="#B03A5C" />
+    </linearGradient>
+  </defs>
+  <!-- Disulfide bridges -->
+  <g stroke="#64748B" stroke-width="2" stroke-linecap="round">
+    <line x1="76" y1="84" x2="84" y2="84" />
+    <line x1="76" y1="108" x2="84" y2="108" />
+  </g>
+  <!-- Taller IgE Fc Region with 3 constant domains (Cε2, Cε3, Cε4) -->
+  <g id="ige-fc" stroke="#471B69" stroke-width="1.7">
+    <!-- Left Cε2, Cε3, Cε4 -->
+    <rect x="67" y="72" width="11" height="22" rx="5.5" fill="url(#ige-h)" />
+    <rect x="67" y="97" width="11" height="22" rx="5.5" fill="url(#ige-h)" />
+    <rect x="67" y="122" width="11" height="22" rx="5.5" fill="url(#ige-h)" />
+    <!-- Right Cε2, Cε3, Cε4 -->
+    <rect x="82" y="72" width="11" height="22" rx="5.5" fill="url(#ige-h)" />
+    <rect x="82" y="97" width="11" height="22" rx="5.5" fill="url(#ige-h)" />
+    <rect x="82" y="122" width="11" height="22" rx="5.5" fill="url(#ige-h)" />
+  </g>
+  <!-- Left Fab -->
+  <g id="ige-fab-left" transform="rotate(-38 72 72)">
+    <g stroke="#471B69" stroke-width="1.7">
+      <rect x="67" y="44" width="11" height="23" rx="5.5" fill="url(#ige-h)" />
+      <rect x="67" y="18" width="11" height="23" rx="5.5" fill="url(#ige-h)" />
+    </g>
+    <g stroke="#7D223D" stroke-width="1.7">
+      <rect x="52" y="44" width="11" height="23" rx="5.5" fill="url(#ige-l)" />
+      <rect x="52" y="18" width="11" height="23" rx="5.5" fill="url(#ige-l)" />
+    </g>
+  </g>
+  <!-- Right Fab -->
+  <g id="ige-fab-right" transform="rotate(38 88 72)">
+    <g stroke="#471B69" stroke-width="1.7">
+      <rect x="82" y="44" width="11" height="23" rx="5.5" fill="url(#ige-h)" />
+      <rect x="82" y="18" width="11" height="23" rx="5.5" fill="url(#ige-h)" />
+    </g>
+    <g stroke="#7D223D" stroke-width="1.7">
+      <rect x="97" y="44" width="11" height="23" rx="5.5" fill="url(#ige-l)" />
+      <rect x="97" y="18" width="11" height="23" rx="5.5" fill="url(#ige-l)" />
+    </g>
+  </g>
+  <!-- Subtle Cε4 highlight badge -->
+  <text x="115" y="137" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#662B91">IgE</text>
+</svg>

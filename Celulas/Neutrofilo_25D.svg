@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Neutrófilo">
+  <defs>
+    <radialGradient id="neu-cyto" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFF5F2" />
+      <stop offset="58%" stop-color="#F5D9DE" />
+      <stop offset="100%" stop-color="#D9A9B8" />
+    </radialGradient>
+    <radialGradient id="neu-nuc" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#9A7CE8" />
+      <stop offset="55%" stop-color="#5E3FA8" />
+      <stop offset="100%" stop-color="#351E6E" />
+    </radialGradient>
+  </defs>
+  <!-- Neutrophil Cytoplasm -->
+  <g id="neutrophil-body">
+    <circle cx="80" cy="80" r="54" fill="url(#neu-cyto)" stroke="#8F5568" stroke-width="2.4" />
+    <path d="M 42 58 C 49 38, 69 30, 92 32" fill="none" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" opacity="0.65" />
+  </g>
+  <!-- Fine Azurophilic & Specific Granules -->
+  <g id="neutrophil-granules" opacity="0.72">
+    <circle cx="52" cy="48" r="2.2" fill="#8C62B8" />
+    <circle cx="109" cy="54" r="2.4" fill="#D47488" />
+    <circle cx="117" cy="86" r="2.2" fill="#8C62B8" />
+    <circle cx="102" cy="112" r="2.4" fill="#D47488" />
+    <circle cx="62" cy="116" r="2.2" fill="#8C62B8" />
+    <circle cx="42" cy="94" r="2.3" fill="#D47488" />
+    <circle cx="40" cy="68" r="2.1" fill="#8C62B8" />
+    <circle cx="82" cy="41" r="2.2" fill="#D47488" />
+    <circle cx="82" cy="119" r="2.1" fill="#8C62B8" />
+  </g>
+  <!-- Multilobed Polymorphonuclear Nucleus (4 lobes + chromatin bridges) -->
+  <g id="multilobed-nucleus">
+    <!-- Thin chromatin strands -->
+    <g fill="none" stroke="#3E257D" stroke-width="4.2" stroke-linecap="round">
+      <path d="M 60 66 C 68 58, 78 58, 84 62" />
+      <path d="M 96 72 C 102 80, 100 90, 93 96" />
+      <path d="M 80 103 C 70 106, 62 100, 58 94" />
+    </g>
+    <!-- 4 Nuclear Lobes -->
+    <g fill="url(#neu-nuc)" stroke="#2A175C" stroke-width="2">
+      <ellipse cx="55" cy="70" rx="13" ry="11" transform="rotate(-25 55 70)" />
+      <ellipse cx="92" cy="61" rx="14" ry="11" transform="rotate(18 92 61)" />
+      <ellipse cx="97" cy="96" rx="13" ry="11.5" transform="rotate(-20 97 96)" />
+      <ellipse cx="62" cy="99" rx="12" ry="10.5" transform="rotate(24 62 99)" />
+    </g>
+    <!-- Specular dots on lobes -->
+    <g fill="#FFFFFF" opacity="0.3">
+      <circle cx="51" cy="67" r="2.5" />
+      <circle cx="88" cy="58" r="2.8" />
+      <circle cx="94" cy="93" r="2.5" />
+      <circle cx="59" cy="96" r="2.3" />
+    </g>
+  </g>
+</svg>

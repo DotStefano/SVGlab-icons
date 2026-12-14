@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Célula CAR-T">
+  <g id="car-receptors">
+    <g transform="rotate(0 80 80)">
+      <!-- Dual transmembrane stalks -->
+      <line x1="75.5" y1="45" x2="75.5" y2="33" stroke="#1E5B7D" stroke-width="2.2" stroke-linecap="round" />
+      <line x1="84.5" y1="45" x2="84.5" y2="33" stroke="#1E5B7D" stroke-width="2.2" stroke-linecap="round" />
+      <!-- Paired scFv VH/VL barrels -->
+      <rect x="70.5" y="13" width="8" height="22" rx="4" fill="#2A749E" stroke="#174763" stroke-width="1.2" />
+      <rect x="81.5" y="13" width="8" height="22" rx="4" fill="#2A749E" stroke="#174763" stroke-width="1.2" />
+      <!-- Linker loop at tip -->
+      <path d="M 74.5 13 C 74.5 8, 85.5 8, 85.5 13" fill="none" stroke="#174763" stroke-width="1.4" />
+      <!-- Tiny sheen lines -->
+      <line x1="73" y1="16" x2="73" y2="31" stroke="#85C7EB" stroke-width="1.2" stroke-linecap="round" opacity="0.6" />
+      <line x1="84" y1="16" x2="84" y2="31" stroke="#85C7EB" stroke-width="1.2" stroke-linecap="round" opacity="0.6" />
+    </g>
+    <g transform="rotate(60 80 80)">
+      <!-- Dual transmembrane stalks -->
+      <line x1="75.5" y1="45" x2="75.5" y2="33" stroke="#1E5B7D" stroke-width="2.2" stroke-linecap="round" />
+      <line x1="84.5" y1="45" x2="84.5" y2="33" stroke="#1E5B7D" stroke-width="2.2" stroke-linecap="round" />
+      <!-- Paired scFv VH/VL barrels -->
+      <rect x="70.5" y="13" width="8" height="22" rx="4" fill="#2A749E" stroke="#174763" stroke-width="1.2" />
+      <rect x="81.5" y="13" width="8" height="22" rx="4" fill="#2A749E" stroke="#174763" stroke-width="1.2" />
+      <!-- Linker loop at tip -->
+      <path d="M 74.5 13 C 74.5 8, 85.5 8, 85.5 13" fill="none" stroke="#174763" stroke-width="1.4" />
+      <!-- Tiny sheen lines -->
+      <line x1="73" y1="16" x2="73" y2="31" stroke="#85C7EB" stroke-width="1.2" stroke-linecap="round" opacity="0.6" />
+      <line x1="84" y1="16" x2="84" y2="31" stroke="#85C7EB" stroke-width="1.2" stroke-linecap="round" opacity="0.6" />
+    </g>
+    <g transform="rotate(120 80 80)">
+      <!-- Dual transmembrane stalks -->
+      <line x1="75.5" y1="45" x2="75.5" y2="33" stroke="#1E5B7D" stroke-width="2.2" stroke-linecap="round" />
+      <line x1="84.5" y1="45" x2="84.5" y2="33" stroke="#1E5B7D" stroke-width="2.2" stroke-linecap="round" />
+      <!-- Paired scFv VH/VL barrels -->
+      <rect x="70.5" y="13" width="8" height="22" rx="4" fill="#2A749E" stroke="#174763" stroke-width="1.2" />
+      <rect x="81.5" y="13" width="8" height="22" rx="4" fill="#2A749E" stroke="#174763" stroke-width="1.2" />
+      <!-- Linker loop at tip -->
+      <path d="M 74.5 13 C 74.5 8, 85.5 8, 85.5 13" fill="none" stroke="#174763" stroke-width="1.4" />
+      <!-- Tiny sheen lines -->
+      <line x1="73" y1="16" x2="73" y2="31" stroke="#85C7EB" stroke-width="1.2" stroke-linecap="round" opacity="0.6" />
+      <line x1="84" y1="16" x2="84" y2="31" stroke="#85C7EB" stroke-width="1.2" stroke-linecap="round" opacity="0.6" />
+    </g>
+    <g transform="rotate(180 80 80)">
+      <!-- Dual transmembrane stalks -->
+      <line x1="75.5" y1="45" x2="75.5" y2="33" stroke="#1E5B7D" stroke-width="2.2" stroke-linecap="round" />
+      <line x1="84.5" y1="45" x2="84.5" y2="33" stroke="#1E5B7D" stroke-width="2.2" stroke-linecap="round" />
+      <!-- Paired scFv VH/VL barrels -->
+      <rect x="70.5" y="13" width="8" height="22" rx="4" fill="#2A749E" stroke="#174763" stroke-width="1.2" />
+      <rect x="81.5" y="13" width="8" height="22" rx="4" fill="#2A749E" stroke="#174763" stroke-width="1.2" />
+      <!-- Linker loop at tip -->
+      <path d="M 74.5 13 C 74.5 8, 85.5 8, 85.5 13" fill="none" stroke="#174763" stroke-width="1.4" />
+      <!-- Tiny sheen lines -->
+      <line x1="73" y1="16" x2="73" y2="31" stroke="#85C7EB" stroke-width="1.2" stroke-linecap="round" opacity="0.6" />
+      <line x1="84" y1="16" x2="84" y2="31" stroke="#85C7EB" stroke-width="1.2" stroke-linecap="round" opacity="0.6" />
+    </g>
+    <g transform="rotate(240 80 80)">
+      <!-- Dual transmembrane stalks -->
+      <line x1="75.5" y1="45" x2="75.5" y2="33" stroke="#1E5B7D" stroke-width="2.2" stroke-linecap="round" />
+      <line x1="84.5" y1="45" x2="84.5" y2="33" stroke="#1E5B7D" stroke-width="2.2" stroke-linecap="round" />
+      <!-- Paired scFv VH/VL barrels -->
+      <rect x="70.5" y="13" width="8" height="22" rx="4" fill="#2A749E" stroke="#174763" stroke-width="1.2" />
+      <rect x="81.5" y="13" width="8" height="22" rx="4" fill="#2A749E" stroke="#174763" stroke-width="1.2" />
+      <!-- Linker loop at tip -->
+      <path d="M 74.5 13 C 74.5 8, 85.5 8, 85.5 13" fill="none" stroke="#174763" stroke-width="1.4" />
+      <!-- Tiny sheen lines -->
+      <line x1="73" y1="16" x2="73" y2="31" stroke="#85C7EB" stroke-width="1.2" stroke-linecap="round" opacity="0.6" />
+      <line x1="84" y1="16" x2="84" y2="31" stroke="#85C7EB" stroke-width="1.2" stroke-linecap="round" opacity="0.6" />
+    </g>
+    <g transform="rotate(300 80 80)">
+      <!-- Dual transmembrane stalks -->
+      <line x1="75.5" y1="45" x2="75.5" y2="33" stroke="#1E5B7D" stroke-width="2.2" stroke-linecap="round" />
+      <line x1="84.5" y1="45" x2="84.5" y2="33" stroke="#1E5B7D" stroke-width="2.2" stroke-linecap="round" />
+      <!-- Paired scFv VH/VL barrels -->
+      <rect x="70.5" y="13" width="8" height="22" rx="4" fill="#2A749E" stroke="#174763" stroke-width="1.2" />
+      <rect x="81.5" y="13" width="8" height="22" rx="4" fill="#2A749E" stroke="#174763" stroke-width="1.2" />
+      <!-- Linker loop at tip -->
+      <path d="M 74.5 13 C 74.5 8, 85.5 8, 85.5 13" fill="none" stroke="#174763" stroke-width="1.4" />
+      <!-- Tiny sheen lines -->
+      <line x1="73" y1="16" x2="73" y2="31" stroke="#85C7EB" stroke-width="1.2" stroke-linecap="round" opacity="0.6" />
+      <line x1="84" y1="16" x2="84" y2="31" stroke="#85C7EB" stroke-width="1.2" stroke-linecap="round" opacity="0.6" />
+    </g>
+  </g>
+  <circle id="cell-membrane" cx="80" cy="80" r="36" fill="#A2CEA9" stroke="#53855D" stroke-width="1.35" />
+  <circle id="nucleus" cx="82" cy="81" r="20" fill="#70AD7E" stroke="#4D855A" stroke-width="1.15" />
+</svg>

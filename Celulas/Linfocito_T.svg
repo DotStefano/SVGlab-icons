@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Linfocito T">
+  <circle id="cell-membrane" cx="80" cy="80" r="49" fill="#A2CEA9" stroke="#53855D" stroke-width="1.35" />
+  <circle id="nucleus" cx="84" cy="82" r="28" fill="#70AD7E" stroke="#4D855A" stroke-width="1.15" />
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Célula dendrítica">
+  <defs>
+    <radialGradient id="br-dc-c" cx="44%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#E6B8E6" /><stop offset="100%" stop-color="#D49AD6" />
+    </radialGradient>
+  </defs>
+  <path id="cell-membrane" d="M 75 53 C 69 40, 58 29, 49 23 C 45 20, 49 16, 55 20 C 64 25, 72 36, 80 46 C 87 34, 94 20, 101 16 C 105 14, 108 19, 103 27 C 97 36, 94 46, 97 54 C 107 50, 119 42, 128 38 C 133 36, 134 42, 127 47 C 118 53, 110 60, 108 69 C 118 72, 132 72, 141 76 C 145 78, 143 84, 135 83 C 124 81, 114 82, 107 89 C 114 98, 126 107, 132 115 C 135 120, 130 124, 123 117 C 115 110, 105 101, 96 102 C 94 113, 96 128, 93 138 C 91 143, 85 142, 85 133 C 84 123, 83 112, 76 106 C 65 114, 52 128, 42 135 C 37 138, 33 133, 39 126 C 46 117, 54 106, 55 97 C 43 100, 27 104, 19 101 C 14 99, 17 94, 25 92 C 36 90, 47 87, 52 79 C 43 72, 29 66, 20 60 C 16 57, 19 52, 27 55 C 37 59, 48 64, 56 62 C 55 54, 53 46, 53 40 C 53 36, 58 36, 62 42 C 66 48, 70 53, 75 53 Z"
+        fill="url(#br-dc-c)" stroke="#A369A6" stroke-width="1.35" stroke-linejoin="round" />
+  <ellipse id="nucleus" cx="81" cy="80" rx="20" ry="16" transform="rotate(-16 81 80)" fill="#B57AB8" stroke="#8C5491" stroke-width="1.15" />
+</svg>

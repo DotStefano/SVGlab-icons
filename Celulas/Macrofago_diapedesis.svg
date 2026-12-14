@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Macrófago en diapédesis (editable)">
+  <g id="cell-membrane">
+    <path d="M 32 119
+             C 24 114, 25 104, 22 97 C 19 89, 24 81, 28 73 C 32 65, 40 62, 48 56
+             C 56 50, 66 53, 76 50 C 88 46, 102 36, 111 24 C 117 16, 128 15, 136 22
+             C 143 29, 141 40, 132 45 C 122 50, 111 54, 104 66 C 99 75, 105 85, 100 94
+             C 96 102, 98 112, 90 119 C 82 126, 75 134, 65 132 C 55 130, 48 135, 40 129
+             C 35 126, 34 122, 32 119 Z"
+          fill="#B6B6E0" stroke="#6B6BA3" stroke-width="1.35" stroke-linejoin="round" />
+  </g>
+  <g id="granules" fill="#7373B0" opacity="0.58">
+    <circle cx="36" cy="96" r="1.6" />
+    <circle cx="45" cy="74" r="1.6" />
+    <circle cx="60" cy="64" r="1.5" />
+    <circle cx="44" cy="116" r="1.6" />
+    <circle cx="68" cy="122" r="1.6" />
+    <circle cx="88" cy="108" r="1.6" />
+    <circle cx="92" cy="82" r="1.5" />
+    <circle cx="124" cy="29" r="1.5" />
+  </g>
+  <g id="nucleus">
+    <circle cx="64" cy="92" r="22" fill="#8C8CC2" stroke="#6B6BA3" stroke-width="1.0" />
+  </g>
+</svg>

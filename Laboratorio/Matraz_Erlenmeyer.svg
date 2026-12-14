@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Matraz Erlenmeyer">
+  <defs>
+    <linearGradient id="erl-glass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7FBFF" />
+      <stop offset="40%" stop-color="#E4F0FA" />
+      <stop offset="100%" stop-color="#C3D8EB" />
+    </linearGradient>
+    <linearGradient id="erl-liq" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7EE2AE" />
+      <stop offset="55%" stop-color="#3DB377" />
+      <stop offset="100%" stop-color="#227A4E" />
+    </linearGradient>
+  </defs>
+  <!-- Flask Glass Silhouette -->
+  <g id="flask-glass">
+    <path d="M 66 26 L 66 56 L 31 124 C 27 132, 33 141, 42 141 L 118 141 C 127 141, 133 132, 129 124 L 94 56 L 94 26 Z"
+          fill="url(#erl-glass)" stroke="#4C6D8A" stroke-width="2.3" stroke-linejoin="round" />
+  </g>
+  <!-- Liquid Broth Inside -->
+  <g id="flask-liquid">
+    <path d="M 48 96 L 112 96 L 126 124 C 129 130, 124 138, 117 138 L 43 138 C 36 138, 31 130, 34 124 Z"
+          fill="url(#erl-liq)" />
+    <!-- Elliptical Liquid Surface / Meniscus -->
+    <ellipse cx="80" cy="96" rx="32" ry="5.5" fill="#A6F2CB" stroke="#298C5A" stroke-width="1.4" />
+    <!-- Bubbles -->
+    <circle cx="67" cy="116" r="4" fill="#C9FAE0" opacity="0.65" />
+    <circle cx="88" cy="123" r="3" fill="#C9FAE0" opacity="0.6" />
+    <circle cx="76" cy="107" r="2.4" fill="#C9FAE0" opacity="0.7" />
+    <circle cx="96" cy="110" r="2" fill="#C9FAE0" opacity="0.6" />
+  </g>
+  <!-- Graduation Marks -->
+  <g id="flask-graduations" stroke="#4C6D8A" stroke-width="1.6" stroke-linecap="round" opacity="0.75">
+    <line x1="87" y1="74" x2="96" y2="74" />
+    <line x1="92" y1="86" x2="102" y2="86" />
+    <line x1="97" y1="100" x2="108" y2="100" />
+    <line x1="103" y1="114" x2="115" y2="114" />
+  </g>
+  <!-- Glossy Glass Reflection -->
+  <path d="M 71 32 L 71 58 L 42 119" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.65" />
+  <!-- Flared Rim Lip -->
+  <g id="flask-rim">
+    <rect x="60" y="21" width="40" height="7" rx="3.5" fill="#E9F3FC" stroke="#4C6D8A" stroke-width="2" />
+    <ellipse cx="80" cy="21.5" rx="14" ry="2" fill="#D0E3F4" stroke="#4C6D8A" stroke-width="1.2" />
+  </g>
+</svg>

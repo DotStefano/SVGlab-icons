@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Bacteria bacilo">
+  <defs>
+    <linearGradient id="bac-wall" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#9BE8BC" />
+      <stop offset="50%" stop-color="#48B87B" />
+      <stop offset="100%" stop-color="#237A4B" />
+    </linearGradient>
+    <linearGradient id="bac-cyto" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E4FAEE" />
+      <stop offset="100%" stop-color="#B0E8C9" />
+    </linearGradient>
+  </defs>
+  <g id="bacterium" transform="rotate(-28 80 80)">
+    <!-- Flagella trailing right -->
+    <g id="flagella" fill="none" stroke="#237A4B" stroke-width="2.4" stroke-linecap="round">
+      <path d="M 110 73 C 122 65, 130 82, 142 73 C 149 68, 154 74, 158 70" />
+      <path d="M 112 81 C 124 89, 132 75, 145 84 C 151 88, 155 82, 159 86" />
+      <path d="M 108 88 C 119 96, 129 88, 139 96 C 145 100, 150 96, 154 99" />
+    </g>
+    <!-- Pili / Fimbriae -->
+    <g id="pili" stroke="#2D8C59" stroke-width="1.6" stroke-linecap="round">
+      <line x1="34" y1="57" x2="29" y2="50" />
+      <line x1="50" y1="54" x2="49" y2="46" />
+      <line x1="68" y1="54" x2="68" y2="46" />
+      <line x1="86" y1="54" x2="87" y2="46" />
+      <line x1="22" y1="70" x2="14" y2="68" />
+      <line x1="21" y1="84" x2="13" y2="86" />
+      <line x1="36" y1="104" x2="32" y2="112" />
+      <line x1="54" y1="106" x2="53" y2="114" />
+      <line x1="74" y1="106" x2="74" y2="114" />
+      <line x1="92" y1="105" x2="94" y2="113" />
+    </g>
+    <!-- Outer Capsule & Cell Wall -->
+    <rect id="cell-wall" x="20" y="54" width="94" height="52" rx="26" fill="url(#bac-wall)" stroke="#185936" stroke-width="2.3" />
+    <!-- Inner Cytoplasm -->
+    <rect id="bacterial-cytoplasm" x="27" y="61" width="80" height="38" rx="19" fill="url(#bac-cyto)" stroke="#298253" stroke-width="1.5" />
+    <!-- Tangled Nucleoid DNA -->
+    <path id="nucleoid-dna"
+      d="M 41 79 C 46 67, 59 68, 56 80 C 53 91, 69 92, 70 79 C 71 67, 86 68, 84 80 C 82 90, 94 87, 92 77 C 90 69, 76 74, 72 82 C 67 90, 51 86, 48 76"
+      fill="none" stroke="#5E4BB8" stroke-width="2.4" stroke-linecap="round" opacity="0.88" />
+    <!-- Plasmid Ring -->
+    <circle id="bacterial-plasmid" cx="96" cy="80" r="5" fill="none" stroke="#D95F43" stroke-width="1.9" />
+    <!-- Ribosomes -->
+    <g id="bacterial-ribosomes" fill="#287A4E" opacity="0.65">
+      <circle cx="37" cy="72" r="1.6" />
+      <circle cx="43" cy="89" r="1.6" />
+      <circle cx="62" cy="69" r="1.5" />
+      <circle cx="80" cy="91" r="1.6" />
+      <circle cx="94" cy="69" r="1.5" />
+    </g>
+    <!-- Specular Sheen -->
+    <path d="M 38 58 L 94 58" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.45" />
+  </g>
+</svg>

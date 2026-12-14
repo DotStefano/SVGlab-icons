@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Membrana fosfolipídica con canal">
+  <defs>
+    <radialGradient id="mem-head" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFE599" />
+      <stop offset="55%" stop-color="#F2B441" />
+      <stop offset="100%" stop-color="#C98018" />
+    </radialGradient>
+    <linearGradient id="mem-chan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#70DAE8" />
+      <stop offset="55%" stop-color="#32A2B8" />
+      <stop offset="100%" stop-color="#1E6F84" />
+    </linearGradient>
+    <linearGradient id="mem-lumen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#175263" />
+      <stop offset="50%" stop-color="#9BEAF5" />
+      <stop offset="100%" stop-color="#175263" />
+    </linearGradient>
+  </defs>
+  <rect id="hydrophobic-core" x="14" y="59" width="132" height="42" rx="6" fill="#FFF7E0" opacity="0.7" />
+  <g id="hydrophobic-tails" fill="none" stroke="#C98A2C" stroke-width="1.8" stroke-linecap="round">
+    <path d="M 15.8 62 Q 13.8 70 16.2 77" />
+    <path d="M 20.2 62 Q 18.2 70 20.4 77" />
+    <path d="M 15.8 98 Q 13.8 90 16.2 83" />
+    <path d="M 20.2 98 Q 18.2 90 20.4 83" />
+    <path d="M 25.8 62 Q 23.8 70 26.2 77" />
+    <path d="M 30.2 62 Q 28.2 70 30.4 77" />
+    <path d="M 25.8 98 Q 23.8 90 26.2 83" />
+    <path d="M 30.2 98 Q 28.2 90 30.4 83" />
+    <path d="M 35.8 62 Q 33.8 70 36.2 77" />
+    <path d="M 40.2 62 Q 38.2 70 40.4 77" />
+    <path d="M 35.8 98 Q 33.8 90 36.2 83" />
+    <path d="M 40.2 98 Q 38.2 90 40.4 83" />
+    <path d="M 45.8 62 Q 43.8 70 46.2 77" />
+    <path d="M 50.2 62 Q 48.2 70 50.4 77" />
+    <path d="M 45.8 98 Q 43.8 90 46.2 83" />
+    <path d="M 50.2 98 Q 48.2 90 50.4 83" />
+    <path d="M 55.8 62 Q 53.8 70 56.2 77" />
+    <path d="M 60.2 62 Q 58.2 70 60.4 77" />
+    <path d="M 55.8 98 Q 53.8 90 56.2 83" />
+    <path d="M 60.2 98 Q 58.2 90 60.4 83" />
+    <path d="M 99.8 62 Q 97.8 70 100.2 77" />
+    <path d="M 104.2 62 Q 102.2 70 104.4 77" />
+    <path d="M 99.8 98 Q 97.8 90 100.2 83" />
+    <path d="M 104.2 98 Q 102.2 90 104.4 83" />
+    <path d="M 109.8 62 Q 107.8 70 110.2 77" />
+    <path d="M 114.2 62 Q 112.2 70 114.4 77" />
+    <path d="M 109.8 98 Q 107.8 90 110.2 83" />
+    <path d="M 114.2 98 Q 112.2 90 114.4 83" />
+    <path d="M 119.8 62 Q 117.8 70 120.2 77" />
+    <path d="M 124.2 62 Q 122.2 70 124.4 77" />
+    <path d="M 119.8 98 Q 117.8 90 120.2 83" />
+    <path d="M 124.2 98 Q 122.2 90 124.4 83" />
+    <path d="M 129.8 62 Q 127.8 70 130.2 77" />
+    <path d="M 134.2 62 Q 132.2 70 134.4 77" />
+    <path d="M 129.8 98 Q 127.8 90 130.2 83" />
+    <path d="M 134.2 98 Q 132.2 90 134.4 83" />
+    <path d="M 139.8 62 Q 137.8 70 140.2 77" />
+    <path d="M 144.2 62 Q 142.2 70 144.4 77" />
+    <path d="M 139.8 98 Q 137.8 90 140.2 83" />
+    <path d="M 144.2 98 Q 142.2 90 144.4 83" />
+  </g>
+  <g id="hydrophilic-heads" stroke="#9A5B13" stroke-width="1.4">
+    <circle cx="18" cy="57" r="4.8" fill="url(#mem-head)" />
+    <circle cx="16.6" cy="55.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="18" cy="103" r="4.8" fill="url(#mem-head)" />
+    <circle cx="16.6" cy="101.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="28" cy="57" r="4.8" fill="url(#mem-head)" />
+    <circle cx="26.6" cy="55.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="28" cy="103" r="4.8" fill="url(#mem-head)" />
+    <circle cx="26.6" cy="101.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="38" cy="57" r="4.8" fill="url(#mem-head)" />
+    <circle cx="36.6" cy="55.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="38" cy="103" r="4.8" fill="url(#mem-head)" />
+    <circle cx="36.6" cy="101.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="48" cy="57" r="4.8" fill="url(#mem-head)" />
+    <circle cx="46.6" cy="55.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="48" cy="103" r="4.8" fill="url(#mem-head)" />
+    <circle cx="46.6" cy="101.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="58" cy="57" r="4.8" fill="url(#mem-head)" />
+    <circle cx="56.6" cy="55.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="58" cy="103" r="4.8" fill="url(#mem-head)" />
+    <circle cx="56.6" cy="101.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="102" cy="57" r="4.8" fill="url(#mem-head)" />
+    <circle cx="100.6" cy="55.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="102" cy="103" r="4.8" fill="url(#mem-head)" />
+    <circle cx="100.6" cy="101.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="112" cy="57" r="4.8" fill="url(#mem-head)" />
+    <circle cx="110.6" cy="55.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="112" cy="103" r="4.8" fill="url(#mem-head)" />
+    <circle cx="110.6" cy="101.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="122" cy="57" r="4.8" fill="url(#mem-head)" />
+    <circle cx="120.6" cy="55.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="122" cy="103" r="4.8" fill="url(#mem-head)" />
+    <circle cx="120.6" cy="101.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="132" cy="57" r="4.8" fill="url(#mem-head)" />
+    <circle cx="130.6" cy="55.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="132" cy="103" r="4.8" fill="url(#mem-head)" />
+    <circle cx="130.6" cy="101.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="142" cy="57" r="4.8" fill="url(#mem-head)" />
+    <circle cx="140.6" cy="55.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+    <circle cx="142" cy="103" r="4.8" fill="url(#mem-head)" />
+    <circle cx="140.6" cy="101.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
+  </g>
+  <g id="transmembrane-channel">
+    <!-- Channel inner lumen -->
+    <rect x="75" y="42" width="10" height="76" rx="4" fill="url(#mem-lumen)" opacity="0.85" />
+    <!-- Left subunit -->
+    <path d="M 65 44 C 65 37, 77 37, 77 44 L 77 116 C 77 123, 65 123, 65 116 C 63 96, 63 64, 65 44 Z"
+          fill="url(#mem-chan)" stroke="#155163" stroke-width="2" />
+    <path d="M 68 47 L 68 112" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.45" />
+    <!-- Right subunit -->
+    <path d="M 83 44 C 83 37, 95 37, 95 44 C 97 64, 97 96, 95 116 C 95 123, 83 123, 83 116 Z"
+          fill="url(#mem-chan)" stroke="#155163" stroke-width="2" />
+    <path d="M 86 47 L 86 112" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.35" />
+    <!-- Transported ions -->
+    <circle cx="80" cy="28" r="3.6" fill="#7C63D9" stroke="#3F2D8C" stroke-width="1.2" />
+    <circle cx="80" cy="80" r="3.2" fill="#7C63D9" stroke="#3F2D8C" stroke-width="1.2" />
+    <circle cx="80" cy="133" r="3.6" fill="#7C63D9" stroke="#3F2D8C" stroke-width="1.2" />
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Célula Natural Killer (NK)">
+  <defs>
+    <radialGradient id="nk-cyto" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#E3FAF2" />
+      <stop offset="55%" stop-color="#7EE0BC" />
+      <stop offset="100%" stop-color="#2FA37A" />
+    </radialGradient>
+    <radialGradient id="nk-nuc" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#8A9AF0" />
+      <stop offset="55%" stop-color="#4B5EC2" />
+      <stop offset="100%" stop-color="#293680" />
+    </radialGradient>
+    <radialGradient id="nk-gran" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFC2A8" />
+      <stop offset="55%" stop-color="#E86B4F" />
+      <stop offset="100%" stop-color="#A8321D" />
+    </radialGradient>
+  </defs>
+  <!-- Activating & Inhibitory NK Receptors -->
+  <g id="nk-receptors" stroke-width="2.4" stroke-linecap="round">
+    <line x1="124" y1="68" x2="137" y2="63" stroke="#1B664B" />
+    <circle cx="140" cy="62" r="3.8" fill="#F29B79" stroke="#8F341D" stroke-width="1.4" />
+    <line x1="125" y1="84" x2="139" y2="85" stroke="#1B664B" />
+    <rect x="138" y="81" width="7" height="8" rx="2" fill="#6BB0EE" stroke="#1E4B7A" stroke-width="1.4" />
+    <line x1="121" y1="100" x2="134" y2="106" stroke="#1B664B" />
+    <circle cx="137" cy="108" r="3.8" fill="#F29B79" stroke="#8F341D" stroke-width="1.4" />
+    <line x1="36" y1="68" x2="23" y2="63" stroke="#1B664B" />
+    <rect x="16" y="58" width="7" height="8" rx="2" fill="#6BB0EE" stroke="#1E4B7A" stroke-width="1.4" />
+  </g>
+  <!-- NK Cell Body -->
+  <g id="nk-body">
+    <circle cx="80" cy="80" r="46" fill="url(#nk-cyto)" stroke="#1B6B4F" stroke-width="2.4" />
+    <path d="M 48 62 C 54 45, 70 38, 88 40" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.58" />
+  </g>
+  <!-- Kidney-shaped Nucleus -->
+  <g id="nk-nucleus">
+    <path d="M 55 56 C 72 48, 89 58, 87 79 C 85 99, 69 109, 53 103 C 42 98, 39 84, 42 71 C 44 63, 49 58, 55 56 Z"
+          fill="url(#nk-nuc)" stroke="#1E2966" stroke-width="2" />
+    <path d="M 52 67 C 60 60, 72 60, 78 67" fill="none" stroke="#CBD4FF" stroke-width="2.4" stroke-linecap="round" opacity="0.4" />
+  </g>
+  <!-- Cytotoxic Perforin & Granzyme Granules -->
+  <g id="cytotoxic-granules" stroke="#8F2E1A" stroke-width="1.3">
+    <circle cx="101" cy="64" r="5.2" fill="url(#nk-gran)" />
+    <circle cx="111" cy="76" r="5.6" fill="url(#nk-gran)" />
+    <circle cx="98" cy="82" r="4.8" fill="url(#nk-gran)" />
+    <circle cx="108" cy="94" r="5.2" fill="url(#nk-gran)" />
+    <circle cx="94" cy="99" r="4.6" fill="url(#nk-gran)" />
+    <circle cx="84" cy="109" r="4.2" fill="url(#nk-gran)" />
+  </g>
+</svg>

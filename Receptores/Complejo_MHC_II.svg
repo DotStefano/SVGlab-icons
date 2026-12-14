@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Complejo MHC Clase II">
+  <defs>
+    <linearGradient id="mhc2-a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#75B8F2" />
+      <stop offset="55%" stop-color="#3A7FC4" />
+      <stop offset="100%" stop-color="#20528A" />
+    </linearGradient>
+    <linearGradient id="mhc2-b" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#74E0EB" />
+      <stop offset="55%" stop-color="#2EA4BA" />
+      <stop offset="100%" stop-color="#196A7A" />
+    </linearGradient>
+    <linearGradient id="mhc2-pep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFB28A" />
+      <stop offset="100%" stop-color="#DF603B" />
+    </linearGradient>
+  </defs>
+  <!-- Cell Membrane Strip -->
+  <rect id="mhc2-membrane" x="14" y="114" width="132" height="24" rx="6" fill="#FFF3D6" stroke="#E0B253" stroke-width="1.6" />
+  <!-- Dual Transmembrane Stalks -->
+  <rect x="59" y="100" width="11" height="44" rx="5.5" fill="url(#mhc2-a)" stroke="#194270" stroke-width="1.8" />
+  <rect x="90" y="100" width="11" height="44" rx="5.5" fill="url(#mhc2-b)" stroke="#13505E" stroke-width="1.8" />
+  <!-- Alpha-2 & Beta-2 Domains -->
+  <ellipse cx="64" cy="87" rx="16" ry="20" fill="url(#mhc2-a)" stroke="#194270" stroke-width="2" />
+  <text x="64" y="91" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">α2</text>
+  <ellipse cx="96" cy="87" rx="16" ry="20" fill="url(#mhc2-b)" stroke="#13505E" stroke-width="2" />
+  <text x="96" y="91" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">β2</text>
+  <!-- Open-ended Peptide-Binding Groove (Alpha-1 & Beta-1) -->
+  <path d="M 45 43 C 45 34, 57 34, 62 44 C 66 51, 74 53, 80 53 L 80 71 C 60 71, 45 62, 45 43 Z" fill="url(#mhc2-a)" stroke="#194270" stroke-width="2" stroke-linejoin="round" />
+  <path d="M 115 43 C 115 34, 103 34, 98 44 C 94 51, 86 53, 80 53 L 80 71 C 100 71, 115 62, 115 43 Z" fill="url(#mhc2-b)" stroke="#13505E" stroke-width="2" stroke-linejoin="round" />
+  <text x="63" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#E3F2FF">α1</text>
+  <text x="97" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#E3F9FC">β1</text>
+  <!-- Longer Protruding Antigenic Peptide (13-25 aa) -->
+  <g id="long-peptide">
+    <rect x="34" y="34" width="92" height="13" rx="6.5" fill="url(#mhc2-pep)" stroke="#8F3316" stroke-width="1.8" />
+    <line x1="42" y1="38" x2="118" y2="38" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.45" />
+  </g>
+</svg>

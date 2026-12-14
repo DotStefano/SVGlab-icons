@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Célula Natural Killer (NK)">
+  <circle id="cell-membrane" cx="80" cy="80" r="49" fill="#B6B6E0" stroke="#6E6EA8" stroke-width="1.35" />
+  <g fill="#7B7BB8" opacity="0.72">
+    <circle cx="54" cy="55" r="2.4" />
+    <circle cx="66" cy="47" r="2.1" />
+    <circle cx="79" cy="44" r="2.4" />
+    <circle cx="93" cy="47" r="2.2" />
+    <circle cx="106" cy="55" r="2.3" />
+    <circle cx="61" cy="62" r="2.1" />
+    <circle cx="74" cy="57" r="2.2" />
+    <circle cx="88" cy="58" r="2.1" />
+    <circle cx="101" cy="64" r="2.2" />
+    <circle cx="46" cy="68" r="2.0" />
+    <circle cx="114" cy="68" r="2.1" />
+  </g>
+  <ellipse id="nucleus" cx="82" cy="91" rx="31" ry="24" transform="rotate(-14 82 91)" fill="#948EC7" stroke="#6B65A3" stroke-width="1.15" />
+</svg>

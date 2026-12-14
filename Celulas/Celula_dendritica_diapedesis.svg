@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Célula dendrítica en diapédesis (editable)">
+  <g id="cell-membrane">
+    <path d="M 65 65
+             C 56 54, 42 42, 31 36 C 27 34, 30 29, 36 33 C 47 39, 60 50, 72 58
+             C 91 54, 114 38, 134 22 C 139 18, 144 15, 147 18 C 150 21, 146 26, 140 30
+             C 121 44, 104 60, 96 76
+             C 107 79, 122 79, 132 82 C 137 84, 136 89, 128 89 C 117 88, 106 88, 97 94
+             C 104 103, 116 113, 122 122 C 125 127, 120 130, 114 124 C 106 116, 96 107, 86 106
+             C 82 117, 79 131, 74 140 C 71 145, 66 142, 68 134 C 70 124, 71 114, 66 108
+             C 54 114, 40 124, 29 128 C 24 130, 22 125, 29 120 C 39 113, 48 104, 51 96
+             C 39 95, 23 95, 15 91 C 11 88, 14 83, 22 84 C 33 85, 44 85, 51 79
+             C 42 73, 29 66, 22 60 C 18 57, 22 53, 29 56 C 39 61, 51 67, 65 65 Z"
+          fill="#B6B6E0" stroke="#6B6BA3" stroke-width="1.35" stroke-linejoin="round" />
+  </g>
+  <g id="nucleus">
+    <ellipse cx="73" cy="88" rx="17" ry="15" transform="rotate(-18 73 88)" fill="#8C8CC2" stroke="#6B6BA3" stroke-width="1.0" />
+  </g>
+</svg>

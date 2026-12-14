@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Complejo de ataque a la membrana (MAC C5b-9)">
+  <defs>
+    <linearGradient id="macp-c9" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFE094" />
+      <stop offset="50%" stop-color="#F0A53A" />
+      <stop offset="100%" stop-color="#BA6B14" />
+    </linearGradient>
+    <linearGradient id="macp-c5b" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B8A4F7" />
+      <stop offset="100%" stop-color="#6149B8" />
+    </linearGradient>
+  </defs>
+  <!-- Target Pathogen Lipid Membrane -->
+  <rect id="target-membrane" x="12" y="82" width="136" height="28" rx="6" fill="#D5EEF7" stroke="#4D8AA3" stroke-width="1.8" />
+  <!-- C5b-8 Asymmetric Stalk on Left -->
+  <g id="c5b-8-stalk">
+    <path d="M 33 34 C 33 24, 52 24, 52 34 L 54 114 C 54 122, 36 122, 36 114 Z" fill="url(#macp-c5b)" stroke="#38257A" stroke-width="2" />
+    <ellipse cx="42" cy="28" rx="11" ry="8" fill="#D4C7FF" stroke="#38257A" stroke-width="1.8" />
+  </g>
+  <!-- Dark Pore Channel Opening (top ellipse) -->
+  <ellipse cx="80" cy="44" rx="34" ry="11" fill="#6E3A09" stroke="#8C4810" stroke-width="2" />
+  <g id="c9-pore-staves" stroke="#8C4810" stroke-width="1.6">
+    <rect x="46" y="44.2" width="10" height="72" rx="5" fill="url(#macp-c9)" />
+    <line x1="49" y1="50.2" x2="49" y2="108.2" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.4" />
+    <rect x="55" y="42.8" width="10" height="72" rx="5" fill="url(#macp-c9)" />
+    <line x1="58" y1="48.8" x2="58" y2="106.8" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.4" />
+    <rect x="65" y="41.4" width="10" height="72" rx="5" fill="url(#macp-c9)" />
+    <line x1="68" y1="47.4" x2="68" y2="105.4" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.4" />
+    <rect x="75" y="40.0" width="10" height="72" rx="5" fill="url(#macp-c9)" />
+    <line x1="78" y1="46.0" x2="78" y2="104.0" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.4" />
+    <rect x="85" y="41.4" width="10" height="72" rx="5" fill="url(#macp-c9)" />
+    <line x1="88" y1="47.4" x2="88" y2="105.4" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.4" />
+    <rect x="95" y="42.8" width="10" height="72" rx="5" fill="url(#macp-c9)" />
+    <line x1="98" y1="48.8" x2="98" y2="106.8" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.4" />
+    <rect x="104" y="44.2" width="10" height="72" rx="5" fill="url(#macp-c9)" />
+    <line x1="107" y1="50.2" x2="107" y2="108.2" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.4" />
+  </g>
+  <!-- Top Ring Highlight & Ion/Water Flux Arrows -->
+  <ellipse cx="80" cy="43" rx="28" ry="7.5" fill="#4A2505" opacity="0.7" />
+  <g id="lysis-flux" fill="none" stroke="#2FA6BC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="80" y1="16" x2="80" y2="41" />
+    <polyline points="75,36 80,42 85,36" />
+    <line x1="80" y1="116" x2="80" y2="142" />
+    <polyline points="75,137 80,143 85,137" />
+  </g>
+</svg>

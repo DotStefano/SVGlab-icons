@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Interacción checkpoint PD-1 / PD-L1">
+  <defs>
+    <linearGradient id="pd1-rec" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87C3F5" />
+      <stop offset="55%" stop-color="#3E82C6" />
+      <stop offset="100%" stop-color="#22558C" />
+    </linearGradient>
+    <linearGradient id="pd1-lig" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFB69E" />
+      <stop offset="55%" stop-color="#E56850" />
+      <stop offset="100%" stop-color="#AD3421" />
+    </linearGradient>
+  </defs>
+  <!-- Top Tumor Cell Membrane -->
+  <path id="tumor-membrane" d="M 14 26 Q 80 38 146 26 L 146 14 L 14 14 Z" fill="#F7D4DE" stroke="#B05B75" stroke-width="2" />
+  <text x="80" y="25" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#8C3650">Célula tumoral</text>
+  <!-- Bottom T-Cell Membrane -->
+  <path id="tcell-membrane" d="M 14 134 Q 80 122 146 134 L 146 146 L 14 146 Z" fill="#C9F0F7" stroke="#287F94" stroke-width="2" />
+  <text x="80" y="142" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#185C6E">Linfocito T</text>
+  <!-- PD-L1 Ligand (top) -->
+  <g id="pdl1-ligand">
+    <rect x="75" y="30" width="10" height="22" rx="4" fill="url(#pd1-lig)" stroke="#8A2616" stroke-width="1.7" />
+    <path d="M 62 50 C 62 43, 98 43, 98 50 L 98 72 C 98 79, 89 82, 80 82 C 71 82, 62 79, 62 72 Z"
+          fill="url(#pd1-lig)" stroke="#8A2616" stroke-width="2" />
+    <text x="80" y="66" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">PD-L1</text>
+  </g>
+  <!-- PD-1 Receptor (bottom, interlocking cup) -->
+  <g id="pd1-receptor">
+    <rect x="75" y="108" width="10" height="22" rx="4" fill="url(#pd1-rec)" stroke="#194473" stroke-width="1.7" />
+    <path d="M 59 80 C 59 75, 67 75, 68 81 C 70 86, 90 86, 92 81 C 93 75, 101 75, 101 80 L 99 104 C 98 111, 90 114, 80 114 C 70 114, 62 111, 61 104 Z"
+          fill="url(#pd1-rec)" stroke="#194473" stroke-width="2" stroke-linejoin="round" />
+    <text x="80" y="102" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">PD-1</text>
+  </g>
+  <!-- Inhibitory Signal Indicator -->
+  <g id="inhibitory-signal" stroke="#D9483B" stroke-width="2.4" stroke-linecap="round">
+    <line x1="122" y1="74" x2="122" y2="100" />
+    <line x1="114" y1="100" x2="130" y2="100" />
+  </g>
+</svg>

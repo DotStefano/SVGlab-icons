@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Receptor transmembrana GPCR">
+  <defs>
+    <linearGradient id="gpcr-h1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7EE0EC" />
+      <stop offset="50%" stop-color="#35A9BF" />
+      <stop offset="100%" stop-color="#1E7387" />
+    </linearGradient>
+    <linearGradient id="gpcr-h2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6BB0EE" />
+      <stop offset="50%" stop-color="#3B7EC2" />
+      <stop offset="100%" stop-color="#22558C" />
+    </linearGradient>
+    <radialGradient id="gpcr-lig" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFBE9E" />
+      <stop offset="55%" stop-color="#EC7056" />
+      <stop offset="100%" stop-color="#B83B28" />
+    </radialGradient>
+  </defs>
+  <!-- Subtle Membrane Band -->
+  <g id="membrane-band">
+    <rect x="12" y="58" width="136" height="46" rx="8" fill="#FFF3D6" stroke="#E5B85C" stroke-width="1.6" />
+    <line x1="14" y1="64" x2="146" y2="64" stroke="#E5B85C" stroke-width="1" stroke-dasharray="4 4" opacity="0.7" />
+    <line x1="14" y1="98" x2="146" y2="98" stroke="#E5B85C" stroke-width="1" stroke-dasharray="4 4" opacity="0.7" />
+  </g>
+  <!-- Extracellular & Intracellular Loops -->
+  <g id="gpcr-loops" fill="none" stroke="#1C5369" stroke-width="4.2" stroke-linecap="round">
+    <!-- N-terminus tail -->
+    <path d="M 33 50 C 31 35, 22 30, 18 38" />
+    <!-- Top loops -->
+    <path d="M 48 48 C 48 35, 64 35, 64 48" />
+    <path d="M 80 48 C 80 34, 96 34, 96 48" />
+    <path d="M 112 48 C 112 36, 127 36, 127 48" />
+    <!-- Bottom loops -->
+    <path d="M 33 114 C 33 128, 48 128, 48 114" />
+    <path d="M 64 114 C 64 134, 80 134, 80 114" />
+    <path d="M 96 114 C 96 128, 112 128, 112 114" />
+    <!-- C-terminus tail -->
+    <path d="M 127 114 C 127 128, 138 132, 144 125" />
+  </g>
+  <!-- 7 Transmembrane Alpha-Helices -->
+  <g id="tm-helices" stroke="#17495E" stroke-width="1.7">
+    <rect x="27" y="48" width="12" height="66" rx="6" fill="url(#gpcr-h2)" />
+    <rect x="42" y="46" width="12" height="68" rx="6" fill="url(#gpcr-h1)" />
+    <rect x="58" y="48" width="12" height="66" rx="6" fill="url(#gpcr-h2)" />
+    <rect x="74" y="46" width="12" height="68" rx="6" fill="url(#gpcr-h1)" />
+    <rect x="90" y="48" width="12" height="66" rx="6" fill="url(#gpcr-h2)" />
+    <rect x="106" y="46" width="12" height="68" rx="6" fill="url(#gpcr-h1)" />
+    <rect x="121" y="48" width="12" height="66" rx="6" fill="url(#gpcr-h2)" />
+    <!-- Gloss lines -->
+    <g stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.4">
+      <line x1="30.5" y1="53" x2="30.5" y2="108" />
+      <line x1="45.5" y1="51" x2="45.5" y2="108" />
+      <line x1="61.5" y1="53" x2="61.5" y2="108" />
+      <line x1="77.5" y1="51" x2="77.5" y2="108" />
+      <line x1="93.5" y1="53" x2="93.5" y2="108" />
+      <line x1="109.5" y1="51" x2="109.5" y2="108" />
+      <line x1="124.5" y1="53" x2="124.5" y2="108" />
+    </g>
+  </g>
+  <!-- Bound Ligand -->
+  <g id="bound-ligand">
+    <circle cx="80" cy="30" r="10.5" fill="url(#gpcr-lig)" stroke="#8A291C" stroke-width="1.9" />
+    <circle cx="76.5" cy="26.5" r="3" fill="#FFFFFF" opacity="0.5" />
+  </g>
+</svg>

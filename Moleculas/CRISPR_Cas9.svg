@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Complejo CRISPR-Cas9">
+  <defs>
+    <radialGradient id="cas-lobe1" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#D7CBFF" />
+      <stop offset="55%" stop-color="#9A83E8" />
+      <stop offset="100%" stop-color="#654DBA" />
+    </radialGradient>
+    <linearGradient id="cas-dna" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#62ACEB" />
+      <stop offset="100%" stop-color="#2D6EB0" />
+    </linearGradient>
+    <linearGradient id="cas-grna" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFB38A" />
+      <stop offset="100%" stop-color="#DF6838" />
+    </linearGradient>
+  </defs>
+  <!-- Bilobed Cas9 protein body -->
+  <g id="cas9-protein">
+    <path d="M 38 72 C 33 44, 58 24, 86 28 C 112 31, 132 50, 129 76 C 127 94, 134 114, 118 128 C 98 144, 62 142, 44 126 C 28 111, 41 90, 38 72 Z"
+          fill="url(#cas-lobe1)" stroke="#483294" stroke-width="2.4" opacity="0.92" />
+    <!-- Glossy 2.5D sheen on Cas9 -->
+    <path d="M 48 56 C 54 40, 74 34, 96 36" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.45" />
+    <!-- Inner catalytic pocket shadow -->
+    <ellipse cx="82" cy="84" rx="34" ry="22" fill="#523C9E" opacity="0.22" />
+  </g>
+  <!-- Target dsDNA unwinding inside Cas9 -->
+  <g id="target-dna" fill="none" stroke-linecap="round">
+    <!-- Top DNA strand (displaced non-target strand) -->
+    <path d="M 14 78 L 46 78 C 58 78, 62 62, 82 62 C 102 62, 106 78, 118 78 L 146 78"
+          stroke="#1D4B7A" stroke-width="6.5" />
+    <path d="M 14 78 L 46 78 C 58 78, 62 62, 82 62 C 102 62, 106 78, 118 78 L 146 78"
+          stroke="url(#cas-dna)" stroke-width="3.6" />
+    <!-- Bottom DNA strand (target strand) -->
+    <path d="M 14 88 L 46 88 C 58 88, 62 104, 82 104 C 102 104, 106 88, 118 88 L 146 88"
+          stroke="#155769" stroke-width="6.5" />
+    <path d="M 14 88 L 46 88 C 58 88, 62 104, 82 104 C 102 104, 106 88, 118 88 L 146 88"
+          stroke="#46B8CC" stroke-width="3.6" />
+    <!-- Base-pair ticks outside bubble -->
+    <g stroke="#29608F" stroke-width="2">
+      <line x1="22" y1="80" x2="22" y2="86" />
+      <line x1="31" y1="80" x2="31" y2="86" />
+      <line x1="40" y1="80" x2="40" y2="86" />
+      <line x1="124" y1="80" x2="124" y2="86" />
+      <line x1="133" y1="80" x2="133" y2="86" />
+      <line x1="141" y1="80" x2="141" y2="86" />
+    </g>
+    <!-- PAM site highlight -->
+    <rect x="115" y="74" width="12" height="18" rx="3" fill="#F4B942" stroke="#9A660F" stroke-width="1.4" />
+  </g>
+  <!-- Guide RNA (sgRNA) hybridizing with bottom strand + hairpin loop -->
+  <g id="sgrna" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Hybrid base-pair ticks between sgRNA and target DNA -->
+    <g stroke="#9E421B" stroke-width="1.8">
+      <line x1="65" y1="95" x2="65" y2="101" />
+      <line x1="73" y1="96" x2="73" y2="102" />
+      <line x1="81" y1="96" x2="81" y2="102" />
+      <line x1="89" y1="96" x2="89" y2="102" />
+      <line x1="97" y1="95" x2="97" y2="101" />
+    </g>
+    <!-- sgRNA strand + stem-loop -->
+    <path d="M 60 93 L 101 93 C 109 93, 112 85, 110 74 L 106 54 C 104 45, 116 42, 119 51 L 122 66"
+          stroke="#963918" stroke-width="6" />
+    <path d="M 60 93 L 101 93 C 109 93, 112 85, 110 74 L 106 54 C 104 45, 116 42, 119 51 L 122 66"
+          stroke="url(#cas-grna)" stroke-width="3.2" />
+  </g>
+  <!-- Cleavage cut indicators (small crimson triangles) -->
+  <g id="cleavage-sites" fill="#E54D42" stroke="#851E17" stroke-width="1.2">
+    <polygon points="98,53 103,61 93,61" />
+    <polygon points="98,113 103,105 93,105" />
+  </g>
+</svg>

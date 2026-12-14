@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Plásmido circular">
+  <defs>
+    <linearGradient id="pls-gene" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6CDCE8" />
+      <stop offset="100%" stop-color="#238DA3" />
+    </linearGradient>
+    <linearGradient id="pls-amp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B8A4F7" />
+      <stop offset="100%" stop-color="#6B52C2" />
+    </linearGradient>
+    <linearGradient id="pls-ori" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8AE0B0" />
+      <stop offset="100%" stop-color="#359E66" />
+    </linearGradient>
+    <linearGradient id="pls-prom" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFB88A" />
+      <stop offset="100%" stop-color="#E06C3A" />
+    </linearGradient>
+  </defs>
+  <!-- Plasmid double-stranded backbone ring -->
+  <g id="plasmid-backbone" fill="none">
+    <circle cx="80" cy="82" r="46" stroke="#365B80" stroke-width="11" />
+    <circle cx="80" cy="82" r="46" stroke="#D2E4F5" stroke-width="6.5" />
+    <circle cx="80" cy="82" r="46" stroke="#7AAAD6" stroke-width="1.2" stroke-dasharray="4 4" />
+  </g>
+  <!-- Functional Arcs -->
+  <g id="plasmid-features" fill="none" stroke-linecap="round">
+    <!-- Promoter (top-left) -->
+    <path d="M 53.6 44.3 A 46 46 0 0 1 78.4 36.0" stroke="#8F3918" stroke-width="14.5" />
+    <path d="M 53.6 44.3 A 46 46 0 0 1 78.4 36.0" stroke="url(#pls-prom)" stroke-width="10.5" />
+    <!-- Gene of Interest (top-right) -->
+    <path d="M 89.6 37.0 A 46 46 0 0 1 125.0 91.6" stroke="#165C6B" stroke-width="15" />
+    <path d="M 89.6 37.0 A 46 46 0 0 1 125.0 91.6" stroke="url(#pls-gene)" stroke-width="11" />
+    <!-- Antibiotic resistance (bottom) -->
+    <path d="M 110.8 116.2 A 46 46 0 0 1 53.6 119.7" stroke="#3E2A82" stroke-width="14.5" />
+    <path d="M 110.8 116.2 A 46 46 0 0 1 53.6 119.7" stroke="url(#pls-amp)" stroke-width="10.5" />
+    <!-- Origin of Replication (left) -->
+    <path d="M 38.3 101.4 A 46 46 0 0 1 38.3 62.6" stroke="#1E663F" stroke-width="14.5" />
+    <path d="M 38.3 101.4 A 46 46 0 0 1 38.3 62.6" stroke="url(#pls-ori)" stroke-width="10.5" />
+  </g>
+  <!-- Transcription start arrow above promoter -->
+  <g id="promoter-arrow" fill="none" stroke="#B84920" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 65 34 L 65 21 L 82 21" />
+    <polyline points="77,16 83,21 77,26" />
+  </g>
+  <!-- Restriction site ticks -->
+  <g id="restriction-sites" stroke="#365B80" stroke-width="2" stroke-linecap="round">
+    <line x1="128" y1="98" x2="137" y2="101" />
+    <line x1="125" y1="106" x2="133" y2="111" />
+  </g>
+  <!-- Center subtle label mark -->
+  <g id="center-detail" text-anchor="middle" font-family="system-ui, sans-serif">
+    <text x="80" y="79" font-size="11" font-weight="700" fill="#365B80">pDNA</text>
+    <text x="80" y="92" font-size="9" font-weight="600" fill="#64748B">5.4 kb</text>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Neutrófilo (editable)">
+  <g id="cell-membrane">
+    <circle cx="80" cy="80" r="48" fill="#EDAAC8" stroke="#A3587D" stroke-width="1.35" />
+  </g>
+  <g id="granules" fill="#9C4F75" opacity="0.55">
+    <circle cx="52" cy="55" r="1.6" />
+    <circle cx="68" cy="46" r="1.4" />
+    <circle cx="88" cy="44" r="1.6" />
+    <circle cx="104" cy="52" r="1.5" />
+    <circle cx="115" cy="67" r="1.4" />
+    <circle cx="44" cy="72" r="1.5" />
+    <circle cx="64" cy="64" r="1.4" />
+    <circle cx="82" cy="60" r="1.6" />
+    <circle cx="98" cy="64" r="1.4" />
+    <circle cx="114" cy="96" r="1.5" />
+    <circle cx="46" cy="98" r="1.5" />
+    <circle cx="60" cy="115" r="1.4" />
+    <circle cx="86" cy="118" r="1.5" />
+    <circle cx="104" cy="110" r="1.4" />
+  </g>
+  <g id="multilobed-nucleus">
+    <path d="M 46 80 C 42 70, 54 64, 62 72 C 66 76, 63 86, 68 91 C 74 96, 86 96, 92 91 C 97 86, 93 76, 99 71 C 107 65, 118 73, 114 84 C 110 95, 102 103, 94 106 C 85 109, 75 114, 65 106 C 56 99, 49 90, 46 80 Z"
+          fill="#C46E97" stroke="#96496E" stroke-width="1.05" stroke-linejoin="round" />
+  </g>
+</svg>

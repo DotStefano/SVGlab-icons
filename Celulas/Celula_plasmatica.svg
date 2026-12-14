@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Célula plasmática">
+  <defs>
+    <radialGradient id="plsm-cyto" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#E3F3FF" />
+      <stop offset="58%" stop-color="#8EC3F0" />
+      <stop offset="100%" stop-color="#4884BF" />
+    </radialGradient>
+    <radialGradient id="plsm-nuc" cx="38%" cy="34%" r="68%">
+      <stop offset="0%" stop-color="#A695F5" />
+      <stop offset="55%" stop-color="#654EC4" />
+      <stop offset="100%" stop-color="#3A278A" />
+    </radialGradient>
+  </defs>
+  <!-- Secreted Antibodies floating out right/top -->
+  <g id="secreted-antibodies" fill="none" stroke="#2D6EB0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 129 44 L 136 37 M 136 37 L 135 28 M 136 37 L 145 38" />
+    <path d="M 134 78 L 143 78 M 143 78 L 149 72 M 143 78 L 149 84" />
+    <path d="M 124 114 L 132 120 M 132 120 L 140 117 M 132 120 L 134 128" />
+  </g>
+  <!-- Oval Plasma Cell Cytoplasm -->
+  <g id="plasma-cell-body">
+    <ellipse cx="75" cy="80" rx="54" ry="44" fill="url(#plsm-cyto)" stroke="#23578A" stroke-width="2.4" />
+    <path d="M 35 62 C 44 45, 68 38, 95 42" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.55" />
+  </g>
+  <!-- Abundant Rough ER Ribbons -->
+  <g id="plasma-rer" fill="none" stroke="#31689E" stroke-width="3.2" stroke-linecap="round" opacity="0.65">
+    <path d="M 79 48 C 102 52, 114 66, 113 84 C 112 99, 98 110, 77 112" />
+    <path d="M 85 56 C 101 60, 106 72, 104 84 C 102 95, 92 103, 79 104" />
+    <path d="M 90 65 C 97 70, 98 81, 94 90" />
+  </g>
+  <!-- Pale Perinuclear Golgi Halo -->
+  <ellipse id="golgi-halo" cx="76" cy="80" rx="13" ry="18" fill="#F2F9FF" opacity="0.65" />
+  <!-- Eccentric Clock-Face Cartwheel Nucleus -->
+  <g id="cartwheel-nucleus">
+    <circle cx="51" cy="80" r="22" fill="url(#plsm-nuc)" stroke="#2A1C6B" stroke-width="2" />
+    <!-- Heterochromatin clock-face spokes -->
+    <g fill="#2C1B70" opacity="0.72">
+      <circle cx="51" cy="80" r="4.5" />
+      <circle cx="51" cy="64" r="3.4" />
+      <circle cx="64" cy="72" r="3.4" />
+      <circle cx="64" cy="88" r="3.4" />
+      <circle cx="51" cy="96" r="3.4" />
+      <circle cx="38" cy="88" r="3.4" />
+      <circle cx="38" cy="72" r="3.4" />
+    </g>
+  </g>
+</svg>

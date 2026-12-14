@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Aparato de Golgi">
+  <defs>
+    <linearGradient id="gol-c1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFC2A6" />
+      <stop offset="55%" stop-color="#F2896B" />
+      <stop offset="100%" stop-color="#C9563B" />
+    </linearGradient>
+    <linearGradient id="gol-c2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD1B3" />
+      <stop offset="55%" stop-color="#F59A73" />
+      <stop offset="100%" stop-color="#D16843" />
+    </linearGradient>
+    <radialGradient id="gol-ves" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFD9C4" />
+      <stop offset="55%" stop-color="#F28C6B" />
+      <stop offset="100%" stop-color="#C24F35" />
+    </radialGradient>
+  </defs>
+  <g id="golgi-cisternae" stroke="#943622" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Cis cisterna (top) -->
+    <path d="M 42 46 C 64 34, 98 34, 118 46 C 124 50, 121 59, 114 57 C 96 47, 65 47, 46 57 C 39 59, 36 50, 42 46 Z" fill="url(#gol-c2)" />
+    <!-- Medial 1 -->
+    <path d="M 32 62 C 60 47, 102 47, 128 62 C 134 66, 131 76, 123 73 C 99 61, 61 61, 37 73 C 29 76, 26 66, 32 62 Z" fill="url(#gol-c1)" />
+    <!-- Medial 2 -->
+    <path d="M 28 80 C 58 64, 102 64, 132 80 C 138 84, 135 94, 127 91 C 100 78, 60 78, 33 91 C 25 94, 22 84, 28 80 Z" fill="url(#gol-c2)" />
+    <!-- Trans 1 -->
+    <path d="M 35 98 C 62 84, 98 84, 125 98 C 131 102, 128 111, 120 109 C 96 97, 64 97, 40 109 C 32 111, 29 102, 35 98 Z" fill="url(#gol-c1)" />
+    <!-- Trans 2 (bottom) -->
+    <path d="M 46 115 C 67 105, 93 105, 114 115 C 120 119, 117 127, 110 125 C 92 117, 68 117, 50 125 C 43 127, 40 119, 46 115 Z" fill="url(#gol-c2)" />
+  </g>
+  <!-- Subtle highlights along cisternae -->
+  <g id="golgi-highlights" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.45">
+    <path d="M 48 47 C 68 38, 92 38, 112 47" />
+    <path d="M 39 63 C 64 52, 96 52, 121 63" />
+    <path d="M 35 81 C 62 70, 98 70, 125 81" />
+    <path d="M 42 99 C 66 89, 94 89, 118 99" />
+  </g>
+  <!-- Budding & Secretory Vesicles -->
+  <g id="golgi-vesicles" stroke="#943622" stroke-width="1.7">
+    <circle cx="30" cy="39" r="6.5" fill="url(#gol-ves)" />
+    <circle cx="28" cy="37" r="1.8" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="131" cy="41" r="5.5" fill="url(#gol-ves)" />
+    <circle cx="129.5" cy="39.5" r="1.5" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="24" cy="112" r="7.5" fill="url(#gol-ves)" />
+    <circle cx="21.5" cy="109.5" r="2.2" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="136" cy="114" r="8" fill="url(#gol-ves)" />
+    <circle cx="133.5" cy="111.5" r="2.4" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="80" cy="136" r="6.5" fill="url(#gol-ves)" />
+    <circle cx="78" cy="134" r="1.8" fill="#FFFFFF" opacity="0.5" stroke="none" />
+    <circle cx="101" cy="134" r="4.8" fill="url(#gol-ves)" />
+  </g>
+</svg>

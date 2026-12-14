@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Ribosoma en traducción">
+  <defs>
+    <radialGradient id="rib-large" cx="38%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#FFC2B0" />
+      <stop offset="55%" stop-color="#E87D64" />
+      <stop offset="100%" stop-color="#B84B35" />
+    </radialGradient>
+    <radialGradient id="rib-small" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFD8C4" />
+      <stop offset="60%" stop-color="#F29E79" />
+      <stop offset="100%" stop-color="#C96B45" />
+    </radialGradient>
+    <linearGradient id="rib-trna" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87E3B4" />
+      <stop offset="100%" stop-color="#359966" />
+    </linearGradient>
+  </defs>
+  <!-- Emerging Polypeptide Chain -->
+  <g id="polypeptide-chain" stroke="#334155" stroke-width="1.4">
+    <path d="M 78 52 C 74 36, 86 28, 98 24 C 108 20, 118 24, 124 32" fill="none" stroke="#64748B" stroke-width="2.2" />
+    <circle cx="78" cy="44" r="5" fill="#6BB0EE" />
+    <circle cx="81" cy="34" r="5" fill="#F2B441" />
+    <circle cx="90" cy="26" r="5" fill="#B09FF5" />
+    <circle cx="101" cy="23" r="5" fill="#63D6E4" />
+    <circle cx="112" cy="24" r="5" fill="#7ED9A4" />
+    <circle cx="122" cy="30" r="5" fill="#FFA694" />
+  </g>
+  <!-- Large 60S Subunit -->
+  <g id="large-subunit">
+    <path d="M 34 94 C 28 62, 50 42, 80 42 C 110 42, 132 62, 126 94 C 124 103, 112 106, 80 106 C 48 106, 36 103, 34 94 Z"
+          fill="url(#rib-large)" stroke="#8A3220" stroke-width="2.3" />
+    <path d="M 46 66 C 53 53, 70 48, 90 50" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.45" />
+    <!-- P & A site subtle pockets -->
+    <rect x="64" y="64" width="14" height="36" rx="7" fill="#8A3220" opacity="0.18" />
+    <rect x="84" y="64" width="14" height="36" rx="7" fill="#8A3220" opacity="0.18" />
+  </g>
+  <!-- Docked tRNA in P-site -->
+  <g id="trna">
+    <path d="M 71 98 L 71 70 C 71 65, 77 65, 77 70 L 77 88" fill="none" stroke="#1D6340" stroke-width="7.5" stroke-linecap="round" />
+    <path d="M 71 98 L 71 70 C 71 65, 77 65, 77 70 L 77 88" fill="none" stroke="url(#rib-trna)" stroke-width="4.2" stroke-linecap="round" />
+    <circle cx="74" cy="60" r="5" fill="#6BB0EE" stroke="#1F4E7D" stroke-width="1.4" />
+  </g>
+  <!-- mRNA Threading Through -->
+  <g id="mrna-strand">
+    <line x1="12" y1="104" x2="148" y2="104" stroke="#1E4B7A" stroke-width="6.2" stroke-linecap="round" />
+    <line x1="12" y1="104" x2="148" y2="104" stroke="#5EA9EB" stroke-width="3.4" stroke-linecap="round" />
+    <!-- Codon ticks -->
+    <g stroke="#2B6CB0" stroke-width="2" stroke-linecap="round">
+      <line x1="24" y1="100" x2="24" y2="95" />
+      <line x1="33" y1="100" x2="33" y2="95" />
+      <line x1="42" y1="100" x2="42" y2="95" />
+      <line x1="118" y1="100" x2="118" y2="95" />
+      <line x1="127" y1="100" x2="127" y2="95" />
+      <line x1="136" y1="100" x2="136" y2="95" />
+    </g>
+  </g>
+  <!-- Small 40S Subunit -->
+  <g id="small-subunit">
+    <path d="M 42 108 C 44 103, 116 103, 118 108 C 122 125, 106 136, 80 136 C 54 136, 38 125, 42 108 Z"
+          fill="url(#rib-small)" stroke="#944225" stroke-width="2.2" />
+    <path d="M 52 124 C 66 130, 94 130, 108 124" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.35" />
+  </g>
+</svg>

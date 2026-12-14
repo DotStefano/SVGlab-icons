@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Complejo MHC Clase I">
+  <defs>
+    <linearGradient id="mhc1-a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#75B8F2" />
+      <stop offset="55%" stop-color="#3A7FC4" />
+      <stop offset="100%" stop-color="#20528A" />
+    </linearGradient>
+    <linearGradient id="mhc1-b2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE494" />
+      <stop offset="55%" stop-color="#F2B43A" />
+      <stop offset="100%" stop-color="#C28115" />
+    </linearGradient>
+    <linearGradient id="mhc1-pep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFA694" />
+      <stop offset="100%" stop-color="#D9483B" />
+    </linearGradient>
+  </defs>
+  <!-- Cell Membrane Strip -->
+  <rect id="mhc1-membrane" x="14" y="114" width="132" height="24" rx="6" fill="#FFF3D6" stroke="#E0B253" stroke-width="1.6" />
+  <!-- Transmembrane Stalk of Alpha Chain -->
+  <rect x="64" y="100" width="12" height="44" rx="6" fill="url(#mhc1-a)" stroke="#194270" stroke-width="1.9" />
+  <!-- Alpha-3 Domain -->
+  <ellipse id="alpha3-domain" cx="69" cy="88" rx="16" ry="20" fill="url(#mhc1-a)" stroke="#194270" stroke-width="2" />
+  <text x="69" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">α3</text>
+  <!-- Beta-2 Microglobulin -->
+  <ellipse id="beta2-microglobulin" cx="102" cy="86" rx="16" ry="20" fill="url(#mhc1-b2)" stroke="#8F5C0B" stroke-width="2" />
+  <text x="102" y="90" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#6E4204">β2m</text>
+  <!-- Peptide-binding Groove (Alpha-1 & Alpha-2) -->
+  <g id="peptide-groove">
+    <path d="M 44 42 C 44 33, 56 32, 60 40 L 64 52 C 72 56, 88 56, 96 52 L 100 40 C 104 32, 116 33, 116 42 C 118 62, 102 72, 80 72 C 58 72, 42 62, 44 42 Z"
+          fill="url(#mhc1-a)" stroke="#194270" stroke-width="2.2" stroke-linejoin="round" />
+    <text x="58" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#E3F2FF">α1</text>
+    <text x="102" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#E3F2FF">α2</text>
+  </g>
+  <!-- Bound Short Antigenic Peptide (8-10 aa) -->
+  <g id="antigenic-peptide">
+    <rect x="61" y="34" width="38" height="14" rx="7" fill="url(#mhc1-pep)" stroke="#8A2219" stroke-width="1.8" />
+    <line x1="67" y1="38.5" x2="93" y2="38.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.45" />
+  </g>
+</svg>

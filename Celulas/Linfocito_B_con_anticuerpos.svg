@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Linfocito B con anticuerpos">
+  <g id="bcr-antibodies">
+    <g transform="rotate(0 80 80)">
+      <!-- Fc stem -->
+      <line x1="78" y1="45" x2="78" y2="32" stroke="#235F8C" stroke-width="2" stroke-linecap="round" />
+      <line x1="82" y1="45" x2="82" y2="32" stroke="#235F8C" stroke-width="2" stroke-linecap="round" />
+      <!-- Left Fab -->
+      <g transform="rotate(-34 78 33)">
+        <rect x="76" y="14" width="3.8" height="19" rx="1.9" fill="#3273A8" stroke="#1A4569" stroke-width="0.9" />
+        <rect x="71" y="15" width="3.5" height="15" rx="1.7" fill="#5D9FD4" stroke="#1A4569" stroke-width="0.8" />
+      </g>
+      <!-- Right Fab -->
+      <g transform="rotate(34 82 33)">
+        <rect x="80.2" y="14" width="3.8" height="19" rx="1.9" fill="#3273A8" stroke="#1A4569" stroke-width="0.9" />
+        <rect x="85.5" y="15" width="3.5" height="15" rx="1.7" fill="#5D9FD4" stroke="#1A4569" stroke-width="0.8" />
+      </g>
+    </g>
+    <g transform="rotate(60 80 80)">
+      <!-- Fc stem -->
+      <line x1="78" y1="45" x2="78" y2="32" stroke="#235F8C" stroke-width="2" stroke-linecap="round" />
+      <line x1="82" y1="45" x2="82" y2="32" stroke="#235F8C" stroke-width="2" stroke-linecap="round" />
+      <!-- Left Fab -->
+      <g transform="rotate(-34 78 33)">
+        <rect x="76" y="14" width="3.8" height="19" rx="1.9" fill="#3273A8" stroke="#1A4569" stroke-width="0.9" />
+        <rect x="71" y="15" width="3.5" height="15" rx="1.7" fill="#5D9FD4" stroke="#1A4569" stroke-width="0.8" />
+      </g>
+      <!-- Right Fab -->
+      <g transform="rotate(34 82 33)">
+        <rect x="80.2" y="14" width="3.8" height="19" rx="1.9" fill="#3273A8" stroke="#1A4569" stroke-width="0.9" />
+        <rect x="85.5" y="15" width="3.5" height="15" rx="1.7" fill="#5D9FD4" stroke="#1A4569" stroke-width="0.8" />
+      </g>
+    </g>
+    <g transform="rotate(120 80 80)">
+      <!-- Fc stem -->
+      <line x1="78" y1="45" x2="78" y2="32" stroke="#235F8C" stroke-width="2" stroke-linecap="round" />
+      <line x1="82" y1="45" x2="82" y2="32" stroke="#235F8C" stroke-width="2" stroke-linecap="round" />
+      <!-- Left Fab -->
+      <g transform="rotate(-34 78 33)">
+        <rect x="76" y="14" width="3.8" height="19" rx="1.9" fill="#3273A8" stroke="#1A4569" stroke-width="0.9" />
+        <rect x="71" y="15" width="3.5" height="15" rx="1.7" fill="#5D9FD4" stroke="#1A4569" stroke-width="0.8" />
+      </g>
+      <!-- Right Fab -->
+      <g transform="rotate(34 82 33)">
+        <rect x="80.2" y="14" width="3.8" height="19" rx="1.9" fill="#3273A8" stroke="#1A4569" stroke-width="0.9" />
+        <rect x="85.5" y="15" width="3.5" height="15" rx="1.7" fill="#5D9FD4" stroke="#1A4569" stroke-width="0.8" />
+      </g>
+    </g>
+    <g transform="rotate(180 80 80)">
+      <!-- Fc stem -->
+      <line x1="78" y1="45" x2="78" y2="32" stroke="#235F8C" stroke-width="2" stroke-linecap="round" />
+      <line x1="82" y1="45" x2="82" y2="32" stroke="#235F8C" stroke-width="2" stroke-linecap="round" />
+      <!-- Left Fab -->
+      <g transform="rotate(-34 78 33)">
+        <rect x="76" y="14" width="3.8" height="19" rx="1.9" fill="#3273A8" stroke="#1A4569" stroke-width="0.9" />
+        <rect x="71" y="15" width="3.5" height="15" rx="1.7" fill="#5D9FD4" stroke="#1A4569" stroke-width="0.8" />
+      </g>
+      <!-- Right Fab -->
+      <g transform="rotate(34 82 33)">
+        <rect x="80.2" y="14" width="3.8" height="19" rx="1.9" fill="#3273A8" stroke="#1A4569" stroke-width="0.9" />
+        <rect x="85.5" y="15" width="3.5" height="15" rx="1.7" fill="#5D9FD4" stroke="#1A4569" stroke-width="0.8" />
+      </g>
+    </g>
+    <g transform="rotate(240 80 80)">
+      <!-- Fc stem -->
+      <line x1="78" y1="45" x2="78" y2="32" stroke="#235F8C" stroke-width="2" stroke-linecap="round" />
+      <line x1="82" y1="45" x2="82" y2="32" stroke="#235F8C" stroke-width="2" stroke-linecap="round" />
+      <!-- Left Fab -->
+      <g transform="rotate(-34 78 33)">
+        <rect x="76" y="14" width="3.8" height="19" rx="1.9" fill="#3273A8" stroke="#1A4569" stroke-width="0.9" />
+        <rect x="71" y="15" width="3.5" height="15" rx="1.7" fill="#5D9FD4" stroke="#1A4569" stroke-width="0.8" />
+      </g>
+      <!-- Right Fab -->
+      <g transform="rotate(34 82 33)">
+        <rect x="80.2" y="14" width="3.8" height="19" rx="1.9" fill="#3273A8" stroke="#1A4569" stroke-width="0.9" />
+        <rect x="85.5" y="15" width="3.5" height="15" rx="1.7" fill="#5D9FD4" stroke="#1A4569" stroke-width="0.8" />
+      </g>
+    </g>
+    <g transform="rotate(300 80 80)">
+      <!-- Fc stem -->
+      <line x1="78" y1="45" x2="78" y2="32" stroke="#235F8C" stroke-width="2" stroke-linecap="round" />
+      <line x1="82" y1="45" x2="82" y2="32" stroke="#235F8C" stroke-width="2" stroke-linecap="round" />
+      <!-- Left Fab -->
+      <g transform="rotate(-34 78 33)">
+        <rect x="76" y="14" width="3.8" height="19" rx="1.9" fill="#3273A8" stroke="#1A4569" stroke-width="0.9" />
+        <rect x="71" y="15" width="3.5" height="15" rx="1.7" fill="#5D9FD4" stroke="#1A4569" stroke-width="0.8" />
+      </g>
+      <!-- Right Fab -->
+      <g transform="rotate(34 82 33)">
+        <rect x="80.2" y="14" width="3.8" height="19" rx="1.9" fill="#3273A8" stroke="#1A4569" stroke-width="0.9" />
+        <rect x="85.5" y="15" width="3.5" height="15" rx="1.7" fill="#5D9FD4" stroke="#1A4569" stroke-width="0.8" />
+      </g>
+    </g>
+  </g>
+  <circle id="cell-membrane" cx="80" cy="80" r="36" fill="#9FD0DE" stroke="#508496" stroke-width="1.35" />
+  <circle id="nucleus" cx="78" cy="78" r="20" fill="#71AEC2" stroke="#4B8396" stroke-width="1.15" />
+</svg>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Placa de Petri con colonias">
+  <defs>
+    <linearGradient id="pet-wall" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D7E6F4" />
+      <stop offset="50%" stop-color="#F5FAFF" />
+      <stop offset="100%" stop-color="#B8CFE3" />
+    </linearGradient>
+    <radialGradient id="pet-agar" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#FFF5D6" />
+      <stop offset="65%" stop-color="#FBE0A3" />
+      <stop offset="100%" stop-color="#E5BC6E" />
+    </radialGradient>
+    <radialGradient id="pet-col" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFB9A6" />
+      <stop offset="60%" stop-color="#E56E58" />
+      <stop offset="100%" stop-color="#B33E2B" />
+    </radialGradient>
+  </defs>
+  <!-- Dish Bottom Base Wall (3D perspective) -->
+  <g id="petri-base">
+    <path d="M 18 76 L 18 94 C 18 117, 46 134, 80 134 C 114 134, 142 117, 142 94 L 142 76 Z"
+          fill="url(#pet-wall)" stroke="#53728D" stroke-width="2.2" stroke-linejoin="round" />
+  </g>
+  <!-- Agar Gel Layer -->
+  <g id="agar-medium">
+    <ellipse cx="80" cy="83" rx="57" ry="34" fill="url(#pet-agar)" stroke="#C29242" stroke-width="1.6" />
+    <!-- Subtle streak lines -->
+    <path d="M 45 78 C 56 68, 72 67, 84 74 C 95 80, 108 79, 118 72" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-dasharray="3 4" opacity="0.5" />
+  </g>
+  <!-- Bacterial Colonies -->
+  <g id="colonies" stroke="#8C2F20" stroke-width="1.2">
+    <ellipse cx="56" cy="76" rx="5.5" ry="3.6" fill="url(#pet-col)" />
+    <ellipse cx="75" cy="68" rx="4.5" ry="3" fill="url(#pet-col)" />
+    <ellipse cx="96" cy="77" rx="6" ry="4" fill="url(#pet-col)" />
+    <ellipse cx="67" cy="92" rx="5" ry="3.3" fill="url(#pet-col)" />
+    <ellipse cx="88" cy="95" rx="4.2" ry="2.8" fill="url(#pet-col)" />
+    <ellipse cx="112" cy="84" rx="4" ry="2.6" fill="url(#pet-col)" />
+    <ellipse cx="44" cy="88" rx="3.8" ry="2.5" fill="url(#pet-col)" />
+    <ellipse cx="80" cy="83" rx="3.4" ry="2.2" fill="#FFFDF5" stroke="#B5893C" />
+    <ellipse cx="104" cy="68" rx="3" ry="2" fill="#FFFDF5" stroke="#B5893C" />
+    <ellipse cx="54" cy="98" rx="3" ry="2" fill="#FFFDF5" stroke="#B5893C" />
+  </g>
+  <!-- Transparent Rim & Specular Lid Reflection -->
+  <g id="petri-rim">
+    <ellipse cx="80" cy="74" rx="62" ry="38" fill="none" stroke="#53728D" stroke-width="2.4" />
+    <ellipse cx="80" cy="74" rx="59" ry="35.5" fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity="0.65" />
+    <path d="M 32 58 C 44 45, 65 40, 88 41" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.6" />
+  </g>
+</svg>

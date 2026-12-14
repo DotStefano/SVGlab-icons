@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Nanocuerpo VHH">
+  <defs>
+    <radialGradient id="vhh-core" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#87E6F0" />
+      <stop offset="55%" stop-color="#32A8BA" />
+      <stop offset="100%" stop-color="#1A6B7A" />
+    </radialGradient>
+    <linearGradient id="vhh-cdr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFBA99" />
+      <stop offset="100%" stop-color="#E05C43" />
+    </linearGradient>
+    <linearGradient id="vhh-beta" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4F7FA" />
+      <stop offset="100%" stop-color="#5AC5D6" />
+    </linearGradient>
+  </defs>
+  <!-- Highlighted CDR1, CDR2, CDR3 Paratope Loops at Top -->
+  <g id="cdr-loops" fill="none" stroke-linecap="round">
+    <path d="M 59 54 C 52 34, 65 24, 71 42" stroke="#8F2A1A" stroke-width="9" />
+    <path d="M 59 54 C 52 34, 65 24, 71 42" stroke="url(#vhh-cdr)" stroke-width="5.2" />
+    <path d="M 73 45 C 76 16, 91 16, 91 45" stroke="#8F2A1A" stroke-width="10" />
+    <path d="M 73 45 C 76 16, 91 16, 91 45" stroke="url(#vhh-cdr)" stroke-width="6" />
+    <path d="M 92 48 C 100 30, 112 37, 103 56" stroke="#8F2A1A" stroke-width="8.5" />
+    <path d="M 92 48 C 100 30, 112 37, 103 56" stroke="url(#vhh-cdr)" stroke-width="4.8" />
+  </g>
+  <!-- Compact Single IgV Beta-Barrel Domain -->
+  <g id="vhh-domain">
+    <path d="M 50 64 C 50 47, 64 40, 80 40 C 96 40, 110 47, 110 64 L 106 112 C 105 129, 94 138, 80 138 C 66 138, 55 129, 54 112 Z"
+          fill="url(#vhh-core)" stroke="#12505E" stroke-width="2.4" />
+    <!-- Beta-sheet ribbon arrows inside domain -->
+    <g fill="url(#vhh-beta)" stroke="#155A69" stroke-width="1.4" stroke-linejoin="round">
+      <polygon points="61,60 69,60 69,106 72,106 65,118 58,106 61,106" />
+      <polygon points="76,118 84,118 84,72 87,72 80,60 73,72 76,72" />
+      <polygon points="91,60 99,60 99,106 102,106 95,118 88,106 91,106" />
+    </g>
+    <!-- Glossy left edge -->
+    <path d="M 55 66 L 58 109" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.45" />
+  </g>
+  <text x="80" y="152" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#1A6B7A">VHH (CDR1-3)</text>
+</svg>

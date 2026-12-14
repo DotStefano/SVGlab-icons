@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Vaso sanguíneo con eritrocitos">
+  <defs>
+    <linearGradient id="vs-wall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFA69E" />
+      <stop offset="50%" stop-color="#DC5C54" />
+      <stop offset="100%" stop-color="#9E2D28" />
+    </linearGradient>
+    <linearGradient id="vs-lumen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6E1818" />
+      <stop offset="50%" stop-color="#A82A2A" />
+      <stop offset="100%" stop-color="#611414" />
+    </linearGradient>
+    <radialGradient id="vs-rbc" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FF8C82" />
+      <stop offset="55%" stop-color="#D9362E" />
+      <stop offset="100%" stop-color="#8C1814" />
+    </radialGradient>
+    <radialGradient id="vs-wbc" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#DCE8F7" />
+      <stop offset="100%" stop-color="#A5BEDA" />
+    </radialGradient>
+  </defs>
+  <!-- Vessel Outer Cylindrical Wall -->
+  <g id="vessel-wall">
+    <path d="M 22 50 L 138 50 C 146 50, 150 64, 150 80 C 150 96, 146 110, 138 110 L 22 110 C 14 110, 10 96, 10 80 C 10 64, 14 50, 22 50 Z"
+          fill="url(#vs-wall)" stroke="#7D1E1A" stroke-width="2.3" />
+    <!-- Top wall highlight -->
+    <line x1="28" y1="54.5" x2="134" y2="54.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.45" />
+  </g>
+  <!-- Cutaway Vessel Lumen -->
+  <g id="vessel-lumen">
+    <path d="M 24 60 L 136 60 C 142 60, 145 69, 145 80 C 145 91, 142 100, 136 100 L 24 100 C 18 100, 15 91, 15 80 C 15 69, 18 60, 24 60 Z"
+          fill="url(#vs-lumen)" stroke="#F5B2AC" stroke-width="1.6" />
+    <!-- Left open rim -->
+    <ellipse cx="22" cy="80" rx="7" ry="20" fill="#7D1B1B" stroke="#F5B2AC" stroke-width="1.8" />
+  </g>
+  <!-- Red Blood Cells (Biconcave Erythrocytes) & Leukocyte -->
+  <g id="blood-cells">
+    <!-- RBC 1 -->
+    <g transform="translate(46 76) rotate(-18)">
+      <ellipse cx="0" cy="0" rx="11" ry="7.5" fill="url(#vs-rbc)" stroke="#6B100D" stroke-width="1.4" />
+      <ellipse cx="0" cy="0" rx="5.2" ry="3.2" fill="#8C1915" opacity="0.7" />
+    </g>
+    <!-- RBC 2 -->
+    <g transform="translate(75 88) rotate(14)">
+      <ellipse cx="0" cy="0" rx="11.5" ry="7.2" fill="url(#vs-rbc)" stroke="#6B100D" stroke-width="1.4" />
+      <ellipse cx="0" cy="0" rx="5.4" ry="3" fill="#8C1915" opacity="0.7" />
+    </g>
+    <!-- RBC 3 -->
+    <g transform="translate(124 83) rotate(-25)">
+      <ellipse cx="0" cy="0" rx="10.5" ry="7" fill="url(#vs-rbc)" stroke="#6B100D" stroke-width="1.4" />
+      <ellipse cx="0" cy="0" rx="4.8" ry="2.8" fill="#8C1915" opacity="0.7" />
+    </g>
+    <!-- White Blood Cell (Leukocyte) -->
+    <g id="leukocyte" transform="translate(99 74)">
+      <circle cx="0" cy="0" r="9.5" fill="url(#vs-wbc)" stroke="#4E6D8C" stroke-width="1.5" />
+      <!-- Multilobed purple nucleus -->
+      <path d="M -4 -2 C -5 -5, -1 -6, 1 -3 C 4 -5, 6 -1, 3 2 C 5 5, 0 6, -2 3 C -5 4, -6 1, -4 -2 Z" fill="#6B54BA" />
+    </g>
+    <!-- Platelets -->
+    <g id="platelets" fill="#FFE699" stroke="#A67417" stroke-width="1">
+      <ellipse cx="62" cy="69" rx="3.2" ry="2" transform="rotate(20 62 69)" />
+      <ellipse cx="114" cy="91" rx="3" ry="1.8" transform="rotate(-15 114 91)" />
+      <ellipse cx="36" cy="91" rx="2.8" ry="1.7" />
+    </g>
+  </g>
+</svg>

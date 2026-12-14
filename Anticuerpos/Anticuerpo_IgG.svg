@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Anticuerpo IgG">
+  <defs>
+    <linearGradient id="ab-heavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6BB0EE" />
+      <stop offset="55%" stop-color="#3E82C6" />
+      <stop offset="100%" stop-color="#275D96" />
+    </linearGradient>
+    <linearGradient id="ab-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFB199" />
+      <stop offset="55%" stop-color="#EC7B60" />
+      <stop offset="100%" stop-color="#C8553D" />
+    </linearGradient>
+    <linearGradient id="ab-gloss" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g id="disulfide-bonds" stroke="#64748B" stroke-width="2.2" stroke-linecap="round">
+    <line x1="76" y1="90" x2="84" y2="90" />
+    <line x1="76" y1="97" x2="84" y2="97" />
+  </g>
+  <g id="hinge-connectors" fill="none" stroke="#1E4B7A" stroke-width="4.5" stroke-linecap="round">
+    <path d="M 72 86 C 72 78 68 74 63 68" />
+    <path d="M 88 86 C 88 78 92 74 97 68" />
+  </g>
+  <g id="hinge-connectors-inner" fill="none" stroke="#4D94D6" stroke-width="2" stroke-linecap="round">
+    <path d="M 72 86 C 72 78 68 74 63 68" />
+    <path d="M 88 86 C 88 78 92 74 97 68" />
+  </g>
+  <g id="fc-region" stroke="#1E4B7A" stroke-width="1.9" stroke-linejoin="round">
+    <rect x="65" y="83" width="13" height="27" rx="6.5" fill="url(#ab-heavy)" />
+    <rect x="67.5" y="86" width="3.5" height="21" rx="1.75" fill="url(#ab-gloss)" stroke="none" />
+    <rect x="65" y="113" width="13" height="28" rx="6.5" fill="url(#ab-heavy)" />
+    <rect x="67.5" y="116" width="3.5" height="22" rx="1.75" fill="url(#ab-gloss)" stroke="none" />
+    <rect x="82" y="83" width="13" height="27" rx="6.5" fill="url(#ab-heavy)" />
+    <rect x="84.5" y="86" width="3.5" height="21" rx="1.75" fill="url(#ab-gloss)" stroke="none" />
+    <rect x="82" y="113" width="13" height="28" rx="6.5" fill="url(#ab-heavy)" />
+    <rect x="84.5" y="116" width="3.5" height="22" rx="1.75" fill="url(#ab-gloss)" stroke="none" />
+  </g>
+  <g id="fab-left" transform="rotate(-38 71 80)">
+    <line x1="60" y1="67" x2="66" y2="67" stroke="#64748B" stroke-width="2.2" stroke-linecap="round" />
+    <g stroke="#1E4B7A" stroke-width="1.9">
+      <rect x="65" y="48" width="13" height="27" rx="6.5" fill="url(#ab-heavy)" />
+      <rect x="67.5" y="51" width="3.5" height="21" rx="1.75" fill="url(#ab-gloss)" stroke="none" />
+      <rect x="65" y="18" width="13" height="27" rx="6.5" fill="url(#ab-heavy)" />
+      <rect x="67.5" y="21" width="3.5" height="21" rx="1.75" fill="url(#ab-gloss)" stroke="none" />
+    </g>
+    <g stroke="#963925" stroke-width="1.9">
+      <rect x="48" y="48" width="13" height="27" rx="6.5" fill="url(#ab-light)" />
+      <rect x="50.5" y="51" width="3.5" height="21" rx="1.75" fill="url(#ab-gloss)" stroke="none" />
+      <rect x="48" y="18" width="13" height="27" rx="6.5" fill="url(#ab-light)" />
+      <rect x="50.5" y="21" width="3.5" height="21" rx="1.75" fill="url(#ab-gloss)" stroke="none" />
+    </g>
+  </g>
+  <g id="fab-right" transform="rotate(38 89 80)">
+    <line x1="94" y1="67" x2="100" y2="67" stroke="#64748B" stroke-width="2.2" stroke-linecap="round" />
+    <g stroke="#1E4B7A" stroke-width="1.9">
+      <rect x="82" y="48" width="13" height="27" rx="6.5" fill="url(#ab-heavy)" />
+      <rect x="84.5" y="51" width="3.5" height="21" rx="1.75" fill="url(#ab-gloss)" stroke="none" />
+      <rect x="82" y="18" width="13" height="27" rx="6.5" fill="url(#ab-heavy)" />
+      <rect x="84.5" y="21" width="3.5" height="21" rx="1.75" fill="url(#ab-gloss)" stroke="none" />
+    </g>
+    <g stroke="#963925" stroke-width="1.9">
+      <rect x="99" y="48" width="13" height="27" rx="6.5" fill="url(#ab-light)" />
+      <rect x="101.5" y="51" width="3.5" height="21" rx="1.75" fill="url(#ab-gloss)" stroke="none" />
+      <rect x="99" y="18" width="13" height="27" rx="6.5" fill="url(#ab-light)" />
+      <rect x="101.5" y="21" width="3.5" height="21" rx="1.75" fill="url(#ab-gloss)" stroke="none" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Bazo">
+  <defs>
+    <radialGradient id="spl-body" cx="35%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#D47D99" />
+      <stop offset="52%" stop-color="#9A3B5D" />
+      <stop offset="100%" stop-color="#5E1C36" />
+    </radialGradient>
+    <linearGradient id="spl-art" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF8C7E" />
+      <stop offset="100%" stop-color="#C9382E" />
+    </linearGradient>
+    <linearGradient id="spl-vein" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7AB8F2" />
+      <stop offset="100%" stop-color="#2E68A8" />
+    </linearGradient>
+  </defs>
+  <!-- Splenic Artery & Vein Entering Hilum (left/medial) -->
+  <g id="splenic-vessels" fill="none" stroke-linecap="round">
+    <!-- Splenic artery (tortuous red) -->
+    <path d="M 16 74 C 28 66, 36 82, 48 74 C 55 70, 62 74, 70 76" stroke="#7A1D16" stroke-width="8" />
+    <path d="M 16 74 C 28 66, 36 82, 48 74 C 55 70, 62 74, 70 76" stroke="url(#spl-art)" stroke-width="4.6" />
+    <!-- Splenic vein (blue) -->
+    <path d="M 16 90 C 34 89, 52 88, 70 86" stroke="#183F6B" stroke-width="8.5" />
+    <path d="M 16 90 C 34 89, 52 88, 70 86" stroke="url(#spl-vein)" stroke-width="5" />
+  </g>
+  <!-- Bean-shaped Curved Spleen Organ -->
+  <g id="spleen-body">
+    <path d="M 88 26 C 118 24, 138 52, 134 86 C 130 118, 108 138, 82 136 C 64 134, 54 120, 58 106 C 61 96, 68 91, 69 81 C 70 71, 62 65, 62 53 C 62 37, 72 27, 88 26 Z"
+          fill="url(#spl-body)" stroke="#471327" stroke-width="2.4" stroke-linejoin="round" />
+    <!-- Specular curved sheen along convex outer border -->
+    <path d="M 96 36 C 114 40, 124 60, 123 86 C 122 104, 114 118, 102 125" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.32" />
+    <!-- Subtle Hilum Indentation Highlight -->
+    <path d="M 68 68 C 75 74, 76 86, 69 94" fill="none" stroke="#E8A2B8" stroke-width="2.2" stroke-linecap="round" opacity="0.55" />
+  </g>
+</svg>

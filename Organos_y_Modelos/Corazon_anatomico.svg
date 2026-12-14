@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Corazón anatómico">
+  <defs>
+    <radialGradient id="hrt-myo" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FF9C8F" />
+      <stop offset="52%" stop-color="#DC5349" />
+      <stop offset="100%" stop-color="#9C2622" />
+    </radialGradient>
+    <linearGradient id="hrt-aorta" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF8C7E" />
+      <stop offset="60%" stop-color="#D4463D" />
+      <stop offset="100%" stop-color="#8F221C" />
+    </linearGradient>
+    <linearGradient id="hrt-vein" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#75B5F0" />
+      <stop offset="60%" stop-color="#3B79BD" />
+      <stop offset="100%" stop-color="#214E82" />
+    </linearGradient>
+  </defs>
+  <!-- Superior Vena Cava (left/blue) -->
+  <g id="vena-cava">
+    <path d="M 48 34 L 62 34 L 64 68 L 48 68 Z" fill="url(#hrt-vein)" stroke="#1B416E" stroke-width="2" stroke-linejoin="round" />
+    <ellipse cx="55" cy="34" rx="7" ry="2.6" fill="#9BCBF7" stroke="#1B416E" stroke-width="1.6" />
+  </g>
+  <!-- Aortic Arch & Branches (top-center/red) -->
+  <g id="aortic-arch">
+    <!-- 3 carotid/subclavian branches -->
+    <rect x="69" y="16" width="6.5" height="14" rx="2.5" fill="url(#hrt-aorta)" stroke="#7A1D18" stroke-width="1.6" />
+    <rect x="79" y="14" width="6.5" height="14" rx="2.5" fill="url(#hrt-aorta)" stroke="#7A1D18" stroke-width="1.6" />
+    <rect x="89" y="17" width="6.5" height="14" rx="2.5" fill="url(#hrt-aorta)" stroke="#7A1D18" stroke-width="1.6" />
+    <!-- Arch curve -->
+    <path d="M 65 62 C 62 38, 69 25, 83 25 C 97 25, 105 37, 103 60 L 90 60 C 91 44, 88 38, 82 38 C 76 38, 75 46, 77 62 Z"
+          fill="url(#hrt-aorta)" stroke="#7A1D18" stroke-width="2" stroke-linejoin="round" />
+  </g>
+  <!-- Pulmonary Artery Trunk (blue crossing front) -->
+  <g id="pulmonary-artery">
+    <path d="M 76 74 C 76 58, 82 48, 96 46 L 116 44 L 116 57 L 98 59 C 91 60, 89 65, 89 74 Z"
+          fill="url(#hrt-vein)" stroke="#1B416E" stroke-width="2" stroke-linejoin="round" />
+    <ellipse cx="116" cy="50.5" rx="2.8" ry="6.5" fill="#9BCBF7" stroke="#1B416E" stroke-width="1.5" />
+  </g>
+  <!-- Main Ventricular & Atrial Body -->
+  <g id="heart-myocardium">
+    <path d="M 48 64 C 37 72, 36 92, 46 108 C 56 124, 78 138, 92 142 C 103 145, 114 134, 118 118 C 123 99, 121 76, 108 66 C 98 59, 85 62, 76 66 C 67 60, 56 59, 48 64 Z"
+          fill="url(#hrt-myo)" stroke="#7A1D18" stroke-width="2.3" stroke-linejoin="round" />
+    <!-- Specular heart highlight -->
+    <path d="M 52 78 C 50 92, 56 106, 68 117" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.35" />
+    <!-- Coronary vessels -->
+    <g id="coronary-vessels" fill="none" stroke-linecap="round">
+      <path d="M 78 72 C 80 86, 86 104, 94 126" stroke="#4D8FD6" stroke-width="2.4" opacity="0.85" />
+      <path d="M 81 74 C 84 88, 90 105, 98 124" stroke="#FFBCB3" stroke-width="2" opacity="0.85" />
+      <path d="M 85 95 C 94 97, 102 103, 108 111" stroke="#FFBCB3" stroke-width="1.6" opacity="0.75" />
+      <path d="M 82 91 C 74 96, 68 103, 64 111" stroke="#4D8FD6" stroke-width="1.6" opacity="0.75" />
+    </g>
+  </g>
+</svg>

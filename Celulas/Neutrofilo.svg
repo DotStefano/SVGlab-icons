@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Neutrófilo">
+  <circle id="cell-membrane" cx="80" cy="80" r="48" fill="#D4A3B4" stroke="#8C5267" stroke-width="1.35" />
+  <g fill="#7A3D53" opacity="0.68">
+    <circle cx="56" cy="52" r="1.6" />
+    <circle cx="74" cy="44" r="1.5" />
+    <circle cx="94" cy="48" r="1.7" />
+    <circle cx="109" cy="62" r="1.5" />
+    <circle cx="115" cy="82" r="1.6" />
+    <circle cx="105" cy="104" r="1.5" />
+    <circle cx="84" cy="115" r="1.6" />
+    <circle cx="52" cy="102" r="1.5" />
+    <circle cx="44" cy="76" r="1.6" />
+    <circle cx="84" cy="68" r="1.5" />
+    <circle cx="97" cy="74" r="1.5" />
+    <circle cx="76" cy="84" r="1.4" />
+  </g>
+  <path id="nucleus" d="M 70 50 C 78 46, 86 55, 80 65 C 74 75, 76 86, 84 91 C 92 96, 98 85, 107 87 C 115 89, 116 101, 106 107 C 95 113, 74 114, 62 104 C 52 96, 52 80, 56 68 C 59 58, 63 53, 70 50 Z"
+        fill="#A36982" stroke="#753E56" stroke-width="1.15" stroke-linejoin="round" />
+</svg>

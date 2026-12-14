@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Núcleo celular">
+  <defs>
+    <radialGradient id="nuc-env" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#B7A4F7" />
+      <stop offset="55%" stop-color="#7B63D1" />
+      <stop offset="100%" stop-color="#4A3599" />
+    </radialGradient>
+    <radialGradient id="nuc-plasm" cx="42%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#ECE6FF" />
+      <stop offset="70%" stop-color="#C8B9FA" />
+      <stop offset="100%" stop-color="#9A85E8" />
+    </radialGradient>
+    <radialGradient id="nuc-core" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#6B52BD" />
+      <stop offset="60%" stop-color="#473194" />
+      <stop offset="100%" stop-color="#2B1A66" />
+    </radialGradient>
+  </defs>
+  <!-- Main Nuclear Envelope -->
+  <g id="nuclear-envelope">
+    <circle cx="80" cy="80" r="58" fill="url(#nuc-env)" stroke="#38257A" stroke-width="2.4" />
+    <path d="M 38 56 C 46 36, 66 28, 86 28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.38" />
+  </g>
+  <!-- Cutaway Section (bottom-right quadrant) -->
+  <g id="nuclear-cutaway">
+    <path d="M 80 26 A 54 54 0 0 1 134 80 L 80 80 Z" fill="#D5C8FC" stroke="#4D389C" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="M 80 30 A 50 50 0 0 1 130 80 L 80 80 Z" fill="url(#nuc-plasm)" stroke="#5A45A8" stroke-width="1.4" />
+    <!-- Chromatin fibers -->
+    <g id="chromatin" fill="none" stroke="#6B53C2" stroke-width="2.2" stroke-linecap="round" opacity="0.75">
+      <path d="M 92 40 C 102 42, 98 52, 108 53 C 116 54, 118 46, 122 54" />
+      <path d="M 102 64 C 110 60, 114 70, 123 68" />
+      <path d="M 88 55 C 94 58, 92 66, 98 69" />
+    </g>
+    <!-- Nucleolus peeking out at center -->
+    <circle id="nucleolus" cx="80" cy="80" r="20" fill="url(#nuc-core)" stroke="#291A61" stroke-width="1.9" />
+    <circle cx="74" cy="74" r="4.5" fill="#FFFFFF" opacity="0.3" />
+  </g>
+  <!-- Nuclear Pore Complexes on outer surface -->
+  <g id="nuclear-pores" fill="#DDD3FF" stroke="#3B2782" stroke-width="1.4">
+    <ellipse cx="52" cy="48" rx="5.5" ry="4" transform="rotate(-35 52 48)" />
+    <ellipse cx="38" cy="76" rx="4.2" ry="5.5" transform="rotate(-10 38 76)" />
+    <ellipse cx="48" cy="108" rx="5.5" ry="4" transform="rotate(35 48 108)" />
+    <ellipse cx="76" cy="122" rx="5.8" ry="4.2" />
+    <ellipse cx="108" cy="112" rx="5.5" ry="4" transform="rotate(-35 108 112)" />
+    <ellipse cx="64" cy="36" rx="5" ry="3.4" transform="rotate(-15 64 36)" />
+    <ellipse cx="118" cy="96" rx="4" ry="5.2" transform="rotate(20 118 96)" />
+  </g>
+</svg>

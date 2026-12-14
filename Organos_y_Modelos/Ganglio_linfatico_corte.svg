@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Ganglio linfático">
+  <defs>
+    <radialGradient id="ln-cap" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFEAD9" />
+      <stop offset="55%" stop-color="#F2B894" />
+      <stop offset="100%" stop-color="#C97C56" />
+    </radialGradient>
+    <radialGradient id="ln-paracortex" cx="45%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDEEE4" />
+      <stop offset="100%" stop-color="#F2C9B0" />
+    </radialGradient>
+    <radialGradient id="ln-foll" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#DCD4FF" />
+      <stop offset="60%" stop-color="#9A85E8" />
+      <stop offset="100%" stop-color="#614BB5" />
+    </radialGradient>
+  </defs>
+  <!-- Afferent Lymphatic Vessels (incoming top/left) -->
+  <g id="afferent-vessels" fill="#B5E8D5" stroke="#2D7A62" stroke-width="1.9" stroke-linejoin="round">
+    <path d="M 48 16 L 56 16 L 62 36 L 54 38 Z" />
+    <path d="M 88 14 L 96 14 L 94 34 L 86 34 Z" />
+    <path d="M 18 64 L 20 56 L 38 62 L 36 70 Z" />
+    <path d="M 22 106 L 18 98 L 36 92 L 40 99 Z" />
+  </g>
+  <!-- Efferent Vessel & Blood Vessels at Hilum (right) -->
+  <g id="hilum-vessels">
+    <path d="M 118 76 L 146 72 L 146 82 L 118 84 Z" fill="#B5E8D5" stroke="#2D7A62" stroke-width="1.8" />
+    <path d="M 118 85 L 146 89 L 146 95 L 118 91 Z" fill="#E56855" stroke="#8C2618" stroke-width="1.4" />
+    <path d="M 116 93 L 144 101 L 142 106 L 114 98 Z" fill="#4A8CD4" stroke="#1E4B7A" stroke-width="1.4" />
+  </g>
+  <!-- Kidney-shaped Lymph Node Capsule -->
+  <g id="lymph-node-capsule">
+    <path d="M 78 30 C 110 29, 130 48, 128 66 C 127 72, 118 76, 118 84 C 118 92, 127 97, 126 105 C 124 125, 104 136, 76 135 C 44 134, 28 112, 29 82 C 30 52, 48 31, 78 30 Z"
+          fill="url(#ln-cap)" stroke="#8F4B2B" stroke-width="2.4" />
+    <!-- Inner Cutaway Paracortex & Medulla -->
+    <path d="M 78 37 C 104 37, 120 51, 120 66 C 120 72, 111 76, 111 84 C 111 92, 119 97, 118 104 C 116 119, 100 128, 76 127 C 50 126, 37 108, 37 82 C 37 56, 53 37, 78 37 Z"
+          fill="url(#ln-paracortex)" stroke="#B86B46" stroke-width="1.5" />
+  </g>
+  <!-- Cortical B-Cell Follicles (Germinal Centers) -->
+  <g id="germinal-centers" stroke="#422D94" stroke-width="1.6">
+    <circle cx="62" cy="54" r="10" fill="url(#ln-foll)" />
+    <circle cx="91" cy="51" r="10.5" fill="url(#ln-foll)" />
+    <circle cx="49" cy="80" r="9.5" fill="url(#ln-foll)" />
+    <circle cx="58" cy="108" r="10" fill="url(#ln-foll)" />
+    <circle cx="88" cy="113" r="10.5" fill="url(#ln-foll)" />
+    <!-- Lighter germinal center cores -->
+    <g fill="#EFEBFF" stroke="none" opacity="0.75">
+      <circle cx="62" cy="54" r="4.5" />
+      <circle cx="91" cy="51" r="4.8" />
+      <circle cx="49" cy="80" r="4.2" />
+      <circle cx="58" cy="108" r="4.5" />
+      <circle cx="88" cy="113" r="4.8" />
+    </g>
+  </g>
+  <!-- Medullary Cords (center-right) -->
+  <g id="medullary-cords" fill="none" stroke="#C97352" stroke-width="3.2" stroke-linecap="round" opacity="0.65">
+    <path d="M 74 74 C 86 74, 96 78, 106 81" />
+    <path d="M 72 86 C 85 86, 95 86, 106 86" />
+    <path d="M 76 96 C 87 95, 97 92, 106 90" />
+  </g>
+</svg>
