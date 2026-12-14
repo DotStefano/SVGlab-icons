@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Membrana fosfolipídica con canal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Membrana fosfolipídica con canal">
+<g transform="translate(-4.581 -5.11) scale(1.057)" stroke-width="0.736">
   <defs>
     <radialGradient id="mem-head" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#FFE599" />
@@ -18,7 +18,7 @@
     </linearGradient>
   </defs>
   <rect id="hydrophobic-core" x="14" y="59" width="132" height="42" rx="6" fill="#FFF7E0" opacity="0.7" />
-  <g id="hydrophobic-tails" fill="none" stroke="#C98A2C" stroke-width="1.8" stroke-linecap="round">
+  <g id="hydrophobic-tails" fill="none" stroke="#C98A2C" stroke-width="1.324" stroke-linecap="round">
     <path d="M 15.8 62 Q 13.8 70 16.2 77" />
     <path d="M 20.2 62 Q 18.2 70 20.4 77" />
     <path d="M 15.8 98 Q 13.8 90 16.2 83" />
@@ -60,7 +60,7 @@
     <path d="M 139.8 98 Q 137.8 90 140.2 83" />
     <path d="M 144.2 98 Q 142.2 90 144.4 83" />
   </g>
-  <g id="hydrophilic-heads" stroke="#9A5B13" stroke-width="1.4">
+  <g id="hydrophilic-heads" stroke="#9A5B13" stroke-width="1.03">
     <circle cx="18" cy="57" r="4.8" fill="url(#mem-head)" />
     <circle cx="16.6" cy="55.5" r="1.4" fill="#FFFFFF" opacity="0.55" stroke="none" />
     <circle cx="18" cy="103" r="4.8" fill="url(#mem-head)" />
@@ -107,15 +107,16 @@
     <rect x="75" y="42" width="10" height="76" rx="4" fill="url(#mem-lumen)" opacity="0.85" />
     <!-- Left subunit -->
     <path d="M 65 44 C 65 37, 77 37, 77 44 L 77 116 C 77 123, 65 123, 65 116 C 63 96, 63 64, 65 44 Z"
-          fill="url(#mem-chan)" stroke="#155163" stroke-width="2" />
-    <path d="M 68 47 L 68 112" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.45" />
+          fill="url(#mem-chan)" stroke="#155163" stroke-width="1.471" />
+    <path d="M 68 47 L 68 112" stroke="#FFFFFF" stroke-width="1.913" stroke-linecap="round" opacity="0.45" />
     <!-- Right subunit -->
     <path d="M 83 44 C 83 37, 95 37, 95 44 C 97 64, 97 96, 95 116 C 95 123, 83 123, 83 116 Z"
-          fill="url(#mem-chan)" stroke="#155163" stroke-width="2" />
-    <path d="M 86 47 L 86 112" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.35" />
+          fill="url(#mem-chan)" stroke="#155163" stroke-width="1.471" />
+    <path d="M 86 47 L 86 112" stroke="#FFFFFF" stroke-width="1.766" stroke-linecap="round" opacity="0.35" />
     <!-- Transported ions -->
-    <circle cx="80" cy="28" r="3.6" fill="#7C63D9" stroke="#3F2D8C" stroke-width="1.2" />
-    <circle cx="80" cy="80" r="3.2" fill="#7C63D9" stroke="#3F2D8C" stroke-width="1.2" />
-    <circle cx="80" cy="133" r="3.6" fill="#7C63D9" stroke="#3F2D8C" stroke-width="1.2" />
+    <circle cx="80" cy="28" r="3.6" fill="#7C63D9" stroke="#3F2D8C" stroke-width="0.883" />
+    <circle cx="80" cy="80" r="3.2" fill="#7C63D9" stroke="#3F2D8C" stroke-width="0.883" />
+    <circle cx="80" cy="133" r="3.6" fill="#7C63D9" stroke="#3F2D8C" stroke-width="0.883" />
   </g>
+</g>
 </svg>

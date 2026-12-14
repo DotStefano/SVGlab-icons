@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100" height="100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-2.357 -2.357) scale(1.647)" fill="none" stroke-width="0.5">
   <defs>
     <linearGradient id="sv2_289_strA" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#2563EB"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
     <linearGradient id="sv2_289_strB" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#0D9488"/><stop offset="100%" stop-color="#134E4A"/></linearGradient>
@@ -10,17 +10,17 @@
     <filter id="sv2_289_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
   </defs>
   <g transform="rotate(45 50 50)">
-    <line x1="65.97" y1="14" x2="34.03" y2="14" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
-    <line x1="57.18" y1="23" x2="42.82" y2="23" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
-    <line x1="41.21" y1="32" x2="58.79" y2="32" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
-    <line x1="34.03" y1="41" x2="65.97" y2="41" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
-    <line x1="42.82" y1="50" x2="57.18" y2="50" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
-    <line x1="58.79" y1="59" x2="41.21" y2="59" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
-    <line x1="65.97" y1="68" x2="34.03" y2="68" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
-    <line x1="57.18" y1="77" x2="42.82" y2="77" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
-    <line x1="41.21" y1="86" x2="58.79" y2="86" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
-    <path d="M 37.17 8 L 35.79 9.4 L 34.78 10.8 L 34.18 12.2 L 34 13.6 L 34.24 15 L 34.9 16.4 L 35.96 17.8 L 37.39 19.2 L 39.16 20.6 L 41.21 22 L 43.49 23.4 L 45.95 24.8 L 48.51 26.2 L 51.12 27.6 L 53.69 29 L 56.17 30.4 L 58.48 31.8 L 60.57 33.2 L 62.38 34.6 L 63.86 36 L 64.97 37.4 L 65.69 38.8 L 65.99 40.2 L 65.87 41.6 L 65.33 43 L 64.38 44.4 L 63.05 45.8 L 61.38 47.2 L 59.4 48.6 L 57.18 50 L 54.77 51.4 L 52.23 52.8 L 49.63 54.2 L 47.04 55.6 L 44.53 57 L 42.16 58.4 L 40 59.8 L 38.11 61.2 L 36.53 62.6 L 35.31 64 L 34.48 65.4 L 34.05 66.8 L 34.05 68.2 L 34.48 69.6 L 35.31 71 L 36.53 72.4 L 38.11 73.8 L 40 75.2 L 42.16 76.6 L 44.53 78 L 47.04 79.4 L 49.63 80.8 L 52.23 82.2 L 54.77 83.6 L 57.18 85 L 59.4 86.4 L 61.38 87.8 L 63.05 89.2 L 64.38 90.6 L 65.33 92" stroke="url(#sv2_289_strB)" stroke-width="5.2" stroke-linecap="round"/>
-    <path d="M 62.83 8 L 64.21 9.4 L 65.22 10.8 L 65.82 12.2 L 66 13.6 L 65.76 15 L 65.1 16.4 L 64.04 17.8 L 62.61 19.2 L 60.84 20.6 L 58.79 22 L 56.51 23.4 L 54.05 24.8 L 51.49 26.2 L 48.88 27.6 L 46.31 29 L 43.83 30.4 L 41.52 31.8 L 39.43 33.2 L 37.62 34.6 L 36.14 36 L 35.03 37.4 L 34.31 38.8 L 34.01 40.2 L 34.13 41.6 L 34.67 43 L 35.62 44.4 L 36.95 45.8 L 38.62 47.2 L 40.6 48.6 L 42.82 50 L 45.23 51.4 L 47.77 52.8 L 50.37 54.2 L 52.96 55.6 L 55.47 57 L 57.84 58.4 L 60 59.8 L 61.89 61.2 L 63.47 62.6 L 64.69 64 L 65.52 65.4 L 65.95 66.8 L 65.95 68.2 L 65.52 69.6 L 64.69 71 L 63.47 72.4 L 61.89 73.8 L 60 75.2 L 57.84 76.6 L 55.47 78 L 52.96 79.4 L 50.37 80.8 L 47.77 82.2 L 45.23 83.6 L 42.82 85 L 40.6 86.4 L 38.62 87.8 L 36.95 89.2 L 35.62 90.6 L 34.67 92" stroke="url(#sv2_289_strA)" stroke-width="5.4" stroke-linecap="round"/>
+    <line x1="65.97" y1="14" x2="34.03" y2="14" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="57.18" y1="23" x2="42.82" y2="23" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="41.21" y1="32" x2="58.79" y2="32" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="34.03" y1="41" x2="65.97" y2="41" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="42.82" y1="50" x2="57.18" y2="50" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="58.79" y1="59" x2="41.21" y2="59" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="65.97" y1="68" x2="34.03" y2="68" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="57.18" y1="77" x2="42.82" y2="77" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="41.21" y1="86" x2="58.79" y2="86" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 37.17 8 L 35.79 9.4 L 34.78 10.8 L 34.18 12.2 L 34 13.6 L 34.24 15 L 34.9 16.4 L 35.96 17.8 L 37.39 19.2 L 39.16 20.6 L 41.21 22 L 43.49 23.4 L 45.95 24.8 L 48.51 26.2 L 51.12 27.6 L 53.69 29 L 56.17 30.4 L 58.48 31.8 L 60.57 33.2 L 62.38 34.6 L 63.86 36 L 64.97 37.4 L 65.69 38.8 L 65.99 40.2 L 65.87 41.6 L 65.33 43 L 64.38 44.4 L 63.05 45.8 L 61.38 47.2 L 59.4 48.6 L 57.18 50 L 54.77 51.4 L 52.23 52.8 L 49.63 54.2 L 47.04 55.6 L 44.53 57 L 42.16 58.4 L 40 59.8 L 38.11 61.2 L 36.53 62.6 L 35.31 64 L 34.48 65.4 L 34.05 66.8 L 34.05 68.2 L 34.48 69.6 L 35.31 71 L 36.53 72.4 L 38.11 73.8 L 40 75.2 L 42.16 76.6 L 44.53 78 L 47.04 79.4 L 49.63 80.8 L 52.23 82.2 L 54.77 83.6 L 57.18 85 L 59.4 86.4 L 61.38 87.8 L 63.05 89.2 L 64.38 90.6 L 65.33 92" stroke="url(#sv2_289_strB)" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 62.83 8 L 64.21 9.4 L 65.22 10.8 L 65.82 12.2 L 66 13.6 L 65.76 15 L 65.1 16.4 L 64.04 17.8 L 62.61 19.2 L 60.84 20.6 L 58.79 22 L 56.51 23.4 L 54.05 24.8 L 51.49 26.2 L 48.88 27.6 L 46.31 29 L 43.83 30.4 L 41.52 31.8 L 39.43 33.2 L 37.62 34.6 L 36.14 36 L 35.03 37.4 L 34.31 38.8 L 34.01 40.2 L 34.13 41.6 L 34.67 43 L 35.62 44.4 L 36.95 45.8 L 38.62 47.2 L 40.6 48.6 L 42.82 50 L 45.23 51.4 L 47.77 52.8 L 50.37 54.2 L 52.96 55.6 L 55.47 57 L 57.84 58.4 L 60 59.8 L 61.89 61.2 L 63.47 62.6 L 64.69 64 L 65.52 65.4 L 65.95 66.8 L 65.95 68.2 L 65.52 69.6 L 64.69 71 L 63.47 72.4 L 61.89 73.8 L 60 75.2 L 57.84 76.6 L 55.47 78 L 52.96 79.4 L 50.37 80.8 L 47.77 82.2 L 45.23 83.6 L 42.82 85 L 40.6 86.4 L 38.62 87.8 L 36.95 89.2 L 35.62 90.6 L 34.67 92" stroke="url(#sv2_289_strA)" stroke-width="2.7" stroke-linecap="round"/>
   </g>
-
+</g>
 </svg>

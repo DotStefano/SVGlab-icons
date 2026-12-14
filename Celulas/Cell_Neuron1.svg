@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 80" fill="none" width="160" height="80">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 74" width="160" height="74">
+<g transform="translate(-0.093 -2.189) scale(0.98)" fill="none">
   <defs>
     <radialGradient id="sv2_110_cg" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="55%" stop-color="#DBEAFE"/><stop offset="100%" stop-color="#93C5FD"/></radialGradient>
     <radialGradient id="sv2_110_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="55%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient>
@@ -22,4 +22,5 @@
   <path d="M 28 28 Q 40 34 52 40 Q 40 46 28 52 Q 32 40 28 28 Z" fill="url(#sv2_110_cg)" stroke="#1E3A8A" stroke-width="2" filter="url(#sv2_110_sh)"/>
   <circle cx="38" cy="40" r="14" fill="url(#sv2_110_cg)" stroke="#1E3A8A" stroke-width="2.2" filter="url(#sv2_110_sh)"/>
   <circle cx="38" cy="40" r="6.5" fill="url(#sv2_110_ng)" stroke="#1E3A8A" stroke-width="1.4"/>
+</g>
 </svg>

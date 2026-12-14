@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="2.0 mL microtube rack loaded with round-bottom tubes">
+<g transform="translate(-11.411 -22.132) scale(1.129)">
   <defs>
     <linearGradient id="rf20_top" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#E6F6EE"/><stop offset="100%" stop-color="#B4E2CC"/>
@@ -40,4 +41,5 @@
     <g><path d="M 72.6,69.2 L 82.2,69.2 L 81.6,94.2 L 73.2,94.2 Z" fill="#F4A6B8" stroke="#B64E68" stroke-width="1.1"/><ellipse cx="77.4" cy="69.2" rx="6.0" ry="2.8" fill="#F8FAFC" stroke="#B64E68" stroke-width="1.1"/></g>
     <g><path d="M 92.1,74.2 L 101.7,74.2 L 101.1,99.2 L 92.7,99.2 Z" fill="#F6CE88" stroke="#B47E2C" stroke-width="1.1"/><ellipse cx="96.9" cy="74.2" rx="6.0" ry="2.8" fill="#F8FAFC" stroke="#B47E2C" stroke-width="1.1"/></g>
   </g>
+</g>
 </svg>

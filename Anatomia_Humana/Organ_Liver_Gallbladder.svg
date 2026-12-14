@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 110" fill="none" width="150" height="110">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-9.572 16.636) scale(1.194)" fill="none" stroke-width="0.5">
   <defs>
     <radialGradient id="sv2_504_bodyG" cx="40%" cy="25%" r="75%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#CBD5E1"/></radialGradient>
     <radialGradient id="sv2_504_skinG" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FEF3E2"/><stop offset="55%" stop-color="#F5D0A9"/><stop offset="100%" stop-color="#E5AC7A"/></radialGradient>
@@ -16,10 +16,11 @@
     <filter id="sv2_504_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.6" stdDeviation="2.2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
   </defs>
   <!-- Gallbladder underneath -->
-  <path d="M 68 68 C 66 84 82 90 86 78 C 88 72 80 66 74 64 Z" fill="url(#sv2_504_lymphG)" stroke="#14532D" stroke-width="1.8" filter="url(#sv2_504_sh)"/>
+  <path d="M 68 68 C 66 84 82 90 86 78 C 88 72 80 66 74 64 Z" fill="url(#sv2_504_lymphG)" stroke="#14532D" stroke-width="0.9" filter="url(#sv2_504_sh)"/>
   <!-- Right & Left Liver Lobes -->
-  <path d="M 16 62 C 14 30 48 16 86 24 C 110 28 136 30 134 44 C 132 56 104 62 82 68 C 56 76 18 84 16 62 Z" fill="url(#sv2_504_liverG)" stroke="#681216" stroke-width="2.4" filter="url(#sv2_504_sh)"/>
+  <path d="M 16 62 C 14 30 48 16 86 24 C 110 28 136 30 134 44 C 132 56 104 62 82 68 C 56 76 18 84 16 62 Z" fill="url(#sv2_504_liverG)" stroke="#681216" stroke-width="1.2" filter="url(#sv2_504_sh)"/>
   <!-- Falciform ligament -->
-  <path d="M 84 24 C 82 40 80 56 78 68" stroke="#FEE2E2" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 84 24 C 82 40 80 56 78 68" stroke="#FEE2E2" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
   <ellipse cx="46" cy="40" rx="18" ry="7" fill="#FFFFFF" opacity="0.25" transform="rotate(-16 46 40)"/>
+</g>
 </svg>

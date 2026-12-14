@@ -1,11 +1,12 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100" height="100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-20 -26) scale(2)" fill="none" stroke-width="0.5">
   <defs>
     <radialGradient id="sv2_263_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FAF5FF"/><stop offset="55%" stop-color="#D8B4FE"/><stop offset="100%" stop-color="#A855F7"/></radialGradient>
     <radialGradient id="sv2_263_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#D8B4FE"/><stop offset="55%" stop-color="#A855F7"/><stop offset="100%" stop-color="#7E22CE"/></radialGradient>
     <linearGradient id="sv2_263_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FAF5FF"/><stop offset="50%" stop-color="#D8B4FE"/><stop offset="100%" stop-color="#A855F7"/></linearGradient>
     <filter id="sv2_263_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
   </defs>
-  <path d="M 24 34 L 36 34 L 36 52 L 64 52 L 64 34 L 76 34 L 76 66 L 56 66 L 56 88 L 44 88 L 44 66 L 24 66 Z" fill="url(#sv2_263_g1)" stroke="#581C87" stroke-width="2" stroke-linejoin="round"/>
-  <rect x="38" y="18" width="24" height="28" rx="12" fill="url(#sv2_263_g2)" stroke="#581C87" stroke-width="2"/>
+  <path d="M 24 34 L 36 34 L 36 52 L 64 52 L 64 34 L 76 34 L 76 66 L 56 66 L 56 88 L 44 88 L 44 66 L 24 66 Z" fill="url(#sv2_263_g1)" stroke="#581C87" stroke-width="1" stroke-linejoin="round"/>
+  <rect x="38" y="18" width="24" height="28" rx="12" fill="url(#sv2_263_g2)" stroke="#581C87" stroke-width="1"/>
+</g>
 </svg>

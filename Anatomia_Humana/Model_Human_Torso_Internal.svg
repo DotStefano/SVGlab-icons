@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 30 180 290" fill="none" width="180" height="290">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-12.654 -12.718) scale(0.515)" fill="none" stroke-width="2">
   <defs>
     <linearGradient id="sv2_483_skinFill" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E2E6EC"/>
@@ -111,12 +111,12 @@
     C 255 174, 254 159, 248 147
     C 242 134, 229 130, 214 125
     C 200 120, 195 113, 194 101
-    Z" fill="url(#sv2_483_skinFill)" stroke="#94A3B8" stroke-width="1.3" stroke-linejoin="round"/>
+    Z" fill="url(#sv2_483_skinFill)" stroke="#94A3B8" stroke-width="2.6" stroke-linejoin="round"/>
   <!-- Soft scientific volume shading along neck, torso sides & inner thighs -->
   <path d="M 166 102 C 171 111, 189 111, 194 102 C 193 114, 187 124, 180 129 C 173 124, 167 114, 166 102 Z" fill="url(#sv2_483_neckSh)"/>
   <path d="M 134 170 C 141 188, 144 206, 145 222 C 142 238, 138 258, 138 286 C 140 318, 144 352, 146 382 L 143 386 C 139 354, 134 316, 135 270 C 138 242, 142 222, 139 196 Z" fill="#CBD5E1" opacity="0.28"/>
   <path d="M 226 170 C 219 188, 216 206, 215 222 C 218 238, 222 258, 222 286 C 220 318, 216 352, 214 382 L 217 386 C 221 354, 226 316, 225 270 C 222 242, 218 222, 221 196 Z" fill="#CBD5E1" opacity="0.28"/>
-  <g stroke="#B4BCC8" stroke-width="0.95" stroke-linecap="round" fill="none">
+  <g stroke="#B4BCC8" stroke-width="1.9" stroke-linecap="round" fill="none">
     <path d="M 141 134 C 154 131, 167 135, 176 138"/>
     <path d="M 219 134 C 206 131, 193 135, 184 138"/>
     <path d="M 176 138 Q 180 141 184 138"/>
@@ -124,7 +124,7 @@
     <path d="M 192 112 Q 187 125 183 135" opacity="0.65"/>
     <path d="M 134 169 C 142 178, 158 182, 174 178" opacity="0.58"/>
     <path d="M 226 169 C 218 178, 202 182, 186 178" opacity="0.58"/>
-    <path d="M 179 235 C 180 237, 181 237, 181 235" stroke-width="1.2" opacity="0.7"/>
+    <path d="M 179 235 C 180 237, 181 237, 181 235" stroke-width="2.4" opacity="0.7"/>
     <path d="M 146 266 Q 158 282 172 293" opacity="0.45"/>
     <path d="M 214 266 Q 202 282 188 293" opacity="0.45"/>
     <path d="M 148 380 Q 154 376 160 380 M 149 392 Q 154 396 159 392" opacity="0.58"/>
@@ -134,26 +134,27 @@
     <path d="M 220 503 L 217 498 M 214 504 L 212 498 M 207 505 L 206 498 M 199 505 L 199 497" opacity="0.7"/>
   </g>
   <!-- Ears -->
-  <path d="M 158 75 C 154 75, 153 84, 157 89 C 159 91, 161 90, 161 87" fill="#E6E9EE" stroke="#94A3B8" stroke-width="1.15"/>
-  <path d="M 202 75 C 206 75, 207 84, 203 89 C 201 91, 199 90, 199 87" fill="#E6E9EE" stroke="#94A3B8" stroke-width="1.15"/>
+  <path d="M 158 75 C 154 75, 153 84, 157 89 C 159 91, 161 90, 161 87" fill="#E6E9EE" stroke="#94A3B8" stroke-width="2.3"/>
+  <path d="M 202 75 C 206 75, 207 84, 203 89 C 201 91, 199 90, 199 87" fill="#E6E9EE" stroke="#94A3B8" stroke-width="2.3"/>
   <!-- Head & Jawline -->
-  <path d="M 158 73 C 158 54, 167 46, 180 46 C 193 46, 202 54, 202 73 C 202 86, 197 96, 190 102 C 185 107, 183 108, 180 108 C 177 108, 175 107, 170 102 C 163 96, 158 86, 158 73 Z" fill="url(#sv2_483_faceFill)" stroke="#94A3B8" stroke-width="1.3"/>
+  <path d="M 158 73 C 158 54, 167 46, 180 46 C 193 46, 202 54, 202 73 C 202 86, 197 96, 190 102 C 185 107, 183 108, 180 108 C 177 108, 175 107, 170 102 C 163 96, 158 86, 158 73 Z" fill="url(#sv2_483_faceFill)" stroke="#94A3B8" stroke-width="2.6"/>
   <!-- Natural side-parted short hair (like medical reference) -->
-  <path d="M 158 73 C 155 58, 159 46, 170 43 C 179 40, 193 42, 200 49 C 205 55, 204 65, 202 73 C 201 64, 198 58, 192 55 C 184 52, 173 53, 166 57 C 162 60, 160 66, 158 73 Z" fill="url(#sv2_483_hairG)" stroke="#8B94A0" stroke-width="1.15" stroke-linejoin="round"/>
+  <path d="M 158 73 C 155 58, 159 46, 170 43 C 179 40, 193 42, 200 49 C 205 55, 204 65, 202 73 C 201 64, 198 58, 192 55 C 184 52, 173 53, 166 57 C 162 60, 160 66, 158 73 Z" fill="url(#sv2_483_hairG)" stroke="#8B94A0" stroke-width="2.3" stroke-linejoin="round"/>
   <!-- Facial features -->
-  <path d="M 165 70 Q 170 68 175 70 M 185 70 Q 190 68 195 70" stroke="#7B8492" stroke-width="1.45" stroke-linecap="round"/>
-  <ellipse cx="170.5" cy="75" rx="3.2" ry="1.6" fill="#FFFFFF" stroke="#8B94A0" stroke-width="0.85"/><circle cx="170.5" cy="75" r="1.35" fill="#64748B"/>
-  <ellipse cx="189.5" cy="75" rx="3.2" ry="1.6" fill="#FFFFFF" stroke="#8B94A0" stroke-width="0.85"/><circle cx="189.5" cy="75" r="1.35" fill="#64748B"/>
-  <path d="M 178 84 Q 180 86.5 182 84" stroke="#94A3B8" stroke-width="1.05" stroke-linecap="round"/>
-  <path d="M 174 93.5 Q 180 95.5 186 93.5" stroke="#8B94A0" stroke-width="1.15" stroke-linecap="round"/>
+  <path d="M 165 70 Q 170 68 175 70 M 185 70 Q 190 68 195 70" stroke="#7B8492" stroke-width="2.9" stroke-linecap="round"/>
+  <ellipse cx="170.5" cy="75" rx="3.2" ry="1.6" fill="#FFFFFF" stroke="#8B94A0" stroke-width="1.7"/><circle cx="170.5" cy="75" r="1.35" fill="#64748B"/>
+  <ellipse cx="189.5" cy="75" rx="3.2" ry="1.6" fill="#FFFFFF" stroke="#8B94A0" stroke-width="1.7"/><circle cx="189.5" cy="75" r="1.35" fill="#64748B"/>
+  <path d="M 178 84 Q 180 86.5 182 84" stroke="#94A3B8" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M 174 93.5 Q 180 95.5 186 93.5" stroke="#8B94A0" stroke-width="2.3" stroke-linecap="round"/>
   <g opacity="0.94">
-    <rect x="176" y="124" width="8" height="32" rx="3" fill="#CBD5E1" stroke="#475569" stroke-width="1.2"/>
-    <path d="M 175 148 C 154 146, 141 166, 144 196 C 146 208, 165 210, 175 202 Z" fill="url(#sv2_483_lungG)" stroke="#9F1239" stroke-width="1.4"/>
-    <path d="M 185 148 C 206 146, 219 166, 216 196 C 214 208, 195 210, 185 202 Z" fill="url(#sv2_483_lungG)" stroke="#9F1239" stroke-width="1.4"/>
-    <path d="M 183 168 C 174 162, 168 174, 175 186 C 181 194, 189 198, 194 192 C 200 183, 197 166, 183 168 Z" fill="url(#sv2_483_heartG)" stroke="#881337" stroke-width="1.5"/>
-    <path d="M 144 212 C 148 202, 176 204, 188 214 C 176 226, 155 231, 144 225 Z" fill="url(#sv2_483_liverG)" stroke="#7F1D1D" stroke-width="1.3"/>
-    <path d="M 186 214 C 206 211, 216 227, 203 238 C 192 246, 176 239, 182 227 Z" fill="url(#sv2_483_stomG)" stroke="#C2410C" stroke-width="1.3"/>
-    <rect x="148" y="246" width="64" height="44" rx="14" fill="#FED7AA" stroke="#C2410C" stroke-width="1.6"/>
-    <path d="M 157 258 Q 180 252 203 258 M 157 268 Q 180 262 203 268 M 157 278 Q 180 272 203 278" stroke="#EA580C" stroke-width="2.8" stroke-linecap="round"/>
+    <rect x="176" y="124" width="8" height="32" rx="3" fill="#CBD5E1" stroke="#475569" stroke-width="2.4"/>
+    <path d="M 175 148 C 154 146, 141 166, 144 196 C 146 208, 165 210, 175 202 Z" fill="url(#sv2_483_lungG)" stroke="#9F1239" stroke-width="2.8"/>
+    <path d="M 185 148 C 206 146, 219 166, 216 196 C 214 208, 195 210, 185 202 Z" fill="url(#sv2_483_lungG)" stroke="#9F1239" stroke-width="2.8"/>
+    <path d="M 183 168 C 174 162, 168 174, 175 186 C 181 194, 189 198, 194 192 C 200 183, 197 166, 183 168 Z" fill="url(#sv2_483_heartG)" stroke="#881337" stroke-width="3"/>
+    <path d="M 144 212 C 148 202, 176 204, 188 214 C 176 226, 155 231, 144 225 Z" fill="url(#sv2_483_liverG)" stroke="#7F1D1D" stroke-width="2.6"/>
+    <path d="M 186 214 C 206 211, 216 227, 203 238 C 192 246, 176 239, 182 227 Z" fill="url(#sv2_483_stomG)" stroke="#C2410C" stroke-width="2.6"/>
+    <rect x="148" y="246" width="64" height="44" rx="14" fill="#FED7AA" stroke="#C2410C" stroke-width="3.2"/>
+    <path d="M 157 258 Q 180 252 203 258 M 157 268 Q 180 262 203 268 M 157 278 Q 180 272 203 278" stroke="#EA580C" stroke-width="5.6" stroke-linecap="round"/>
   </g>
+</g>
 </svg>

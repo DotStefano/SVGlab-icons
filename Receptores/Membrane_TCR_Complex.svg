@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none" width="220" height="165">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(4.635 30.558) scale(0.687)" fill="none" stroke-width="1.853">
   <defs>
     <radialGradient id="sv2_309_lipH" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FCD34D"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
     <linearGradient id="sv2_309_pBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></linearGradient>
@@ -10,88 +10,89 @@
     <linearGradient id="sv2_309_pGrn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#86EFAC"/><stop offset="50%" stop-color="#22C55E"/><stop offset="100%" stop-color="#15803D"/></linearGradient>
     <filter id="sv2_309_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
   </defs>
-  <path d="M 8.4 79 Q 7.4 85 8.6 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 11.6 79 Q 12.6 85 11.4 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 8.4 105 Q 7.4 99 8.6 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 11.6 105 Q 12.6 99 11.4 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="10" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="10" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 18.9 79 Q 17.9 85 19.1 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 22.1 79 Q 23.1 85 21.9 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 18.9 105 Q 17.9 99 19.1 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 22.1 105 Q 23.1 99 21.9 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="20.5" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="20.5" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 29.4 79 Q 28.4 85 29.6 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 32.6 79 Q 33.6 85 32.4 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 29.4 105 Q 28.4 99 29.6 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 32.6 105 Q 33.6 99 32.4 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="31" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="31" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 39.9 79 Q 38.9 85 40.1 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 43.1 79 Q 44.1 85 42.9 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 39.9 105 Q 38.9 99 40.1 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 43.1 105 Q 44.1 99 42.9 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="41.5" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="41.5" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 50.4 79 Q 49.4 85 50.6 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 53.6 79 Q 54.6 85 53.4 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 50.4 105 Q 49.4 99 50.6 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 53.6 105 Q 54.6 99 53.4 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="52" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="52" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 60.9 79 Q 59.9 85 61.1 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 64.1 79 Q 65.1 85 63.9 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 60.9 105 Q 59.9 99 61.1 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 64.1 105 Q 65.1 99 63.9 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="62.5" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="62.5" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 155.4 79 Q 154.4 85 155.6 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 158.6 79 Q 159.6 85 158.4 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 155.4 105 Q 154.4 99 155.6 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 158.6 105 Q 159.6 99 158.4 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="157" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="157" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 165.9 79 Q 164.9 85 166.1 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 169.1 79 Q 170.1 85 168.9 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 165.9 105 Q 164.9 99 166.1 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 169.1 105 Q 170.1 99 168.9 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="167.5" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="167.5" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 176.4 79 Q 175.4 85 176.6 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 179.6 79 Q 180.6 85 179.4 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 176.4 105 Q 175.4 99 176.6 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 179.6 105 Q 180.6 99 179.4 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="178" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="178" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 186.9 79 Q 185.9 85 187.1 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 190.1 79 Q 191.1 85 189.9 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 186.9 105 Q 185.9 99 187.1 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 190.1 105 Q 191.1 99 189.9 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="188.5" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="188.5" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 197.4 79 Q 196.4 85 197.6 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 200.6 79 Q 201.6 85 200.4 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 197.4 105 Q 196.4 99 197.6 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 200.6 105 Q 201.6 99 200.4 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="199" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="199" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 207.9 79 Q 206.9 85 208.1 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 211.1 79 Q 212.1 85 210.9 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 207.9 105 Q 206.9 99 208.1 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 211.1 105 Q 212.1 99 210.9 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="209.5" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="209.5" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 8.4 79 Q 7.4 85 8.6 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 11.6 79 Q 12.6 85 11.4 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 8.4 105 Q 7.4 99 8.6 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 11.6 105 Q 12.6 99 11.4 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <circle cx="10" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <circle cx="10" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <path d="M 18.9 79 Q 17.9 85 19.1 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 22.1 79 Q 23.1 85 21.9 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 18.9 105 Q 17.9 99 19.1 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 22.1 105 Q 23.1 99 21.9 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <circle cx="20.5" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <circle cx="20.5" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <path d="M 29.4 79 Q 28.4 85 29.6 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 32.6 79 Q 33.6 85 32.4 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 29.4 105 Q 28.4 99 29.6 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 32.6 105 Q 33.6 99 32.4 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <circle cx="31" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <circle cx="31" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <path d="M 39.9 79 Q 38.9 85 40.1 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 43.1 79 Q 44.1 85 42.9 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 39.9 105 Q 38.9 99 40.1 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 43.1 105 Q 44.1 99 42.9 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <circle cx="41.5" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <circle cx="41.5" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <path d="M 50.4 79 Q 49.4 85 50.6 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 53.6 79 Q 54.6 85 53.4 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 50.4 105 Q 49.4 99 50.6 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 53.6 105 Q 54.6 99 53.4 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <circle cx="52" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <circle cx="52" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <path d="M 60.9 79 Q 59.9 85 61.1 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 64.1 79 Q 65.1 85 63.9 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 60.9 105 Q 59.9 99 61.1 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 64.1 105 Q 65.1 99 63.9 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <circle cx="62.5" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <circle cx="62.5" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <path d="M 155.4 79 Q 154.4 85 155.6 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 158.6 79 Q 159.6 85 158.4 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 155.4 105 Q 154.4 99 155.6 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 158.6 105 Q 159.6 99 158.4 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <circle cx="157" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <circle cx="157" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <path d="M 165.9 79 Q 164.9 85 166.1 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 169.1 79 Q 170.1 85 168.9 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 165.9 105 Q 164.9 99 166.1 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 169.1 105 Q 170.1 99 168.9 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <circle cx="167.5" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <circle cx="167.5" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <path d="M 176.4 79 Q 175.4 85 176.6 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 179.6 79 Q 180.6 85 179.4 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 176.4 105 Q 175.4 99 176.6 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 179.6 105 Q 180.6 99 179.4 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <circle cx="178" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <circle cx="178" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <path d="M 186.9 79 Q 185.9 85 187.1 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 190.1 79 Q 191.1 85 189.9 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 186.9 105 Q 185.9 99 187.1 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 190.1 105 Q 191.1 99 189.9 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <circle cx="188.5" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <circle cx="188.5" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <path d="M 197.4 79 Q 196.4 85 197.6 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 200.6 79 Q 201.6 85 200.4 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 197.4 105 Q 196.4 99 197.6 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 200.6 105 Q 201.6 99 200.4 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <circle cx="199" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <circle cx="199" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <path d="M 207.9 79 Q 206.9 85 208.1 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 211.1 79 Q 212.1 85 210.9 90.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 207.9 105 Q 206.9 99 208.1 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <path d="M 211.1 105 Q 212.1 99 210.9 93.5" stroke="#B45309" stroke-width="2.039" opacity="0.6"/>
+  <circle cx="209.5" cy="75" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
+  <circle cx="209.5" cy="109" r="4.2" fill="url(#sv2_309_lipH)" stroke="#92400E" stroke-width="1.483"/>
 
   <!-- Central TCR α/β heterodimer -->
-  <rect x="96" y="34" width="12" height="84" rx="6" fill="url(#sv2_309_pViol)" stroke="#4C1D95" stroke-width="1.8" filter="url(#sv2_309_sh)"/>
-  <rect x="112" y="34" width="12" height="84" rx="6" fill="url(#sv2_309_pBlue)" stroke="#1E3A8A" stroke-width="1.8" filter="url(#sv2_309_sh)"/>
+  <rect x="96" y="34" width="12" height="84" rx="6" fill="url(#sv2_309_pViol)" stroke="#4C1D95" stroke-width="3.336" filter="url(#sv2_309_sh)"/>
+  <rect x="112" y="34" width="12" height="84" rx="6" fill="url(#sv2_309_pBlue)" stroke="#1E3A8A" stroke-width="3.336" filter="url(#sv2_309_sh)"/>
   <!-- Flanking CD3 γε, δε & ζζ signaling subunits -->
-  <rect x="70" y="60" width="9" height="72" rx="4.5" fill="url(#sv2_309_pTeal)" stroke="#134E4A" stroke-width="1.5"/>
-  <rect x="82" y="60" width="9" height="72" rx="4.5" fill="url(#sv2_309_pTeal)" stroke="#134E4A" stroke-width="1.5"/>
-  <rect x="129" y="60" width="9" height="72" rx="4.5" fill="url(#sv2_309_pTeal)" stroke="#134E4A" stroke-width="1.5"/>
-  <rect x="141" y="60" width="9" height="72" rx="4.5" fill="url(#sv2_309_pTeal)" stroke="#134E4A" stroke-width="1.5"/>
+  <rect x="70" y="60" width="9" height="72" rx="4.5" fill="url(#sv2_309_pTeal)" stroke="#134E4A" stroke-width="2.78"/>
+  <rect x="82" y="60" width="9" height="72" rx="4.5" fill="url(#sv2_309_pTeal)" stroke="#134E4A" stroke-width="2.78"/>
+  <rect x="129" y="60" width="9" height="72" rx="4.5" fill="url(#sv2_309_pTeal)" stroke="#134E4A" stroke-width="2.78"/>
+  <rect x="141" y="60" width="9" height="72" rx="4.5" fill="url(#sv2_309_pTeal)" stroke="#134E4A" stroke-width="2.78"/>
   <!-- ITAM phosphorylation motifs -->
   <g fill="#F59E0B"><rect x="71" y="118" width="7" height="4" rx="1"/><rect x="83" y="118" width="7" height="4" rx="1"/><rect x="130" y="118" width="7" height="4" rx="1"/><rect x="142" y="118" width="7" height="4" rx="1"/></g>
-  <text x="110" y="22" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="800" fill="#4C1D95">TCR / CD3</text>
+  <text x="110" y="22" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="800" fill="#4C1D95">TCR / CD3</text>
+</g>
 </svg>

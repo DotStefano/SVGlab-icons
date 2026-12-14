@@ -1,5 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 32" fill="none" width="120" height="32">
-  <line x1="10" y1="13" x2="110" y2="13" stroke="#1E293B" stroke-width="1.8" stroke-linecap="round"/>
-  <line x1="10" y1="19" x2="110" y2="19" stroke="#1E293B" stroke-width="1.8" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" width="160" height="40">
+<g transform="translate(-4.872 -2.633) scale(1.415)" fill="none" stroke-width="0.55">
+  <line x1="10" y1="13" x2="110" y2="13" stroke="#1E293B" stroke-width="0.99" stroke-linecap="round"/>
+  <line x1="10" y1="19" x2="110" y2="19" stroke="#1E293B" stroke-width="0.99" stroke-linecap="round"/>
+</g>
 </svg>

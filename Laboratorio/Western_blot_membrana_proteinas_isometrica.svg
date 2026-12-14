@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Isometric PVDF membrane with immobilized proteins">
+<g transform="translate(-2.64 -7.805) scale(1.033)">
   <defs>
     <linearGradient id="rf4_mem" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#EAEFF4"/>
@@ -27,4 +28,5 @@
     <polygon points="116,94 122,100 116,106 110,100" fill="#6C8EC8" stroke="#426296" stroke-width="1.1"/>
     <rect x="122" y="80" width="9" height="9" rx="2" fill="#6C8EC8" stroke="#426296" stroke-width="1.1"/>
   </g>
+</g>
 </svg>

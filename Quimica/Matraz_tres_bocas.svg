@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-11.866 -11.866) scale(1.148)">
   <defs>
     <radialGradient id="c16_m3_l" cx="38%" cy="35%" r="70%">
       <stop offset="0%" stop-color="#D4ECFA"/><stop offset="100%" stop-color="#76B0DE"/>
@@ -10,4 +11,5 @@
     <ellipse cx="80" cy="98" rx="42" ry="5.5" fill="#E4F4FC" stroke="#538AB8" stroke-width="1.0"/>
     <rect x="66" y="18" width="28" height="6" rx="2.5" fill="#D4E4F2" stroke="#6888A6" stroke-width="1.15"/>
   </g>
+</g>
 </svg>

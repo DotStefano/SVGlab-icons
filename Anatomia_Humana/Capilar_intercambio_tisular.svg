@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(0.277 0.277) scale(0.997)" stroke-width="0.5">
   <defs>
     <linearGradient id="c4_cap_g" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#DF6E76"/>
@@ -7,13 +8,14 @@
     </linearGradient>
   </defs>
   <g id="lecho_capilar" fill="none" stroke="url(#c4_cap_g)" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M 12,80 L 36,80" stroke-width="8.5"/>
-    <path d="M 124,80 L 148,80" stroke-width="8.5"/>
-    <path d="M 34,80 C 48,46 64,36 80,36 C 96,36 112,46 126,80" stroke-width="4.4"/>
-    <path d="M 34,80 C 52,60 66,56 80,56 C 94,56 108,60 126,80" stroke-width="3.6"/>
-    <path d="M 34,80 L 126,80" stroke-width="3.6"/>
-    <path d="M 34,80 C 52,100 66,104 80,104 C 94,104 108,100 126,80" stroke-width="3.6"/>
-    <path d="M 34,80 C 48,114 64,124 80,124 C 96,124 112,114 126,80" stroke-width="4.4"/>
-    <path d="M 62,42 L 68,58 M 96,42 L 90,58 M 74,56 L 78,80 M 86,80 L 82,104 M 64,118 L 70,102 M 96,118 L 90,102" stroke-width="2.4" opacity="0.88"/>
+    <path d="M 12,80 L 36,80" stroke-width="4.25"/>
+    <path d="M 124,80 L 148,80" stroke-width="4.25"/>
+    <path d="M 34,80 C 48,46 64,36 80,36 C 96,36 112,46 126,80" stroke-width="2.2"/>
+    <path d="M 34,80 C 52,60 66,56 80,56 C 94,56 108,60 126,80" stroke-width="1.8"/>
+    <path d="M 34,80 L 126,80" stroke-width="1.8"/>
+    <path d="M 34,80 C 52,100 66,104 80,104 C 94,104 108,100 126,80" stroke-width="1.8"/>
+    <path d="M 34,80 C 48,114 64,124 80,124 C 96,124 112,114 126,80" stroke-width="2.2"/>
+    <path d="M 62,42 L 68,58 M 96,42 L 90,58 M 74,56 L 78,80 M 86,80 L 82,104 M 64,118 L 70,102 M 96,118 L 90,102" stroke-width="1.2" opacity="0.88"/>
   </g>
+</g>
 </svg>

@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 71 160" width="71" height="160">
+<g transform="translate(-52.5 -5.8) scale(1.1)">
   <g id="tubo_muestra_sonicador">
     <path d="M 56,74 L 104,74 L 104,126 C 104,136 94,142 80,142 C 66,142 56,136 56,126 Z" fill="#F4FAFE" stroke="#6C8CA8" stroke-width="1.4"/>
     <path d="M 58,92 L 102,92 L 102,126 C 102,134 92,140 80,140 C 68,140 58,134 58,126 Z" fill="#BCE2F8" opacity="0.82"/>
@@ -8,4 +9,5 @@
     <polygon points="73,46 87,46 83,108 77,108" fill="#C4D4E4" stroke="#627A94" stroke-width="1.3" stroke-linejoin="round"/>
     <path d="M 68,116 C 74,122 86,122 92,116 M 64,124 C 72,132 88,132 96,124" fill="none" stroke="#5390C0" stroke-width="2.0" stroke-linecap="round"/>
   </g>
+</g>
 </svg>

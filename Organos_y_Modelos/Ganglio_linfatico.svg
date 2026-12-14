@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Ganglio linfático">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Ganglio linfático">
+<g transform="translate(-12.074 -6.186) scale(1.071)">
   <defs>
     <radialGradient id="br-ln-g" cx="55%" cy="42%" r="65%">
       <stop offset="0%" stop-color="#EDF5DF" />
@@ -28,4 +28,5 @@
     <path d="M 65 36 C 51 47, 46 68, 48 92 C 50 113, 62 126, 81 128 C 66 125, 56 111, 54 88 C 52 67, 56 48, 65 36 Z"
           fill="#789948" opacity="0.55" />
   </g>
+</g>
 </svg>

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Nucleosoma e histonas">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Nucleosoma e histonas">
+<g transform="translate(-2.286 -2.286) scale(1.029)" stroke-width="0.5">
   <defs>
     <radialGradient id="br2-his-c" cx="38%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#FFE8DF" /><stop offset="55%" stop-color="#F2B49E" /><stop offset="100%" stop-color="#D6876E" />
@@ -9,17 +9,18 @@
     </linearGradient>
   </defs>
   <g fill="none" stroke-linecap="round">
-    <path d="M 14 96 C 28 96, 36 86, 46 78 M 114 78 C 124 70, 134 62, 146 62" stroke="#4D7EB5" stroke-width="7.2" />
-    <path d="M 14 96 C 28 96, 36 86, 46 78 M 114 78 C 124 70, 134 62, 146 62" stroke="#96C8F2" stroke-width="4.6" />
+    <path d="M 14 96 C 28 96, 36 86, 46 78 M 114 78 C 124 70, 134 62, 146 62" stroke="#4D7EB5" stroke-width="3.6" />
+    <path d="M 14 96 C 28 96, 36 86, 46 78 M 114 78 C 124 70, 134 62, 146 62" stroke="#96C8F2" stroke-width="2.3" />
   </g>
-  <g stroke="#BA705B" stroke-width="1.25">
+  <g stroke="#BA705B" stroke-width="0.625">
     <ellipse cx="80" cy="80" rx="37" ry="41" fill="url(#br2-his-c)" />
-    <ellipse cx="80" cy="56" rx="34" ry="13" fill="#FFF0E8" stroke="#CC8872" stroke-width="1" />
+    <ellipse cx="80" cy="56" rx="34" ry="13" fill="#FFF0E8" stroke="#CC8872" stroke-width="0.5" />
   </g>
   <g fill="none" stroke-linecap="round">
-    <path d="M 41 72 C 45 86, 115 86, 119 72" stroke="#4675AD" stroke-width="8" />
-    <path d="M 41 72 C 45 86, 115 86, 119 72" stroke="url(#br2-his-d)" stroke-width="5.2" />
-    <path d="M 41 96 C 45 110, 115 110, 119 96" stroke="#4675AD" stroke-width="8" />
-    <path d="M 41 96 C 45 110, 115 110, 119 96" stroke="url(#br2-his-d)" stroke-width="5.2" />
+    <path d="M 41 72 C 45 86, 115 86, 119 72" stroke="#4675AD" stroke-width="4" />
+    <path d="M 41 72 C 45 86, 115 86, 119 72" stroke="url(#br2-his-d)" stroke-width="2.6" />
+    <path d="M 41 96 C 45 110, 115 110, 119 96" stroke="#4675AD" stroke-width="4" />
+    <path d="M 41 96 C 45 110, 115 110, 119 96" stroke="url(#br2-his-d)" stroke-width="2.6" />
   </g>
+</g>
 </svg>

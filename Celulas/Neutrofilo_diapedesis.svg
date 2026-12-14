@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Neutrófilo en diapédesis (editable)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Neutrófilo en diapédesis (editable)">
+<g transform="translate(-23.993 -11.555) scale(1.249)">
   <g id="cell-membrane">
     <path d="M 34 118 C 22 104, 24 80, 40 67 C 56 54, 75 56, 89 47 C 99 41, 108 32, 113 24 C 118 16, 129 15, 136 22 C 143 29, 141 40, 132 45 C 122 50, 111 55, 104 66 C 96 79, 98 103, 84 118 C 69 134, 46 132, 34 118 Z" fill="#EDAAC8" stroke="#A3587D" stroke-width="1.35" stroke-linejoin="round" />
   </g>
@@ -19,4 +19,5 @@
     <path d="M 55 113 C 45 108, 46 96, 55 95 C 62 94, 60 80, 66 72 C 74 63, 93 53, 104 42 C 110 36, 116 29, 124 31 C 130 33, 129 41, 121 43 C 110 46, 101 55, 92 68 C 86 77, 85 90, 78 96 C 72 101, 69 101, 66 108 C 63 114, 59 115, 55 113 Z"
           fill="#C46E97" stroke="#96496E" stroke-width="1.0" stroke-linejoin="round" />
   </g>
+</g>
 </svg>

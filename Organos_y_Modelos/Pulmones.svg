@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Pulmones y tráquea">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Pulmones y tráquea">
+<g transform="translate(-14.465 -12.266) scale(1.181)" stroke-width="0.659">
   <defs>
     <radialGradient id="lng-tissue" cx="38%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#FFD4CC" />
@@ -15,9 +15,9 @@
   <!-- Trachea & Bronchi -->
   <g id="trachea-bronchi">
     <path d="M 73 20 L 87 20 L 87 64 L 106 78 L 100 86 L 80 72 L 60 86 L 54 78 L 73 64 Z"
-          fill="url(#lng-trach)" stroke="#486580" stroke-width="2" stroke-linejoin="round" />
+          fill="url(#lng-trach)" stroke="#486580" stroke-width="1.317" stroke-linejoin="round" />
     <!-- Cartilage rings -->
-    <g stroke="#5E7E9C" stroke-width="1.8" stroke-linecap="round">
+    <g stroke="#5E7E9C" stroke-width="1.186" stroke-linecap="round">
       <line x1="74.5" y1="28" x2="85.5" y2="28" />
       <line x1="74.5" y1="36" x2="85.5" y2="36" />
       <line x1="74.5" y1="44" x2="85.5" y2="44" />
@@ -28,20 +28,21 @@
   <!-- Right Lung (viewer's left) -->
   <g id="right-lung">
     <path d="M 67 52 C 56 46, 40 54, 30 74 C 20 94, 18 118, 24 130 C 30 140, 48 136, 62 132 C 69 130, 71 120, 71 106 L 71 62 C 71 57, 70 54, 67 52 Z"
-          fill="url(#lng-tissue)" stroke="#8F3B31" stroke-width="2.3" stroke-linejoin="round" />
+          fill="url(#lng-tissue)" stroke="#8F3B31" stroke-width="1.515" stroke-linejoin="round" />
     <!-- Lobe fissures -->
-    <path d="M 27 92 C 42 94, 56 90, 69 84" fill="none" stroke="#9E453B" stroke-width="1.6" stroke-linecap="round" opacity="0.65" />
-    <path d="M 44 106 C 54 109, 63 114, 70 119" fill="none" stroke="#9E453B" stroke-width="1.5" stroke-linecap="round" opacity="0.55" />
+    <path d="M 27 92 C 42 94, 56 90, 69 84" fill="none" stroke="#9E453B" stroke-width="1.054" stroke-linecap="round" opacity="0.65" />
+    <path d="M 44 106 C 54 109, 63 114, 70 119" fill="none" stroke="#9E453B" stroke-width="0.988" stroke-linecap="round" opacity="0.55" />
     <!-- Highlight -->
-    <path d="M 35 76 C 41 64, 51 56, 61 55" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.45" />
+    <path d="M 35 76 C 41 64, 51 56, 61 55" fill="none" stroke="#FFFFFF" stroke-width="2.108" stroke-linecap="round" opacity="0.45" />
   </g>
   <!-- Left Lung (viewer's right, with cardiac notch) -->
   <g id="left-lung">
     <path d="M 93 52 C 104 46, 120 54, 130 74 C 140 94, 142 118, 136 130 C 130 140, 112 136, 98 132 C 92 130, 92 122, 98 114 C 102 108, 96 100, 89 96 L 89 62 C 89 57, 90 54, 93 52 Z"
-          fill="url(#lng-tissue)" stroke="#8F3B31" stroke-width="2.3" stroke-linejoin="round" />
+          fill="url(#lng-tissue)" stroke="#8F3B31" stroke-width="1.515" stroke-linejoin="round" />
     <!-- Oblique fissure -->
-    <path d="M 91 84 C 105 90, 118 98, 133 108" fill="none" stroke="#9E453B" stroke-width="1.6" stroke-linecap="round" opacity="0.65" />
+    <path d="M 91 84 C 105 90, 118 98, 133 108" fill="none" stroke="#9E453B" stroke-width="1.054" stroke-linecap="round" opacity="0.65" />
     <!-- Highlight -->
-    <path d="M 101 56 C 111 58, 120 66, 126 78" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.38" />
+    <path d="M 101 56 C 111 58, 120 66, 126 78" fill="none" stroke="#FFFFFF" stroke-width="1.976" stroke-linecap="round" opacity="0.38" />
   </g>
+</g>
 </svg>

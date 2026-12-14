@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-7.738 -8.835) scale(1.097)">
   <g id="soporte_universal">
     <rect x="24" y="138" width="112" height="8" rx="3" fill="#8C9EB4" stroke="#586C84" stroke-width="1.3"/>
     <rect x="38" y="16" width="6" height="122" rx="2" fill="#9EB0C4" stroke="#586C84" stroke-width="1.2"/>
@@ -13,4 +14,5 @@
     <path d="M 81,108 L 95,108 L 95,116 L 108,134 C 110,136 108,138 104,138 L 72,138 C 68,138 66,136 68,134 L 81,116 Z" fill="#F4FAFE" stroke="#6888A6" stroke-width="1.3" stroke-linejoin="round"/>
     <path d="M 74,126 L 102,126 L 107,134 C 108,136 106,137 104,137 L 72,137 C 70,137 68,136 69,134 Z" fill="#F4B2C0" opacity="0.85"/>
   </g>
+</g>
 </svg>

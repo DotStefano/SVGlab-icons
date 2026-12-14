@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Vesícula lipídica / Liposoma">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Vesícula lipídica / Liposoma">
+<g transform="translate(-12.308 -12.308) scale(1.154)">
   <defs>
     <radialGradient id="ves-head" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#FFE69E" />
@@ -159,4 +159,5 @@
     <circle cx="84" cy="96" r="5.2" fill="url(#ves-cargo)" stroke="#3B2980" stroke-width="1.3" />
     <circle cx="65" cy="94" r="3.8" fill="#F08065" stroke="#9E3B25" stroke-width="1.2" />
   </g>
+</g>
 </svg>

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Nanopartícula lipídica (LNP)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Nanopartícula lipídica (LNP)">
+<g transform="translate(-1.013 -1.013) scale(1.013)">
   <defs>
     <radialGradient id="br2-lnp-b" cx="38%" cy="32%" r="70%">
       <stop offset="0%" stop-color="#FFF7DC" /><stop offset="60%" stop-color="#F7D68A" /><stop offset="100%" stop-color="#DEB057" />
@@ -21,4 +21,5 @@
     <circle cx="78" cy="97" r="16" fill="#E6F5FC" stroke="#7EB3D4" stroke-width="1.15" />
     <path d="M 68 97 C 73 89, 83 105, 88 97" fill="none" stroke="#DB6B5C" stroke-width="2.2" stroke-linecap="round" />
   </g>
+</g>
 </svg>

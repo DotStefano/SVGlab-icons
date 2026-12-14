@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 86 160" width="86" height="160">
+<g transform="translate(-42.243 -4.311) scale(1.066)" stroke-width="1.642">
   <defs>
     <linearGradient id="c4_lym_bg" x1="25%" y1="0%" x2="75%" y2="100%">
       <stop offset="0%" stop-color="#EAF0F6"/>
@@ -6,28 +7,29 @@
     </linearGradient>
   </defs>
   <g id="silueta_base">
-    <circle cx="80" cy="24" r="11.5" fill="url(#c4_lym_bg)" stroke="#8EA4BC" stroke-width="1.25"/>
-    <path d="M 74,36 L 86,36 L 88,42 C 98,43 106,48 108,58 L 112,88 C 113,93 106,94 104,89 L 99,63 L 96,88 L 98,142 C 98,147 90,147 89,142 L 83,102 L 77,102 L 71,142 C 70,147 62,147 62,142 L 64,88 L 61,63 L 56,89 C 54,94 47,93 48,88 L 52,58 C 54,48 62,43 72,42 Z" fill="url(#c4_lym_bg)" stroke="#8EA4BC" stroke-width="1.25" stroke-linejoin="round"/>
+    <circle cx="80" cy="24" r="11.5" fill="url(#c4_lym_bg)" stroke="#8EA4BC" stroke-width="2.053"/>
+    <path d="M 74,36 L 86,36 L 88,42 C 98,43 106,48 108,58 L 112,88 C 113,93 106,94 104,89 L 99,63 L 96,88 L 98,142 C 98,147 90,147 89,142 L 83,102 L 77,102 L 71,142 C 70,147 62,147 62,142 L 64,88 L 61,63 L 56,89 C 54,94 47,93 48,88 L 52,58 C 54,48 62,43 72,42 Z" fill="url(#c4_lym_bg)" stroke="#8EA4BC" stroke-width="2.053" stroke-linejoin="round"/>
   </g>
-  <g id="vasos_linfaticos" fill="none" stroke="#68A86C" stroke-width="1.5" stroke-linecap="round">
+  <g id="vasos_linfaticos" fill="none" stroke="#68A86C" stroke-width="2.464" stroke-linecap="round">
     <path d="M 80,38 L 80,92 L 70,104 L 66,136"/>
     <path d="M 80,92 L 90,104 L 94,136"/>
     <path d="M 80,48 L 64,54 L 54,84"/>
     <path d="M 80,48 L 96,54 L 106,84"/>
   </g>
   <g id="ganglios_linfaticos">
-    <circle cx="74" cy="38" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="0.8"/>
-    <circle cx="86" cy="38" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="0.8"/>
-    <circle cx="64" cy="54" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="0.8"/>
-    <circle cx="96" cy="54" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="0.8"/>
-    <circle cx="66" cy="62" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="0.8"/>
-    <circle cx="94" cy="62" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="0.8"/>
-    <circle cx="80" cy="68" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="0.8"/>
-    <circle cx="78" cy="82" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="0.8"/>
-    <circle cx="82" cy="86" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="0.8"/>
-    <circle cx="70" cy="98" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="0.8"/>
-    <circle cx="90" cy="98" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="0.8"/>
-    <circle cx="72" cy="106" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="0.8"/>
-    <circle cx="88" cy="106" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="0.8"/>
+    <circle cx="74" cy="38" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="1.314"/>
+    <circle cx="86" cy="38" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="1.314"/>
+    <circle cx="64" cy="54" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="1.314"/>
+    <circle cx="96" cy="54" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="1.314"/>
+    <circle cx="66" cy="62" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="1.314"/>
+    <circle cx="94" cy="62" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="1.314"/>
+    <circle cx="80" cy="68" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="1.314"/>
+    <circle cx="78" cy="82" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="1.314"/>
+    <circle cx="82" cy="86" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="1.314"/>
+    <circle cx="70" cy="98" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="1.314"/>
+    <circle cx="90" cy="98" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="1.314"/>
+    <circle cx="72" cy="106" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="1.314"/>
+    <circle cx="88" cy="106" r="2.7" fill="#76B87A" stroke="#46824A" stroke-width="1.314"/>
   </g>
+</g>
 </svg>

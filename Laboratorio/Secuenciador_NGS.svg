@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-11.429 -11.429) scale(1.143)">
   <defs>
     <linearGradient id="c5_ngs_ch" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#F6F9FC"/>
@@ -23,4 +24,5 @@
     <rect x="118" y="71" width="6" height="9" rx="1.5" fill="#F6B2B8"/>
     <circle cx="112" cy="104" r="7" fill="#A6D9C8" stroke="#539480" stroke-width="1.15"/>
   </g>
+</g>
 </svg>

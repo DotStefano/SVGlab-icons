@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Eosinófilo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Eosinófilo">
+<g transform="translate(-21.498 -21.498) scale(1.269)">
   <defs>
     <radialGradient id="eos-cyto" cx="38%" cy="32%" r="68%">
       <stop offset="0%" stop-color="#FFF2EC" />
@@ -71,4 +71,5 @@
     <circle cx="56" cy="73" r="3" fill="#FFFFFF" opacity="0.32" />
     <circle cx="96" cy="73" r="3" fill="#FFFFFF" opacity="0.32" />
   </g>
+</g>
 </svg>

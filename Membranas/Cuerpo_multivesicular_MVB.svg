@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-24.537 -24.537) scale(1.307)">
   <defs>
     <radialGradient id="c7_mvb_bg" cx="38%" cy="32%" r="72%">
       <stop offset="0%" stop-color="#EBF6FD"/>
@@ -27,4 +28,5 @@
     <circle cx="78" cy="78" r="11.5" fill="url(#c7_mvb_ilv)" stroke="#B05D6C" stroke-width="1.15"/>
     <circle cx="75" cy="75" r="2.6" fill="#FFFFFF" opacity="0.45"/>
   </g>
+</g>
 </svg>

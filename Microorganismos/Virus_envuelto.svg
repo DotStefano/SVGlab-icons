@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Virus envuelto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Virus envuelto">
+<g transform="translate(-7.805 -7.805) scale(1.098)" stroke-width="0.58">
   <defs>
     <radialGradient id="vir-env" cx="36%" cy="32%" r="68%">
       <stop offset="0%" stop-color="#C2E6FF" />
@@ -13,66 +13,67 @@
     </radialGradient>
   </defs>
   <g id="spike-proteins">
-    <line x1="80.0" y1="40.0" x2="80.0" y2="24.0" stroke="#8F281E" stroke-width="4.4" stroke-linecap="round" />
-    <line x1="80.0" y1="40.0" x2="80.0" y2="24.0" stroke="#F07C6A" stroke-width="2.2" stroke-linecap="round" />
-    <ellipse cx="80.0" cy="21.0" rx="6.2" ry="4.4" transform="rotate(0.0 80.0 21.0)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
-    <line x1="97.4" y1="44.0" x2="104.3" y2="29.5" stroke="#8F281E" stroke-width="4.4" stroke-linecap="round" />
-    <line x1="97.4" y1="44.0" x2="104.3" y2="29.5" stroke="#F07C6A" stroke-width="2.2" stroke-linecap="round" />
-    <ellipse cx="105.6" cy="26.8" rx="6.2" ry="4.4" transform="rotate(25.7 105.6 26.8)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
-    <line x1="111.3" y1="55.1" x2="123.8" y2="45.1" stroke="#8F281E" stroke-width="4.4" stroke-linecap="round" />
-    <line x1="111.3" y1="55.1" x2="123.8" y2="45.1" stroke="#F07C6A" stroke-width="2.2" stroke-linecap="round" />
-    <ellipse cx="126.1" cy="43.2" rx="6.2" ry="4.4" transform="rotate(51.4 126.1 43.2)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
-    <line x1="119.0" y1="71.1" x2="134.6" y2="67.5" stroke="#8F281E" stroke-width="4.4" stroke-linecap="round" />
-    <line x1="119.0" y1="71.1" x2="134.6" y2="67.5" stroke="#F07C6A" stroke-width="2.2" stroke-linecap="round" />
-    <ellipse cx="137.5" cy="66.9" rx="6.2" ry="4.4" transform="rotate(77.1 137.5 66.9)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
-    <line x1="119.0" y1="88.9" x2="134.6" y2="92.5" stroke="#8F281E" stroke-width="4.4" stroke-linecap="round" />
-    <line x1="119.0" y1="88.9" x2="134.6" y2="92.5" stroke="#F07C6A" stroke-width="2.2" stroke-linecap="round" />
-    <ellipse cx="137.5" cy="93.1" rx="6.2" ry="4.4" transform="rotate(102.9 137.5 93.1)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
-    <line x1="111.3" y1="104.9" x2="123.8" y2="114.9" stroke="#8F281E" stroke-width="4.4" stroke-linecap="round" />
-    <line x1="111.3" y1="104.9" x2="123.8" y2="114.9" stroke="#F07C6A" stroke-width="2.2" stroke-linecap="round" />
-    <ellipse cx="126.1" cy="116.8" rx="6.2" ry="4.4" transform="rotate(128.6 126.1 116.8)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
-    <line x1="97.4" y1="116.0" x2="104.3" y2="130.5" stroke="#8F281E" stroke-width="4.4" stroke-linecap="round" />
-    <line x1="97.4" y1="116.0" x2="104.3" y2="130.5" stroke="#F07C6A" stroke-width="2.2" stroke-linecap="round" />
-    <ellipse cx="105.6" cy="133.2" rx="6.2" ry="4.4" transform="rotate(154.3 105.6 133.2)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
-    <line x1="80.0" y1="120.0" x2="80.0" y2="136.0" stroke="#8F281E" stroke-width="4.4" stroke-linecap="round" />
-    <line x1="80.0" y1="120.0" x2="80.0" y2="136.0" stroke="#F07C6A" stroke-width="2.2" stroke-linecap="round" />
-    <ellipse cx="80.0" cy="139.0" rx="6.2" ry="4.4" transform="rotate(180.0 80.0 139.0)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
-    <line x1="62.6" y1="116.0" x2="55.7" y2="130.5" stroke="#8F281E" stroke-width="4.4" stroke-linecap="round" />
-    <line x1="62.6" y1="116.0" x2="55.7" y2="130.5" stroke="#F07C6A" stroke-width="2.2" stroke-linecap="round" />
-    <ellipse cx="54.4" cy="133.2" rx="6.2" ry="4.4" transform="rotate(205.7 54.4 133.2)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
-    <line x1="48.7" y1="104.9" x2="36.2" y2="114.9" stroke="#8F281E" stroke-width="4.4" stroke-linecap="round" />
-    <line x1="48.7" y1="104.9" x2="36.2" y2="114.9" stroke="#F07C6A" stroke-width="2.2" stroke-linecap="round" />
-    <ellipse cx="33.9" cy="116.8" rx="6.2" ry="4.4" transform="rotate(231.4 33.9 116.8)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
-    <line x1="41.0" y1="88.9" x2="25.4" y2="92.5" stroke="#8F281E" stroke-width="4.4" stroke-linecap="round" />
-    <line x1="41.0" y1="88.9" x2="25.4" y2="92.5" stroke="#F07C6A" stroke-width="2.2" stroke-linecap="round" />
-    <ellipse cx="22.5" cy="93.1" rx="6.2" ry="4.4" transform="rotate(257.1 22.5 93.1)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
-    <line x1="41.0" y1="71.1" x2="25.4" y2="67.5" stroke="#8F281E" stroke-width="4.4" stroke-linecap="round" />
-    <line x1="41.0" y1="71.1" x2="25.4" y2="67.5" stroke="#F07C6A" stroke-width="2.2" stroke-linecap="round" />
-    <ellipse cx="22.5" cy="66.9" rx="6.2" ry="4.4" transform="rotate(282.9 22.5 66.9)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
-    <line x1="48.7" y1="55.1" x2="36.2" y2="45.1" stroke="#8F281E" stroke-width="4.4" stroke-linecap="round" />
-    <line x1="48.7" y1="55.1" x2="36.2" y2="45.1" stroke="#F07C6A" stroke-width="2.2" stroke-linecap="round" />
-    <ellipse cx="33.9" cy="43.2" rx="6.2" ry="4.4" transform="rotate(308.6 33.9 43.2)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
-    <line x1="62.6" y1="44.0" x2="55.7" y2="29.5" stroke="#8F281E" stroke-width="4.4" stroke-linecap="round" />
-    <line x1="62.6" y1="44.0" x2="55.7" y2="29.5" stroke="#F07C6A" stroke-width="2.2" stroke-linecap="round" />
-    <ellipse cx="54.4" cy="26.8" rx="6.2" ry="4.4" transform="rotate(334.3 54.4 26.8)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
+    <line x1="80.0" y1="40.0" x2="80.0" y2="24.0" stroke="#8F281E" stroke-width="2.551" stroke-linecap="round" />
+    <line x1="80.0" y1="40.0" x2="80.0" y2="24.0" stroke="#F07C6A" stroke-width="1.276" stroke-linecap="round" />
+    <ellipse cx="80.0" cy="21.0" rx="6.2" ry="4.4" transform="rotate(0.0 80.0 21.0)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
+    <line x1="97.4" y1="44.0" x2="104.3" y2="29.5" stroke="#8F281E" stroke-width="2.551" stroke-linecap="round" />
+    <line x1="97.4" y1="44.0" x2="104.3" y2="29.5" stroke="#F07C6A" stroke-width="1.276" stroke-linecap="round" />
+    <ellipse cx="105.6" cy="26.8" rx="6.2" ry="4.4" transform="rotate(25.7 105.6 26.8)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
+    <line x1="111.3" y1="55.1" x2="123.8" y2="45.1" stroke="#8F281E" stroke-width="2.551" stroke-linecap="round" />
+    <line x1="111.3" y1="55.1" x2="123.8" y2="45.1" stroke="#F07C6A" stroke-width="1.276" stroke-linecap="round" />
+    <ellipse cx="126.1" cy="43.2" rx="6.2" ry="4.4" transform="rotate(51.4 126.1 43.2)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
+    <line x1="119.0" y1="71.1" x2="134.6" y2="67.5" stroke="#8F281E" stroke-width="2.551" stroke-linecap="round" />
+    <line x1="119.0" y1="71.1" x2="134.6" y2="67.5" stroke="#F07C6A" stroke-width="1.276" stroke-linecap="round" />
+    <ellipse cx="137.5" cy="66.9" rx="6.2" ry="4.4" transform="rotate(77.1 137.5 66.9)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
+    <line x1="119.0" y1="88.9" x2="134.6" y2="92.5" stroke="#8F281E" stroke-width="2.551" stroke-linecap="round" />
+    <line x1="119.0" y1="88.9" x2="134.6" y2="92.5" stroke="#F07C6A" stroke-width="1.276" stroke-linecap="round" />
+    <ellipse cx="137.5" cy="93.1" rx="6.2" ry="4.4" transform="rotate(102.9 137.5 93.1)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
+    <line x1="111.3" y1="104.9" x2="123.8" y2="114.9" stroke="#8F281E" stroke-width="2.551" stroke-linecap="round" />
+    <line x1="111.3" y1="104.9" x2="123.8" y2="114.9" stroke="#F07C6A" stroke-width="1.276" stroke-linecap="round" />
+    <ellipse cx="126.1" cy="116.8" rx="6.2" ry="4.4" transform="rotate(128.6 126.1 116.8)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
+    <line x1="97.4" y1="116.0" x2="104.3" y2="130.5" stroke="#8F281E" stroke-width="2.551" stroke-linecap="round" />
+    <line x1="97.4" y1="116.0" x2="104.3" y2="130.5" stroke="#F07C6A" stroke-width="1.276" stroke-linecap="round" />
+    <ellipse cx="105.6" cy="133.2" rx="6.2" ry="4.4" transform="rotate(154.3 105.6 133.2)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
+    <line x1="80.0" y1="120.0" x2="80.0" y2="136.0" stroke="#8F281E" stroke-width="2.551" stroke-linecap="round" />
+    <line x1="80.0" y1="120.0" x2="80.0" y2="136.0" stroke="#F07C6A" stroke-width="1.276" stroke-linecap="round" />
+    <ellipse cx="80.0" cy="139.0" rx="6.2" ry="4.4" transform="rotate(180.0 80.0 139.0)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
+    <line x1="62.6" y1="116.0" x2="55.7" y2="130.5" stroke="#8F281E" stroke-width="2.551" stroke-linecap="round" />
+    <line x1="62.6" y1="116.0" x2="55.7" y2="130.5" stroke="#F07C6A" stroke-width="1.276" stroke-linecap="round" />
+    <ellipse cx="54.4" cy="133.2" rx="6.2" ry="4.4" transform="rotate(205.7 54.4 133.2)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
+    <line x1="48.7" y1="104.9" x2="36.2" y2="114.9" stroke="#8F281E" stroke-width="2.551" stroke-linecap="round" />
+    <line x1="48.7" y1="104.9" x2="36.2" y2="114.9" stroke="#F07C6A" stroke-width="1.276" stroke-linecap="round" />
+    <ellipse cx="33.9" cy="116.8" rx="6.2" ry="4.4" transform="rotate(231.4 33.9 116.8)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
+    <line x1="41.0" y1="88.9" x2="25.4" y2="92.5" stroke="#8F281E" stroke-width="2.551" stroke-linecap="round" />
+    <line x1="41.0" y1="88.9" x2="25.4" y2="92.5" stroke="#F07C6A" stroke-width="1.276" stroke-linecap="round" />
+    <ellipse cx="22.5" cy="93.1" rx="6.2" ry="4.4" transform="rotate(257.1 22.5 93.1)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
+    <line x1="41.0" y1="71.1" x2="25.4" y2="67.5" stroke="#8F281E" stroke-width="2.551" stroke-linecap="round" />
+    <line x1="41.0" y1="71.1" x2="25.4" y2="67.5" stroke="#F07C6A" stroke-width="1.276" stroke-linecap="round" />
+    <ellipse cx="22.5" cy="66.9" rx="6.2" ry="4.4" transform="rotate(282.9 22.5 66.9)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
+    <line x1="48.7" y1="55.1" x2="36.2" y2="45.1" stroke="#8F281E" stroke-width="2.551" stroke-linecap="round" />
+    <line x1="48.7" y1="55.1" x2="36.2" y2="45.1" stroke="#F07C6A" stroke-width="1.276" stroke-linecap="round" />
+    <ellipse cx="33.9" cy="43.2" rx="6.2" ry="4.4" transform="rotate(308.6 33.9 43.2)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
+    <line x1="62.6" y1="44.0" x2="55.7" y2="29.5" stroke="#8F281E" stroke-width="2.551" stroke-linecap="round" />
+    <line x1="62.6" y1="44.0" x2="55.7" y2="29.5" stroke="#F07C6A" stroke-width="1.276" stroke-linecap="round" />
+    <ellipse cx="54.4" cy="26.8" rx="6.2" ry="4.4" transform="rotate(334.3 54.4 26.8)" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
   </g>
   <!-- Viral Lipid Envelope -->
   <g id="viral-envelope">
-    <circle cx="80" cy="80" r="43" fill="url(#vir-env)" stroke="#1F4B78" stroke-width="2.4" />
-    <circle cx="80" cy="80" r="36" fill="none" stroke="#D9F0FF" stroke-width="1.8" stroke-dasharray="4 4" opacity="0.55" />
-    <path d="M 52 60 C 57 47, 70 42, 85 43" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.45" />
+    <circle cx="80" cy="80" r="43" fill="url(#vir-env)" stroke="#1F4B78" stroke-width="1.392" />
+    <circle cx="80" cy="80" r="36" fill="none" stroke="#D9F0FF" stroke-width="1.044" stroke-dasharray="4 4" opacity="0.55" />
+    <path d="M 52 60 C 57 47, 70 42, 85 43" fill="none" stroke="#FFFFFF" stroke-width="2.087" stroke-linecap="round" opacity="0.45" />
   </g>
   <!-- Front-facing 3D Surface Spikes & Membrane Proteins -->
   <g id="surface-spikes">
-    <circle cx="65" cy="68" r="5.5" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
+    <circle cx="65" cy="68" r="5.5" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
     <circle cx="63.5" cy="66.5" r="1.5" fill="#FFFFFF" opacity="0.5" />
-    <circle cx="96" cy="70" r="5.5" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
+    <circle cx="96" cy="70" r="5.5" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
     <circle cx="94.5" cy="68.5" r="1.5" fill="#FFFFFF" opacity="0.5" />
-    <circle cx="78" cy="95" r="5.8" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="1.5" />
+    <circle cx="78" cy="95" r="5.8" fill="url(#vir-spike)" stroke="#8F281E" stroke-width="0.87" />
     <circle cx="76.5" cy="93.5" r="1.5" fill="#FFFFFF" opacity="0.5" />
     <!-- Smaller M/E envelope proteins -->
-    <circle cx="81" cy="59" r="3" fill="#F2B441" stroke="#96610E" stroke-width="1.2" />
-    <circle cx="61" cy="88" r="3" fill="#F2B441" stroke="#96610E" stroke-width="1.2" />
-    <circle cx="99" cy="90" r="3" fill="#F2B441" stroke="#96610E" stroke-width="1.2" />
+    <circle cx="81" cy="59" r="3" fill="#F2B441" stroke="#96610E" stroke-width="0.696" />
+    <circle cx="61" cy="88" r="3" fill="#F2B441" stroke="#96610E" stroke-width="0.696" />
+    <circle cx="99" cy="90" r="3" fill="#F2B441" stroke="#96610E" stroke-width="0.696" />
   </g>
+</g>
 </svg>

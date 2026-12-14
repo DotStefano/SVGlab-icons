@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Macrófago activado">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Macrófago activado">
+<g transform="translate(-11.039 -10.26) scale(1.124)">
   <defs>
     <radialGradient id="br-am-c" cx="42%" cy="38%" r="65%">
       <stop offset="0%" stop-color="#CFD4F5" /><stop offset="100%" stop-color="#AEB5E3" />
@@ -18,4 +18,5 @@
     <circle cx="94" cy="54" r="1.4" />
   </g>
   <circle id="nucleus" cx="80" cy="80" r="22" fill="#9296C9" stroke="#6E73AB" stroke-width="1.15" />
+</g>
 </svg>

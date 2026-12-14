@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-16.321 -16.321) scale(1.204)" stroke-width="0.5">
   <defs>
     <radialGradient id="c10_sia_bg" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#EBDDFB"/><stop offset="68%" stop-color="#BE98E2"/><stop offset="100%" stop-color="#8C62B8"/>
     </radialGradient>
   </defs>
   <g id="acido_sialico">
-    <polygon points="80,22 134,80 80,138 26,80" fill="url(#c10_sia_bg)" stroke="#684292" stroke-width="1.6" stroke-linejoin="round"/>
-    <path d="M 62,62 L 80,42 L 98,62" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+    <polygon points="80,22 134,80 80,138 26,80" fill="url(#c10_sia_bg)" stroke="#684292" stroke-width="0.8" stroke-linejoin="round"/>
+    <path d="M 62,62 L 80,42 L 98,62" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
   </g>
+</g>
 </svg>

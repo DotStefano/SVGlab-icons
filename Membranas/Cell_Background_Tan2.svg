@@ -1,13 +1,13 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" fill="none" width="280" height="280">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(0.158 0.158) scale(0.57)" fill="none" stroke-width="0.755">
   <defs>
     <radialGradient id="sv2_070_cytoG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#FCF9F4"/><stop offset="100%" stop-color="#F5EDE0"/></radialGradient>
     <radialGradient id="sv2_070_rimG" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#F5EDE0"/><stop offset="55%" stop-color="#E7D9C4"/><stop offset="100%" stop-color="#C8B294"/></radialGradient>
     <radialGradient id="sv2_070_nucG" cx="38%" cy="34%" r="68%"><stop offset="0%" stop-color="#FCF9F4"/><stop offset="55%" stop-color="#E7D9C4"/><stop offset="100%" stop-color="#8E795E"/></radialGradient>
     <filter id="sv2_070_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.1"/></filter>
   </defs>
-  <circle cx="140" cy="140" r="124" fill="url(#sv2_070_cytoG)" stroke="#8E795E" stroke-width="4.5" filter="url(#sv2_070_sh)"/>
-  <circle cx="140" cy="140" r="117" fill="none" stroke="#E7D9C4" stroke-width="2" opacity="0.75"/>
+  <circle cx="140" cy="140" r="124" fill="url(#sv2_070_cytoG)" stroke="#8E795E" stroke-width="3.399" filter="url(#sv2_070_sh)"/>
+  <circle cx="140" cy="140" r="117" fill="none" stroke="#E7D9C4" stroke-width="1.511" opacity="0.75"/>
   <ellipse cx="105" cy="90" rx="42" ry="22" fill="#FFFFFF" opacity="0.5" transform="rotate(-32 105 90)"/>
-
+</g>
 </svg>

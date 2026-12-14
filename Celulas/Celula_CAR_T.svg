@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Célula CAR-T">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Célula CAR-T">
+<g transform="translate(-0.167 -0.167) scale(1.002)">
   <g id="car-receptors">
     <g transform="rotate(0 80 80)">
       <!-- Dual transmembrane stalks -->
@@ -82,4 +82,5 @@
   </g>
   <circle id="cell-membrane" cx="80" cy="80" r="36" fill="#A2CEA9" stroke="#53855D" stroke-width="1.35" />
   <circle id="nucleus" cx="82" cy="81" r="20" fill="#70AD7E" stroke="#4D855A" stroke-width="1.15" />
+</g>
 </svg>

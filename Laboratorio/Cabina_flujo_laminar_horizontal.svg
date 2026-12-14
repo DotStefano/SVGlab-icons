@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-14.426 -19.148) scale(1.18)">
   <g id="cabina_flujo_horizontal">
     <rect x="20" y="24" width="120" height="100" rx="8" fill="#EFF5FA" stroke="#627C98" stroke-width="1.45"/>
     <rect x="28" y="34" width="24" height="68" rx="4" fill="#B8D8CE" stroke="#538E7C" stroke-width="1.25"/>
@@ -10,4 +11,5 @@
     <rect x="26" y="124" width="10" height="20" rx="2" fill="#9EB2C6" stroke="#627A94" stroke-width="1.2"/>
     <rect x="124" y="124" width="10" height="20" rx="2" fill="#9EB2C6" stroke="#627A94" stroke-width="1.2"/>
   </g>
+</g>
 </svg>

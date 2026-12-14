@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="MHC Clase I">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 160" width="76" height="160" role="img" aria-label="MHC Clase I">
+<g transform="translate(-54.642 -13.655) scale(1.158)">
   <defs>
     <linearGradient id="br-m1-p" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#7D437D" /><stop offset="100%" stop-color="#572657" />
@@ -14,4 +14,5 @@
   <rect id="beta2-microglobulin" x="81" y="72" width="23" height="27" rx="6" fill="url(#br-m1-p)" stroke="#3D173D" stroke-width="1.4" />
   <!-- Subtle Highlight Rim -->
   <line x1="59" y1="26" x2="59" y2="88" stroke="#B882B8" stroke-width="1.6" stroke-linecap="round" opacity="0.35" />
+</g>
 </svg>

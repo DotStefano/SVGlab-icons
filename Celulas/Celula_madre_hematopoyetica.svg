@@ -1,5 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Célula madre hematopoyética (HSC)">
-  <circle id="cell-membrane" cx="80" cy="80" r="49" fill="#D9B2DE" stroke="#9B6BA3" stroke-width="1.35" />
-  <circle id="nucleus" cx="80" cy="80" r="36" fill="#C08EC7" stroke="#96639E" stroke-width="1.1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Célula madre hematopoyética (HSC)">
+<g transform="translate(-35.954 -35.954) scale(1.449)" stroke-width="0.788">
+  <circle id="cell-membrane" cx="80" cy="80" r="49" fill="#D9B2DE" stroke="#9B6BA3" stroke-width="1.064" />
+  <circle id="nucleus" cx="80" cy="80" r="36" fill="#C08EC7" stroke="#96639E" stroke-width="0.867" />
+</g>
 </svg>

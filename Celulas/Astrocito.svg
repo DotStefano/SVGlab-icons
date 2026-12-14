@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Astrocito">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Astrocito">
+<g transform="translate(-6.419 -6.48) scale(1.085)">
   <defs>
     <radialGradient id="br2-ast-b" cx="42%" cy="38%" r="64%">
       <stop offset="0%" stop-color="#E8F6FA" /><stop offset="55%" stop-color="#B0DFEB" /><stop offset="100%" stop-color="#82C2D4" />
@@ -28,4 +28,5 @@
       <path d="M 96 75 C 95 88, 85 93, 68 90 C 80 88, 90 83, 96 75 Z" fill="#366270" opacity="0.28" />
     </g>
   </g>
+</g>
 </svg>

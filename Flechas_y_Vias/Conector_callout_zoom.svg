@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-7.179 -2.051) scale(1.026)" stroke-width="0.682">
   <defs>
     <linearGradient id="c13_zm" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#CFE6FA" stop-opacity="0.72"/>
@@ -7,9 +8,10 @@
   </defs>
   <g id="cono_zoom_callout">
     <polygon points="32,64 108,34 108,126 32,96" fill="url(#c13_zm)"/>
-    <line x1="32" y1="64" x2="108" y2="34" stroke="#6E94BA" stroke-width="1.8" stroke-dasharray="4 3"/>
-    <line x1="32" y1="96" x2="108" y2="126" stroke="#6E94BA" stroke-width="1.8" stroke-dasharray="4 3"/>
-    <circle cx="32" cy="80" r="16" fill="#FFFFFF" fill-opacity="0.6" stroke="#537FA8" stroke-width="2.2"/>
-    <circle cx="108" cy="80" r="46" fill="#FFFFFF" fill-opacity="0.55" stroke="#537FA8" stroke-width="2.4"/>
+    <line x1="32" y1="64" x2="108" y2="34" stroke="#6E94BA" stroke-width="1.228" stroke-dasharray="4 3"/>
+    <line x1="32" y1="96" x2="108" y2="126" stroke="#6E94BA" stroke-width="1.228" stroke-dasharray="4 3"/>
+    <circle cx="32" cy="80" r="16" fill="#FFFFFF" fill-opacity="0.6" stroke="#537FA8" stroke-width="1.501"/>
+    <circle cx="108" cy="80" r="46" fill="#FFFFFF" fill-opacity="0.55" stroke="#537FA8" stroke-width="1.638"/>
   </g>
+</g>
 </svg>

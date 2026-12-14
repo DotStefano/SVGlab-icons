@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Bacteria bacilo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Bacteria bacilo">
+<g transform="translate(4.61 8.9) scale(0.921)">
   <defs>
     <linearGradient id="bac-wall" x1="10%" y1="0%" x2="90%" y2="100%">
       <stop offset="0%" stop-color="#9BE8BC" />
@@ -52,4 +52,5 @@
     <!-- Specular Sheen -->
     <path d="M 38 58 L 94 58" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.45" />
   </g>
+</g>
 </svg>

@@ -1,20 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-11.647 0.668) scale(1.146)" stroke-width="0.509">
   <defs>
     <radialGradient id="c15_brn" cx="38%" cy="35%" r="72%">
       <stop offset="0%" stop-color="#FCE0E2"/><stop offset="100%" stop-color="#E698A4"/>
     </radialGradient>
   </defs>
   <g id="bombilla_idea">
-    <circle cx="80" cy="28" r="13" fill="#FFF2A8" stroke="#C68E24" stroke-width="1.3"/>
-    <rect x="75" y="40" width="10" height="6" rx="2" fill="#9EB0C4" stroke="#627890" stroke-width="1.0"/>
-    <line x1="80" y1="8" x2="80" y2="12" stroke="#E2A832" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="60" y1="18" x2="64" y2="21" stroke="#E2A832" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="100" y1="18" x2="96" y2="21" stroke="#E2A832" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="80" cy="28" r="13" fill="#FFF2A8" stroke="#C68E24" stroke-width="0.662"/>
+    <rect x="75" y="40" width="10" height="6" rx="2" fill="#9EB0C4" stroke="#627890" stroke-width="0.509"/>
+    <line x1="80" y1="8" x2="80" y2="12" stroke="#E2A832" stroke-width="1.222" stroke-linecap="round"/>
+    <line x1="60" y1="18" x2="64" y2="21" stroke="#E2A832" stroke-width="1.222" stroke-linecap="round"/>
+    <line x1="100" y1="18" x2="96" y2="21" stroke="#E2A832" stroke-width="1.222" stroke-linecap="round"/>
   </g>
   <g id="cerebro_feliz">
-    <path d="M 32,96 C 24,78 36,56 58,56 C 68,50 92,50 102,56 C 124,56 136,78 128,96 C 132,114 116,128 96,126 C 88,132 72,132 64,126 C 44,128 28,114 32,96 Z" fill="url(#c15_brn)" stroke="#B05D6C" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M 32,96 C 24,78 36,56 58,56 C 68,50 92,50 102,56 C 124,56 136,78 128,96 C 132,114 116,128 96,126 C 88,132 72,132 64,126 C 44,128 28,114 32,96 Z" fill="url(#c15_brn)" stroke="#B05D6C" stroke-width="0.764" stroke-linejoin="round"/>
     <circle cx="64" cy="90" r="4.8" fill="#4A2832"/><circle cx="62.5" cy="88.5" r="1.5" fill="#FFFFFF"/>
     <circle cx="96" cy="90" r="4.8" fill="#4A2832"/><circle cx="94.5" cy="88.5" r="1.5" fill="#FFFFFF"/>
-    <path d="M 70,104 C 75,111 85,111 90,104" fill="none" stroke="#4A2832" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M 70,104 C 75,111 85,111 90,104" fill="none" stroke="#4A2832" stroke-width="1.629" stroke-linecap="round"/>
   </g>
+</g>
 </svg>

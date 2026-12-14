@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Anticuerpo biespecífico">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Anticuerpo biespecífico">
+<g transform="translate(-19.185 -24.636) scale(1.24)">
   <!-- Disulfide Bridges -->
   <g id="disulfide-bonds" stroke="#64748B" stroke-width="1.6" stroke-linecap="round">
     <line x1="72" y1="84" x2="88" y2="84" />
@@ -33,4 +33,5 @@
       <rect x="97" y="22" width="9" height="24" rx="3" fill="#FFD37A" stroke="#A66D12" stroke-width="1.2" />
     </g>
   </g>
+</g>
 </svg>

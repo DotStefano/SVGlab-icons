@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-10.566 -10.566) scale(1.132)">
   <defs>
     <linearGradient id="c1_plt_wall" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#A8CE98"/>
@@ -42,4 +43,5 @@
     <ellipse cx="118" cy="80" rx="7.5" ry="4.2" transform="rotate(35 118 80)" fill="#F0B196" stroke="#C07B60" stroke-width="0.95"/>
     <path d="M 88,118 C 92,114 98,114 102,118" fill="none" stroke="#E5A270" stroke-width="2.0" stroke-linecap="round"/>
   </g>
+</g>
 </svg>

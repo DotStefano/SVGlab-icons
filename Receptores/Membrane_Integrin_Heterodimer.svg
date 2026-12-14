@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 175" fill="none" width="220" height="175">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(6.115 19.929) scale(0.673)" fill="none" stroke-width="1.891">
   <defs>
     <radialGradient id="sv2_304_lipH" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FCD34D"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
     <linearGradient id="sv2_304_pBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></linearGradient>
@@ -11,108 +11,109 @@
     <filter id="sv2_304_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
   </defs>
   <!-- ECM Collagen Fiber (Top) -->
-  <path d="M 14 22 Q 110 10 206 24" stroke="#C8B294" stroke-width="6" stroke-linecap="round"/>
-  <path d="M 8.4 79 Q 7.4 85 8.6 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 11.6 79 Q 12.6 85 11.4 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 8.4 105 Q 7.4 99 8.6 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 11.6 105 Q 12.6 99 11.4 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="10" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="10" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 18.9 79 Q 17.9 85 19.1 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 22.1 79 Q 23.1 85 21.9 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 18.9 105 Q 17.9 99 19.1 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 22.1 105 Q 23.1 99 21.9 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="20.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="20.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 29.4 79 Q 28.4 85 29.6 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 32.6 79 Q 33.6 85 32.4 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 29.4 105 Q 28.4 99 29.6 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 32.6 105 Q 33.6 99 32.4 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="31" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="31" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 39.9 79 Q 38.9 85 40.1 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 43.1 79 Q 44.1 85 42.9 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 39.9 105 Q 38.9 99 40.1 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 43.1 105 Q 44.1 99 42.9 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="41.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="41.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 50.4 79 Q 49.4 85 50.6 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 53.6 79 Q 54.6 85 53.4 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 50.4 105 Q 49.4 99 50.6 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 53.6 105 Q 54.6 99 53.4 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="52" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="52" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 60.9 79 Q 59.9 85 61.1 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 64.1 79 Q 65.1 85 63.9 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 60.9 105 Q 59.9 99 61.1 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 64.1 105 Q 65.1 99 63.9 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="62.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="62.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 71.4 79 Q 70.4 85 71.6 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 74.6 79 Q 75.6 85 74.4 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 71.4 105 Q 70.4 99 71.6 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 74.6 105 Q 75.6 99 74.4 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="73" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="73" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 81.9 79 Q 80.9 85 82.1 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 85.1 79 Q 86.1 85 84.9 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 81.9 105 Q 80.9 99 82.1 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 85.1 105 Q 86.1 99 84.9 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="83.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="83.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 134.4 79 Q 133.4 85 134.6 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 137.6 79 Q 138.6 85 137.4 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 134.4 105 Q 133.4 99 134.6 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 137.6 105 Q 138.6 99 137.4 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="136" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="136" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 144.9 79 Q 143.9 85 145.1 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 148.1 79 Q 149.1 85 147.9 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 144.9 105 Q 143.9 99 145.1 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 148.1 105 Q 149.1 99 147.9 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="146.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="146.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 155.4 79 Q 154.4 85 155.6 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 158.6 79 Q 159.6 85 158.4 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 155.4 105 Q 154.4 99 155.6 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 158.6 105 Q 159.6 99 158.4 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="157" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="157" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 165.9 79 Q 164.9 85 166.1 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 169.1 79 Q 170.1 85 168.9 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 165.9 105 Q 164.9 99 166.1 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 169.1 105 Q 170.1 99 168.9 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="167.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="167.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 176.4 79 Q 175.4 85 176.6 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 179.6 79 Q 180.6 85 179.4 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 176.4 105 Q 175.4 99 176.6 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 179.6 105 Q 180.6 99 179.4 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="178" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="178" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 186.9 79 Q 185.9 85 187.1 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 190.1 79 Q 191.1 85 189.9 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 186.9 105 Q 185.9 99 187.1 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 190.1 105 Q 191.1 99 189.9 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="188.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="188.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 197.4 79 Q 196.4 85 197.6 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 200.6 79 Q 201.6 85 200.4 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 197.4 105 Q 196.4 99 197.6 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 200.6 105 Q 201.6 99 200.4 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="199" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="199" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <path d="M 207.9 79 Q 206.9 85 208.1 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 211.1 79 Q 212.1 85 210.9 90.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 207.9 105 Q 206.9 99 208.1 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <path d="M 211.1 105 Q 212.1 99 210.9 93.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
-  <circle cx="209.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
-  <circle cx="209.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 14 22 Q 110 10 206 24" stroke="#C8B294" stroke-width="11.343" stroke-linecap="round"/>
+  <path d="M 8.4 79 Q 7.4 85 8.6 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 11.6 79 Q 12.6 85 11.4 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 8.4 105 Q 7.4 99 8.6 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 11.6 105 Q 12.6 99 11.4 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="10" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="10" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 18.9 79 Q 17.9 85 19.1 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 22.1 79 Q 23.1 85 21.9 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 18.9 105 Q 17.9 99 19.1 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 22.1 105 Q 23.1 99 21.9 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="20.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="20.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 29.4 79 Q 28.4 85 29.6 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 32.6 79 Q 33.6 85 32.4 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 29.4 105 Q 28.4 99 29.6 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 32.6 105 Q 33.6 99 32.4 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="31" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="31" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 39.9 79 Q 38.9 85 40.1 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 43.1 79 Q 44.1 85 42.9 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 39.9 105 Q 38.9 99 40.1 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 43.1 105 Q 44.1 99 42.9 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="41.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="41.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 50.4 79 Q 49.4 85 50.6 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 53.6 79 Q 54.6 85 53.4 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 50.4 105 Q 49.4 99 50.6 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 53.6 105 Q 54.6 99 53.4 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="52" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="52" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 60.9 79 Q 59.9 85 61.1 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 64.1 79 Q 65.1 85 63.9 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 60.9 105 Q 59.9 99 61.1 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 64.1 105 Q 65.1 99 63.9 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="62.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="62.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 71.4 79 Q 70.4 85 71.6 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 74.6 79 Q 75.6 85 74.4 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 71.4 105 Q 70.4 99 71.6 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 74.6 105 Q 75.6 99 74.4 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="73" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="73" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 81.9 79 Q 80.9 85 82.1 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 85.1 79 Q 86.1 85 84.9 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 81.9 105 Q 80.9 99 82.1 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 85.1 105 Q 86.1 99 84.9 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="83.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="83.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 134.4 79 Q 133.4 85 134.6 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 137.6 79 Q 138.6 85 137.4 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 134.4 105 Q 133.4 99 134.6 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 137.6 105 Q 138.6 99 137.4 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="136" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="136" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 144.9 79 Q 143.9 85 145.1 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 148.1 79 Q 149.1 85 147.9 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 144.9 105 Q 143.9 99 145.1 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 148.1 105 Q 149.1 99 147.9 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="146.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="146.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 155.4 79 Q 154.4 85 155.6 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 158.6 79 Q 159.6 85 158.4 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 155.4 105 Q 154.4 99 155.6 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 158.6 105 Q 159.6 99 158.4 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="157" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="157" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 165.9 79 Q 164.9 85 166.1 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 169.1 79 Q 170.1 85 168.9 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 165.9 105 Q 164.9 99 166.1 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 169.1 105 Q 170.1 99 168.9 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="167.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="167.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 176.4 79 Q 175.4 85 176.6 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 179.6 79 Q 180.6 85 179.4 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 176.4 105 Q 175.4 99 176.6 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 179.6 105 Q 180.6 99 179.4 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="178" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="178" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 186.9 79 Q 185.9 85 187.1 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 190.1 79 Q 191.1 85 189.9 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 186.9 105 Q 185.9 99 187.1 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 190.1 105 Q 191.1 99 189.9 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="188.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="188.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 197.4 79 Q 196.4 85 197.6 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 200.6 79 Q 201.6 85 200.4 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 197.4 105 Q 196.4 99 197.6 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 200.6 105 Q 201.6 99 200.4 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="199" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="199" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <path d="M 207.9 79 Q 206.9 85 208.1 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 211.1 79 Q 212.1 85 210.9 90.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 207.9 105 Q 206.9 99 208.1 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <path d="M 211.1 105 Q 212.1 99 210.9 93.5" stroke="#B45309" stroke-width="2.08" opacity="0.6"/>
+  <circle cx="209.5" cy="75" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
+  <circle cx="209.5" cy="109" r="4.2" fill="url(#sv2_304_lipH)" stroke="#92400E" stroke-width="1.512"/>
 
   <!-- Alpha & Beta Integrin subunits -->
-  <path d="M 96 134 L 96 66 C 96 42, 82 28, 102 24 C 114 22, 114 40, 106 54 L 106 134 Z" fill="url(#sv2_304_pBlue)" stroke="#1E3A8A" stroke-width="1.8" filter="url(#sv2_304_sh)"/>
-  <path d="M 124 134 L 124 66 C 124 42, 138 28, 118 24 C 106 22, 106 40, 114 54 L 114 134 Z" fill="url(#sv2_304_pGrn)" stroke="#14532D" stroke-width="1.8" filter="url(#sv2_304_sh)"/>
+  <path d="M 96 134 L 96 66 C 96 42, 82 28, 102 24 C 114 22, 114 40, 106 54 L 106 134 Z" fill="url(#sv2_304_pBlue)" stroke="#1E3A8A" stroke-width="3.403" filter="url(#sv2_304_sh)"/>
+  <path d="M 124 134 L 124 66 C 124 42, 138 28, 118 24 C 106 22, 106 40, 114 54 L 114 134 Z" fill="url(#sv2_304_pGrn)" stroke="#14532D" stroke-width="3.403" filter="url(#sv2_304_sh)"/>
   <!-- Intracellular Talin & Actin Cytoskeleton -->
-  <ellipse cx="110" cy="144" rx="22" ry="9" fill="url(#sv2_304_pAmb)" stroke="#78350F" stroke-width="1.5"/>
-  <path d="M 24 162 Q 110 148 196 162" stroke="#E11D48" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="6 3"/>
+  <ellipse cx="110" cy="144" rx="22" ry="9" fill="url(#sv2_304_pAmb)" stroke="#78350F" stroke-width="2.836"/>
+  <path d="M 24 162 Q 110 148 196 162" stroke="#E11D48" stroke-width="8.507" stroke-linecap="round" stroke-dasharray="6 3"/>
+</g>
 </svg>

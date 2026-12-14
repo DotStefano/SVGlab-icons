@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Tubo cónico Falcon 15 mL">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 160" width="70" height="160" role="img" aria-label="Tubo cónico Falcon 15 mL">
+<g transform="translate(-52.771 -7.909) scale(1.097)">
   <defs>
     <linearGradient id="br2-fal-g" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FAFDFE" /><stop offset="45%" stop-color="#EBF3FA" /><stop offset="100%" stop-color="#D2E2F0" />
@@ -23,4 +23,5 @@
   <g stroke="#C7E2FA" stroke-width="1.1" opacity="0.55">
     <line x1="64" y1="19" x2="64" y2="33" /><line x1="72" y1="19" x2="72" y2="33" /><line x1="80" y1="19" x2="80" y2="33" /><line x1="88" y1="19" x2="88" y2="33" /><line x1="96" y1="19" x2="96" y2="33" />
   </g>
+</g>
 </svg>

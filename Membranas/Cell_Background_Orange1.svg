@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" fill="none" width="280" height="280">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(0.755 0.755) scale(0.566)" fill="none">
   <defs>
     <radialGradient id="sv2_061_cytoG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#FFF7ED"/><stop offset="100%" stop-color="#FFEDD5"/></radialGradient>
     <radialGradient id="sv2_061_rimG" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFEDD5"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#F97316"/></radialGradient>
@@ -11,5 +11,5 @@
   <circle cx="152" cy="146" r="52" fill="url(#sv2_061_nucG)" stroke="#7C2D12" stroke-width="2" opacity="0.9"/>
   <circle cx="162" cy="138" r="18" fill="#C2410C" opacity="0.35"/>
   <ellipse cx="136" cy="124" rx="18" ry="10" fill="#FFFFFF" opacity="0.45" transform="rotate(-22 136 124)"/>
-
+</g>
 </svg>

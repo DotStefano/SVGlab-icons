@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 170" fill="none" width="150" height="170">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(14.219 3.914) scale(0.908)" fill="none" stroke-width="0.5">
   <defs>
     <linearGradient id="sv2_498_skinFill" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E2E6EC"/><stop offset="18%" stop-color="#F2F4F7"/>
@@ -27,9 +27,10 @@
     <filter id="sv2_498_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
   </defs>
   <!-- Esophagus -->
-  <rect x="64" y="10" width="14" height="44" rx="5" fill="#FDBA74" stroke="#9A3412" stroke-width="2"/>
+  <rect x="64" y="10" width="14" height="44" rx="5" fill="#FDBA74" stroke="#9A3412" stroke-width="1"/>
   <!-- Stomach + C-shaped Duodenum -->
-  <path d="M 64 52 C 64 64, 48 68, 42 84 C 34 106, 52 134, 82 128 C 108 122, 128 96, 118 68 C 110 48, 86 44, 78 54 Z" fill="url(#sv2_498_orangeG)" stroke="#9A3412" stroke-width="2.2" filter="url(#sv2_498_sh)"/>
-  <path d="M 48 112 C 30 116, 20 132, 26 148 C 32 160, 50 160, 62 152" stroke="#EA580C" stroke-width="11" stroke-linecap="round" fill="none"/>
-  <path d="M 48 112 C 30 116, 20 132, 26 148 C 32 160, 50 160, 62 152" stroke="#FED7AA" stroke-width="6.5" stroke-linecap="round" fill="none"/>
+  <path d="M 64 52 C 64 64, 48 68, 42 84 C 34 106, 52 134, 82 128 C 108 122, 128 96, 118 68 C 110 48, 86 44, 78 54 Z" fill="url(#sv2_498_orangeG)" stroke="#9A3412" stroke-width="1.1" filter="url(#sv2_498_sh)"/>
+  <path d="M 48 112 C 30 116, 20 132, 26 148 C 32 160, 50 160, 62 152" stroke="#EA580C" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+  <path d="M 48 112 C 30 116, 20 132, 26 148 C 32 160, 50 160, 62 152" stroke="#FED7AA" stroke-width="3.25" stroke-linecap="round" fill="none"/>
+</g>
 </svg>

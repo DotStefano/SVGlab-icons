@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Fragmento F(ab')2">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Fragmento F(ab')2">
+<g transform="translate(-0.848 -2.127) scale(1.011)">
   <!-- Hinge stubs & two inter-heavy disulfide bonds (cleaved below hinge) -->
   <g id="fab2-hinge" stroke-linecap="round">
     <path d="M 67 98 C 71 106, 73 114, 73 122" fill="none" stroke="#1E4B7A" stroke-width="3.2" />
@@ -23,4 +23,5 @@
     <rect x="99" y="64" width="12" height="30" rx="5" fill="#E36D56" stroke="#8F2E1D" stroke-width="1.35" />
     <rect x="99" y="30" width="12" height="30" rx="5" fill="#FFA996" stroke="#A63F2B" stroke-width="1.35" />
   </g>
+</g>
 </svg>

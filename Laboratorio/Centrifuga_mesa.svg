@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Centrífuga de mesa">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Centrífuga de mesa">
+<g transform="translate(-16.807 -23.462) scale(1.21)">
   <defs>
     <linearGradient id="br2-cen-b" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" /><stop offset="60%" stop-color="#EBF2F8" /><stop offset="100%" stop-color="#CFDFEE" />
@@ -20,4 +20,5 @@
   <line x1="50" y1="103" x2="68" y2="103" stroke="#A6D4FA" stroke-width="1.9" stroke-linecap="round" />
   <circle cx="101" cy="99" r="7" fill="#6DC79B" stroke="#42946C" stroke-width="1" />
   <circle cx="115" cy="99" r="5" fill="#8CC0F2" stroke="#5385B8" stroke-width="1" />
+</g>
 </svg>

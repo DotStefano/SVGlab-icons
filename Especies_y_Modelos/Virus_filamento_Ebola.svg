@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-2.779 -7.262) scale(1.096)" stroke-width="0.5">
   <defs>
     <linearGradient id="c6_fil_bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#DFCCF0"/>
@@ -6,8 +7,9 @@
     </linearGradient>
   </defs>
   <g id="filovirus_envoltura" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M 38,136 C 48,110 80,104 94,86 C 110,66 122,42 104,28 C 86,16 64,28 66,46 C 68,62 86,62 92,48" stroke="#78589A" stroke-width="18.5"/>
-    <path d="M 38,136 C 48,110 80,104 94,86 C 110,66 122,42 104,28 C 86,16 64,28 66,46 C 68,62 86,62 92,48" stroke="url(#c6_fil_bg)" stroke-width="15.0"/>
-    <path d="M 38,136 C 48,110 80,104 94,86 C 110,66 122,42 104,28 C 86,16 64,28 66,46 C 68,62 86,62 92,48" stroke="#FFFFFF" stroke-width="3.2" stroke-dasharray="4 6" opacity="0.65"/>
+    <path d="M 38,136 C 48,110 80,104 94,86 C 110,66 122,42 104,28 C 86,16 64,28 66,46 C 68,62 86,62 92,48" stroke="#78589A" stroke-width="9.25"/>
+    <path d="M 38,136 C 48,110 80,104 94,86 C 110,66 122,42 104,28 C 86,16 64,28 66,46 C 68,62 86,62 92,48" stroke="url(#c6_fil_bg)" stroke-width="7.5"/>
+    <path d="M 38,136 C 48,110 80,104 94,86 C 110,66 122,42 104,28 C 86,16 64,28 66,46 C 68,62 86,62 92,48" stroke="#FFFFFF" stroke-width="1.6" stroke-dasharray="4 6" opacity="0.65"/>
   </g>
+</g>
 </svg>

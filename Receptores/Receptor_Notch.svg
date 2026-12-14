@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Receptor Notch">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Receptor Notch">
+<g transform="translate(-4.255 -2.244) scale(1.056)" stroke-width="1.262">
   <defs>
     <radialGradient id="br2-ntc-b" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#D4F7E6" /><stop offset="55%" stop-color="#7FD4AC" /><stop offset="100%" stop-color="#4AA37A" />
@@ -11,7 +11,7 @@
   <defs><radialGradient id="br2-ntc-lh" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFF2CC" /><stop offset="60%" stop-color="#F2CA74" /><stop offset="100%" stop-color="#D9A34A" /></radialGradient></defs>
   <g id="phospholipid-bilayer">
     <rect x="13" y="86" width="134" height="20" rx="5" fill="#FDF7E7" opacity="0.85" />
-    <g fill="none" stroke="#DDB56C" stroke-width="1.05" stroke-linecap="round" opacity="0.85">
+    <g fill="none" stroke="#DDB56C" stroke-width="1.325" stroke-linecap="round" opacity="0.85">
       <path d="M 14.6 88.0 Q 13.6 92.0 14.8 95.0" />
       <path d="M 17.4 88.0 Q 16.4 92.0 17.6 95.0" />
       <path d="M 14.6 104.0 Q 13.6 100.0 14.8 97.0" />
@@ -69,7 +69,7 @@
       <path d="M 142.1 104.0 Q 141.1 100.0 142.3 97.0" />
       <path d="M 144.9 104.0 Q 143.9 100.0 145.1 97.0" />
     </g>
-    <g stroke="#BA8838" stroke-width="0.85">
+    <g stroke="#BA8838" stroke-width="1.073">
       <circle cx="16.0" cy="85.5" r="3.5" fill="url(#br2-ntc-lh)" />
       <circle cx="15.0" cy="84.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
       <circle cx="16.0" cy="106.5" r="3.5" fill="url(#br2-ntc-lh)" />
@@ -129,15 +129,16 @@
     </g>
   </g>
   <g id="notch-receptor">
-    <rect x="76" y="75" width="8" height="43" rx="4" fill="url(#br2-ntc-i)" stroke="#3B8261" stroke-width="1.15" />
-    <path d="M 67 116 C 61 124, 65 139, 80 141 C 95 143, 101 129, 93 119 C 89 114, 73 113, 67 116 Z" fill="url(#br2-ntc-i)" stroke="#3B8261" stroke-width="1.2" />
-    <path d="M 71 122 C 74 118, 82 117, 87 120" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.45" />
-    <ellipse cx="80" cy="75" rx="13" ry="7" fill="url(#br2-ntc-b)" stroke="#3B8261" stroke-width="1.15" />
-    <g stroke="#3B8261" stroke-width="1.05">
+    <rect x="76" y="75" width="8" height="43" rx="4" fill="url(#br2-ntc-i)" stroke="#3B8261" stroke-width="1.451" />
+    <path d="M 67 116 C 61 124, 65 139, 80 141 C 95 143, 101 129, 93 119 C 89 114, 73 113, 67 116 Z" fill="url(#br2-ntc-i)" stroke="#3B8261" stroke-width="1.514" />
+    <path d="M 71 122 C 74 118, 82 117, 87 120" fill="none" stroke="#FFFFFF" stroke-width="2.272" stroke-linecap="round" opacity="0.45" />
+    <ellipse cx="80" cy="75" rx="13" ry="7" fill="url(#br2-ntc-b)" stroke="#3B8261" stroke-width="1.451" />
+    <g stroke="#3B8261" stroke-width="1.325">
       <circle cx="76" cy="63" r="6.5" fill="url(#br2-ntc-b)" /><circle cx="67" cy="53" r="6.5" fill="url(#br2-ntc-b)" />
       <circle cx="62" cy="41" r="6.5" fill="url(#br2-ntc-b)" /><circle cx="66" cy="28" r="6.5" fill="url(#br2-ntc-b)" />
       <circle cx="78" cy="21" r="6.5" fill="url(#br2-ntc-b)" /><circle cx="91" cy="22" r="6.5" fill="url(#br2-ntc-b)" />
       <circle cx="102" cy="30" r="6.5" fill="url(#br2-ntc-b)" />
     </g>
   </g>
+</g>
 </svg>

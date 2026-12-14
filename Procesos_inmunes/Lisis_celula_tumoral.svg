@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Lisis de célula tumoral">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Lisis de célula tumoral">
+<g transform="translate(-10.624 -2.32) scale(1.109)" stroke-width="0.702">
   <defs>
     <radialGradient id="tum-body" cx="38%" cy="35%" r="68%">
       <stop offset="0%" stop-color="#F5C6E0" />
@@ -12,7 +12,7 @@
     </radialGradient>
   </defs>
   <!-- Apoptotic Blebs & Cellular Debris Breaking Off -->
-  <g id="apoptotic-blebs" stroke="#6B204A" stroke-width="1.8">
+  <g id="apoptotic-blebs" stroke="#6B204A" stroke-width="1.263">
     <circle cx="129" cy="46" r="9.5" fill="url(#tum-body)" />
     <circle cx="139" cy="69" r="6.5" fill="url(#tum-body)" />
     <circle cx="127" cy="116" r="8.5" fill="url(#tum-body)" />
@@ -23,18 +23,19 @@
   <!-- Irregular Spiky Tumor Cell Undergoing Lysis -->
   <g id="tumor-cell">
     <path d="M 76 34 C 90 32, 102 44, 112 52 C 122 60, 121 76, 114 88 C 122 98, 112 118, 96 122 C 84 125, 76 134, 62 128 C 46 121, 35 106, 36 88 C 28 76, 36 56, 50 48 C 58 43, 64 36, 76 34 Z"
-          fill="url(#tum-body)" stroke="#6B204A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="14 3 18 3" />
+          fill="url(#tum-body)" stroke="#6B204A" stroke-width="1.684" stroke-linejoin="round" stroke-dasharray="14 3 18 3" />
     <!-- Fragmented Pleomorphic Tumor Nucleus -->
-    <g id="fragmented-nucleus" fill="url(#tum-nuc)" stroke="#36103D" stroke-width="1.7">
+    <g id="fragmented-nucleus" fill="url(#tum-nuc)" stroke="#36103D" stroke-width="1.193">
       <ellipse cx="67" cy="76" rx="15" ry="12" transform="rotate(-22 67 76)" />
       <ellipse cx="90" cy="88" rx="12" ry="10" transform="rotate(20 90 88)" />
       <circle cx="72" cy="99" r="7.5" />
     </g>
   </g>
   <!-- Perforin Pores / Lytic Rupture Marks -->
-  <g id="lytic-pores" fill="#FFE094" stroke="#9E560B" stroke-width="1.4">
+  <g id="lytic-pores" fill="#FFE094" stroke="#9E560B" stroke-width="0.982">
     <rect x="108" y="64" width="11" height="6" rx="3" transform="rotate(-15 113 67)" />
     <rect x="104" y="96" width="11" height="6" rx="3" transform="rotate(24 109 99)" />
     <rect x="40" y="62" width="11" height="6" rx="3" transform="rotate(35 45 65)" />
   </g>
+</g>
 </svg>

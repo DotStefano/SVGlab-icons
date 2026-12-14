@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 100" fill="none" width="60" height="100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 69 160" width="69" height="160">
+<g transform="translate(-17.285 -5.273) scale(1.697)" fill="none" stroke-width="0.5">
   <defs>
     <radialGradient id="sv2_033_headG" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#EFF6FF"/>
@@ -11,12 +11,13 @@
     </filter>
   </defs>
   <!-- Hydrophobic fatty acid tails (left saturated, right cis-unsaturated) -->
-  <path d="M 24.5 34 C 21.5 44 26.5 54 23 66 C 20.5 75 24.5 83 23 91" stroke="#1D4ED8" stroke-width="3.2" stroke-linecap="round"/>
-  <path d="M 35.5 34 C 38.5 43 34 52 38 61 C 42 70 46 78 44 90" stroke="#2563EB" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M 24.5 34 C 21.5 44 26.5 54 23 66 C 20.5 75 24.5 83 23 91" stroke="#1D4ED8" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 35.5 34 C 38.5 43 34 52 38 61 C 42 70 46 78 44 90" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round"/>
   <!-- Glycerol ester linkers -->
   <circle cx="25" cy="36" r="1.8" fill="#1E3A8A"/>
   <circle cx="35" cy="36" r="1.8" fill="#1E3A8A"/>
   <!-- Hydrophilic phosphate head -->
-  <circle cx="30" cy="23" r="13.5" fill="url(#sv2_033_headG)" stroke="#1E3A8A" stroke-width="2.2" filter="url(#sv2_033_sh)"/>
+  <circle cx="30" cy="23" r="13.5" fill="url(#sv2_033_headG)" stroke="#1E3A8A" stroke-width="1.1" filter="url(#sv2_033_sh)"/>
   <ellipse cx="25.5" cy="18" rx="4.8" ry="2.8" fill="#FFFFFF" opacity="0.55" transform="rotate(-28 25.5 18)"/>
+</g>
 </svg>

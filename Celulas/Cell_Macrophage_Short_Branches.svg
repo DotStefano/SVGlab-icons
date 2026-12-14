@@ -1,10 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100" height="100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-12.865 -12.119) scale(2.038)" fill="none" stroke-width="0.5">
   <defs>
     <radialGradient id="sv2_102_cg" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FAF5FF"/><stop offset="55%" stop-color="#F3E8FF"/><stop offset="100%" stop-color="#D8B4FE"/></radialGradient>
     <radialGradient id="sv2_102_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#D8B4FE"/><stop offset="55%" stop-color="#A855F7"/><stop offset="100%" stop-color="#7E22CE"/></radialGradient>
     <filter id="sv2_102_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
   </defs>
-  <path d="M 76.33 47.9 C 77.09 51.02, 72.42 52.46, 72.28 57.64 C 72.14 62.82, 78.63 76.57, 75.5 78.98 C 72.37 81.38, 59.13 73.14, 53.52 72.09 C 47.92 71.05, 44.7 73.9, 41.86 72.7 C 39.02 71.5, 40.98 65.48, 36.49 64.89 C 32.01 64.3, 16.87 71.14, 14.95 69.15 C 13.04 67.17, 22.86 57.62, 25 52.99 C 27.15 48.35, 25.5 44.36, 27.8 41.35 C 30.11 38.34, 35.84 39.98, 38.84 34.93 C 41.83 29.89, 42.62 12.47, 45.75 11.07 C 48.88 9.67, 54.31 23.42, 57.62 26.52 C 60.93 29.62, 63.9 27.6, 65.59 29.67 C 67.28 31.73, 65.96 35.86, 67.75 38.9 C 69.54 41.94, 75.58 44.78, 76.33 47.9 Z" fill="url(#sv2_102_cg)" stroke="#581C87" stroke-width="2.2" filter="url(#sv2_102_sh)"/>
-  <path d="M 40 44 C 37 54 44 62 54 58 C 60 56 58 49 52 46 C 48 44 46 38 40 44 Z" fill="url(#sv2_102_ng)" stroke="#581C87" stroke-width="1.6"/>
+  <path d="M 76.33 47.9 C 77.09 51.02, 72.42 52.46, 72.28 57.64 C 72.14 62.82, 78.63 76.57, 75.5 78.98 C 72.37 81.38, 59.13 73.14, 53.52 72.09 C 47.92 71.05, 44.7 73.9, 41.86 72.7 C 39.02 71.5, 40.98 65.48, 36.49 64.89 C 32.01 64.3, 16.87 71.14, 14.95 69.15 C 13.04 67.17, 22.86 57.62, 25 52.99 C 27.15 48.35, 25.5 44.36, 27.8 41.35 C 30.11 38.34, 35.84 39.98, 38.84 34.93 C 41.83 29.89, 42.62 12.47, 45.75 11.07 C 48.88 9.67, 54.31 23.42, 57.62 26.52 C 60.93 29.62, 63.9 27.6, 65.59 29.67 C 67.28 31.73, 65.96 35.86, 67.75 38.9 C 69.54 41.94, 75.58 44.78, 76.33 47.9 Z" fill="url(#sv2_102_cg)" stroke="#581C87" stroke-width="1.1" filter="url(#sv2_102_sh)"/>
+  <path d="M 40 44 C 37 54 44 62 54 58 C 60 56 58 49 52 46 C 48 44 46 38 40 44 Z" fill="url(#sv2_102_ng)" stroke="#581C87" stroke-width="0.8"/>
+</g>
 </svg>

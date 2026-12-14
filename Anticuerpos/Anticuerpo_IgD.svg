@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Anticuerpo IgD">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Anticuerpo IgD">
+<g transform="translate(-9.128 -16.23) scale(1.114)">
   <!-- Single characteristic IgD hinge disulfide bond + long flexible hinge -->
   <g id="igd-hinge" fill="none" stroke-linecap="round">
     <line x1="74" y1="92" x2="86" y2="92" stroke="#64748B" stroke-width="1.6" />
@@ -32,4 +32,5 @@
     <rect x="102.5" y="44" width="8.5" height="22" rx="3" fill="#4DB374" stroke="#216E3F" stroke-width="1.2" />
     <rect x="102.5" y="19" width="8.5" height="22" rx="3" fill="#89E0A9" stroke="#2C824E" stroke-width="1.2" />
   </g>
+</g>
 </svg>

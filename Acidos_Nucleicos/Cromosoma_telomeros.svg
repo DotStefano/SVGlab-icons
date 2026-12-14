@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 78 160" width="78" height="160">
+<g transform="translate(-52.26 -11.26) scale(1.141)">
   <defs>
     <linearGradient id="c3_tel_arm" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#A8C8EE"/>
@@ -33,4 +34,5 @@
     <rect x="53.5" y="132" width="15" height="10" rx="5" fill="url(#c3_tel_cap)" stroke="#B88220" stroke-width="1.15"/>
     <rect x="91.5" y="132" width="15" height="10" rx="5" fill="url(#c3_tel_cap)" stroke="#B88220" stroke-width="1.15"/>
   </g>
+</g>
 </svg>

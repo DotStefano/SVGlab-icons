@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Anticuerpo conjugado a fármaco (ADC)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Anticuerpo conjugado a fármaco (ADC)">
+<g transform="translate(-19.185 -24.636) scale(1.24)">
   <!-- Linkers & Cytotoxic Drug Payloads (DAR=4) -->
   <g id="adc-payloads">
     <!-- Left upper linker + payload -->
@@ -48,4 +48,5 @@
       <rect x="97" y="22" width="9" height="24" rx="3" fill="#B5A1F2" stroke="#533E9E" stroke-width="1.2" />
     </g>
   </g>
+</g>
 </svg>

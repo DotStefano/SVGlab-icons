@@ -1,12 +1,12 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100" height="100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-29.091 -42.182) scale(2.182)" fill="none" stroke-width="0.5">
   <defs>
     <radialGradient id="sv2_244_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FDF4F6"/><stop offset="55%" stop-color="#E5B8C6"/><stop offset="100%" stop-color="#C06C84"/></radialGradient>
     <radialGradient id="sv2_244_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#E5B8C6"/><stop offset="55%" stop-color="#C06C84"/><stop offset="100%" stop-color="#873E54"/></radialGradient>
     <linearGradient id="sv2_244_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FDF4F6"/><stop offset="50%" stop-color="#E5B8C6"/><stop offset="100%" stop-color="#C06C84"/></linearGradient>
     <filter id="sv2_244_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
   </defs>
-  <path d="M 28 24 C 28 48 72 48 72 24 L 62 24 C 62 36 38 36 38 24 Z" fill="url(#sv2_244_g1)" stroke="#592434" stroke-width="2"/>
-  <rect x="44" y="40" width="12" height="48" rx="6" fill="url(#sv2_244_g2)" stroke="#592434" stroke-width="2"/>
-
+  <path d="M 28 24 C 28 48 72 48 72 24 L 62 24 C 62 36 38 36 38 24 Z" fill="url(#sv2_244_g1)" stroke="#592434" stroke-width="1"/>
+  <rect x="44" y="40" width="12" height="48" rx="6" fill="url(#sv2_244_g2)" stroke="#592434" stroke-width="1"/>
+</g>
 </svg>

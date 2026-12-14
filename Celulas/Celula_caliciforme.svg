@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 85 160" width="85" height="160">
+<g transform="translate(-51.81 -13.839) scale(1.179)" stroke-width="1.32">
   <defs>
     <linearGradient id="c1_gob_bg" x1="20%" y1="0%" x2="85%" y2="100%">
       <stop offset="0%" stop-color="#CBE4BF"/>
@@ -15,25 +16,26 @@
     </radialGradient>
   </defs>
   <g id="cuerpo_caliciforme">
-    <path d="M 62,32 C 50,48 48,74 58,92 C 64,104 65,120 64,132 C 64,138 72,140 80,140 C 88,140 96,138 96,132 C 95,120 96,104 102,92 C 112,74 110,48 98,32 C 92,36 86,34 80,34 C 74,34 68,36 62,32 Z" fill="url(#c1_gob_bg)" stroke="#4E7C44" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M 62,32 C 50,48 48,74 58,92 C 64,104 65,120 64,132 C 64,138 72,140 80,140 C 88,140 96,138 96,132 C 95,120 96,104 102,92 C 112,74 110,48 98,32 C 92,36 86,34 80,34 C 74,34 68,36 62,32 Z" fill="url(#c1_gob_bg)" stroke="#4E7C44" stroke-width="1.781" stroke-linejoin="round"/>
   </g>
   <g id="granulos_mucina">
-    <circle cx="72" cy="42" r="6.2" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="0.9"/>
-    <circle cx="86" cy="40" r="5.8" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="0.9"/>
-    <circle cx="66" cy="54" r="6.6" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="0.9"/>
-    <circle cx="80" cy="52" r="6.8" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="0.9"/>
-    <circle cx="94" cy="54" r="6.4" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="0.9"/>
-    <circle cx="64" cy="68" r="6.8" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="0.9"/>
-    <circle cx="79" cy="67" r="7.0" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="0.9"/>
-    <circle cx="94" cy="68" r="6.5" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="0.9"/>
-    <circle cx="71" cy="80" r="6.4" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="0.9"/>
-    <circle cx="87" cy="80" r="6.2" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="0.9"/>
-    <circle cx="79" cy="90" r="5.5" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="0.9"/>
-    <circle cx="76" cy="24" r="3.6" fill="#E3F3DC" stroke="#75A56A" stroke-width="0.85"/>
-    <circle cx="88" cy="22" r="2.8" fill="#E3F3DC" stroke="#75A56A" stroke-width="0.85"/>
+    <circle cx="72" cy="42" r="6.2" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="1.188"/>
+    <circle cx="86" cy="40" r="5.8" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="1.188"/>
+    <circle cx="66" cy="54" r="6.6" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="1.188"/>
+    <circle cx="80" cy="52" r="6.8" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="1.188"/>
+    <circle cx="94" cy="54" r="6.4" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="1.188"/>
+    <circle cx="64" cy="68" r="6.8" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="1.188"/>
+    <circle cx="79" cy="67" r="7.0" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="1.188"/>
+    <circle cx="94" cy="68" r="6.5" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="1.188"/>
+    <circle cx="71" cy="80" r="6.4" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="1.188"/>
+    <circle cx="87" cy="80" r="6.2" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="1.188"/>
+    <circle cx="79" cy="90" r="5.5" fill="url(#c1_gob_muc)" stroke="#75A56A" stroke-width="1.188"/>
+    <circle cx="76" cy="24" r="3.6" fill="#E3F3DC" stroke="#75A56A" stroke-width="1.122"/>
+    <circle cx="88" cy="22" r="2.8" fill="#E3F3DC" stroke="#75A56A" stroke-width="1.122"/>
   </g>
   <g id="nucleo_basal">
-    <ellipse cx="80" cy="122" rx="9.5" ry="11.5" fill="url(#c1_gob_nuc)" stroke="#3D6136" stroke-width="1.05"/>
+    <ellipse cx="80" cy="122" rx="9.5" ry="11.5" fill="url(#c1_gob_nuc)" stroke="#3D6136" stroke-width="1.385"/>
     <ellipse cx="77" cy="118" rx="3.2" ry="4.5" fill="#A9CCA0" opacity="0.35"/>
   </g>
+</g>
 </svg>

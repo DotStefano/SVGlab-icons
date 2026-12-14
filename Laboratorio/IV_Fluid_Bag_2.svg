@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 140" fill="none" width="80" height="140">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 160" width="84" height="160">
+<g transform="translate(-4.228 -6.677) scale(1.156)" fill="none">
   <defs>
     <linearGradient id="sv2_409_glass" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="50%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#CBD5E1"/></linearGradient>
     <linearGradient id="sv2_409_glassV" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="50%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#CBD5E1"/></linearGradient>
@@ -13,4 +13,5 @@
   <rect x="22" y="34" width="36" height="24" rx="3" fill="#FFFFFF" opacity="0.88" stroke="#0369A1" stroke-width="1.1"/><line x1="27" y1="42" x2="53" y2="42" stroke="#0369A1" stroke-width="1.8"/><line x1="27" y1="49" x2="47" y2="49" stroke="#64748B" stroke-width="1.4"/>
   <rect x="35" y="108" width="10" height="12" rx="2" fill="#CBD5E1" stroke="#334155" stroke-width="1.5"/>
   <line x1="40" y1="120" x2="40" y2="136" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>
+</g>
 </svg>

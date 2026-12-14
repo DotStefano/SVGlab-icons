@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-7.538 -7.538) scale(1.094)" stroke-width="0.5">
   <defs>
     <linearGradient id="c13_pb_b" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#EBF5FE"/><stop offset="100%" stop-color="#C2DDF6"/>
     </linearGradient>
   </defs>
   <g id="nodo_via_azul">
-    <rect x="16" y="48" width="128" height="64" rx="32" fill="url(#c13_pb_b)" stroke="#5382B2" stroke-width="2.4"/>
-    <line x1="40" y1="58" x2="120" y2="58" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.65"/>
+    <rect x="16" y="48" width="128" height="64" rx="32" fill="url(#c13_pb_b)" stroke="#5382B2" stroke-width="1.2"/>
+    <line x1="40" y1="58" x2="120" y2="58" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
   </g>
+</g>
 </svg>

@@ -1,4 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100" height="100">
-  <path d="M 12 50 Q 24 24 36 50 T 60 50 T 88 50" stroke="#1E293B" stroke-width="3.4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 69" width="160" height="69">
+<g transform="translate(-10.136 -55.636) scale(1.803)" fill="none" stroke-width="0.5">
+  <path d="M 12 50 Q 24 24 36 50 T 60 50 T 88 50" stroke="#1E293B" stroke-width="1.7" stroke-linecap="round"/>
+</g>
 </svg>

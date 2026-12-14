@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="50 mL conical Falcon tube with blue screw cap">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 83 160" width="83" height="160" role="img" aria-label="50 mL conical Falcon tube with blue screw cap">
+<g transform="translate(-45.312 -6.27) scale(1.085)">
   <defs>
     <linearGradient id="rf16_cap" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#4D8CC4"/><stop offset="50%" stop-color="#76B4E8"/><stop offset="100%" stop-color="#356A9E"/>
@@ -24,4 +25,5 @@
     <line x1="88" y1="96" x2="100" y2="96" stroke="#64748B" stroke-width="1.4"/>
     <line x1="88" y1="112" x2="98" y2="112" stroke="#64748B" stroke-width="1.4"/>
   </g>
+</g>
 </svg>

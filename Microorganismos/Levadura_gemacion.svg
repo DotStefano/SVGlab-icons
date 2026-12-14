@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Levadura en gemación">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Levadura en gemación">
+<g transform="translate(-24.952 -24.952) scale(1.304)">
   <defs>
     <radialGradient id="br2-yst-b" cx="38%" cy="32%" r="72%">
       <stop offset="0%" stop-color="#FFFBF0" /><stop offset="60%" stop-color="#F7E4B8" /><stop offset="100%" stop-color="#DEC07E" />
@@ -14,4 +14,5 @@
   <ellipse cx="56" cy="98" rx="18" ry="15" fill="#E6F5FC" stroke="#9BC4DB" stroke-width="1" />
   <circle cx="88" cy="78" r="11" fill="#A694DE" stroke="#7863BA" stroke-width="1.05" />
   <circle cx="115" cy="51" r="6.5" fill="#A694DE" stroke="#7863BA" stroke-width="1" />
+</g>
 </svg>

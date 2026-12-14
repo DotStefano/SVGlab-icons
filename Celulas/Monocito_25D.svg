@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Monocito">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Monocito">
+<g transform="translate(-14.421 -14.403) scale(1.18)" stroke-width="0.539">
   <defs>
     <radialGradient id="mon-cyto" cx="38%" cy="32%" r="68%">
       <stop offset="0%" stop-color="#EDF5FC" />
@@ -15,19 +15,20 @@
   <!-- Large Monocyte Cytoplasm -->
   <g id="monocyte-body">
     <path d="M 80 22 C 113 21, 138 45, 139 79 C 140 112, 114 139, 80 138 C 46 138, 21 114, 21 80 C 21 46, 47 22, 80 22 Z"
-          fill="url(#mon-cyto)" stroke="#39648F" stroke-width="2.4" />
-    <path d="M 38 60 C 45 40, 66 30, 90 31" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.65" />
+          fill="url(#mon-cyto)" stroke="#39648F" stroke-width="1.294" />
+    <path d="M 38 60 C 45 40, 66 30, 90 31" fill="none" stroke="#FFFFFF" stroke-width="2.157" stroke-linecap="round" opacity="0.65" />
   </g>
   <!-- Signature Large Horseshoe / Bean-shaped Nucleus -->
   <g id="horseshoe-nucleus">
     <path d="M 65 46 C 95 43, 118 64, 115 92 C 112 114, 92 124, 76 118 C 66 114, 65 103, 73 98 C 82 92, 85 78, 76 72 C 67 66, 56 76, 50 70 C 43 63, 50 48, 65 46 Z"
-          fill="url(#mon-nuc)" stroke="#24195E" stroke-width="2.2" stroke-linejoin="round" />
-    <path d="M 68 55 C 84 53, 98 61, 104 75" fill="none" stroke="#D7D0FF" stroke-width="2.8" stroke-linecap="round" opacity="0.4" />
+          fill="url(#mon-nuc)" stroke="#24195E" stroke-width="1.186" stroke-linejoin="round" />
+    <path d="M 68 55 C 84 53, 98 61, 104 75" fill="none" stroke="#D7D0FF" stroke-width="1.51" stroke-linecap="round" opacity="0.4" />
   </g>
   <!-- Small Cytoplasmic Vacuoles -->
-  <g id="monocyte-vacuoles" fill="#F2F9FF" stroke="#5380AB" stroke-width="1.2" opacity="0.85">
+  <g id="monocyte-vacuoles" fill="#F2F9FF" stroke="#5380AB" stroke-width="0.647" opacity="0.85">
     <circle cx="48" cy="96" r="4.5" />
     <circle cx="58" cy="108" r="3.4" />
     <circle cx="41" cy="83" r="3" />
   </g>
+</g>
 </svg>

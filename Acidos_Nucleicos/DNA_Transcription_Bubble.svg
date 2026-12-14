@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 130" fill="none" width="240" height="130">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(2.995 37.326) scale(0.642)" fill="none">
   <defs>
     <linearGradient id="sv2_297_strA" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#2563EB"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
     <linearGradient id="sv2_297_strB" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#0D9488"/><stop offset="100%" stop-color="#134E4A"/></linearGradient>
@@ -25,6 +25,7 @@
   <g stroke="#E11D48" stroke-width="1.8">
     <line x1="142" y1="78" x2="142" y2="87"/><line x1="130" y1="82" x2="130" y2="91"/><line x1="118" y1="83" x2="118" y2="92"/><line x1="106" y1="85" x2="106" y2="93"/>
   </g>
-  <text x="120" y="18" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#5B21B6">RNA Polymerase</text>
-  <text x="20" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#BE123C">5′ mRNA</text>
+  <text x="120" y="18" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#5B21B6">RNA Polymerase</text>
+  <text x="20" y="122" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#BE123C">5′ mRNA</text>
+</g>
 </svg>

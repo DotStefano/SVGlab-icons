@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" fill="none" width="520" height="360">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(8 30.154) scale(0.277)" fill="none" stroke-width="2">
   <defs>
     <radialGradient id="sv2_279_cSend" cx="35%" cy="35%" r="75%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#EFF6FF"/><stop offset="100%" stop-color="#DBEAFE"/></radialGradient>
     <radialGradient id="sv2_279_cRecv" cx="65%" cy="35%" r="75%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#FFF7ED"/><stop offset="100%" stop-color="#FFEDD5"/></radialGradient>
@@ -7,31 +7,32 @@
     <filter id="sv2_279_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.12"/></filter>
   </defs>
   <!-- Signal-sending cell (left) -->
-  <path d="M 0 18 Q 186 24 202 180 Q 186 336 0 342 Z" fill="url(#sv2_279_cSend)" stroke="#1D4ED8" stroke-width="4"/>
-  <text x="20" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#1E3A8A">Signal-sending cell</text>
+  <path d="M 0 18 Q 186 24 202 180 Q 186 336 0 342 Z" fill="url(#sv2_279_cSend)" stroke="#1D4ED8" stroke-width="8"/>
+  <text x="20" y="44" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1E3A8A">Signal-sending cell</text>
   <!-- Signal-receiving cell (right) -->
-  <path d="M 520 18 Q 304 24 288 180 Q 304 336 520 342 Z" fill="url(#sv2_279_cRecv)" stroke="#C2410C" stroke-width="4"/>
-  <text x="348" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#7C2D12">Signal-receiving cell</text>
+  <path d="M 520 18 Q 304 24 288 180 Q 304 336 520 342 Z" fill="url(#sv2_279_cRecv)" stroke="#C2410C" stroke-width="8"/>
+  <text x="348" y="44" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#7C2D12">Signal-receiving cell</text>
   <!-- Delta Ligand -->
-  <rect x="188" y="160" width="46" height="16" rx="8" fill="#3B82F6" stroke="#1E3A8A" stroke-width="1.8"/>
-  <circle cx="242" cy="168" r="12" fill="#60A5FA" stroke="#1E3A8A" stroke-width="1.8"/>
-  <text x="150" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E40AF">Delta</text>
+  <rect x="188" y="160" width="46" height="16" rx="8" fill="#3B82F6" stroke="#1E3A8A" stroke-width="3.6"/>
+  <circle cx="242" cy="168" r="12" fill="#60A5FA" stroke="#1E3A8A" stroke-width="3.6"/>
+  <text x="150" y="150" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#1E40AF">Delta</text>
   <!-- Notch Receptor -->
-  <path d="M 254 152 C 266 152 268 184 254 184 L 274 184 L 274 174 L 316 174 L 316 162 L 274 162 L 274 152 Z" fill="#F43F5E" stroke="#881337" stroke-width="1.8"/>
-  <text x="282" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#9F1239">Notch</text>
+  <path d="M 254 152 C 266 152 268 184 254 184 L 274 184 L 274 174 L 316 174 L 316 162 L 274 162 L 274 152 Z" fill="#F43F5E" stroke="#881337" stroke-width="3.6"/>
+  <text x="282" y="146" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#9F1239">Notch</text>
   <!-- ADAM / TACE Protease -->
-  <path d="M 272 196 A 14 14 0 1 1 286 210 L 272 210 Z" fill="#14B8A6" stroke="#0F766E" stroke-width="1.8"/>
-  <text x="226" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0F766E">ADAM / TACE</text>
+  <path d="M 272 196 A 14 14 0 1 1 286 210 L 272 210 Z" fill="#14B8A6" stroke="#0F766E" stroke-width="3.6"/>
+  <text x="226" y="242" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#0F766E">ADAM / TACE</text>
   <!-- gamma-secretase -->
-  <rect x="292" y="182" width="16" height="26" rx="7" fill="#F59E0B" stroke="#92400E" stroke-width="1.6"/>
+  <rect x="292" y="182" width="16" height="26" rx="7" fill="#F59E0B" stroke="#92400E" stroke-width="3.2"/>
   <!-- NICD cleavage & translocation -->
-  <rect x="334" y="162" width="32" height="14" rx="7" fill="#FB7185" stroke="#881337" stroke-width="1.6"/>
-  <text x="332" y="154" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9F1239">NICD</text>
-  <path d="M 372 169 Q 406 169 422 196" stroke="#1E293B" stroke-width="2.2" stroke-dasharray="5 3"/>
+  <rect x="334" y="162" width="32" height="14" rx="7" fill="#FB7185" stroke="#881337" stroke-width="3.2"/>
+  <text x="332" y="154" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#9F1239">NICD</text>
+  <path d="M 372 169 Q 406 169 422 196" stroke="#1E293B" stroke-width="4.4" stroke-dasharray="5 3"/>
   <polygon points="426,204 415,195 421,195 425,189" fill="#1E293B"/>
   <!-- Receiving Nucleus & Transcription -->
-  <circle cx="448" cy="244" r="56" fill="url(#sv2_279_nRecv)" stroke="#4C1D95" stroke-width="2.4" filter="url(#sv2_279_sh)"/>
-  <line x1="406" y1="258" x2="490" y2="258" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
-  <rect x="424" y="232" width="28" height="12" rx="6" fill="#FB7185" stroke="#881337" stroke-width="1.4"/>
-  <text x="412" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Target Genes</text>
+  <circle cx="448" cy="244" r="56" fill="url(#sv2_279_nRecv)" stroke="#4C1D95" stroke-width="4.8" filter="url(#sv2_279_sh)"/>
+  <line x1="406" y1="258" x2="490" y2="258" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round"/>
+  <rect x="424" y="232" width="28" height="12" rx="6" fill="#FB7185" stroke="#881337" stroke-width="2.8"/>
+  <text x="412" y="282" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Target Genes</text>
+</g>
 </svg>

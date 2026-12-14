@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Célula T reguladora (Treg)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Célula T reguladora (Treg)">
+<g transform="translate(-5.361 -6.845) scale(1.06)">
   <defs>
     <radialGradient id="treg-cyto" cx="38%" cy="32%" r="68%">
       <stop offset="0%" stop-color="#E8F9F5" />
@@ -37,9 +37,10 @@
   <!-- FoxP3+ Nucleus -->
   <g id="treg-nucleus">
     <circle cx="80" cy="80" r="27" fill="url(#treg-nuc)" stroke="#2F1F70" stroke-width="2" />
-    <text x="80" y="84" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" opacity="0.92">FoxP3</text>
+    <text x="80" y="84" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" opacity="0.92">FoxP3</text>
   </g>
   <!-- Treg badge -->
   <rect x="57" y="131" width="46" height="17" rx="8.5" fill="#237563" />
-  <text x="80" y="143" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">Treg</text>
+  <text x="80" y="143" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">Treg</text>
+</g>
 </svg>

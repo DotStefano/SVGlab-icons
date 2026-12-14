@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Silica spin column inside open 2 mL collection microtube">
+<g transform="translate(11.43 7.429) scale(0.971)">
   <defs>
     <linearGradient id="rf13_tube" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E8F0F6"/><stop offset="50%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#D4E0EC"/>
@@ -29,4 +30,5 @@
     <rect x="81" y="86" width="22" height="8" rx="1.5" fill="#F8FAFC" stroke="#334155" stroke-width="1.4"/>
     <line x1="78" y1="84" x2="106" y2="84" stroke="#94A3B8" stroke-width="2"/>
   </g>
+</g>
 </svg>

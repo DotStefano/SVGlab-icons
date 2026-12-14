@@ -1,11 +1,12 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80" fill="none" width="280" height="80">
-  <polygon points="10,20 92,20 104,40 92,60 10,60" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
-  <polygon points="98,20 180,20 192,40 180,60 98,60 110,40" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
-  <polygon points="186,20 264,20 276,40 264,60 186,60 198,40" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.6"/>
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" width="160" height="40">
+<g transform="translate(3.049 -1.525) scale(0.538)" fill="none" stroke-width="1.626">
+  <polygon points="10,20 92,20 104,40 92,60 10,60" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.602"/>
+  <polygon points="98,20 180,20 192,40 180,60 98,60 110,40" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.602"/>
+  <polygon points="186,20 264,20 276,40 264,60 186,60 198,40" fill="#FFF1F2" stroke="#E11D48" stroke-width="2.602"/>
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">
     <text x="54" y="38" fill="#1E3A8A">X</text><text x="54" y="51" font-size="8" fill="#475569">Description 1</text>
     <text x="145" y="38" fill="#0F766E">Y</text><text x="145" y="51" font-size="8" fill="#475569">Description 2</text>
     <text x="232" y="38" fill="#BE123C">Z</text><text x="232" y="51" font-size="8" fill="#475569">Description 3</text>
   </g>
+</g>
 </svg>

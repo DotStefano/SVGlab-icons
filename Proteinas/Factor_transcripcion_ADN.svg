@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-5.207 -2.564) scale(1.065)">
   <defs>
     <radialGradient id="c2_tf_a" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#D5ECFC"/>
@@ -27,4 +28,5 @@
     <path d="M 54,42 C 56,34 62,32 68,34" fill="none" stroke="#FFFFFF" stroke-width="3.0" stroke-linecap="round" opacity="0.5"/>
     <path d="M 92,34 C 98,32 104,34 106,42" fill="none" stroke="#FFFFFF" stroke-width="3.0" stroke-linecap="round" opacity="0.5"/>
   </g>
+</g>
 </svg>

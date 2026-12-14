@@ -1,24 +1,25 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 140" fill="none" width="180" height="140">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-10.185 3.323) scale(1.024)" fill="none" stroke-width="0.684">
   <defs>
     <filter id="sv2_461_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.8" flood-color="#0F172A" flood-opacity="0.1"/></filter>
   </defs>
   <!-- Pyranose ring -->
-  <polygon points="36,72 58,48 118,48 142,72 118,96 58,96" fill="#ECFDF5" stroke="#1E293B" stroke-width="2.6" stroke-linejoin="round" filter="url(#sv2_461_sh)"/>
-  <line x1="58" y1="96" x2="118" y2="96" stroke="#0F172A" stroke-width="4.5" stroke-linecap="round"/>
+  <polygon points="36,72 58,48 118,48 142,72 118,96 58,96" fill="#ECFDF5" stroke="#1E293B" stroke-width="1.777" stroke-linejoin="round" filter="url(#sv2_461_sh)"/>
+  <line x1="58" y1="96" x2="118" y2="96" stroke="#0F172A" stroke-width="3.076" stroke-linecap="round"/>
   <!-- Substituents -->
-  <g stroke="#1E293B" stroke-width="2">
+  <g stroke="#1E293B" stroke-width="1.367">
     <line x1="58" y1="48" x2="58" y2="24"/> <!-- C5-CH2OH -->
     <line x1="36" y1="72" x2="36" y2="94"/> <!-- C4-OH down -->
     <line x1="58" y1="96" x2="58" y2="74"/> <!-- C3-OH up -->
     <line x1="118" y1="96" x2="118" y2="116"/> <!-- C2-OH down -->
     <line x1="142" y1="72" x2="142" y2="94"/> <!-- C1-OH down (alpha) -->
   </g>
-  <text x="118" y="52" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true">O</text><text x="118" y="52" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#DC2626">O</text>
-  <text x="58" y="22" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true">CH₂OH</text><text x="58" y="22" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#1E293B">CH₂OH</text>
-  <text x="28" y="104" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true">HO</text><text x="28" y="104" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#DC2626">HO</text>
-  <text x="64" y="74" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true">OH</text><text x="64" y="74" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#DC2626">OH</text>
-  <text x="118" y="124" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true">OH</text><text x="118" y="124" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#DC2626">OH</text>
-  <text x="148" y="104" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true">OH</text><text x="148" y="104" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#DC2626">OH</text>
-  <text x="90" y="136" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#065F46">α-D-Glucose (C₆H₁₂O₆)</text>
+  <text x="118" y="52" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.392" stroke-linejoin="round" aria-hidden="true">O</text><text x="118" y="52" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#DC2626">O</text>
+  <text x="58" y="22" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.392" stroke-linejoin="round" aria-hidden="true">CH₂OH</text><text x="58" y="22" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#1E293B">CH₂OH</text>
+  <text x="28" y="104" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.392" stroke-linejoin="round" aria-hidden="true">HO</text><text x="28" y="104" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#DC2626">HO</text>
+  <text x="64" y="74" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.392" stroke-linejoin="round" aria-hidden="true">OH</text><text x="64" y="74" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#DC2626">OH</text>
+  <text x="118" y="124" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.392" stroke-linejoin="round" aria-hidden="true">OH</text><text x="118" y="124" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#DC2626">OH</text>
+  <text x="148" y="104" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.392" stroke-linejoin="round" aria-hidden="true">OH</text><text x="148" y="104" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#DC2626">OH</text>
+  <text x="90" y="136" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#065F46">α-D-Glucose (C₆H₁₂O₆)</text>
+</g>
 </svg>

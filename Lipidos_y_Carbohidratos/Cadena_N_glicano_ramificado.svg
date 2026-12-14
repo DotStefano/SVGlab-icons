@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-8.479 -6.267) scale(1.106)">
   <defs>
 
   </defs>
@@ -20,4 +21,5 @@
     <polygon points="40,14 50,26 40,38 30,26" fill="#C49AE2" stroke="#7E52A4" stroke-width="1.2" stroke-linejoin="round"/>
     <polygon points="120,14 130,26 120,38 110,26" fill="#C49AE2" stroke="#7E52A4" stroke-width="1.2" stroke-linejoin="round"/>
   </g>
+</g>
 </svg>

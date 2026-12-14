@@ -1,8 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-4.012 -11.629) scale(1.083)">
   <g id="pipeta_pasteur" transform="rotate(28 80 80)">
     <path d="M 70,28 C 70,12 90,12 90,28 L 88,48 L 72,48 Z" fill="#E89A96" stroke="#B05856" stroke-width="1.35" stroke-linejoin="round"/>
     <path d="M 74,48 L 86,48 L 84,104 L 81.5,136 L 80,144 L 78.5,136 L 76,104 Z" fill="#F4FAFE" stroke="#6888A6" stroke-width="1.35" stroke-linejoin="round"/>
     <path d="M 76.5,96 L 83.5,96 L 81.5,134 L 78.5,134 Z" fill="#9ED6F0" opacity="0.86"/>
     <circle cx="80" cy="151" r="3.4" fill="#72BAE4"/>
   </g>
+</g>
 </svg>

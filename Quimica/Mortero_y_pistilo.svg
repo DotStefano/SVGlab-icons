@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-18.884 -18.064) scale(1.208)">
   <defs>
     <linearGradient id="c16_mrt_bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#D8E2EC"/>
@@ -12,4 +13,5 @@
     <ellipse cx="80" cy="68" rx="52" ry="10" fill="#EDF3F9" stroke="#72869E" stroke-width="1.35"/>
     <ellipse cx="80" cy="70" rx="36" ry="5.5" fill="#C8E4D8" opacity="0.8"/>
   </g>
+</g>
 </svg>

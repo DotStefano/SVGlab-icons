@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Placa de Petri con colonias">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Placa de Petri con colonias">
+<g transform="translate(-10.282 -15.925) scale(1.129)">
   <defs>
     <linearGradient id="pet-wall" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#D7E6F4" />
@@ -47,4 +47,5 @@
     <ellipse cx="80" cy="74" rx="59" ry="35.5" fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity="0.65" />
     <path d="M 32 58 C 44 45, 65 40, 88 41" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" opacity="0.6" />
   </g>
+</g>
 </svg>

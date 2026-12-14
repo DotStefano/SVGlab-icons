@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Bacteria estreptococo en cadena">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Bacteria estreptococo en cadena">
+<g transform="translate(-7.685 -5.507) scale(1.089)">
   <defs>
     <radialGradient id="br2-str-c" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#D9F7E6" /><stop offset="58%" stop-color="#87D4AA" /><stop offset="100%" stop-color="#53A378" />
@@ -13,4 +13,5 @@
     <circle cx="116" cy="49" r="15" fill="url(#br2-str-c)" /><circle cx="111" cy="44" r="4" fill="#FFFFFF" opacity="0.55" stroke="none" />
     <circle cx="132" cy="72" r="14" fill="url(#br2-str-c)" /><circle cx="127" cy="67" r="3.8" fill="#FFFFFF" opacity="0.55" stroke="none" />
   </g>
+</g>
 </svg>

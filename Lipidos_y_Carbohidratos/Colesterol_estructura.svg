@@ -1,18 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-2.353 0.261) scale(1.046)" stroke-width="0.609">
   <defs>
     <linearGradient id="c10_ch_r" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FCEBB8"/><stop offset="100%" stop-color="#E2AC4C"/>
     </linearGradient>
   </defs>
-  <g id="anillos_esterol" stroke="#A67622" stroke-width="2.2" stroke-linejoin="round">
+  <g id="anillos_esterol" stroke="#A67622" stroke-width="1.339" stroke-linejoin="round">
     <polygon points="61.6,93.0 61.6,111.0 46.0,120.0 30.4,111.0 30.4,93.0 46.0,84.0" fill="url(#c10_ch_r)"/>
     <polygon points="92.6,93.0 92.6,111.0 77.0,120.0 61.4,111.0 61.4,93.0 77.0,84.0" fill="url(#c10_ch_r)"/>
     <polygon points="108.6,66.0 108.6,84.0 93.0,93.0 77.4,84.0 77.4,66.0 93.0,57.0" fill="url(#c10_ch_r)"/>
     <polygon points="108,66 126,60 132,78 118,90 108,84" fill="url(#c10_ch_r)"/>
   </g>
   <g id="hidroxilo_y_cola">
-    <line x1="30" y1="112" x2="20" y2="120" stroke="#B0505C" stroke-width="2.6" stroke-linecap="round"/>
-    <circle cx="18" cy="122" r="6.5" fill="#F29EA8" stroke="#A64856" stroke-width="1.15"/>
-    <polyline points="126,60 132,44 146,38 142,24" fill="none" stroke="#C89238" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="30" y1="112" x2="20" y2="120" stroke="#B0505C" stroke-width="1.582" stroke-linecap="round"/>
+    <circle cx="18" cy="122" r="6.5" fill="#F29EA8" stroke="#A64856" stroke-width="0.7"/>
+    <polyline points="126,60 132,44 146,38 142,24" fill="none" stroke="#C89238" stroke-width="1.947" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
+</g>
 </svg>

@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-21.606 -26.428) scale(1.26)">
   <defs>
     <radialGradient id="c1_apo_bg" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#FCE0D8"/>
@@ -32,4 +33,5 @@
     <circle cx="64" cy="89" r="3.8" fill="url(#c1_apo_chr)" opacity="0.7"/>
     <path d="M 63,67 C 70,62 79,62 85,65" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.4"/>
   </g>
+</g>
 </svg>

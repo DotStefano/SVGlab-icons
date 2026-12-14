@@ -1,8 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100" height="100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-28.187 -26.326) scale(2.127)" fill="none" stroke-width="0.5">
   <defs>
     <radialGradient id="sv2_171_sg" cx="34%" cy="28%" r="72%"><stop offset="0%" stop-color="#F5F3FF"/><stop offset="55%" stop-color="#C4B5FD"/><stop offset="100%" stop-color="#8B5CF6"/></radialGradient>
     <filter id="sv2_171_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.8" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
   </defs>
-  <path d="M 32 18 C 54 14 82 26 82 50 C 82 74 54 86 32 82 C 18 78 16 64 26 56 C 34 50 34 50 26 44 C 16 36 18 22 32 18 Z" fill="url(#sv2_171_sg)" stroke="#4C1D95" stroke-width="2.2" filter="url(#sv2_171_sh)"/>
+  <path d="M 32 18 C 54 14 82 26 82 50 C 82 74 54 86 32 82 C 18 78 16 64 26 56 C 34 50 34 50 26 44 C 16 36 18 22 32 18 Z" fill="url(#sv2_171_sg)" stroke="#4C1D95" stroke-width="1.1" filter="url(#sv2_171_sh)"/>
+</g>
 </svg>

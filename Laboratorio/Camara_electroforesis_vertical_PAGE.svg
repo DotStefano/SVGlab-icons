@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Vertical SDS-PAGE electrophoresis tank with green lid">
+<g transform="translate(-10.995 -11.542) scale(1.137)">
   <defs>
     <linearGradient id="rf1_lid" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#58A86C"/><stop offset="100%" stop-color="#3A824E"/>
@@ -38,4 +39,5 @@
     <path d="M 18,62 C 18,56 24,52 34,52 L 126,52 C 136,52 142,56 142,62 L 142,74 L 132,74 L 132,68 L 28,68 L 28,74 L 18,74 Z" fill="url(#rf1_lid)" stroke="#285E38" stroke-width="1.6" stroke-linejoin="round"/>
     <rect x="58" y="57" width="44" height="6" rx="3" fill="#7AC88E" opacity="0.5"/>
   </g>
+</g>
 </svg>

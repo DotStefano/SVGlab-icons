@@ -1,10 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-9.861 -8.752) scale(1.109)" stroke-width="0.701">
   <defs>
     <linearGradient id="c12_uv_bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFF5B8"/><stop offset="100%" stop-color="#E89A3C"/>
     </linearGradient>
   </defs>
   <g id="rayo_estres_UV">
-    <polygon points="94,16 42,88 76,88 64,144 120,68 86,68" fill="url(#c12_uv_bg)" stroke="#B66E1A" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="94,16 42,88 76,88 64,144 120,68 86,68" fill="url(#c12_uv_bg)" stroke="#B66E1A" stroke-width="1.262" stroke-linejoin="round"/>
   </g>
+</g>
 </svg>

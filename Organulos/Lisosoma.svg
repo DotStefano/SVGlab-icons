@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Lisosoma">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Lisosoma">
+<g transform="translate(-25.205 -25.205) scale(1.315)">
   <defs>
     <radialGradient id="br2-lys-m" cx="38%" cy="32%" r="70%">
       <stop offset="0%" stop-color="#FFF0D4" /><stop offset="58%" stop-color="#F5C67E" /><stop offset="100%" stop-color="#DB984B" />
@@ -16,4 +16,5 @@
     <path d="M 80 102 A 10 10 0 1 1 88 96 L 80 102 Z" fill="#7AD4A6" stroke="#469970" stroke-width="1.05" />
     <circle cx="56" cy="95" r="5.5" fill="#B09EE8" /><circle cx="104" cy="95" r="5" fill="#F2A494" /><circle cx="80" cy="54" r="4.5" fill="#7ED4E0" />
   </g>
+</g>
 </svg>

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 540" fill="none" width="380" height="540">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 87 160" width="87" height="160">
+<g transform="translate(-12.693 -0.961) scale(0.299)" fill="none" stroke-width="2">
   <defs>
     <linearGradient id="sv2_478_skinFill" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E2E6EC"/><stop offset="18%" stop-color="#F2F4F7"/>
@@ -56,11 +56,11 @@
     C 79 220, 74 204, 72 184
     C 70 164, 71 144, 76 130
     C 81 120, 86 112, 86 102 Z"
-    fill="url(#sv2_478_sideSkin)" stroke="#94A3B8" stroke-width="1.35" stroke-linejoin="round"/>
+    fill="url(#sv2_478_sideSkin)" stroke="#94A3B8" stroke-width="2.7" stroke-linejoin="round"/>
   <!-- Hair & Ear in Profile -->
-  <path d="M 79 44 C 84 33, 96 30, 106 34 C 115 39, 118 52, 116 66 C 115 76, 110 82, 106 86 C 104 82, 104 74, 102 68 C 98 64, 94 64, 92 70 C 90 60, 88 50, 79 44 Z" fill="url(#sv2_478_hairG)" stroke="#8B94A0" stroke-width="1.1"/>
-  <path d="M 94 67 C 96 62, 100 62, 101 67 C 102 72, 99 77, 96 77" fill="#EEF0F4" stroke="#94A3B8" stroke-width="1.1"/>
-  <path d="M 77 62 L 82 62" stroke="#7B8492" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 79 44 C 84 33, 96 30, 106 34 C 115 39, 118 52, 116 66 C 115 76, 110 82, 106 86 C 104 82, 104 74, 102 68 C 98 64, 94 64, 92 70 C 90 60, 88 50, 79 44 Z" fill="url(#sv2_478_hairG)" stroke="#8B94A0" stroke-width="2.2"/>
+  <path d="M 94 67 C 96 62, 100 62, 101 67 C 102 72, 99 77, 96 77" fill="#EEF0F4" stroke="#94A3B8" stroke-width="2.2"/>
+  <path d="M 77 62 L 82 62" stroke="#7B8492" stroke-width="2.4" stroke-linecap="round"/>
   <!-- Resting Lateral Arm & Hand Overlay -->
   <path d="
     M 98 134
@@ -75,13 +75,13 @@
     C 89 260, 91 242, 93 224
     C 92 204, 90 184, 90 164
     C 90 148, 92 138, 98 134 Z"
-    fill="url(#sv2_478_sideSkin)" stroke="#94A3B8" stroke-width="1.25" stroke-linejoin="round"/>
+    fill="url(#sv2_478_sideSkin)" stroke="#94A3B8" stroke-width="2.5" stroke-linejoin="round"/>
   <!-- Subtle anatomical side landmarks (pectoral, knee, calf) -->
-  <path d="M 73 168 C 80 174, 88 174, 92 170 M 85 378 C 88 386, 89 394, 87 400 M 114 402 C 117 420, 116 438, 110 456" stroke="#B4BCC8" stroke-width="0.95" stroke-linecap="round" fill="none"/>
+  <path d="M 73 168 C 80 174, 88 174, 92 170 M 85 378 C 88 386, 89 394, 87 400 M 114 402 C 117 420, 116 438, 110 456" stroke="#B4BCC8" stroke-width="1.9" stroke-linecap="round" fill="none"/>
   </g>
   <g transform="translate(185,12) scale(0.96)">
   <!-- Flowing feminine ponytail/bun & shoulder hair in profile -->
-  <path d="M 110 46 C 122 46, 128 58, 126 76 C 124 90, 118 100, 112 104 C 106 94, 106 78, 108 60 Z" fill="url(#sv2_478_hairG)" stroke="#8B94A0" stroke-width="1.15" stroke-linejoin="round"/>
+  <path d="M 110 46 C 122 46, 128 58, 126 76 C 124 90, 118 100, 112 104 C 106 94, 106 78, 108 60 Z" fill="url(#sv2_478_hairG)" stroke="#8B94A0" stroke-width="2.3" stroke-linejoin="round"/>
   <!-- Standing Female Lateral Profile (Facing Left) -->
   <path d="
     M 85 96
@@ -112,11 +112,11 @@
     C 66 192, 64 176, 70 162
     C 74 150, 76 138, 80 128
     C 84 118, 87 110, 87 102 Z"
-    fill="url(#sv2_478_sideSkin)" stroke="#94A3B8" stroke-width="1.35" stroke-linejoin="round"/>
+    fill="url(#sv2_478_sideSkin)" stroke="#94A3B8" stroke-width="2.7" stroke-linejoin="round"/>
   <!-- Hair Crown & Ear -->
-  <path d="M 80 44 C 85 33, 97 30, 107 35 C 115 40, 117 53, 115 68 C 113 76, 108 82, 105 84 C 103 78, 103 71, 100 66 C 96 63, 93 64, 92 69 C 90 58, 88 50, 80 44 Z" fill="url(#sv2_478_hairG)" stroke="#8B94A0" stroke-width="1.1"/>
-  <path d="M 94 67 C 96 63, 100 63, 100 68 C 101 72, 98 76, 95 76" fill="#EEF0F4" stroke="#94A3B8" stroke-width="1.05"/>
-  <path d="M 78 62 L 83 62" stroke="#7B8492" stroke-width="1.15" stroke-linecap="round"/>
+  <path d="M 80 44 C 85 33, 97 30, 107 35 C 115 40, 117 53, 115 68 C 113 76, 108 82, 105 84 C 103 78, 103 71, 100 66 C 96 63, 93 64, 92 69 C 90 58, 88 50, 80 44 Z" fill="url(#sv2_478_hairG)" stroke="#8B94A0" stroke-width="2.2"/>
+  <path d="M 94 67 C 96 63, 100 63, 100 68 C 101 72, 98 76, 95 76" fill="#EEF0F4" stroke="#94A3B8" stroke-width="2.1"/>
+  <path d="M 78 62 L 83 62" stroke="#7B8492" stroke-width="2.3" stroke-linecap="round"/>
   <!-- Slender Resting Lateral Arm & Hand -->
   <path d="
     M 98 134
@@ -131,7 +131,8 @@
     C 89 260, 91 242, 93 224
     C 92 204, 91 184, 91 164
     C 91 148, 93 138, 98 134 Z"
-    fill="url(#sv2_478_sideSkin)" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
-  <path d="M 86 378 C 89 386, 90 394, 88 400 M 113 402 C 116 420, 114 438, 109 456" stroke="#B4BCC8" stroke-width="0.95" stroke-linecap="round" fill="none"/>
+    fill="url(#sv2_478_sideSkin)" stroke="#94A3B8" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M 86 378 C 89 386, 90 394, 88 400 M 113 402 C 116 420, 114 438, 109 456" stroke="#B4BCC8" stroke-width="1.9" stroke-linecap="round" fill="none"/>
   </g>
+</g>
 </svg>

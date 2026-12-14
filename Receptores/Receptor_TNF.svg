@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Receptor de TNF (TNFR trimérico)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Receptor de TNF (TNFR trimérico)">
+<g transform="translate(-6.357 -6.897) scale(1.079)">
   <defs>
     <linearGradient id="br-tnf-p" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#A86BC4" /><stop offset="100%" stop-color="#733991" />
@@ -33,4 +33,5 @@
     <rect x="74.5" y="34" width="11" height="20" rx="5.5" fill="#A465BF" />
     <rect x="74.5" y="15" width="11" height="19" rx="5.5" fill="#A465BF" />
   </g>
+</g>
 </svg>

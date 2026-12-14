@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Célula NK (editable)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Célula NK (editable)">
+<g transform="translate(-40.818 -40.818) scale(1.51)" stroke-width="0.789">
   <g id="cell-membrane">
-    <circle cx="80" cy="80" r="47" fill="#B6B6E0" stroke="#6B6BA3" stroke-width="1.35" />
+    <circle cx="80" cy="80" r="47" fill="#B6B6E0" stroke="#6B6BA3" stroke-width="1.065" />
   </g>
   <g id="granules" fill="#7373B0" opacity="0.65">
     <circle cx="56" cy="56" r="2.1" />
@@ -18,6 +18,7 @@
   </g>
   <g id="nucleus">
     <path d="M 48 87 C 46 76, 56 71, 69 72 C 83 73, 99 71, 109 78 C 116 83, 114 98, 104 108 C 92 118, 68 119, 56 109 C 49 103, 49 94, 48 87 Z"
-          fill="#8E8EC4" stroke="#6B6BA3" stroke-width="1.0" stroke-linejoin="round" />
+          fill="#8E8EC4" stroke="#6B6BA3" stroke-width="0.789" stroke-linejoin="round" />
   </g>
+</g>
 </svg>

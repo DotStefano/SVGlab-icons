@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 150" fill="none" width="160" height="150">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-13.836 -14.426) scale(1.18)" fill="none" stroke-width="0.659">
   <defs>
     <linearGradient id="sv2_496_skinFill" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E2E6EC"/><stop offset="18%" stop-color="#F2F4F7"/>
@@ -27,12 +27,13 @@
     <filter id="sv2_496_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
   </defs>
   <!-- Appendix tail -->
-  <path d="M 32 106 C 24 114, 24 124, 32 128" stroke="#B91C1C" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M 32 106 C 24 114, 24 124, 32 128" stroke="#B91C1C" stroke-width="3.295" stroke-linecap="round" fill="none"/>
   <!-- Haustrated Colon Segments (Ascending, Transverse, Descending, Sigmoid, Rectum) -->
-  <g fill="url(#sv2_496_roseG)" stroke="#881337" stroke-width="1.8" filter="url(#sv2_496_sh)">
+  <g fill="url(#sv2_496_roseG)" stroke="#881337" stroke-width="1.186" filter="url(#sv2_496_sh)">
     <circle cx="34" cy="96" r="13"/><circle cx="34" cy="76" r="12"/><circle cx="34" cy="56" r="12"/><circle cx="38" cy="38" r="12"/>
     <circle cx="56" cy="34" r="12"/><circle cx="76" cy="36" r="12"/><circle cx="96" cy="34" r="12"/><circle cx="116" cy="36" r="12"/>
     <circle cx="126" cy="54" r="12"/><circle cx="126" cy="74" r="12"/><circle cx="126" cy="94" r="12"/><circle cx="114" cy="110" r="12"/>
     <circle cx="94" cy="112" r="12"/><rect x="72" y="106" width="18" height="32" rx="9"/>
   </g>
+</g>
 </svg>

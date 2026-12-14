@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-19.139 -19.139) scale(1.239)" stroke-width="0.514">
   <defs>
     <radialGradient id="c7_plga_bg" cx="38%" cy="32%" r="72%">
       <stop offset="0%" stop-color="#D7F2EE"/>
@@ -7,17 +8,18 @@
     </radialGradient>
   </defs>
   <g id="corona_PEG">
-    <line x1="124.0" y1="80.0" x2="137.0" y2="80.0" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="120.7" y1="96.8" x2="132.7" y2="101.8" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="111.1" y1="111.1" x2="120.3" y2="120.3" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="96.8" y1="120.7" x2="101.8" y2="132.7" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="80.0" y1="124.0" x2="80.0" y2="137.0" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="63.2" y1="120.7" x2="58.2" y2="132.7" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="48.9" y1="111.1" x2="39.7" y2="120.3" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="39.3" y1="96.8" x2="27.3" y2="101.8" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="36.0" y1="80.0" x2="23.0" y2="80.0" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="39.3" y1="63.2" x2="27.3" y2="58.2" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="48.9" y1="48.9" x2="39.7" y2="39.7" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="63.2" y1="39.3" x2="58.2" y2="27.3" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="80.0" y1="36.0" x2="80.0" y2="23.0" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="96.8" y1="39.3" x2="101.8" y2="27.3" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="111.1" y1="48.9" x2="120.3" y2="39.7" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="120.7" y1="63.2" x2="132.7" y2="58.2" stroke="#689EC4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 2"/>
+    <line x1="124.0" y1="80.0" x2="137.0" y2="80.0" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="120.7" y1="96.8" x2="132.7" y2="101.8" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="111.1" y1="111.1" x2="120.3" y2="120.3" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="96.8" y1="120.7" x2="101.8" y2="132.7" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="80.0" y1="124.0" x2="80.0" y2="137.0" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="63.2" y1="120.7" x2="58.2" y2="132.7" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="48.9" y1="111.1" x2="39.7" y2="120.3" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="39.3" y1="96.8" x2="27.3" y2="101.8" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="36.0" y1="80.0" x2="23.0" y2="80.0" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="39.3" y1="63.2" x2="27.3" y2="58.2" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="48.9" y1="48.9" x2="39.7" y2="39.7" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="63.2" y1="39.3" x2="58.2" y2="27.3" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="80.0" y1="36.0" x2="80.0" y2="23.0" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="96.8" y1="39.3" x2="101.8" y2="27.3" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="111.1" y1="48.9" x2="120.3" y2="39.7" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/><line x1="120.7" y1="63.2" x2="132.7" y2="58.2" stroke="#689EC4" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="3 2"/>
   </g>
   <g id="matriz_PLGA">
-    <circle cx="80" cy="80" r="44" fill="url(#c7_plga_bg)" stroke="#3E7C74" stroke-width="1.45"/>
-    <circle cx="80" cy="80" r="35" fill="#EBF8F6" stroke="#70B6AC" stroke-width="1.0" opacity="0.72"/>
+    <circle cx="80" cy="80" r="44" fill="url(#c7_plga_bg)" stroke="#3E7C74" stroke-width="0.745"/>
+    <circle cx="80" cy="80" r="35" fill="#EBF8F6" stroke="#70B6AC" stroke-width="0.514" opacity="0.72"/>
   </g>
   <g id="farmaco_encapsulado">
-    <circle cx="64" cy="68" r="6.2" fill="#F09AA2" stroke="#B65460" stroke-width="1.0"/>
-    <circle cx="94" cy="66" r="6.2" fill="#F6CE74" stroke="#BC8D26" stroke-width="1.0"/>
-    <circle cx="80" cy="86" r="6.5" fill="#F09AA2" stroke="#B65460" stroke-width="1.0"/>
-    <circle cx="64" cy="96" r="5.5" fill="#A694DC" stroke="#6E5AA6" stroke-width="1.0"/>
-    <circle cx="96" cy="94" r="5.8" fill="#F6CE74" stroke="#BC8D26" stroke-width="1.0"/>
+    <circle cx="64" cy="68" r="6.2" fill="#F09AA2" stroke="#B65460" stroke-width="0.514"/>
+    <circle cx="94" cy="66" r="6.2" fill="#F6CE74" stroke="#BC8D26" stroke-width="0.514"/>
+    <circle cx="80" cy="86" r="6.5" fill="#F09AA2" stroke="#B65460" stroke-width="0.514"/>
+    <circle cx="64" cy="96" r="5.5" fill="#A694DC" stroke="#6E5AA6" stroke-width="0.514"/>
+    <circle cx="96" cy="94" r="5.8" fill="#F6CE74" stroke="#BC8D26" stroke-width="0.514"/>
   </g>
+</g>
 </svg>

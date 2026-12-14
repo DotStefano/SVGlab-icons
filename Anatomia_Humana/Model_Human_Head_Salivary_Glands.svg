@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" fill="none" width="240" height="220">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-22.966 -2.995) scale(0.753)" fill="none" stroke-width="1.43">
   <defs>
     <linearGradient id="sv2_476_skinFill" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E2E6EC"/>
@@ -88,31 +88,32 @@
     C 210 106, 198 130, 186 146
     C 180 156, 181 174, 192 198
     C 172 204, 146 206, 122 204 Z"
-    fill="url(#sv2_476_sideSkin)" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+    fill="url(#sv2_476_sideSkin)" stroke="#94A3B8" stroke-width="2.288" stroke-linejoin="round"/>
   <!-- Soft lateral neck & jaw shading -->
   <path d="M 114 166 C 128 164, 140 156, 148 140 C 144 156, 134 170, 120 178 Z" fill="#CBD5E1" opacity="0.45"/>
   <!-- Sculpted Ear -->
-  <path d="M 152 104 C 154 90, 166 86, 171 96 C 175 106, 170 124, 161 128 C 155 130, 151 125, 152 119" fill="#EEF0F4" stroke="#94A3B8" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 157 104 C 159 96, 165 95, 167 102 C 168 109, 164 118, 159 120 M 157 110 C 161 108, 163 113, 159 116" stroke="#A6B0BD" stroke-width="1.15" stroke-linecap="round" fill="none"/>
+  <path d="M 152 104 C 154 90, 166 86, 171 96 C 175 106, 170 124, 161 128 C 155 130, 151 125, 152 119" fill="#EEF0F4" stroke="#94A3B8" stroke-width="2.002" stroke-linecap="round"/>
+  <path d="M 157 104 C 159 96, 165 95, 167 102 C 168 109, 164 118, 159 120 M 157 110 C 161 108, 163 113, 159 116" stroke="#A6B0BD" stroke-width="1.645" stroke-linecap="round" fill="none"/>
   <!-- Short Hair Cap -->
-  <path d="M 86 54 C 95 26, 122 14, 152 16 C 184 18, 208 42, 209 78 C 210 104, 200 124, 189 138 C 184 134, 182 126, 178 122 C 174 118, 174 102, 172 94 C 166 86, 156 86, 150 96 L 146 92 C 146 72, 136 58, 120 50 C 108 45, 96 48, 86 54 Z" fill="url(#sv2_476_hairG)" stroke="#8B94A0" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M 86 54 C 95 26, 122 14, 152 16 C 184 18, 208 42, 209 78 C 210 104, 200 124, 189 138 C 184 134, 182 126, 178 122 C 174 118, 174 102, 172 94 C 166 86, 156 86, 150 96 L 146 92 C 146 72, 136 58, 120 50 C 108 45, 96 48, 86 54 Z" fill="url(#sv2_476_hairG)" stroke="#8B94A0" stroke-width="1.931" stroke-linejoin="round"/>
   <!-- Lateral Facial Feature hints (Eyebrow, Closed/Profile Eye, Nostril, Mouth) -->
-  <path d="M 82 78 Q 92 75 100 79" stroke="#7B8492" stroke-width="1.5" stroke-linecap="round"/>
-  <path d="M 85 86 Q 92 84 97 87" stroke="#7B8492" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 82 78 Q 92 75 100 79" stroke="#7B8492" stroke-width="2.145" stroke-linecap="round"/>
+  <path d="M 85 86 Q 92 84 97 87" stroke="#7B8492" stroke-width="1.716" stroke-linecap="round"/>
   <circle cx="88" cy="86.5" r="1.5" fill="#64748B"/>
-  <path d="M 75 113 Q 81 114 84 112" stroke="#94A3B8" stroke-width="1.1" stroke-linecap="round"/>
-  <path d="M 77 136 Q 84 137 91 136" stroke="#8B94A0" stroke-width="1.15" stroke-linecap="round"/>
+  <path d="M 75 113 Q 81 114 84 112" stroke="#94A3B8" stroke-width="1.573" stroke-linecap="round"/>
+  <path d="M 77 136 Q 84 137 91 136" stroke="#8B94A0" stroke-width="1.645" stroke-linecap="round"/>
   <!-- Salivary Glands (Amber/Gold lobulated glands: Parotid, Submandibular, Sublingual) -->
   <g filter="none">
     <!-- Parotid duct (Stensen's duct) -->
-    <path d="M 134 114 Q 116 112 102 122" stroke="#D97706" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 134 114 Q 116 112 102 122" stroke="#D97706" stroke-width="3.147" stroke-linecap="round"/>
     <!-- Parotid gland (in front of & below ear) -->
-    <path d="M 148 106 C 138 104, 128 112, 128 124 C 128 136, 136 146, 146 144 C 154 142, 156 128, 154 116 C 153 110, 151 107, 148 106 Z" fill="url(#sv2_476_salivG)" stroke="#92400E" stroke-width="1.3"/>
+    <path d="M 148 106 C 138 104, 128 112, 128 124 C 128 136, 136 146, 146 144 C 154 142, 156 128, 154 116 C 153 110, 151 107, 148 106 Z" fill="url(#sv2_476_salivG)" stroke="#92400E" stroke-width="1.859"/>
     <!-- Submandibular gland (under jaw angle) -->
-    <path d="M 122 146 C 114 146, 110 156, 118 162 C 126 168, 140 164, 140 154 C 140 148, 130 145, 122 146 Z" fill="url(#sv2_476_salivG)" stroke="#92400E" stroke-width="1.3"/>
+    <path d="M 122 146 C 114 146, 110 156, 118 162 C 126 168, 140 164, 140 154 C 140 148, 130 145, 122 146 Z" fill="url(#sv2_476_salivG)" stroke="#92400E" stroke-width="1.859"/>
     <!-- Sublingual gland (anterior floor of mouth) -->
-    <ellipse cx="102" cy="148" rx="10" ry="5.5" fill="url(#sv2_476_salivG)" stroke="#92400E" stroke-width="1.2" transform="rotate(-14 102 148)"/>
+    <ellipse cx="102" cy="148" rx="10" ry="5.5" fill="url(#sv2_476_salivG)" stroke="#92400E" stroke-width="1.716" transform="rotate(-14 102 148)"/>
     <!-- Subtle lobule texture dots -->
     <g fill="#FEF3C7" opacity="0.65"><circle cx="141" cy="116" r="2.2"/><circle cx="137" cy="128" r="2.4"/><circle cx="144" cy="134" r="2"/><circle cx="126" cy="155" r="2.2"/></g>
   </g>
+</g>
 </svg>

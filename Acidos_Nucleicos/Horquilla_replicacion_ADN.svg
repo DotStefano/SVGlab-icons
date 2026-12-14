@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-4.211 -4.211) scale(1.053)" stroke-width="0.5">
   <defs>
     <radialGradient id="c3_hel_g" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#D2F2E8"/>
@@ -6,18 +7,19 @@
     </radialGradient>
   </defs>
   <g id="hebras_parentales" fill="none" stroke-linecap="round">
-    <path d="M 14,72 C 26,64 38,80 50,74 C 66,66 80,50 100,40 L 146,36" stroke="#5A8DC2" stroke-width="4.8"/>
-    <path d="M 14,88 C 26,96 38,80 50,86 C 66,94 80,110 100,120 L 146,124" stroke="#9685CC" stroke-width="4.8"/>
-    <line x1="24" y1="69" x2="24" y2="91" stroke="#A6C0DC" stroke-width="1.8"/>
-    <line x1="36" y1="76" x2="36" y2="84" stroke="#A6C0DC" stroke-width="1.8"/>
+    <path d="M 14,72 C 26,64 38,80 50,74 C 66,66 80,50 100,40 L 146,36" stroke="#5A8DC2" stroke-width="2.4"/>
+    <path d="M 14,88 C 26,96 38,80 50,86 C 66,94 80,110 100,120 L 146,124" stroke="#9685CC" stroke-width="2.4"/>
+    <line x1="24" y1="69" x2="24" y2="91" stroke="#A6C0DC" stroke-width="0.9"/>
+    <line x1="36" y1="76" x2="36" y2="84" stroke="#A6C0DC" stroke-width="0.9"/>
   </g>
   <g id="hebra_lider_y_okazaki" fill="none" stroke-linecap="round">
-    <path d="M 86,58 L 144,48" stroke="#E58C86" stroke-width="4.2"/>
-    <path d="M 86,102 L 104,108" stroke="#E6BA66" stroke-width="4.2"/>
-    <path d="M 112,110 L 128,113" stroke="#E6BA66" stroke-width="4.2"/>
-    <path d="M 134,114 L 146,115" stroke="#E6BA66" stroke-width="4.2"/>
+    <path d="M 86,58 L 144,48" stroke="#E58C86" stroke-width="2.1"/>
+    <path d="M 86,102 L 104,108" stroke="#E6BA66" stroke-width="2.1"/>
+    <path d="M 112,110 L 128,113" stroke="#E6BA66" stroke-width="2.1"/>
+    <path d="M 134,114 L 146,115" stroke="#E6BA66" stroke-width="2.1"/>
   </g>
   <g id="helicasa">
-    <polygon points="56,80 80,64 80,96" fill="url(#c3_hel_g)" stroke="#448672" stroke-width="1.35" stroke-linejoin="round"/>
+    <polygon points="56,80 80,64 80,96" fill="url(#c3_hel_g)" stroke="#448672" stroke-width="0.675" stroke-linejoin="round"/>
   </g>
+</g>
 </svg>

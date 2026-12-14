@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Neurona multipolar">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Neurona multipolar">
+<g transform="translate(1.348 5.277) scale(0.982)">
   <defs>
     <radialGradient id="br2-neu-s" cx="38%" cy="32%" r="70%">
       <stop offset="0%" stop-color="#E8F0FF" /><stop offset="55%" stop-color="#B8CBF5" /><stop offset="100%" stop-color="#8FA8E3" />
@@ -45,4 +45,5 @@
     <ellipse cx="38.5" cy="76" rx="5.5" ry="3.5" transform="rotate(-22 38.5 76)" fill="#DDD6FF" opacity="0.45" />
     <circle cx="42" cy="80" r="3" fill="#4C3E87" opacity="0.65" />
   </g>
+</g>
 </svg>

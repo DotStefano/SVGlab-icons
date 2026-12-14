@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" fill="none" width="120" height="60">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 68" width="160" height="68">
+<g transform="translate(-3.915 -10.021) scale(1.376)" fill="none" stroke-width="0.727">
   <defs>
     <linearGradient id="sv2_410_glass" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="50%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#CBD5E1"/></linearGradient>
     <linearGradient id="sv2_410_glassV" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="50%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#CBD5E1"/></linearGradient>
@@ -7,11 +7,12 @@
     <radialGradient id="sv2_410_wellG" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#94A3B8"/></radialGradient>
     <filter id="sv2_410_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
   </defs>
-  <polygon points="10,34 86,14 112,26 36,46" fill="url(#sv2_410_glass)" stroke="#334155" stroke-width="1.8" stroke-linejoin="round" filter="url(#sv2_410_sh)"/>
-  <polygon points="10,34 36,46 36,50 10,38" fill="#CBD5E1" stroke="#334155" stroke-width="1.4" stroke-linejoin="round"/>
-  <polygon points="36,46 112,26 112,30 36,50" fill="#94A3B8" stroke="#334155" stroke-width="1.4" stroke-linejoin="round"/>
+  <polygon points="10,34 86,14 112,26 36,46" fill="url(#sv2_410_glass)" stroke="#334155" stroke-width="1.308" stroke-linejoin="round" filter="url(#sv2_410_sh)"/>
+  <polygon points="10,34 36,46 36,50 10,38" fill="#CBD5E1" stroke="#334155" stroke-width="1.018" stroke-linejoin="round"/>
+  <polygon points="36,46 112,26 112,30 36,50" fill="#94A3B8" stroke="#334155" stroke-width="1.018" stroke-linejoin="round"/>
   <!-- Frosted label end & coverslip -->
-  <polygon points="14,34 32,29 52,39 34,44" fill="#FFFFFF" opacity="0.8" stroke="#64748B" stroke-width="0.9"/>
-  <polygon points="50,25 74,19 88,26 64,32" fill="#BAE6FD" fill-opacity="0.55" stroke="#0284C7" stroke-width="1.1"/>
+  <polygon points="14,34 32,29 52,39 34,44" fill="#FFFFFF" opacity="0.8" stroke="#64748B" stroke-width="0.654"/>
+  <polygon points="50,25 74,19 88,26 64,32" fill="#BAE6FD" fill-opacity="0.55" stroke="#0284C7" stroke-width="0.8"/>
   <ellipse cx="69" cy="25" rx="6" ry="3" fill="#F43F5E" opacity="0.7"/>
+</g>
 </svg>

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Fibroblasto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Fibroblasto">
+<g transform="translate(3.594 3.594) scale(0.955)" stroke-width="0.706">
   <defs>
     <radialGradient id="br2-fib-b" cx="42%" cy="32%" r="68%">
       <stop offset="0%" stop-color="#FFEBE3" /><stop offset="58%" stop-color="#F5C0AE" /><stop offset="100%" stop-color="#DF9A85" />
@@ -11,12 +11,13 @@
   </defs>
   <g transform="rotate(-20 80 80)">
     <path id="spindle-body" d="M 10 80 C 32 76, 54 56, 80 56 C 106 56, 128 76, 150 80 C 128 84, 106 104, 80 104 C 54 104, 32 84, 10 80 Z"
-          fill="url(#br2-fib-b)" stroke="#C7806B" stroke-width="1.35" stroke-linejoin="round" />
-    <path d="M 52 66 C 68 60, 92 60, 108 66" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.6" />
+          fill="url(#br2-fib-b)" stroke="#C7806B" stroke-width="0.954" stroke-linejoin="round" />
+    <path d="M 52 66 C 68 60, 92 60, 108 66" fill="none" stroke="#FFFFFF" stroke-width="1.978" stroke-linecap="round" opacity="0.6" />
     <ellipse cx="80" cy="80" rx="22" ry="11.5" fill="url(#br2-fib-n)" />
     <g clip-path="url(#br2-fib-nc)">
       <ellipse cx="74" cy="75" rx="14" ry="6" fill="#E3DCFF" opacity="0.42" />
       <path d="M 101 77 C 100 88, 86 93, 64 90 C 81 88, 94 84, 101 77 Z" fill="#463682" opacity="0.3" />
     </g>
   </g>
+</g>
 </svg>

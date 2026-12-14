@@ -1,23 +1,23 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100" height="100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-7.591 -7.591) scale(1.752)" fill="none" stroke-width="0.533">
   <defs>
     <radialGradient id="sv2_095_cg" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FDF4F6"/><stop offset="55%" stop-color="#F7E4EA"/><stop offset="100%" stop-color="#E5B8C6"/></radialGradient>
     <radialGradient id="sv2_095_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#E5B8C6"/><stop offset="55%" stop-color="#C06C84"/><stop offset="100%" stop-color="#873E54"/></radialGradient>
     <filter id="sv2_095_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
   </defs>
-  <circle cx="50" cy="50" r="40" fill="url(#sv2_095_cg)" stroke="#592434" stroke-width="2.2" filter="url(#sv2_095_sh)"/>
-  <circle cx="50" cy="50" r="24" fill="#FFF1F2" stroke="#592434" stroke-width="2"/>
-  <line x1="74" y1="50" x2="90" y2="50" stroke="#592434" stroke-width="1.5"/>
-  <ellipse cx="77.71" cy="66" rx="6.5" ry="3" fill="url(#sv2_095_ng)" stroke="#592434" stroke-width="1" transform="rotate(120 77.71 66)"/>
-  <line x1="62" y1="70.78" x2="70" y2="84.64" stroke="#592434" stroke-width="1.5"/>
-  <ellipse cx="50" cy="82" rx="6.5" ry="3" fill="url(#sv2_095_ng)" stroke="#592434" stroke-width="1" transform="rotate(180 50 82)"/>
-  <line x1="38" y1="70.78" x2="30" y2="84.64" stroke="#592434" stroke-width="1.5"/>
-  <ellipse cx="22.29" cy="66" rx="6.5" ry="3" fill="url(#sv2_095_ng)" stroke="#592434" stroke-width="1" transform="rotate(240 22.29 66)"/>
-  <line x1="26" y1="50" x2="10" y2="50" stroke="#592434" stroke-width="1.5"/>
-  <ellipse cx="22.29" cy="34" rx="6.5" ry="3" fill="url(#sv2_095_ng)" stroke="#592434" stroke-width="1" transform="rotate(300 22.29 34)"/>
-  <line x1="38" y1="29.22" x2="30" y2="15.36" stroke="#592434" stroke-width="1.5"/>
-  <ellipse cx="50" cy="18" rx="6.5" ry="3" fill="url(#sv2_095_ng)" stroke="#592434" stroke-width="1" transform="rotate(360 50 18)"/>
-  <line x1="62" y1="29.22" x2="70" y2="15.36" stroke="#592434" stroke-width="1.5"/>
-  <ellipse cx="77.71" cy="34" rx="6.5" ry="3" fill="url(#sv2_095_ng)" stroke="#592434" stroke-width="1" transform="rotate(420 77.71 34)"/>
-
+  <circle cx="50" cy="50" r="40" fill="url(#sv2_095_cg)" stroke="#592434" stroke-width="1.172" filter="url(#sv2_095_sh)"/>
+  <circle cx="50" cy="50" r="24" fill="#FFF1F2" stroke="#592434" stroke-width="1.066"/>
+  <line x1="74" y1="50" x2="90" y2="50" stroke="#592434" stroke-width="0.799"/>
+  <ellipse cx="77.71" cy="66" rx="6.5" ry="3" fill="url(#sv2_095_ng)" stroke="#592434" stroke-width="0.533" transform="rotate(120 77.71 66)"/>
+  <line x1="62" y1="70.78" x2="70" y2="84.64" stroke="#592434" stroke-width="0.799"/>
+  <ellipse cx="50" cy="82" rx="6.5" ry="3" fill="url(#sv2_095_ng)" stroke="#592434" stroke-width="0.533" transform="rotate(180 50 82)"/>
+  <line x1="38" y1="70.78" x2="30" y2="84.64" stroke="#592434" stroke-width="0.799"/>
+  <ellipse cx="22.29" cy="66" rx="6.5" ry="3" fill="url(#sv2_095_ng)" stroke="#592434" stroke-width="0.533" transform="rotate(240 22.29 66)"/>
+  <line x1="26" y1="50" x2="10" y2="50" stroke="#592434" stroke-width="0.799"/>
+  <ellipse cx="22.29" cy="34" rx="6.5" ry="3" fill="url(#sv2_095_ng)" stroke="#592434" stroke-width="0.533" transform="rotate(300 22.29 34)"/>
+  <line x1="38" y1="29.22" x2="30" y2="15.36" stroke="#592434" stroke-width="0.799"/>
+  <ellipse cx="50" cy="18" rx="6.5" ry="3" fill="url(#sv2_095_ng)" stroke="#592434" stroke-width="0.533" transform="rotate(360 50 18)"/>
+  <line x1="62" y1="29.22" x2="70" y2="15.36" stroke="#592434" stroke-width="0.799"/>
+  <ellipse cx="77.71" cy="34" rx="6.5" ry="3" fill="url(#sv2_095_ng)" stroke="#592434" stroke-width="0.533" transform="rotate(420 77.71 34)"/>
+</g>
 </svg>

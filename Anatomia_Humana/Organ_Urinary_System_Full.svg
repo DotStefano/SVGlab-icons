@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 180" fill="none" width="160" height="180">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(11.834 0.757) scale(0.852)" fill="none" stroke-width="0.587">
   <defs>
     <linearGradient id="sv2_514_skinFill" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E2E6EC"/><stop offset="18%" stop-color="#F2F4F7"/>
@@ -27,16 +27,17 @@
     <filter id="sv2_514_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
   </defs>
   <!-- Aorta & Inferior Vena Cava -->
-  <line x1="75" y1="12" x2="75" y2="112" stroke="#DC2626" stroke-width="7" stroke-linecap="round"/>
-  <line x1="85" y1="12" x2="85" y2="112" stroke="#2563EB" stroke-width="7" stroke-linecap="round"/>
-  <line x1="48" y1="54" x2="112" y2="54" stroke="#DC2626" stroke-width="4.5"/><line x1="48" y1="62" x2="112" y2="62" stroke="#2563EB" stroke-width="4.5"/>
+  <line x1="75" y1="12" x2="75" y2="112" stroke="#DC2626" stroke-width="4.108" stroke-linecap="round"/>
+  <line x1="85" y1="12" x2="85" y2="112" stroke="#2563EB" stroke-width="4.108" stroke-linecap="round"/>
+  <line x1="48" y1="54" x2="112" y2="54" stroke="#DC2626" stroke-width="2.641"/><line x1="48" y1="62" x2="112" y2="62" stroke="#2563EB" stroke-width="2.641"/>
   <!-- Ureters -->
-  <path d="M 52 68 C 56 96, 64 118, 70 132 M 108 68 C 104 96, 96 118, 90 132" stroke="#F59E0B" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+  <path d="M 52 68 C 56 96, 64 118, 70 132 M 108 68 C 104 96, 96 118, 90 132" stroke="#F59E0B" stroke-width="2.113" stroke-linecap="round" fill="none"/>
   <!-- Left & Right Kidneys + Adrenal Caps -->
-  <path d="M 46 34 C 24 34, 18 50, 22 66 C 26 82, 46 84, 52 72 C 56 64, 54 52, 52 44 C 50 38, 49 34, 46 34 Z" fill="url(#sv2_514_roseG)" stroke="#881337" stroke-width="2" filter="url(#sv2_514_sh)"/>
-  <path d="M 114 34 C 136 34, 142 50, 138 66 C 134 82, 114 84, 108 72 C 104 64, 106 52, 108 44 C 110 38, 111 34, 114 34 Z" fill="url(#sv2_514_roseG)" stroke="#881337" stroke-width="2" filter="url(#sv2_514_sh)"/>
-  <path d="M 30 32 Q 42 20 50 32 Z" fill="url(#sv2_514_amberG)" stroke="#92400E" stroke-width="1.3"/>
-  <path d="M 110 32 Q 118 20 130 32 Z" fill="url(#sv2_514_amberG)" stroke="#92400E" stroke-width="1.3"/>
+  <path d="M 46 34 C 24 34, 18 50, 22 66 C 26 82, 46 84, 52 72 C 56 64, 54 52, 52 44 C 50 38, 49 34, 46 34 Z" fill="url(#sv2_514_roseG)" stroke="#881337" stroke-width="1.174" filter="url(#sv2_514_sh)"/>
+  <path d="M 114 34 C 136 34, 142 50, 138 66 C 134 82, 114 84, 108 72 C 104 64, 106 52, 108 44 C 110 38, 111 34, 114 34 Z" fill="url(#sv2_514_roseG)" stroke="#881337" stroke-width="1.174" filter="url(#sv2_514_sh)"/>
+  <path d="M 30 32 Q 42 20 50 32 Z" fill="url(#sv2_514_amberG)" stroke="#92400E" stroke-width="0.763"/>
+  <path d="M 110 32 Q 118 20 130 32 Z" fill="url(#sv2_514_amberG)" stroke="#92400E" stroke-width="0.763"/>
   <!-- Urinary Bladder -->
-  <path d="M 80 124 C 60 124, 56 142, 64 156 C 68 162, 74 164, 76 168 L 76 174 L 84 174 L 84 168 C 86 164, 92 162, 96 156 C 104 142, 100 124, 80 124 Z" fill="url(#sv2_514_orangeG)" stroke="#9A3412" stroke-width="2" filter="url(#sv2_514_sh)"/>
+  <path d="M 80 124 C 60 124, 56 142, 64 156 C 68 162, 74 164, 76 168 L 76 174 L 84 174 L 84 168 C 86 164, 92 162, 96 156 C 104 142, 100 124, 80 124 Z" fill="url(#sv2_514_orangeG)" stroke="#9A3412" stroke-width="1.174" filter="url(#sv2_514_sh)"/>
+</g>
 </svg>

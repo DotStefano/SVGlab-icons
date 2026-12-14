@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-9.13 -14.7) scale(1.114)">
   <defs>
     <linearGradient id="c9_cl_c" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#FCE8CC"/><stop offset="100%" stop-color="#E8B884"/>
@@ -17,4 +18,5 @@
     <path d="M 110,46 Q 113,38 116,46 Q 119,38 122,46 Q 125,38 128,46 Q 131,38 134,46  L 140,46 L 140,112 C 140,116 136,118 132,118 L 118,118 C 114,118 110,116 110,112 Z" fill="url(#c9_cl_c)" stroke="#B57B48" stroke-width="1.25" stroke-linejoin="round"/>
     <ellipse cx="125" cy="96" rx="7.2" ry="11.5" fill="#A6667C" stroke="#784256" stroke-width="1.0"/>
   </g>
+</g>
 </svg>

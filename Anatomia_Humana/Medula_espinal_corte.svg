@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-3.782 -3.782) scale(1.047)">
   <defs>
     <radialGradient id="c4_sp_wm" cx="40%" cy="35%" r="68%">
       <stop offset="0%" stop-color="#FDF8EE"/>
@@ -26,4 +27,5 @@
     <path d="M 56,50 C 64,48 70,66 72,74 L 88,74 C 90,66 96,48 104,50 C 110,52 104,70 100,78 C 108,86 114,104 102,110 C 92,114 86,98 86,88 L 74,88 C 74,98 68,114 58,110 C 46,104 52,86 60,78 C 56,70 50,52 56,50 Z" fill="url(#c4_sp_gm)" stroke="#845A8A" stroke-width="1.3" stroke-linejoin="round"/>
     <circle cx="80" cy="81" r="3.4" fill="#FDF8EE" stroke="#845A8A" stroke-width="1.0"/>
   </g>
+</g>
 </svg>

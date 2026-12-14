@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-1.127 -1.127) scale(1.014)" stroke-width="0.5">
   <defs>
 
   </defs>
-  <g id="ciclo_cuatro_fases" fill="none" stroke-width="18" stroke-linecap="butt">
+  <g id="ciclo_cuatro_fases" fill="none" stroke-width="9" stroke-linecap="butt">
     <path d="M 80,30 A 50,50 0 0,1 130,80" stroke="#88BCE8"/>
     <path d="M 130,80 A 50,50 0 0,1 80,130" stroke="#92CEB2"/>
     <path d="M 80,130 A 50,50 0 0,1 30,80" stroke="#F6D07C"/>
@@ -14,4 +15,5 @@
     <polygon points="30,74 18,86 42,86" fill="#C4922C"/>
     <polygon points="86,30 74,18 74,42" fill="#B85C6C"/>
   </g>
+</g>
 </svg>

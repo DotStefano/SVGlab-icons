@@ -1,16 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-22.674 -22.674) scale(1.283)" stroke-width="0.5">
   <defs>
     <radialGradient id="c15_hap" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#E2F4FC"/><stop offset="68%" stop-color="#96CCF0"/><stop offset="100%" stop-color="#64A2D4"/>
     </radialGradient>
   </defs>
   <g id="biomoji_feliz">
-    <circle cx="80" cy="80" r="54" fill="url(#c15_hap)" stroke="#487EA8" stroke-width="1.5"/>
-    <path d="M 46,52 C 58,38 80,32 100,38" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" opacity="0.5"/>
+    <circle cx="80" cy="80" r="54" fill="url(#c15_hap)" stroke="#487EA8" stroke-width="0.75"/>
+    <path d="M 46,52 C 58,38 80,32 100,38" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" opacity="0.5"/>
     <circle cx="62" cy="74" r="5.5" fill="#2E4258"/><circle cx="60" cy="72" r="1.8" fill="#FFFFFF"/>
     <circle cx="98" cy="74" r="5.5" fill="#2E4258"/><circle cx="96" cy="72" r="1.8" fill="#FFFFFF"/>
     <ellipse cx="52" cy="86" rx="7.5" ry="4.5" fill="#F29EA8" opacity="0.65"/>
     <ellipse cx="108" cy="86" rx="7.5" ry="4.5" fill="#F29EA8" opacity="0.65"/>
-    <path d="M 66,92 C 72,102 88,102 94,92" fill="none" stroke="#2E4258" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M 66,92 C 72,102 88,102 94,92" fill="none" stroke="#2E4258" stroke-width="1.8" stroke-linecap="round"/>
   </g>
+</g>
 </svg>

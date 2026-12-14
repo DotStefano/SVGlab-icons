@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-12.16 -11.008) scale(1.152)">
   <defs>
     <linearGradient id="c5_bio_gl" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E4EFF8"/>
@@ -27,4 +28,5 @@
   <g id="burbujas_aireacion" fill="#FFFFFF" opacity="0.65">
     <circle cx="68" cy="126" r="2.8"/><circle cx="88" cy="128" r="2.4"/><circle cx="94" cy="108" r="2.6"/><circle cx="70" cy="88" r="2.2"/><circle cx="90" cy="84" r="2.8"/>
   </g>
+</g>
 </svg>

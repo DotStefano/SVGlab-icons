@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-15.073 -8.958) scale(1.112)">
   <defs>
     <radialGradient id="c4_eye_vit" cx="45%" cy="40%" r="65%">
       <stop offset="0%" stop-color="#FFFDF8"/>
@@ -24,4 +25,5 @@
     <ellipse cx="47" cy="80" rx="8.5" ry="18" fill="url(#c4_eye_lens)" stroke="#5C94BA" stroke-width="1.25"/>
     <path d="M 44,68 C 42,74 42,84 44,90" fill="none" stroke="#FFFFFF" stroke-width="2.0" stroke-linecap="round" opacity="0.65"/>
   </g>
+</g>
 </svg>

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Mastocito desgranulando">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Mastocito desgranulando">
+<g transform="translate(-8.13 1.662) scale(1.088)">
   <!-- Bursting Histamine Granule Clouds -->
   <g fill="#8A84C4" opacity="0.72">
     <circle cx="42" cy="26" r="1.8" />
@@ -51,4 +51,5 @@
     <circle cx="106" cy="84" r="2.0" />
   </g>
   <circle id="nucleus" cx="76" cy="88" r="16" fill="#857EC2" stroke="#5E589C" stroke-width="1.15" />
+</g>
 </svg>

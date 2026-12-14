@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-22.032 -19.465) scale(1.283)">
   <defs>
 
   </defs>
@@ -19,4 +20,5 @@
     <circle cx="100" cy="120" r="9.5" fill="#88BCE8" stroke="#487AA8" stroke-width="1.25"/>
     <circle cx="80" cy="77" r="10.5" fill="#F4C872" stroke="#BA8824" stroke-width="1.25"/>
   </g>
+</g>
 </svg>

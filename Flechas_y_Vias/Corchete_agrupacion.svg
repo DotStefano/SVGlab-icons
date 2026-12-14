@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 67 160" width="67" height="160">
+<g transform="translate(-54.152 -11.067) scale(1.138)" stroke-width="0.5">
   <defs>
 
   </defs>
   <g id="corchete_llave">
-    <path d="M 96,20 C 78,20 76,34 76,52 L 76,66 C 76,76 68,80 58,80 C 68,80 76,84 76,94 L 76,108 C 76,126 78,140 96,140" fill="none" stroke="#536884" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 96,20 C 78,20 76,34 76,52 L 76,66 C 76,76 68,80 58,80 C 68,80 76,84 76,94 L 76,108 C 76,126 78,140 96,140" fill="none" stroke="#536884" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
+</g>
 </svg>

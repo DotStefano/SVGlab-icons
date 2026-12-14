@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Anticuerpo IgG3 con bisagra larga">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Anticuerpo IgG3 con bisagra larga">
+<g transform="translate(-11.973 -16.195) scale(1.15)">
   <!-- Hyper-elongated IgG3 Hinge with multiple disulfide bridges -->
   <g id="igg3-long-hinge">
     <line x1="74" y1="70" x2="74" y2="102" stroke="#1F4E87" stroke-width="2.6" stroke-linecap="round" />
@@ -37,4 +37,5 @@
     <rect x="99.5" y="36" width="8.5" height="22" rx="3" fill="#37A0B8" stroke="#165C6E" stroke-width="1.2" />
     <rect x="99.5" y="12" width="8.5" height="22" rx="3" fill="#7CD8EB" stroke="#22758A" stroke-width="1.2" />
   </g>
+</g>
 </svg>

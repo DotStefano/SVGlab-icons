@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-13.659 -14.829) scale(1.171)">
   <g id="estufa_secado">
     <rect x="20" y="24" width="120" height="114" rx="9" fill="#EDF3F9" stroke="#627C98" stroke-width="1.45"/>
     <rect x="30" y="34" width="66" height="94" rx="5" fill="#FCECE4" stroke="#B87E68" stroke-width="1.35"/>
@@ -12,4 +13,5 @@
     <circle cx="118" cy="78" r="8" fill="#E89A8E" stroke="#B05850" stroke-width="1.2"/>
     <circle cx="118" cy="102" r="5" fill="#92CEB8" stroke="#488A76" stroke-width="1.1"/>
   </g>
+</g>
 </svg>

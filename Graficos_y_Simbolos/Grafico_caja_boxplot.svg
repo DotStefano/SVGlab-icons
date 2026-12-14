@@ -1,20 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-19.562 -14.705) scale(1.214)" stroke-width="0.577">
   <defs>
 
   </defs>
-  <g id="ejes_boxplot" fill="none" stroke="#536884" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <g id="ejes_boxplot" fill="none" stroke="#536884" stroke-width="1.268" stroke-linecap="round" stroke-linejoin="round">
     <polyline points="24,24 24,132 140,132"/>
   </g>
   <g id="cajas_bigotes">
-    <line x1="60" y1="54" x2="60" y2="118" stroke="#487AA8" stroke-width="2.0"/>
-    <line x1="50" y1="54" x2="70" y2="54" stroke="#487AA8" stroke-width="2.0"/>
-    <line x1="50" y1="118" x2="70" y2="118" stroke="#487AA8" stroke-width="2.0"/>
-    <rect x="44" y="72" width="32" height="32" rx="4" fill="#A6CEF0" stroke="#487AA8" stroke-width="1.4"/>
-    <line x1="44" y1="88" x2="76" y2="88" stroke="#355F8C" stroke-width="2.6"/>
-    <line x1="110" y1="34" x2="110" y2="96" stroke="#765CA8" stroke-width="2.0"/>
-    <line x1="100" y1="34" x2="120" y2="34" stroke="#765CA8" stroke-width="2.0"/>
-    <line x1="100" y1="96" x2="120" y2="96" stroke="#765CA8" stroke-width="2.0"/>
-    <rect x="94" y="48" width="32" height="34" rx="4" fill="#CBB8EC" stroke="#765CA8" stroke-width="1.4"/>
-    <line x1="94" y1="64" x2="126" y2="64" stroke="#563D86" stroke-width="2.6"/>
+    <line x1="60" y1="54" x2="60" y2="118" stroke="#487AA8" stroke-width="1.153"/>
+    <line x1="50" y1="54" x2="70" y2="54" stroke="#487AA8" stroke-width="1.153"/>
+    <line x1="50" y1="118" x2="70" y2="118" stroke="#487AA8" stroke-width="1.153"/>
+    <rect x="44" y="72" width="32" height="32" rx="4" fill="#A6CEF0" stroke="#487AA8" stroke-width="0.807"/>
+    <line x1="44" y1="88" x2="76" y2="88" stroke="#355F8C" stroke-width="1.499"/>
+    <line x1="110" y1="34" x2="110" y2="96" stroke="#765CA8" stroke-width="1.153"/>
+    <line x1="100" y1="34" x2="120" y2="34" stroke="#765CA8" stroke-width="1.153"/>
+    <line x1="100" y1="96" x2="120" y2="96" stroke="#765CA8" stroke-width="1.153"/>
+    <rect x="94" y="48" width="32" height="34" rx="4" fill="#CBB8EC" stroke="#765CA8" stroke-width="0.807"/>
+    <line x1="94" y1="64" x2="126" y2="64" stroke="#563D86" stroke-width="1.499"/>
   </g>
+</g>
 </svg>

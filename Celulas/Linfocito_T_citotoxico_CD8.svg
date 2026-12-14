@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Linfocito T citotóxico CD8+">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Linfocito T citotóxico CD8+">
+<g transform="translate(-12.222 -11.111) scale(1.111)">
   <defs>
     <radialGradient id="ctl-cyto" cx="38%" cy="32%" r="68%">
       <stop offset="0%" stop-color="#DFF7FC" />
@@ -48,5 +48,6 @@
   </g>
   <!-- CD8+ badge -->
   <rect x="20" y="114" width="38" height="17" rx="8.5" fill="#1E4B7A" />
-  <text x="39" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">CD8+</text>
+  <text x="39" y="126" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">CD8+</text>
+</g>
 </svg>

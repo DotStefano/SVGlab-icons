@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-9.164 -6.378) scale(1.115)">
   <defs>
 
   </defs>
@@ -21,4 +22,5 @@
     <rect x="116" y="78" width="26" height="44" rx="5" fill="#F8D8C2" stroke="#BA7D58" stroke-width="1.2"/><ellipse cx="129" cy="104" rx="5.5" ry="8" fill="#9E6278"/>
     <rect x="16" y="122" width="128" height="9" rx="3" fill="#DDE6F0" stroke="#9EB2C8" stroke-width="1.1"/>
   </g>
+</g>
 </svg>

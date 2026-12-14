@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 48" width="160" height="48">
+<g transform="translate(-3.057 -57.529) scale(1.019)">
   <defs>
     <radialGradient id="c3_cap_g" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#FFF2B8"/>
@@ -25,4 +26,5 @@
   <g id="cola_poliA">
     <circle cx="114" cy="84" r="4.0" fill="#E89FA8" stroke="#B5606C" stroke-width="0.95"/><circle cx="122" cy="76" r="4.0" fill="#E89FA8" stroke="#B5606C" stroke-width="0.95"/><circle cx="130" cy="84" r="4.0" fill="#E89FA8" stroke="#B5606C" stroke-width="0.95"/><circle cx="138" cy="76" r="4.0" fill="#E89FA8" stroke="#B5606C" stroke-width="0.95"/><circle cx="146" cy="84" r="4.0" fill="#E89FA8" stroke="#B5606C" stroke-width="0.95"/>
   </g>
+</g>
 </svg>

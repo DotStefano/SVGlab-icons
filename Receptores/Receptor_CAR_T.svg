@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Receptor quimérico CAR-T">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Receptor quimérico CAR-T">
+<g transform="translate(-4.241 -4.373) scale(1.053)" stroke-width="0.7">
   <defs>
     <linearGradient id="car-vh" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#B8A4F7" />
@@ -19,28 +19,29 @@
     </linearGradient>
   </defs>
   <!-- T-Cell Membrane -->
-  <rect id="car-membrane" x="14" y="74" width="132" height="22" rx="6" fill="#FFF3D6" stroke="#E0B253" stroke-width="1.6" />
+  <rect id="car-membrane" x="14" y="74" width="132" height="22" rx="6" fill="#FFF3D6" stroke="#E0B253" stroke-width="1.12" />
   <!-- Hinge & Transmembrane Domain -->
-  <rect x="75" y="54" width="10" height="48" rx="4" fill="#63C5DA" stroke="#165C6B" stroke-width="1.8" />
+  <rect x="75" y="54" width="10" height="48" rx="4" fill="#63C5DA" stroke="#165C6B" stroke-width="1.26" />
   <!-- Extracellular scFv (VH + Linker + VL) -->
   <g id="scfv-domain">
     <!-- Flexible peptide linker -->
-    <path d="M 65 20 C 70 11, 90 11, 95 20" fill="none" stroke="#475569" stroke-width="3" stroke-linecap="round" />
+    <path d="M 65 20 C 70 11, 90 11, 95 20" fill="none" stroke="#475569" stroke-width="2.099" stroke-linecap="round" />
     <!-- VH -->
-    <rect x="54" y="19" width="22" height="36" rx="11" fill="url(#car-vh)" stroke="#392582" stroke-width="2" />
-    <text x="65" y="40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">VH</text>
+    <rect x="54" y="19" width="22" height="36" rx="11" fill="url(#car-vh)" stroke="#392582" stroke-width="1.399" />
+    <text x="65" y="40" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">VH</text>
     <!-- VL -->
-    <rect x="84" y="19" width="22" height="36" rx="11" fill="url(#car-vl)" stroke="#1C4D80" stroke-width="2" />
-    <text x="95" y="40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">VL</text>
+    <rect x="84" y="19" width="22" height="36" rx="11" fill="url(#car-vl)" stroke="#1C4D80" stroke-width="1.399" />
+    <text x="95" y="40" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">VL</text>
   </g>
   <!-- Intracellular Co-stimulatory Domain (CD28 / 4-1BB) -->
   <g id="costim-domain">
-    <rect x="64" y="101" width="32" height="19" rx="8" fill="url(#car-costim)" stroke="#1C6640" stroke-width="1.9" />
-    <text x="80" y="114" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">CD28</text>
+    <rect x="64" y="101" width="32" height="19" rx="8" fill="url(#car-costim)" stroke="#1C6640" stroke-width="1.33" />
+    <text x="80" y="114" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">CD28</text>
   </g>
   <!-- Intracellular CD3zeta Signaling Domain (3 ITAMs) -->
   <g id="cd3zeta-domain">
-    <rect x="64" y="123" width="32" height="24" rx="8" fill="url(#car-cd3z)" stroke="#94341C" stroke-width="1.9" />
-    <text x="80" y="138" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">CD3ζ</text>
+    <rect x="64" y="123" width="32" height="24" rx="8" fill="url(#car-cd3z)" stroke="#94341C" stroke-width="1.33" />
+    <text x="80" y="138" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">CD3ζ</text>
   </g>
+</g>
 </svg>

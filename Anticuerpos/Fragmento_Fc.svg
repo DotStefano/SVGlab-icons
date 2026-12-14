@@ -1,14 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Fragmento Fc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Fragmento Fc">
+<g transform="translate(-18.462 -17.231) scale(1.231)" stroke-width="0.758">
   <!-- Upper Hinge Stub & Disulfide Bridges -->
   <g id="fc-hinge" stroke-linecap="round">
-    <line x1="65" y1="22" x2="65" y2="42" stroke="#4D2D75" stroke-width="3" />
-    <line x1="95" y1="22" x2="95" y2="42" stroke="#4D2D75" stroke-width="3" />
-    <line x1="65" y1="29" x2="95" y2="29" stroke="#64748B" stroke-width="2" />
-    <line x1="65" y1="36" x2="95" y2="36" stroke="#64748B" stroke-width="2" />
+    <line x1="65" y1="22" x2="65" y2="42" stroke="#4D2D75" stroke-width="2.275" />
+    <line x1="95" y1="22" x2="95" y2="42" stroke="#4D2D75" stroke-width="2.275" />
+    <line x1="65" y1="29" x2="95" y2="29" stroke="#64748B" stroke-width="1.517" />
+    <line x1="65" y1="36" x2="95" y2="36" stroke="#64748B" stroke-width="1.517" />
   </g>
   <!-- N-linked Glycans in CH2 Cavity -->
-  <g id="fc-glycans" stroke-width="1">
+  <g id="fc-glycans" stroke-width="0.758">
     <circle cx="75" cy="58" r="3.4" fill="#F4B942" stroke="#8F5C0A" />
     <circle cx="85" cy="58" r="3.4" fill="#F4B942" stroke="#8F5C0A" />
     <circle cx="80" cy="65" r="3.2" fill="#7ED9A4" stroke="#1E6640" />
@@ -16,16 +16,17 @@
     <circle cx="84" cy="72" r="3.1" fill="#7ED9A4" stroke="#1E6640" />
   </g>
   <!-- CH2 & CH3 Paired Domains -->
-  <g id="fc-domains" stroke="#472870" stroke-width="1.5">
+  <g id="fc-domains" stroke="#472870" stroke-width="1.137">
     <!-- Left CH2 & CH3 -->
     <rect x="49" y="42" width="22" height="44" rx="10" fill="#8A62BA" />
-    <line x1="54.5" y1="49" x2="54.5" y2="79" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.38" />
+    <line x1="54.5" y1="49" x2="54.5" y2="79" stroke="#FFFFFF" stroke-width="1.82" stroke-linecap="round" opacity="0.38" />
     <rect x="52" y="90" width="22" height="46" rx="10" fill="#734BA1" />
-    <line x1="57.5" y1="97" x2="57.5" y2="128" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.32" />
+    <line x1="57.5" y1="97" x2="57.5" y2="128" stroke="#FFFFFF" stroke-width="1.82" stroke-linecap="round" opacity="0.32" />
     <!-- Right CH2 & CH3 -->
     <rect x="89" y="42" width="22" height="44" rx="10" fill="#8A62BA" />
-    <line x1="94.5" y1="49" x2="94.5" y2="79" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.32" />
+    <line x1="94.5" y1="49" x2="94.5" y2="79" stroke="#FFFFFF" stroke-width="1.82" stroke-linecap="round" opacity="0.32" />
     <rect x="86" y="90" width="22" height="46" rx="10" fill="#734BA1" />
-    <line x1="91.5" y1="97" x2="91.5" y2="128" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.28" />
+    <line x1="91.5" y1="97" x2="91.5" y2="128" stroke="#FFFFFF" stroke-width="1.82" stroke-linecap="round" opacity="0.28" />
   </g>
+</g>
 </svg>

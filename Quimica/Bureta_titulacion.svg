@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 51 160" width="51" height="160">
+<g transform="translate(-58.458 -7.631) scale(1.049)">
   <defs>
 
   </defs>
@@ -10,4 +11,5 @@
     <rect x="64" y="114" width="32" height="7" rx="3" fill="#7EAEDB" stroke="#4876A4" stroke-width="1.15"/>
     <path d="M 80,141 C 83.5,146 83.5,151 80,151 C 76.5,151 76.5,146 80,141 Z" fill="#6CB4DE" stroke="#4482AA" stroke-width="0.9"/>
   </g>
+</g>
 </svg>

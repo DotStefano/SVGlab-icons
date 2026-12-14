@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-31.197 -31.197) scale(1.39)" stroke-width="0.5">
   <defs>
     <radialGradient id="c11_bnz_bg" cx="38%" cy="32%" r="72%">
       <stop offset="0%" stop-color="#EEF5FC"/><stop offset="100%" stop-color="#C8DDF2"/>
     </radialGradient>
   </defs>
   <g id="benceno_aromatico">
-    <polygon points="80.0,30.0 123.3,55.0 123.3,105.0 80.0,130.0 36.7,105.0 36.7,55.0" fill="url(#c11_bnz_bg)" stroke="#4C74A2" stroke-width="3.6" stroke-linejoin="round"/>
-    <circle cx="80" cy="80" r="28" fill="none" stroke="#5E88B8" stroke-width="3.0" stroke-dasharray="10 5"/>
+    <polygon points="80.0,30.0 123.3,55.0 123.3,105.0 80.0,130.0 36.7,105.0 36.7,55.0" fill="url(#c11_bnz_bg)" stroke="#4C74A2" stroke-width="1.8" stroke-linejoin="round"/>
+    <circle cx="80" cy="80" r="28" fill="none" stroke="#5E88B8" stroke-width="1.5" stroke-dasharray="10 5"/>
   </g>
+</g>
 </svg>

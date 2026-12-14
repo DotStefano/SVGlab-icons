@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 70" fill="none" width="120" height="70">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-11.915 24.851) scale(1.532)" fill="none">
   <defs>
     <linearGradient id="sv2_411_glass" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="50%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#CBD5E1"/></linearGradient>
     <linearGradient id="sv2_411_glassV" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="50%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#CBD5E1"/></linearGradient>
@@ -17,4 +17,5 @@
     <circle cx="46" cy="36" r="2.8"/><circle cx="58" cy="35" r="2.8"/><circle cx="70" cy="36" r="2.8"/>
     <circle cx="52" cy="48" r="2.8"/><circle cx="64" cy="51" r="2.8"/><circle cx="74" cy="47" r="2.8"/>
   </g>
+</g>
 </svg>

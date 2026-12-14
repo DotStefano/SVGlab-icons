@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 70" fill="none" width="50" height="70">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 160" width="56" height="160">
+<g transform="translate(-32.976 -5.366) scale(2.439)" fill="none" stroke-width="0.5">
   <defs>
     <radialGradient id="sv2_031_headG" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#F0FDFA"/>
@@ -8,14 +8,15 @@
     </radialGradient>
   </defs>
   <!-- Top angular tails -->
-  <polyline points="22,20 20.5,25 23.5,29 22,33.5" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <polyline points="28,20 29.5,25 26.5,29 29.5,33.5" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="22,20 20.5,25 23.5,29 22,33.5" stroke="#0F766E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="28,20 29.5,25 26.5,29 29.5,33.5" stroke="#0F766E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
   <!-- Bottom angular tails -->
-  <polyline points="22,50 20.5,45 23.5,41 22,36.5" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <polyline points="28,50 29.5,45 26.5,41 29.5,36.5" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="22,50 20.5,45 23.5,41 22,36.5" stroke="#0F766E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="28,50 29.5,45 26.5,41 29.5,36.5" stroke="#0F766E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
   <!-- Top & bottom heads -->
-  <circle cx="25" cy="14" r="7.2" fill="url(#sv2_031_headG)" stroke="#134E4A" stroke-width="1.5"/>
+  <circle cx="25" cy="14" r="7.2" fill="url(#sv2_031_headG)" stroke="#134E4A" stroke-width="0.75"/>
   <ellipse cx="22.8" cy="11.5" rx="2.4" ry="1.4" fill="#FFFFFF" opacity="0.5" transform="rotate(-28 22.8 11.5)"/>
-  <circle cx="25" cy="56" r="7.2" fill="url(#sv2_031_headG)" stroke="#134E4A" stroke-width="1.5"/>
+  <circle cx="25" cy="56" r="7.2" fill="url(#sv2_031_headG)" stroke="#134E4A" stroke-width="0.75"/>
   <ellipse cx="22.8" cy="53.5" rx="2.4" ry="1.4" fill="#FFFFFF" opacity="0.5" transform="rotate(-28 22.8 53.5)"/>
+</g>
 </svg>

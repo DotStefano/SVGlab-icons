@@ -1,9 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Linfocito B en diapédesis (editable)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Linfocito B en diapédesis (editable)">
+<g transform="translate(-23.993 -11.555) scale(1.249)">
   <g id="cell-membrane">
     <path d="M 34 118 C 22 104, 24 80, 40 67 C 56 54, 75 56, 89 47 C 99 41, 108 32, 113 24 C 118 16, 129 15, 136 22 C 143 29, 141 40, 132 45 C 122 50, 111 55, 104 66 C 96 79, 98 103, 84 118 C 69 134, 46 132, 34 118 Z" fill="#9FD1DE" stroke="#4E8696" stroke-width="1.35" stroke-linejoin="round" />
   </g>
   <g id="nucleus">
     <path d="M 56 97 C 50 88, 54 74, 66 68 C 75 63, 85 60, 91 56 C 87 67, 89 82, 82 93 C 75 104, 62 105, 56 97 Z" fill="#70AFC2" stroke="#518B9C" stroke-width="1.0" stroke-linejoin="round" />
   </g>
+</g>
 </svg>

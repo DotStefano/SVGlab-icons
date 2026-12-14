@@ -1,14 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-18.729 -13.913) scale(1.204)" stroke-width="0.727">
   <defs>
 
   </defs>
-  <g id="ejes_IC50" fill="none" stroke="#536884" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <g id="ejes_IC50" fill="none" stroke="#536884" stroke-width="1.599" stroke-linecap="round" stroke-linejoin="round">
     <polyline points="24,24 24,132 140,132"/>
   </g>
   <g id="curva_sigmoidea">
-    <path d="M 30,38 C 58,38 72,42 82,80 C 92,118 106,122 134,122" fill="none" stroke="#6294C8" stroke-width="3.6" stroke-linecap="round"/>
-    <line x1="24" y1="80" x2="82" y2="80" stroke="#DE7A82" stroke-width="1.6" stroke-dasharray="4 3"/>
-    <line x1="82" y1="80" x2="82" y2="132" stroke="#DE7A82" stroke-width="1.6" stroke-dasharray="4 3"/>
-    <circle cx="82" cy="80" r="5.5" fill="#F29EA8" stroke="#B04C5A" stroke-width="1.3"/>
+    <path d="M 30,38 C 58,38 72,42 82,80 C 92,118 106,122 134,122" fill="none" stroke="#6294C8" stroke-width="2.616" stroke-linecap="round"/>
+    <line x1="24" y1="80" x2="82" y2="80" stroke="#DE7A82" stroke-width="1.163" stroke-dasharray="4 3"/>
+    <line x1="82" y1="80" x2="82" y2="132" stroke="#DE7A82" stroke-width="1.163" stroke-dasharray="4 3"/>
+    <circle cx="82" cy="80" r="5.5" fill="#F29EA8" stroke="#B04C5A" stroke-width="0.945"/>
   </g>
+</g>
 </svg>

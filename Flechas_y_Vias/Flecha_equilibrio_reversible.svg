@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-14.041 -14.041) scale(1.176)" stroke-width="0.5">
   <defs>
 
   </defs>
-  <g id="equilibrio_quimico" fill="none" stroke="#587C9E" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="equilibrio_quimico" fill="none" stroke="#587C9E" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round">
     <path d="M 22,66 L 136,66 L 116,50"/>
     <path d="M 138,94 L 24,94 L 44,110"/>
   </g>
+</g>
 </svg>

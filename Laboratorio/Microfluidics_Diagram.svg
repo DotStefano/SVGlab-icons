@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" fill="none" width="120" height="100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(4.87 17.391) scale(1.252)" fill="none" stroke-width="0.559">
   <defs>
     <linearGradient id="sv2_316_met" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="50%" stop-color="#CBD5E1"/><stop offset="100%" stop-color="#94A3B8"/></linearGradient>
     <linearGradient id="sv2_316_darkM" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#64748B"/><stop offset="50%" stop-color="#334155"/><stop offset="100%" stop-color="#1E293B"/></linearGradient>
@@ -7,15 +7,16 @@
     <linearGradient id="sv2_316_blu" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></linearGradient>
     <filter id="sv2_316_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
   </defs>
-  <rect x="6" y="14" width="108" height="72" rx="10" fill="#F8FAFC" stroke="#334155" stroke-width="2" filter="url(#sv2_316_sh)"/>
-  <path d="M 18 32 L 48 32 L 58 50 M 18 68 L 48 68 L 58 50 M 18 50 L 102 50" stroke="#CBD5E1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 18 32 L 48 32 L 58 50" stroke="#3B82F6" stroke-width="3.2" stroke-linecap="round"/>
-  <path d="M 18 68 L 48 68 L 58 50" stroke="#F43F5E" stroke-width="3.2" stroke-linecap="round"/>
-  <path d="M 18 50 L 58 50" stroke="#14B8A6" stroke-width="3.2" stroke-linecap="round"/>
-  <circle cx="18" cy="32" r="5" fill="#3B82F6" stroke="#1E3A8A" stroke-width="1.4"/>
-  <circle cx="18" cy="50" r="5" fill="#14B8A6" stroke="#0F766E" stroke-width="1.4"/>
-  <circle cx="18" cy="68" r="5" fill="#F43F5E" stroke="#881337" stroke-width="1.4"/>
-  <circle cx="102" cy="50" r="5.5" fill="#8B5CF6" stroke="#4C1D95" stroke-width="1.4"/>
+  <rect x="6" y="14" width="108" height="72" rx="10" fill="#F8FAFC" stroke="#334155" stroke-width="1.118" filter="url(#sv2_316_sh)"/>
+  <path d="M 18 32 L 48 32 L 58 50 M 18 68 L 48 68 L 58 50 M 18 50 L 102 50" stroke="#CBD5E1" stroke-width="3.913" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 18 32 L 48 32 L 58 50" stroke="#3B82F6" stroke-width="1.789" stroke-linecap="round"/>
+  <path d="M 18 68 L 48 68 L 58 50" stroke="#F43F5E" stroke-width="1.789" stroke-linecap="round"/>
+  <path d="M 18 50 L 58 50" stroke="#14B8A6" stroke-width="1.789" stroke-linecap="round"/>
+  <circle cx="18" cy="32" r="5" fill="#3B82F6" stroke="#1E3A8A" stroke-width="0.783"/>
+  <circle cx="18" cy="50" r="5" fill="#14B8A6" stroke="#0F766E" stroke-width="0.783"/>
+  <circle cx="18" cy="68" r="5" fill="#F43F5E" stroke="#881337" stroke-width="0.783"/>
+  <circle cx="102" cy="50" r="5.5" fill="#8B5CF6" stroke="#4C1D95" stroke-width="0.783"/>
   <!-- Encapsulated droplets -->
   <circle cx="70" cy="50" r="3" fill="#A855F7"/><circle cx="80" cy="50" r="3" fill="#A855F7"/><circle cx="90" cy="50" r="3" fill="#A855F7"/>
+</g>
 </svg>

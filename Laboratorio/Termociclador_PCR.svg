@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-8.479 -12.903) scale(1.106)">
   <defs>
     <linearGradient id="c5_pcr_ch" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#F2F6FA"/>
@@ -23,4 +24,5 @@
     <rect x="108" y="98" width="18" height="6" rx="2.5" fill="#8FA4BC"/>
     <rect x="108" y="109" width="18" height="6" rx="2.5" fill="#8FA4BC"/>
   </g>
+</g>
 </svg>

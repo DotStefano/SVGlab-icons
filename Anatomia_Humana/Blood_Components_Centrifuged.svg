@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 150" fill="none" width="180" height="150">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-18.95 3.858) scale(1.002)" fill="none">
   <defs>
     <radialGradient id="sv2_529_bodyG" cx="40%" cy="25%" r="75%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#CBD5E1"/></radialGradient>
     <radialGradient id="sv2_529_lymphG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#4ADE80"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
@@ -18,9 +18,10 @@
   <!-- Erythrocytes 45% -->
   <path d="M 30 90 L 30 118 A 16 16 0 0 0 62 118 L 62 90 Z" fill="#DC2626"/>
   <!-- Labels -->
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700">
     <line x1="68" y1="58" x2="84" y2="58" stroke="#CA8A04" stroke-width="1.6"/><text x="88" y="62" fill="#854D0E">Plasma (55%)</text>
     <line x1="68" y1="87" x2="84" y2="87" stroke="#475569" stroke-width="1.6"/><text x="88" y="91" fill="#334155">Buffy coat (&lt;1%)</text>
     <line x1="68" y1="114" x2="84" y2="114" stroke="#B91C1C" stroke-width="1.6"/><text x="88" y="118" fill="#991B1B">RBCs (45%)</text>
   </g>
+</g>
 </svg>

@@ -1,19 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-19.535 -29.9) scale(1.244)" stroke-width="0.592">
   <defs>
     <radialGradient id="c14_sd_bg" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#F2D8B4"/><stop offset="100%" stop-color="#BD8C58"/>
     </radialGradient>
   </defs>
   <g id="radicula_y_tallo" fill="none" stroke-linecap="round">
-    <path d="M 80,102 C 80,118 76,130 82,144" stroke="#D2B28A" stroke-width="4.2"/>
-    <path d="M 80,82 C 80,62 80,48 80,36" stroke="#6CA862" stroke-width="4.4"/>
+    <path d="M 80,102 C 80,118 76,130 82,144" stroke="#D2B28A" stroke-width="2.487"/>
+    <path d="M 80,82 C 80,62 80,48 80,36" stroke="#6CA862" stroke-width="2.606"/>
   </g>
   <g id="cotiledones">
-    <path d="M 80,46 C 60,26 36,30 34,48 C 46,56 66,56 80,46 Z" fill="#92C886" stroke="#487C40" stroke-width="1.3" stroke-linejoin="round"/>
-    <path d="M 80,46 C 100,26 124,30 126,48 C 114,56 94,56 80,46 Z" fill="#92C886" stroke="#487C40" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M 80,46 C 60,26 36,30 34,48 C 46,56 66,56 80,46 Z" fill="#92C886" stroke="#487C40" stroke-width="0.77" stroke-linejoin="round"/>
+    <path d="M 80,46 C 100,26 124,30 126,48 C 114,56 94,56 80,46 Z" fill="#92C886" stroke="#487C40" stroke-width="0.77" stroke-linejoin="round"/>
   </g>
   <g id="semilla">
-    <ellipse cx="80" cy="96" rx="22" ry="15" transform="rotate(-12 80 96)" fill="url(#c14_sd_bg)" stroke="#8C5E34" stroke-width="1.4"/>
-    <path d="M 68,92 C 74,86 84,86 90,88" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.4"/>
+    <ellipse cx="80" cy="96" rx="22" ry="15" transform="rotate(-12 80 96)" fill="url(#c14_sd_bg)" stroke="#8C5E34" stroke-width="0.829"/>
+    <path d="M 68,92 C 74,86 84,86 90,88" fill="none" stroke="#FFFFFF" stroke-width="1.421" stroke-linecap="round" opacity="0.4"/>
   </g>
+</g>
 </svg>

@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Empty 50 mL conical Falcon tube rack">
+<g transform="translate(-11.411 -29.467) scale(1.129)">
   <defs>
     <linearGradient id="rf23_top" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#F2EEFC"/><stop offset="100%" stop-color="#D4C8F2"/>
@@ -34,4 +35,5 @@
   <g id="tubes_upper_caps">
 
   </g>
+</g>
 </svg>

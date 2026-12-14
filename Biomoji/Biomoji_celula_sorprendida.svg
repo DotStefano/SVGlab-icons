@@ -1,15 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-25.205 -25.205) scale(1.315)" stroke-width="0.76">
   <defs>
     <radialGradient id="c15_sur" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#EDE4FC"/><stop offset="68%" stop-color="#BEACEB"/><stop offset="100%" stop-color="#8C76CC"/>
     </radialGradient>
   </defs>
   <g id="biomoji_sorprendida">
-    <circle cx="80" cy="80" r="54" fill="url(#c15_sur)" stroke="#6852A2" stroke-width="1.5"/>
-    <circle cx="62" cy="72" r="9.5" fill="#FFFFFF" stroke="#4C3A78" stroke-width="1.4"/>
+    <circle cx="80" cy="80" r="54" fill="url(#c15_sur)" stroke="#6852A2" stroke-width="1.141"/>
+    <circle cx="62" cy="72" r="9.5" fill="#FFFFFF" stroke="#4C3A78" stroke-width="1.065"/>
     <circle cx="62" cy="72" r="4.5" fill="#2E364E"/><circle cx="60" cy="70" r="1.5" fill="#FFFFFF"/>
-    <circle cx="98" cy="72" r="9.5" fill="#FFFFFF" stroke="#4C3A78" stroke-width="1.4"/>
+    <circle cx="98" cy="72" r="9.5" fill="#FFFFFF" stroke="#4C3A78" stroke-width="1.065"/>
     <circle cx="98" cy="72" r="4.5" fill="#2E364E"/><circle cx="96" cy="70" r="1.5" fill="#FFFFFF"/>
     <ellipse cx="80" cy="100" rx="8.5" ry="11" fill="#5A4288"/>
   </g>
+</g>
 </svg>

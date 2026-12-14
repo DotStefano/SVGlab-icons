@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 67" width="160" height="67">
+<g transform="translate(-4.956 -51.456) scale(1.062)">
   <defs>
     <radialGradient id="c11_co2_c" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#BCC8D8"/><stop offset="100%" stop-color="#5E6E82"/>
@@ -19,4 +20,5 @@
     <circle cx="73" cy="73" r="5.5" fill="#FFFFFF" opacity="0.35"/>
     <circle cx="120" cy="74" r="5" fill="#FFFFFF" opacity="0.4"/>
   </g>
+</g>
 </svg>

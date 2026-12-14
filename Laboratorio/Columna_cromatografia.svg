@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 78 160" width="78" height="160">
+<g transform="translate(-45.354 -9.099) scale(1.054)">
   <defs>
     <linearGradient id="c5_chr_gl" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E4F0FA"/>
@@ -20,4 +21,5 @@
   <g id="gota_eluido">
     <path d="M 80,141 C 84,146 84,151 80,151 C 76,151 76,146 80,141 Z" fill="#7CB4DC" stroke="#4D82AD" stroke-width="0.95"/>
   </g>
+</g>
 </svg>

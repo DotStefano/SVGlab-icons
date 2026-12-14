@@ -1,36 +1,36 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100" height="100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-7.591 -7.591) scale(1.752)" fill="none" stroke-width="0.533">
   <defs>
     <radialGradient id="sv2_002_bg" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#FDF4EC"/><stop offset="55%" stop-color="#E8B088"/><stop offset="100%" stop-color="#C87544"/></radialGradient>
     <filter id="sv2_002_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
   </defs>
-  <line x1="66" y1="50" x2="78" y2="50" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="65.45" y1="57.25" x2="77.05" y2="60.35" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="63.86" y1="64" x2="74.25" y2="70" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="61.31" y1="69.8" x2="69.8" y2="78.28" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="58" y1="74.25" x2="64" y2="84.64" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="54.14" y1="77.05" x2="57.25" y2="88.64" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="50" y1="78" x2="50" y2="90" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="45.86" y1="77.05" x2="42.75" y2="88.64" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="42" y1="74.25" x2="36" y2="84.64" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="38.69" y1="69.8" x2="30.2" y2="78.28" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="36.14" y1="64" x2="25.75" y2="70" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="34.55" y1="57.25" x2="22.95" y2="60.35" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="34" y1="50" x2="22" y2="50" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="34.55" y1="42.75" x2="22.95" y2="39.65" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="36.14" y1="36" x2="25.75" y2="30" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="38.69" y1="30.2" x2="30.2" y2="21.72" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="42" y1="25.75" x2="36" y2="15.36" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="45.86" y1="22.95" x2="42.75" y2="11.36" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="50" y1="22" x2="50" y2="10" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="54.14" y1="22.95" x2="57.25" y2="11.36" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="58" y1="25.75" x2="64" y2="15.36" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="61.31" y1="30.2" x2="69.8" y2="21.72" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="63.86" y1="36" x2="74.25" y2="30" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="65.45" y1="42.75" x2="77.05" y2="39.65" stroke="#8C4620" stroke-width="1.5" stroke-linecap="round"/>
-  <rect x="33" y="18" width="34" height="64" rx="17" fill="url(#sv2_002_bg)" stroke="#5C2B10" stroke-width="2.2" filter="url(#sv2_002_sh)"/>
-  <rect x="37" y="22" width="26" height="56" rx="13" fill="none" stroke="#FDF4EC" stroke-width="1.2" opacity="0.7"/>
-  <path d="M 45 34 C 54 38 42 46 54 52 C 44 58 55 64 47 68" stroke="#5C2B10" stroke-width="1.8" stroke-linecap="round" opacity="0.5"/>
+  <line x1="66" y1="50" x2="78" y2="50" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="65.45" y1="57.25" x2="77.05" y2="60.35" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="63.86" y1="64" x2="74.25" y2="70" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="61.31" y1="69.8" x2="69.8" y2="78.28" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="58" y1="74.25" x2="64" y2="84.64" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="54.14" y1="77.05" x2="57.25" y2="88.64" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="50" y1="78" x2="50" y2="90" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="45.86" y1="77.05" x2="42.75" y2="88.64" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="42" y1="74.25" x2="36" y2="84.64" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="38.69" y1="69.8" x2="30.2" y2="78.28" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="36.14" y1="64" x2="25.75" y2="70" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="34.55" y1="57.25" x2="22.95" y2="60.35" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="34" y1="50" x2="22" y2="50" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="34.55" y1="42.75" x2="22.95" y2="39.65" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="36.14" y1="36" x2="25.75" y2="30" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="38.69" y1="30.2" x2="30.2" y2="21.72" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="42" y1="25.75" x2="36" y2="15.36" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="45.86" y1="22.95" x2="42.75" y2="11.36" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="50" y1="22" x2="50" y2="10" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="54.14" y1="22.95" x2="57.25" y2="11.36" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="58" y1="25.75" x2="64" y2="15.36" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="61.31" y1="30.2" x2="69.8" y2="21.72" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="63.86" y1="36" x2="74.25" y2="30" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <line x1="65.45" y1="42.75" x2="77.05" y2="39.65" stroke="#8C4620" stroke-width="0.799" stroke-linecap="round"/>
+  <rect x="33" y="18" width="34" height="64" rx="17" fill="url(#sv2_002_bg)" stroke="#5C2B10" stroke-width="1.172" filter="url(#sv2_002_sh)"/>
+  <rect x="37" y="22" width="26" height="56" rx="13" fill="none" stroke="#FDF4EC" stroke-width="0.639" opacity="0.7"/>
+  <path d="M 45 34 C 54 38 42 46 54 52 C 44 58 55 64 47 68" stroke="#5C2B10" stroke-width="0.959" stroke-linecap="round" opacity="0.5"/>
   <rect x="39" y="26" width="6" height="22" rx="3" fill="#FFFFFF" opacity="0.42"/>
-
+</g>
 </svg>

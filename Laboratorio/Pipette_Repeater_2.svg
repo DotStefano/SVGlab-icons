@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 140" fill="none" width="60" height="140">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 160" width="48" height="160">
+<g transform="translate(-9.196 -0.127) scale(1.145)" fill="none">
   <defs>
     <linearGradient id="sv2_425_pg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#94A3B8"/><stop offset="100%" stop-color="#334155"/></linearGradient>
     <filter id="sv2_425_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
@@ -9,4 +9,5 @@
   <rect x="26" y="34" width="8" height="16" rx="2" fill="#FFFFFF" opacity="0.85" stroke="#0F172A" stroke-width="1"/>
   <path d="M 26 74 L 34 74 L 32 104 L 28 104 Z" fill="#E2E8F0" stroke="#334155" stroke-width="1.5"/>
   <polygon points="28,104 32,104 30.8,132 29.2,132" fill="#BAE6FD" stroke="#0284C7" stroke-width="1.2"/>
+</g>
 </svg>

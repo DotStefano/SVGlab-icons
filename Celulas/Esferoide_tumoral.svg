@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-16.685 -16.685) scale(1.209)">
   <defs>
     <radialGradient id="c1_sph_c1" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#FCDAD7"/>
@@ -67,4 +68,5 @@
     <circle cx="74.9" cy="74.9" r="3.5" fill="#FFFFFF" opacity="0.35"/>
     <circle cx="80" cy="80" r="46" fill="url(#c1_sph_core)"/>
   </g>
+</g>
 </svg>

@@ -1,14 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" fill="none" width="520" height="360">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(8 30.154) scale(0.277)" fill="none" stroke-width="1.556">
   <defs>
     <radialGradient id="sv2_073_gL" cx="40%" cy="35%" r="70%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#EFF6FF"/><stop offset="100%" stop-color="#DBEAFE"/></radialGradient>
     <radialGradient id="sv2_073_gR" cx="60%" cy="35%" r="70%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#FFF7ED"/><stop offset="100%" stop-color="#FFEDD5"/></radialGradient>
     <radialGradient id="sv2_073_nL" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="55%" stop-color="#93C5FD"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient>
     <radialGradient id="sv2_073_nR" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#C2410C"/></radialGradient>
   </defs>
-  <path d="M 0 18 Q 210 24 226 180 Q 210 336 0 342 Z" fill="url(#sv2_073_gL)" stroke="#1D4ED8" stroke-width="4.5"/>
-  <path d="M 0 28 Q 200 34 216 180 Q 200 326 0 332" fill="none" stroke="#93C5FD" stroke-width="2" stroke-dasharray="6 4"/>
-  <path d="M 520 18 Q 310 24 294 180 Q 310 336 520 342 Z" fill="url(#sv2_073_gR)" stroke="#C2410C" stroke-width="4.5"/>
-  <path d="M 520 28 Q 320 34 304 180 Q 320 326 520 332" fill="none" stroke="#FDBA74" stroke-width="2" stroke-dasharray="6 4"/>
-
+  <path d="M 0 18 Q 210 24 226 180 Q 210 336 0 342 Z" fill="url(#sv2_073_gL)" stroke="#1D4ED8" stroke-width="7"/>
+  <path d="M 0 28 Q 200 34 216 180 Q 200 326 0 332" fill="none" stroke="#93C5FD" stroke-width="3.111" stroke-dasharray="6 4"/>
+  <path d="M 520 18 Q 310 24 294 180 Q 310 336 520 342 Z" fill="url(#sv2_073_gR)" stroke="#C2410C" stroke-width="7"/>
+  <path d="M 520 28 Q 320 34 304 180 Q 320 326 520 332" fill="none" stroke="#FDBA74" stroke-width="3.111" stroke-dasharray="6 4"/>
+</g>
 </svg>

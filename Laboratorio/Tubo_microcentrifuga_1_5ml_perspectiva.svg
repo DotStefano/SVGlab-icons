@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Three-quarter perspective 1.5 mL microcentrifuge tube with liquid">
+<g transform="translate(-18.294 -21.98) scale(1.229)" stroke-width="0.712">
   <defs>
     <linearGradient id="rf9_liq" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#BCE6FA"/><stop offset="50%" stop-color="#9CD8F6"/><stop offset="100%" stop-color="#84CAE8"/>
@@ -6,16 +7,17 @@
   </defs>
   <g id="tube_15ml_3quarter">
     <!-- Rear hinge tab -->
-    <path d="M 71,26 L 89,26 L 92,38 L 68,38 Z" fill="#EDF2F7" stroke="#526478" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M 71,26 L 89,26 L 92,38 L 68,38 Z" fill="#EDF2F7" stroke="#526478" stroke-width="1.068" stroke-linejoin="round"/>
     <!-- Translucent conical tube body -->
-    <path d="M 52,54 L 108,54 L 108,76 L 91,134 C 89,142 71,142 69,134 L 52,76 Z" fill="#EEF4F8" stroke="#526478" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="M 52,54 L 108,54 L 108,76 L 91,134 C 89,142 71,142 69,134 L 52,76 Z" fill="#EEF4F8" stroke="#526478" stroke-width="1.211" stroke-linejoin="round"/>
     <!-- Liquid with meniscus well below the closed lid -->
-    <path d="M 54.3,84 L 105.7,84 L 89,132 C 87,138 73,138 71,132 Z" fill="url(#rf9_liq)" stroke="#4C92B8" stroke-width="1.1"/>
-    <ellipse cx="80" cy="84" rx="25.7" ry="6" fill="#D4F0FC" stroke="#4C92B8" stroke-width="1.3"/>
-    <path d="M 60,90 L 73,128" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.65"/>
+    <path d="M 54.3,84 L 105.7,84 L 89,132 C 87,138 73,138 71,132 Z" fill="url(#rf9_liq)" stroke="#4C92B8" stroke-width="0.783"/>
+    <ellipse cx="80" cy="84" rx="25.7" ry="6" fill="#D4F0FC" stroke="#4C92B8" stroke-width="0.926"/>
+    <path d="M 60,90 L 73,128" stroke="#FFFFFF" stroke-width="2.279" stroke-linecap="round" opacity="0.65"/>
     <!-- Closed snap lid: side wall, rim and top -->
-    <path d="M 49,45 L 49,54 C 49,59 63,64 80,64 C 97,64 111,59 111,54 L 111,45 Z" fill="#D8E3EC" stroke="#526478" stroke-width="1.7" stroke-linejoin="round"/>
-    <ellipse cx="80" cy="45" rx="31" ry="10" fill="#E6EEF4" stroke="#526478" stroke-width="1.7"/>
-    <ellipse cx="80" cy="43.5" rx="24" ry="7" fill="#F8FAFC" stroke="#8C9EB0" stroke-width="1.2"/>
+    <path d="M 49,45 L 49,54 C 49,59 63,64 80,64 C 97,64 111,59 111,54 L 111,45 Z" fill="#D8E3EC" stroke="#526478" stroke-width="1.211" stroke-linejoin="round"/>
+    <ellipse cx="80" cy="45" rx="31" ry="10" fill="#E6EEF4" stroke="#526478" stroke-width="1.211"/>
+    <ellipse cx="80" cy="43.5" rx="24" ry="7" fill="#F8FAFC" stroke="#8C9EB0" stroke-width="0.855"/>
   </g>
+</g>
 </svg>

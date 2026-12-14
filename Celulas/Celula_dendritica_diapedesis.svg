@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Célula dendrítica en diapédesis (editable)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Célula dendrítica en diapédesis (editable)">
+<g transform="translate(-5.287 -4.213) scale(1.058)">
   <g id="cell-membrane">
     <path d="M 65 65
              C 56 54, 42 42, 31 36 C 27 34, 30 29, 36 33 C 47 39, 60 50, 72 58
@@ -16,4 +16,5 @@
   <g id="nucleus">
     <ellipse cx="73" cy="88" rx="17" ry="15" transform="rotate(-18 73 88)" fill="#8C8CC2" stroke="#6B6BA3" stroke-width="1.0" />
   </g>
+</g>
 </svg>

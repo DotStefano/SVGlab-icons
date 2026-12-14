@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 67" width="160" height="67">
+<g transform="translate(-5.356 -42.253) scale(1.067)">
   <defs>
     <linearGradient id="c11_ph_g" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E57A82"/>
@@ -17,4 +18,5 @@
     <line x1="120" y1="68" x2="120" y2="94" stroke="#FFFFFF" stroke-width="1.2" opacity="0.6"/>
     <polygon points="80,62 72,48 88,48" fill="#536884"/>
   </g>
+</g>
 </svg>

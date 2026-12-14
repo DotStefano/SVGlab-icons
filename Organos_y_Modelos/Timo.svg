@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Timo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Timo">
+<g transform="translate(-21.183 -22.765) scale(1.265)" stroke-width="0.692">
   <defs>
     <radialGradient id="thy-lobe" cx="38%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#FFE2D6" />
@@ -10,24 +10,25 @@
   <!-- Right Thymic Lobe (viewer's left) -->
   <g id="thymus-right-lobe">
     <path d="M 66 26 C 74 25, 79 34, 79 48 L 79 116 C 79 130, 68 139, 54 136 C 38 132, 30 116, 33 96 C 36 78, 46 62, 53 46 C 57 36, 60 27, 66 26 Z"
-          fill="url(#thy-lobe)" stroke="#8F402D" stroke-width="2.3" stroke-linejoin="round" />
+          fill="url(#thy-lobe)" stroke="#8F402D" stroke-width="1.591" stroke-linejoin="round" />
     <!-- Subtle Thymic Lobules -->
-    <g fill="none" stroke="#A34F3A" stroke-width="1.6" stroke-linecap="round" opacity="0.55">
+    <g fill="none" stroke="#A34F3A" stroke-width="1.107" stroke-linecap="round" opacity="0.55">
       <path d="M 48 64 C 58 66, 68 62, 76 56" />
       <path d="M 39 90 C 52 92, 64 88, 76 82" />
       <path d="M 42 114 C 54 114, 65 110, 76 105" />
     </g>
-    <path d="M 59 42 C 53 58, 46 74, 43 92" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.45" />
+    <path d="M 59 42 C 53 58, 46 74, 43 92" fill="none" stroke="#FFFFFF" stroke-width="2.214" stroke-linecap="round" opacity="0.45" />
   </g>
   <!-- Left Thymic Lobe (viewer's right) -->
   <g id="thymus-left-lobe">
     <path d="M 94 26 C 86 25, 81 34, 81 48 L 81 116 C 81 130, 92 139, 106 136 C 122 132, 130 116, 127 96 C 124 78, 114 62, 107 46 C 103 36, 100 27, 94 26 Z"
-          fill="url(#thy-lobe)" stroke="#8F402D" stroke-width="2.3" stroke-linejoin="round" />
-    <g fill="none" stroke="#A34F3A" stroke-width="1.6" stroke-linecap="round" opacity="0.55">
+          fill="url(#thy-lobe)" stroke="#8F402D" stroke-width="1.591" stroke-linejoin="round" />
+    <g fill="none" stroke="#A34F3A" stroke-width="1.107" stroke-linecap="round" opacity="0.55">
       <path d="M 112 64 C 102 66, 92 62, 84 56" />
       <path d="M 121 90 C 108 92, 96 88, 84 82" />
       <path d="M 118 114 C 106 114, 95 110, 84 105" />
     </g>
-    <path d="M 99 42 C 105 58, 112 74, 115 92" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.35" />
+    <path d="M 99 42 C 105 58, 112 74, 115 92" fill="none" stroke="#FFFFFF" stroke-width="1.937" stroke-linecap="round" opacity="0.35" />
   </g>
+</g>
 </svg>

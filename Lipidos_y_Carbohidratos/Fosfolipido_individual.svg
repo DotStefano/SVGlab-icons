@@ -1,17 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-20.755 -11.698) scale(1.132)" stroke-width="0.5">
   <defs>
     <radialGradient id="c10_pl_h" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#FCEBC2"/><stop offset="65%" stop-color="#E8B86A"/><stop offset="100%" stop-color="#C68C3C"/>
     </radialGradient>
   </defs>
-  <g id="colas_hidrofobicas" fill="none" stroke="#C8A26A" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+  <g id="colas_hidrofobicas" fill="none" stroke="#C8A26A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
     <path d="M 68,68 L 62,86 L 68,104 L 62,122 L 66,142"/>
     <path d="M 92,68 L 98,86 L 92,102 L 114,120 L 122,138"/>
-    <path d="M 92,102 L 106,113" stroke="#E07C7C" stroke-width="2.4"/>
+    <path d="M 92,102 L 106,113" stroke="#E07C7C" stroke-width="1.2"/>
   </g>
   <g id="cabeza_fosfato">
-    <circle cx="80" cy="44" r="24" fill="url(#c10_pl_h)" stroke="#A26E28" stroke-width="1.45"/>
-    <path d="M 66,34 C 72,26 86,24 94,30" fill="none" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" opacity="0.5"/>
-    <rect x="64" y="64" width="32" height="10" rx="4" fill="#D4E8F8" stroke="#6E9AC0" stroke-width="1.2"/>
+    <circle cx="80" cy="44" r="24" fill="url(#c10_pl_h)" stroke="#A26E28" stroke-width="0.725"/>
+    <path d="M 66,34 C 72,26 86,24 94,30" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" opacity="0.5"/>
+    <rect x="64" y="64" width="32" height="10" rx="4" fill="#D4E8F8" stroke="#6E9AC0" stroke-width="0.6"/>
   </g>
+</g>
 </svg>

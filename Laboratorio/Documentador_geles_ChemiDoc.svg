@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Benchtop gel and chemiluminescence imaging system">
+<g transform="translate(-17.876 -20.323) scale(1.223)" stroke-width="0.789">
   <defs>
     <linearGradient id="rf6_front" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#DCE4EC"/>
@@ -9,15 +10,16 @@
   </defs>
   <g id="chemidoc_imager">
     <!-- Curved top & side housing -->
-    <path d="M 32,36 C 34,26 44,24 62,24 L 112,30 C 128,32 136,42 136,56 L 136,118 C 136,124 130,128 122,130 L 84,140 L 28,124 C 24,122 24,116 24,110 L 26,48 C 26,42 28,38 32,36 Z" fill="url(#rf6_side)" stroke="#6E7E90" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="M 32,36 C 34,26 44,24 62,24 L 112,30 C 128,32 136,42 136,56 L 136,118 C 136,124 130,128 122,130 L 84,140 L 28,124 C 24,122 24,116 24,110 L 26,48 C 26,42 28,38 32,36 Z" fill="url(#rf6_side)" stroke="#6E7E90" stroke-width="1.342" stroke-linejoin="round"/>
     <!-- Front face -->
-    <path d="M 30,36 L 80,44 C 86,46 88,52 88,60 L 84,136 L 28,122 C 24,120 24,116 24,110 L 26,46 C 26,40 27,37 30,36 Z" fill="url(#rf6_front)" stroke="#6E7E90" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M 30,36 L 80,44 C 86,46 88,52 88,60 L 84,136 L 28,122 C 24,120 24,116 24,110 L 26,46 C 26,40 27,37 30,36 Z" fill="url(#rf6_front)" stroke="#6E7E90" stroke-width="1.184" stroke-linejoin="round"/>
     <!-- Touchscreen display -->
-    <polygon points="36,52 74,58 72,88 34,82" fill="#94A3B8" stroke="#526478" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="36,52 74,58 72,88 34,82" fill="#94A3B8" stroke="#526478" stroke-width="1.105" stroke-linejoin="round"/>
     <polygon points="40,56 70,61 68,84 38,79" fill="#CBD5E1"/>
     <!-- Dark sample drawer seam -->
     <path d="M 24,88 L 86,98 L 94,94 L 94,102 L 86,104 L 24,94 Z" fill="#475569"/>
     <!-- Green base accent strip (as in reference) -->
-    <path d="M 84,132 L 134,118 L 134,124 L 84,139 L 26,123 L 26,119 Z" fill="#489858" stroke="#2E6B3A" stroke-width="1.1"/>
+    <path d="M 84,132 L 134,118 L 134,124 L 84,139 L 26,123 L 26,119 Z" fill="#489858" stroke="#2E6B3A" stroke-width="0.868"/>
   </g>
+</g>
 </svg>

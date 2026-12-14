@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="1.5 mL microcentrifuge tube rack loaded with tubes">
+<g transform="translate(-11.411 -23.768) scale(1.129)">
   <defs>
     <linearGradient id="rf18_top" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#E6F3FC"/><stop offset="100%" stop-color="#B8DAF4"/>
@@ -45,4 +46,5 @@
     <g><path d="M 79.2,73.7 L 87.4,73.7 L 86.8,95.7 L 79.8,95.7 Z" fill="#F6CE88" stroke="#B47E2C" stroke-width="1.1"/><ellipse cx="83.3" cy="73.7" rx="5.3" ry="2.4" fill="#F8FAFC" stroke="#B47E2C" stroke-width="1.1"/></g>
     <g><path d="M 94.8,77.7 L 103.0,77.7 L 102.4,99.7 L 95.4,99.7 Z" fill="#C4B8F0" stroke="#6C5AB0" stroke-width="1.1"/><ellipse cx="98.9" cy="77.7" rx="5.3" ry="2.4" fill="#F8FAFC" stroke="#6C5AB0" stroke-width="1.1"/></g>
   </g>
+</g>
 </svg>

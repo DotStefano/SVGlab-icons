@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Anticuerpo conjugado a enzima HRP">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Anticuerpo conjugado a enzima HRP">
+<g transform="translate(-9.281 -15.625) scale(1.116)">
   <defs>
     <radialGradient id="ab-hrp-enz" cx="38%" cy="32%" r="68%">
       <stop offset="0%" stop-color="#FFE699" />
@@ -43,4 +43,5 @@
           fill="url(#ab-hrp-enz)" stroke="#8F550A" stroke-width="1.5" stroke-linejoin="round" />
     <circle cx="74" cy="129" r="2.6" fill="#FFFFFF" opacity="0.5" />
   </g>
+</g>
 </svg>

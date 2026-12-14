@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-5.46 -5.46) scale(1.068)" stroke-width="0.596">
   <defs>
     <radialGradient id="c1_ost_bg" cx="38%" cy="32%" r="68%">
       <stop offset="0%" stop-color="#F7E3D2"/>
@@ -11,24 +12,25 @@
     </radialGradient>
   </defs>
   <g id="procesos_dendriticos" fill="none" stroke="#C48E70" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M 64,66 C 48,54 34,42 18,32" stroke-width="2.6"/>
-    <path d="M 42,48 C 38,38 36,28 34,20" stroke-width="1.4"/>
-    <path d="M 80,60 C 82,42 84,28 86,14" stroke-width="2.4"/>
-    <path d="M 82,36 C 90,28 96,22 104,18" stroke-width="1.3"/>
-    <path d="M 98,66 C 114,54 128,44 144,34" stroke-width="2.6"/>
-    <path d="M 118,52 C 128,54 136,56 144,58" stroke-width="1.4"/>
-    <path d="M 104,84 C 120,86 134,88 146,92" stroke-width="2.2"/>
-    <path d="M 96,98 C 110,112 124,124 138,136" stroke-width="2.5"/>
-    <path d="M 114,116 C 110,126 108,136 106,144" stroke-width="1.4"/>
-    <path d="M 76,102 C 74,118 72,132 70,146" stroke-width="2.3"/>
-    <path d="M 60,96 C 44,108 32,120 20,132" stroke-width="2.5"/>
-    <path d="M 42,110 C 30,108 22,106 14,104" stroke-width="1.35"/>
-    <path d="M 54,80 C 38,78 26,76 14,72" stroke-width="2.2"/>
+    <path d="M 64,66 C 48,54 34,42 18,32" stroke-width="1.549"/>
+    <path d="M 42,48 C 38,38 36,28 34,20" stroke-width="0.834"/>
+    <path d="M 80,60 C 82,42 84,28 86,14" stroke-width="1.43"/>
+    <path d="M 82,36 C 90,28 96,22 104,18" stroke-width="0.774"/>
+    <path d="M 98,66 C 114,54 128,44 144,34" stroke-width="1.549"/>
+    <path d="M 118,52 C 128,54 136,56 144,58" stroke-width="0.834"/>
+    <path d="M 104,84 C 120,86 134,88 146,92" stroke-width="1.311"/>
+    <path d="M 96,98 C 110,112 124,124 138,136" stroke-width="1.489"/>
+    <path d="M 114,116 C 110,126 108,136 106,144" stroke-width="0.834"/>
+    <path d="M 76,102 C 74,118 72,132 70,146" stroke-width="1.37"/>
+    <path d="M 60,96 C 44,108 32,120 20,132" stroke-width="1.489"/>
+    <path d="M 42,110 C 30,108 22,106 14,104" stroke-width="0.804"/>
+    <path d="M 54,80 C 38,78 26,76 14,72" stroke-width="1.311"/>
   </g>
   <g id="soma_osteocito">
-    <path d="M 52,78 C 52,62 66,56 80,58 C 96,60 108,68 106,84 C 104,98 90,106 76,104 C 60,102 52,92 52,78 Z" fill="url(#c1_ost_bg)" stroke="#AE7558" stroke-width="1.35"/>
-    <path d="M 62,68 C 72,62 86,62 96,68" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.4"/>
-    <ellipse cx="79" cy="81" rx="14.5" ry="10.5" transform="rotate(-6 79 81)" fill="url(#c1_ost_nuc)" stroke="#684032" stroke-width="1.1"/>
+    <path d="M 52,78 C 52,62 66,56 80,58 C 96,60 108,68 106,84 C 104,98 90,106 76,104 C 60,102 52,92 52,78 Z" fill="url(#c1_ost_bg)" stroke="#AE7558" stroke-width="0.804"/>
+    <path d="M 62,68 C 72,62 86,62 96,68" fill="none" stroke="#FFFFFF" stroke-width="1.668" stroke-linecap="round" opacity="0.4"/>
+    <ellipse cx="79" cy="81" rx="14.5" ry="10.5" transform="rotate(-6 79 81)" fill="url(#c1_ost_nuc)" stroke="#684032" stroke-width="0.655"/>
     <ellipse cx="74" cy="77.5" rx="5.5" ry="2.8" fill="#DDB8A6" opacity="0.38"/>
   </g>
+</g>
 </svg>

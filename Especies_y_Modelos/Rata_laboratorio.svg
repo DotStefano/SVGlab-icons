@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-6.393 -5.336) scale(1.041)">
   <defs>
     <linearGradient id="c6_rat_bg" x1="20%" y1="15%" x2="85%" y2="85%">
       <stop offset="0%" stop-color="#FFFFFF"/>
@@ -23,4 +24,5 @@
     <circle cx="143" cy="92" r="2.8" fill="#E598A2"/>
     <path d="M 138,96 L 150,94 M 138,99 L 150,101" stroke="#9A9488" stroke-width="0.9" stroke-linecap="round"/>
   </g>
+</g>
 </svg>

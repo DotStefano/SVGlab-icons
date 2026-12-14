@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Gel de electroforesis">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Gel de electroforesis">
+<g transform="translate(-14.815 -14.815) scale(1.185)">
   <defs>
     <linearGradient id="br2-gel-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#D7E6F5" /><stop offset="100%" stop-color="#B5CCE3" />
@@ -29,4 +29,5 @@
     <rect x="102" y="83" width="16" height="4.8" rx="2" fill="#7D64C2" />
     <rect x="102" y="112" width="16" height="3.8" rx="2" fill="#529E88" opacity="0.8" />
   </g>
+</g>
 </svg>

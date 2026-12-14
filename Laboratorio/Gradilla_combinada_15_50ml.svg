@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Combined 15 mL and 50 mL conical Falcon tube rack">
+<g transform="translate(-11.411 -19.254) scale(1.129)">
   <defs>
     <linearGradient id="rf25_top" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#F8FAFC"/><stop offset="100%" stop-color="#DCE6F2"/>
@@ -45,4 +46,5 @@
     <g><rect x="75.7" y="59.9" width="11.0" height="22" fill="#F2F9FE" stroke="#5A80A4" stroke-width="1.1"/><rect x="74.5" y="52.9" width="13.4" height="7" rx="2.5" fill="#F29B4B" stroke="#9C5016" stroke-width="1.2"/><ellipse cx="81.2" cy="52.9" rx="6.7" ry="3" fill="#F29B4B" stroke="#9C5016" stroke-width="1.1"/></g>
     <g><rect x="94.5" y="65.0" width="11.0" height="22" fill="#F2F9FE" stroke="#5A80A4" stroke-width="1.1"/><rect x="93.3" y="58.0" width="13.4" height="7" rx="2.5" fill="#F29B4B" stroke="#9C5016" stroke-width="1.2"/><ellipse cx="100.0" cy="58.0" rx="6.7" ry="3" fill="#F29B4B" stroke="#9C5016" stroke-width="1.1"/></g>
   </g>
+</g>
 </svg>

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Aparato de Golgi">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Aparato de Golgi">
+<g transform="translate(-9.236 -17.297) scale(1.112)" stroke-width="0.699">
   <defs>
     <linearGradient id="gol-c1" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFC2A6" />
@@ -17,7 +17,7 @@
       <stop offset="100%" stop-color="#C24F35" />
     </radialGradient>
   </defs>
-  <g id="golgi-cisternae" stroke="#943622" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+  <g id="golgi-cisternae" stroke="#943622" stroke-width="1.399" stroke-linejoin="round" stroke-linecap="round">
     <!-- Cis cisterna (top) -->
     <path d="M 42 46 C 64 34, 98 34, 118 46 C 124 50, 121 59, 114 57 C 96 47, 65 47, 46 57 C 39 59, 36 50, 42 46 Z" fill="url(#gol-c2)" />
     <!-- Medial 1 -->
@@ -30,14 +30,14 @@
     <path d="M 46 115 C 67 105, 93 105, 114 115 C 120 119, 117 127, 110 125 C 92 117, 68 117, 50 125 C 43 127, 40 119, 46 115 Z" fill="url(#gol-c2)" />
   </g>
   <!-- Subtle highlights along cisternae -->
-  <g id="golgi-highlights" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.45">
+  <g id="golgi-highlights" fill="none" stroke="#FFFFFF" stroke-width="1.259" stroke-linecap="round" opacity="0.45">
     <path d="M 48 47 C 68 38, 92 38, 112 47" />
     <path d="M 39 63 C 64 52, 96 52, 121 63" />
     <path d="M 35 81 C 62 70, 98 70, 125 81" />
     <path d="M 42 99 C 66 89, 94 89, 118 99" />
   </g>
   <!-- Budding & Secretory Vesicles -->
-  <g id="golgi-vesicles" stroke="#943622" stroke-width="1.7">
+  <g id="golgi-vesicles" stroke="#943622" stroke-width="1.189">
     <circle cx="30" cy="39" r="6.5" fill="url(#gol-ves)" />
     <circle cx="28" cy="37" r="1.8" fill="#FFFFFF" opacity="0.5" stroke="none" />
     <circle cx="131" cy="41" r="5.5" fill="url(#gol-ves)" />
@@ -50,4 +50,5 @@
     <circle cx="78" cy="134" r="1.8" fill="#FFFFFF" opacity="0.5" stroke="none" />
     <circle cx="101" cy="134" r="4.8" fill="url(#gol-ves)" />
   </g>
+</g>
 </svg>

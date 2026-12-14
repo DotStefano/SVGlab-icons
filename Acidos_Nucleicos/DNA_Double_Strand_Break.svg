@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 90" fill="none" width="220" height="90">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 66" width="160" height="66">
+<g transform="translate(2.732 1.39) scale(0.702)" fill="none">
   <defs>
     <linearGradient id="sv2_290_strA" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#2563EB"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
     <linearGradient id="sv2_290_strB" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#0D9488"/><stop offset="100%" stop-color="#134E4A"/></linearGradient>
@@ -19,4 +19,5 @@
   <path d="M 126 30 Q 144 22 164 45 Q 186 74 210 60" stroke="url(#sv2_290_strB)" stroke-width="5" stroke-linecap="round"/>
   <!-- DSB Lightning / Cleavage Flash -->
   <polygon points="116,12 102,44 112,44 104,78 122,40 112,40" fill="#F59E0B" stroke="#B91C1C" stroke-width="1.6" stroke-linejoin="round" filter="url(#sv2_290_sh)"/>
+</g>
 </svg>

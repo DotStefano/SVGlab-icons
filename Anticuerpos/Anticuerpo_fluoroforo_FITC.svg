@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Anticuerpo marcado con fluoróforo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Anticuerpo marcado con fluoróforo">
+<g transform="translate(-4.687 -14.409) scale(1.059)">
   <defs>
     <radialGradient id="ab-fitc-glow" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#86EFAC" stop-opacity="0.85" />
@@ -42,4 +42,5 @@
              fill="#22C55E" stroke="#146E36" stroke-width="1.3" stroke-linejoin="round" />
     <circle cx="80" cy="134" r="4" fill="#DCFCE7" />
   </g>
+</g>
 </svg>

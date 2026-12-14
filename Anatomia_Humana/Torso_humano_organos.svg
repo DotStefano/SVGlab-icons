@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-9.061 -9.061) scale(1.113)">
   <defs>
     <linearGradient id="c4_tor_bg" x1="25%" y1="0%" x2="75%" y2="100%">
       <stop offset="0%" stop-color="#E7F1FA"/>
@@ -17,4 +18,5 @@
     <rect x="56" y="118" width="48" height="20" rx="8" fill="#F4C4B4" stroke="#BE806E" stroke-width="1.05"/>
     <path d="M 62,126 C 72,122 88,132 98,126" fill="none" stroke="#BE806E" stroke-width="1.2" stroke-linecap="round"/>
   </g>
+</g>
 </svg>

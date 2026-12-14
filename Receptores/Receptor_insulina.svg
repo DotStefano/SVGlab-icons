@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Receptor de insulina">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Receptor de insulina">
+<g transform="translate(-4.379 -6.911) scale(1.058)" stroke-width="1.26">
   <defs>
     <linearGradient id="br2-ins-b" x1="15%" y1="0%" x2="85%" y2="100%">
       <stop offset="0%" stop-color="#B0CCF5" /><stop offset="55%" stop-color="#6490D1" /><stop offset="100%" stop-color="#3E67A6" />
@@ -14,7 +14,7 @@
   <defs><radialGradient id="br2-ins-lh" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFF2CC" /><stop offset="60%" stop-color="#F2CA74" /><stop offset="100%" stop-color="#D9A34A" /></radialGradient></defs>
   <g id="phospholipid-bilayer">
     <rect x="13" y="84" width="134" height="20" rx="5" fill="#FDF7E7" opacity="0.85" />
-    <g fill="none" stroke="#DDB56C" stroke-width="1.05" stroke-linecap="round" opacity="0.85">
+    <g fill="none" stroke="#DDB56C" stroke-width="1.323" stroke-linecap="round" opacity="0.85">
       <path d="M 14.6 86.0 Q 13.6 90.0 14.8 93.0" />
       <path d="M 17.4 86.0 Q 16.4 90.0 17.6 93.0" />
       <path d="M 14.6 102.0 Q 13.6 98.0 14.8 95.0" />
@@ -64,7 +64,7 @@
       <path d="M 142.1 102.0 Q 141.1 98.0 142.3 95.0" />
       <path d="M 144.9 102.0 Q 143.9 98.0 145.1 95.0" />
     </g>
-    <g stroke="#BA8838" stroke-width="0.85">
+    <g stroke="#BA8838" stroke-width="1.071">
       <circle cx="16.0" cy="83.5" r="3.5" fill="url(#br2-ins-lh)" />
       <circle cx="15.0" cy="82.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
       <circle cx="16.0" cy="104.5" r="3.5" fill="url(#br2-ins-lh)" />
@@ -115,17 +115,18 @@
       <circle cx="142.5" cy="103.5" r="0.95" fill="#FFFFFF" opacity="0.55" stroke="none" />
     </g>
   </g>
-  <g stroke="#345991" stroke-width="1.2">
+  <g stroke="#345991" stroke-width="1.512">
     <rect x="61" y="54" width="9" height="62" rx="4.5" fill="url(#br2-ins-b)" />
     <rect x="90" y="54" width="9" height="62" rx="4.5" fill="url(#br2-ins-b)" />
     <rect x="55" y="114" width="21" height="26" rx="9" fill="url(#br2-ins-b)" />
     <rect x="84" y="114" width="21" height="26" rx="9" fill="url(#br2-ins-b)" />
   </g>
-  <g stroke="#4A73B0" stroke-width="1.2">
+  <g stroke="#4A73B0" stroke-width="1.512">
     <path d="M 45 52 C 44 30, 62 20, 79 26 L 76 42 C 66 39, 59 45, 59 54 Z" fill="url(#br2-ins-a)" stroke-linejoin="round" />
     <path d="M 115 52 C 116 30, 98 20, 81 26 L 84 42 C 94 39, 101 45, 101 54 Z" fill="url(#br2-ins-a)" stroke-linejoin="round" />
   </g>
-  <line x1="76" y1="33" x2="84" y2="33" stroke="#788DA6" stroke-width="1.6" />
-  <circle cx="80" cy="48" r="8.5" fill="url(#br2-ins-h)" stroke="#A67417" stroke-width="1.15" />
+  <line x1="76" y1="33" x2="84" y2="33" stroke="#788DA6" stroke-width="2.016" />
+  <circle cx="80" cy="48" r="8.5" fill="url(#br2-ins-h)" stroke="#A67417" stroke-width="1.449" />
   <circle cx="77" cy="45" r="2.4" fill="#FFFFFF" opacity="0.55" />
+</g>
 </svg>

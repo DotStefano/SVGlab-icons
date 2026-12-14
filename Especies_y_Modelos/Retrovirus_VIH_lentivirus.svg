@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-12.754 -12.754) scale(1.159)" stroke-width="0.503">
   <defs>
     <radialGradient id="c6_hiv_en" cx="40%" cy="35%" r="70%">
       <stop offset="0%" stop-color="#F6E6E8"/>
@@ -10,35 +11,36 @@
     </linearGradient>
   </defs>
   <g id="glicoproteinas_env">
-    <line x1="126.0" y1="80.0" x2="136.0" y2="80.0" stroke="#7A8CA8" stroke-width="2.6"/>
-    <circle cx="136.0" cy="80.0" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="1.0"/>
-    <line x1="117.2" y1="107.0" x2="125.3" y2="112.9" stroke="#7A8CA8" stroke-width="2.6"/>
-    <circle cx="125.3" cy="112.9" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="1.0"/>
-    <line x1="94.2" y1="123.7" x2="97.3" y2="133.3" stroke="#7A8CA8" stroke-width="2.6"/>
-    <circle cx="97.3" cy="133.3" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="1.0"/>
-    <line x1="65.8" y1="123.7" x2="62.7" y2="133.3" stroke="#7A8CA8" stroke-width="2.6"/>
-    <circle cx="62.7" cy="133.3" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="1.0"/>
-    <line x1="42.8" y1="107.0" x2="34.7" y2="112.9" stroke="#7A8CA8" stroke-width="2.6"/>
-    <circle cx="34.7" cy="112.9" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="1.0"/>
-    <line x1="34.0" y1="80.0" x2="24.0" y2="80.0" stroke="#7A8CA8" stroke-width="2.6"/>
-    <circle cx="24.0" cy="80.0" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="1.0"/>
-    <line x1="42.8" y1="53.0" x2="34.7" y2="47.1" stroke="#7A8CA8" stroke-width="2.6"/>
-    <circle cx="34.7" cy="47.1" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="1.0"/>
-    <line x1="65.8" y1="36.3" x2="62.7" y2="26.7" stroke="#7A8CA8" stroke-width="2.6"/>
-    <circle cx="62.7" cy="26.7" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="1.0"/>
-    <line x1="94.2" y1="36.3" x2="97.3" y2="26.7" stroke="#7A8CA8" stroke-width="2.6"/>
-    <circle cx="97.3" cy="26.7" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="1.0"/>
-    <line x1="117.2" y1="53.0" x2="125.3" y2="47.1" stroke="#7A8CA8" stroke-width="2.6"/>
-    <circle cx="125.3" cy="47.1" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="1.0"/>
+    <line x1="126.0" y1="80.0" x2="136.0" y2="80.0" stroke="#7A8CA8" stroke-width="1.308"/>
+    <circle cx="136.0" cy="80.0" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="0.503"/>
+    <line x1="117.2" y1="107.0" x2="125.3" y2="112.9" stroke="#7A8CA8" stroke-width="1.308"/>
+    <circle cx="125.3" cy="112.9" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="0.503"/>
+    <line x1="94.2" y1="123.7" x2="97.3" y2="133.3" stroke="#7A8CA8" stroke-width="1.308"/>
+    <circle cx="97.3" cy="133.3" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="0.503"/>
+    <line x1="65.8" y1="123.7" x2="62.7" y2="133.3" stroke="#7A8CA8" stroke-width="1.308"/>
+    <circle cx="62.7" cy="133.3" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="0.503"/>
+    <line x1="42.8" y1="107.0" x2="34.7" y2="112.9" stroke="#7A8CA8" stroke-width="1.308"/>
+    <circle cx="34.7" cy="112.9" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="0.503"/>
+    <line x1="34.0" y1="80.0" x2="24.0" y2="80.0" stroke="#7A8CA8" stroke-width="1.308"/>
+    <circle cx="24.0" cy="80.0" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="0.503"/>
+    <line x1="42.8" y1="53.0" x2="34.7" y2="47.1" stroke="#7A8CA8" stroke-width="1.308"/>
+    <circle cx="34.7" cy="47.1" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="0.503"/>
+    <line x1="65.8" y1="36.3" x2="62.7" y2="26.7" stroke="#7A8CA8" stroke-width="1.308"/>
+    <circle cx="62.7" cy="26.7" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="0.503"/>
+    <line x1="94.2" y1="36.3" x2="97.3" y2="26.7" stroke="#7A8CA8" stroke-width="1.308"/>
+    <circle cx="97.3" cy="26.7" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="0.503"/>
+    <line x1="117.2" y1="53.0" x2="125.3" y2="47.1" stroke="#7A8CA8" stroke-width="1.308"/>
+    <circle cx="125.3" cy="47.1" r="4.5" fill="#90C4E8" stroke="#4D7EA8" stroke-width="0.503"/>
   </g>
   <g id="envoltura_y_matriz">
-    <circle cx="80" cy="80" r="46" fill="url(#c6_hiv_en)" stroke="#B57282" stroke-width="3.2"/>
-    <circle cx="80" cy="80" r="39" fill="#FDF7F8" stroke="#CC92A0" stroke-width="1.3" stroke-dasharray="5 3"/>
+    <circle cx="80" cy="80" r="46" fill="url(#c6_hiv_en)" stroke="#B57282" stroke-width="1.61"/>
+    <circle cx="80" cy="80" r="39" fill="#FDF7F8" stroke="#CC92A0" stroke-width="0.654" stroke-dasharray="5 3"/>
   </g>
   <g id="capside_conica_ARN">
-    <path d="M 66,54 C 74,46 86,46 94,54 L 88,108 C 84,114 76,114 72,108 Z" fill="url(#c6_hiv_cp)" stroke="#44887A" stroke-width="1.35" stroke-linejoin="round"/>
-    <path d="M 75,60 C 71,68 79,76 75,84 C 71,92 77,98 76,104" fill="none" stroke="#D96E78" stroke-width="2.4" stroke-linecap="round"/>
-    <path d="M 85,60 C 81,68 89,76 85,84 C 81,92 87,98 84,104" fill="none" stroke="#D96E78" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 66,54 C 74,46 86,46 94,54 L 88,108 C 84,114 76,114 72,108 Z" fill="url(#c6_hiv_cp)" stroke="#44887A" stroke-width="0.679" stroke-linejoin="round"/>
+    <path d="M 75,60 C 71,68 79,76 75,84 C 71,92 77,98 76,104" fill="none" stroke="#D96E78" stroke-width="1.207" stroke-linecap="round"/>
+    <path d="M 85,60 C 81,68 89,76 85,84 C 81,92 87,98 84,104" fill="none" stroke="#D96E78" stroke-width="1.207" stroke-linecap="round"/>
     <circle cx="76" cy="72" r="2.8" fill="#F2CB6C"/><circle cx="84" cy="90" r="2.8" fill="#F2CB6C"/>
   </g>
+</g>
 </svg>

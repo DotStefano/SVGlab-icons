@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Five-step serial dilution row in microcentrifuge tubes">
+<g transform="translate(-3.721 -5.678) scale(1.047)">
   <defs>
     <marker id="rf14_arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
       <path d="M 0,1 L 10,5 L 0,9 z" fill="#334155"/>
@@ -40,4 +41,5 @@
       <line x1="131" y1="90" x2="145" y2="90" stroke="#3D6B82" stroke-width="1.0"/>
     </g>
   </g>
+</g>
 </svg>

@@ -1,9 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Linfocito (editable)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Linfocito (editable)">
+<g transform="translate(-38.336 -38.336) scale(1.479)">
   <g id="cell-membrane">
     <circle cx="80" cy="80" r="48" fill="#B7C0E8" stroke="#6571AD" stroke-width="1.35" />
   </g>
   <g id="nucleus">
     <circle cx="79" cy="82" r="26" fill="#8F9AD1" stroke="#6D79B5" stroke-width="1.0" />
   </g>
+</g>
 </svg>

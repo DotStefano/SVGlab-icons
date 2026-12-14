@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-14.26 -16.402) scale(1.205)" stroke-width="0.5">
   <defs>
     <radialGradient id="c4_gb_bg" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#CBE8C4"/>
@@ -6,14 +7,15 @@
       <stop offset="100%" stop-color="#588E54"/>
     </radialGradient>
   </defs>
-  <g id="conductos_biliares" fill="none" stroke="#649C60" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
+  <g id="conductos_biliares" fill="none" stroke="#649C60" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round">
     <path d="M 88,24 L 106,46 L 106,136"/>
     <path d="M 124,24 L 106,46"/>
     <path d="M 80,70 C 90,62 98,66 106,74"/>
-    <path d="M 88,24 L 106,46 L 106,136 M 124,24 L 106,46 M 80,70 C 90,62 98,66 106,74" stroke="#B6DFB0" stroke-width="2.4" opacity="0.7"/>
+    <path d="M 88,24 L 106,46 L 106,136 M 124,24 L 106,46 M 80,70 C 90,62 98,66 106,74" stroke="#B6DFB0" stroke-width="1.2" opacity="0.7"/>
   </g>
   <g id="vesicula_biliar">
-    <path d="M 82,66 C 72,72 50,74 38,88 C 28,100 32,120 46,126 C 60,132 76,120 82,102 C 86,88 86,74 82,66 Z" fill="url(#c4_gb_bg)" stroke="#447640" stroke-width="1.4" stroke-linejoin="round"/>
-    <path d="M 46,96 C 50,86 60,80 70,78" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.45"/>
+    <path d="M 82,66 C 72,72 50,74 38,88 C 28,100 32,120 46,126 C 60,132 76,120 82,102 C 86,88 86,74 82,66 Z" fill="url(#c4_gb_bg)" stroke="#447640" stroke-width="0.7" stroke-linejoin="round"/>
+    <path d="M 46,96 C 50,86 60,80 70,78" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.45"/>
   </g>
+</g>
 </svg>

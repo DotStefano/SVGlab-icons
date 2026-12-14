@@ -1,12 +1,13 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100" height="100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-12.545 -12.545) scale(1.851)" fill="none" stroke-width="0.5">
   <defs>
     <filter id="sv2_196_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
   </defs>
-  <g stroke="#1E293B" stroke-width="1.8" filter="url(#sv2_196_sh)">
+  <g stroke="#1E293B" stroke-width="0.9" filter="url(#sv2_196_sh)">
     <path d="M 50 50 L 50 12 A 38 38 0 0 1 88 50 Z" fill="#14B8A6"/>
     <path d="M 50 50 L 88 50 A 38 38 0 0 1 50 88 Z" fill="#3B82F6"/>
     <path d="M 50 50 L 50 88 A 38 38 0 0 1 12 50 Z" fill="#F59E0B"/>
     <path d="M 50 50 L 12 50 A 38 38 0 0 1 50 12 Z" fill="#F43F5E"/>
   </g>
+</g>
 </svg>

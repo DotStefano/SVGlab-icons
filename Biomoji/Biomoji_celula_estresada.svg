@@ -1,14 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-27.063 -29.74) scale(1.338)" stroke-width="0.5">
   <defs>
     <radialGradient id="c15_str" cx="35%" cy="30%" r="72%">
       <stop offset="0%" stop-color="#FCE4D8"/><stop offset="68%" stop-color="#F0A89A"/><stop offset="100%" stop-color="#D47A70"/>
     </radialGradient>
   </defs>
   <g id="biomoji_estresada">
-    <circle cx="80" cy="82" r="52" fill="url(#c15_str)" stroke="#B05852" stroke-width="1.5"/>
-    <path d="M 52,70 L 66,78 L 52,86" fill="none" stroke="#4A3238" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 108,70 L 94,78 L 108,86" fill="none" stroke="#4A3238" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 62,104 C 68,98 74,108 80,102 C 86,96 92,106 98,100" fill="none" stroke="#4A3238" stroke-width="3.2" stroke-linecap="round"/>
-    <path d="M 122,42 C 128,50 128,58 122,58 C 116,58 116,50 122,42 Z" fill="#88CAEE" stroke="#4882B0" stroke-width="1.2"/>
+    <circle cx="80" cy="82" r="52" fill="url(#c15_str)" stroke="#B05852" stroke-width="0.75"/>
+    <path d="M 52,70 L 66,78 L 52,86" fill="none" stroke="#4A3238" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 108,70 L 94,78 L 108,86" fill="none" stroke="#4A3238" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 62,104 C 68,98 74,108 80,102 C 86,96 92,106 98,100" fill="none" stroke="#4A3238" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M 122,42 C 128,50 128,58 122,58 C 116,58 116,50 122,42 Z" fill="#88CAEE" stroke="#4882B0" stroke-width="0.6"/>
   </g>
+</g>
 </svg>

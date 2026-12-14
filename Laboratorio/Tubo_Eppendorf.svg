@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Tubo Eppendorf">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 79 160" width="79" height="160" role="img" aria-label="Tubo Eppendorf">
+<g transform="translate(-36.629 8.011) scale(1.01)">
   <defs>
     <linearGradient id="epp-plastic" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#F7FBFF" />
@@ -45,4 +45,5 @@
     <rect x="57" y="48" width="48" height="7" rx="3.5" fill="url(#epp-cap)" stroke="#53728D" stroke-width="1.9" />
     <ellipse cx="81" cy="48.5" rx="18" ry="2.2" fill="#D2E3F2" stroke="#53728D" stroke-width="1.2" />
   </g>
+</g>
 </svg>

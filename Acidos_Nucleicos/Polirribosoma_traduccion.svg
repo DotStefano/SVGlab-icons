@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-2.168 10.414) scale(1.027)" stroke-width="1.515">
   <defs>
     <radialGradient id="c3_rib_l" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#D4ECFA"/><stop offset="100%" stop-color="#76AED8"/>
@@ -8,17 +9,18 @@
     </radialGradient>
   </defs>
   <g id="hebra_ARNm">
-    <path d="M 12,102 C 42,88 118,88 148,102" fill="none" stroke="#DE7A78" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 12,102 C 42,88 118,88 148,102" fill="none" stroke="#DE7A78" stroke-width="6.361" stroke-linecap="round"/>
   </g>
   <g id="ribosomas_y_peptidos">
-    <circle cx="44" cy="72" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="0.9"/><circle cx="48" cy="64" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="0.9"/>
-    <ellipse cx="44" cy="88" rx="15" ry="12" fill="url(#c3_rib_l)" stroke="#487AA8" stroke-width="1.25"/>
-    <ellipse cx="44" cy="104" rx="11.5" ry="7.5" fill="url(#c3_rib_s)" stroke="#487AA8" stroke-width="1.2"/>
-    <circle cx="80" cy="68" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="0.9"/><circle cx="85" cy="59" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="0.9"/><circle cx="80" cy="50" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="0.9"/><circle cx="86" cy="42" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="0.9"/>
-    <ellipse cx="80" cy="84" rx="15" ry="12" fill="url(#c3_rib_l)" stroke="#487AA8" stroke-width="1.25"/>
-    <ellipse cx="80" cy="100" rx="11.5" ry="7.5" fill="url(#c3_rib_s)" stroke="#487AA8" stroke-width="1.2"/>
-    <circle cx="118" cy="72" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="0.9"/><circle cx="124" cy="63" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="0.9"/><circle cx="118" cy="54" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="0.9"/><circle cx="125" cy="45" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="0.9"/><circle cx="120" cy="36" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="0.9"/><circle cx="128" cy="28" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="0.9"/>
-    <ellipse cx="118" cy="88" rx="15" ry="12" fill="url(#c3_rib_l)" stroke="#487AA8" stroke-width="1.25"/>
-    <ellipse cx="118" cy="104" rx="11.5" ry="7.5" fill="url(#c3_rib_s)" stroke="#487AA8" stroke-width="1.2"/>
+    <circle cx="44" cy="72" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="1.363"/><circle cx="48" cy="64" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="1.363"/>
+    <ellipse cx="44" cy="88" rx="15" ry="12" fill="url(#c3_rib_l)" stroke="#487AA8" stroke-width="1.893"/>
+    <ellipse cx="44" cy="104" rx="11.5" ry="7.5" fill="url(#c3_rib_s)" stroke="#487AA8" stroke-width="1.817"/>
+    <circle cx="80" cy="68" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="1.363"/><circle cx="85" cy="59" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="1.363"/><circle cx="80" cy="50" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="1.363"/><circle cx="86" cy="42" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="1.363"/>
+    <ellipse cx="80" cy="84" rx="15" ry="12" fill="url(#c3_rib_l)" stroke="#487AA8" stroke-width="1.893"/>
+    <ellipse cx="80" cy="100" rx="11.5" ry="7.5" fill="url(#c3_rib_s)" stroke="#487AA8" stroke-width="1.817"/>
+    <circle cx="118" cy="72" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="1.363"/><circle cx="124" cy="63" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="1.363"/><circle cx="118" cy="54" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="1.363"/><circle cx="125" cy="45" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="1.363"/><circle cx="120" cy="36" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="1.363"/><circle cx="128" cy="28" r="4.0" fill="#F2AE96" stroke="#BA6E56" stroke-width="1.363"/>
+    <ellipse cx="118" cy="88" rx="15" ry="12" fill="url(#c3_rib_l)" stroke="#487AA8" stroke-width="1.893"/>
+    <ellipse cx="118" cy="104" rx="11.5" ry="7.5" fill="url(#c3_rib_s)" stroke="#487AA8" stroke-width="1.817"/>
   </g>
+</g>
 </svg>

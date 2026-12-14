@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 59" width="160" height="59">
+<g transform="translate(-10.468 -59.851) scale(1.117)" stroke-width="0.5">
   <defs>
 
   </defs>
   <g id="flecha_indirecta">
-    <line x1="20" y1="80" x2="118" y2="80" stroke="#6484A6" stroke-width="6.5" stroke-dasharray="12 10" stroke-linecap="round"/>
+    <line x1="20" y1="80" x2="118" y2="80" stroke="#6484A6" stroke-width="3.25" stroke-dasharray="12 10" stroke-linecap="round"/>
     <polygon points="142,80 112,64 118,80 112,96" fill="#6484A6"/>
   </g>
+</g>
 </svg>

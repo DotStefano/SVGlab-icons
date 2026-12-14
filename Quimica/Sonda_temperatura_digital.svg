@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-7.096 -26.672) scale(1.244)">
   <g id="cable_sonda_temp">
     <path d="M 62,48 C 62,24 94,24 106,44" fill="none" stroke="#627890" stroke-width="3.2" stroke-linecap="round"/>
   </g>
@@ -15,4 +16,5 @@
     <path d="M 105,66 L 109,66 L 109,134 L 107,142 L 105,134 Z" fill="#C8D6E4" stroke="#627A94" stroke-width="1.2"/>
     <circle cx="107" cy="134" r="3.6" fill="#E87C84"/>
   </g>
+</g>
 </svg>

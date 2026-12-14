@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-6.519 -6.249) scale(1.081)">
   <g id="puente_tira_PCR">
     <rect x="14" y="49" width="132" height="5" rx="2" fill="#B8CEE2" stroke="#6C8CA8" stroke-width="1.0"/>
   </g>
@@ -28,4 +29,5 @@
     <path d="M 133.5,53 L 144.5,53 L 143.8,92 L 140.5,112 C 139.8,114 138.2,114 137.5,112 L 134.2,92 Z" fill="#F4FAFE" stroke="#6C8CA8" stroke-width="1.15" stroke-linejoin="round"/>
     <path d="M 134.5,82 L 143.5,82 L 143.2,92 L 140.2,111 L 137.8,111 L 134.8,92 Z" fill="#F2A8B4" opacity="0.88"/>
   </g>
+</g>
 </svg>

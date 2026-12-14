@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 64" width="160" height="64">
+<g transform="translate(-8.276 -50.759) scale(1.103)">
   <defs>
     <linearGradient id="c13_grd" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#DCEEFB"/>
@@ -8,4 +9,5 @@
   <g id="gradiente_concentracion">
     <polygon points="16,96 144,54 144,96" fill="url(#c13_grd)" stroke="#4474A4" stroke-width="1.5" stroke-linejoin="round"/>
   </g>
+</g>
 </svg>

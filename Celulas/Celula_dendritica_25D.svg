@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Célula dendrítica">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Célula dendrítica">
+<g transform="translate(-5.84 -5.12) scale(1.067)">
   <defs>
     <radialGradient id="dc-body" cx="44%" cy="40%" r="62%">
       <stop offset="0%" stop-color="#FFF2C6" />
@@ -41,4 +41,5 @@
     <circle cx="18" cy="79" r="3.2" />
     <circle cx="32" cy="29" r="3.2" />
   </g>
+</g>
 </svg>

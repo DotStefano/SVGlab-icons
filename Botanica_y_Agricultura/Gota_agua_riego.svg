@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-9.441 -11.677) scale(1.118)" stroke-width="0.5">
   <defs>
     <radialGradient id="c14_dr_bg" cx="35%" cy="42%" r="70%">
       <stop offset="0%" stop-color="#EBF8FE"/><stop offset="62%" stop-color="#88CAEE"/><stop offset="100%" stop-color="#4A92C6"/>
     </radialGradient>
   </defs>
   <g id="gota_agua">
-    <path d="M 80,20 C 80,20 34,74 34,102 C 34,128 54,144 80,144 C 106,144 126,128 126,102 C 126,74 80,20 80,20 Z" fill="url(#c14_dr_bg)" stroke="#3B78A8" stroke-width="1.5" stroke-linejoin="round"/>
-    <path d="M 52,102 C 52,88 60,72 68,58" fill="none" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round" opacity="0.58"/>
+    <path d="M 80,20 C 80,20 34,74 34,102 C 34,128 54,144 80,144 C 106,144 126,128 126,102 C 126,74 80,20 80,20 Z" fill="url(#c14_dr_bg)" stroke="#3B78A8" stroke-width="0.75" stroke-linejoin="round"/>
+    <path d="M 52,102 C 52,88 60,72 68,58" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.58"/>
   </g>
+</g>
 </svg>

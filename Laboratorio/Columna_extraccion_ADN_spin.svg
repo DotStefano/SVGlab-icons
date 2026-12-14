@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 160" width="84" height="160">
+<g transform="translate(-52.856 -19.599) scale(1.186)">
   <defs>
     <linearGradient id="c5_sp_t" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E6F2FA"/>
@@ -16,4 +17,5 @@
     <rect x="64" y="84" width="32" height="9" rx="2.5" fill="#B8E4D8" stroke="#4E9480" stroke-width="1.15"/>
     <path d="M 80,107 C 83,111 83,115 80,115 C 77,115 77,111 80,107 Z" fill="#76BEE6"/>
   </g>
+</g>
 </svg>

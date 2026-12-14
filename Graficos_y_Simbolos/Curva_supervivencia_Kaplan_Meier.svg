@@ -1,12 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-19.06 -14.228) scale(1.208)" stroke-width="0.5">
   <defs>
 
   </defs>
-  <g id="ejes_KM" fill="none" stroke="#536884" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <g id="ejes_KM" fill="none" stroke="#536884" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
     <polyline points="24,24 24,132 140,132"/>
   </g>
-  <g id="curvas_supervivencia" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+  <g id="curvas_supervivencia" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
     <polyline points="26,34 62,34 62,48 96,48 96,62 134,62" stroke="#5EB4A2"/>
     <polyline points="26,34 48,34 48,60 72,60 72,88 98,88 98,116 134,116" stroke="#DF7A84"/>
   </g>
+</g>
 </svg>

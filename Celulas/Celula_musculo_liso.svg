@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 69" width="160" height="69">
+<g transform="translate(-2.997 -48.497) scale(1.037)">
   <defs>
     <linearGradient id="c1_smm_bg" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#FCD6CE"/>
@@ -20,4 +21,5 @@
     <ellipse cx="80" cy="80" rx="18" ry="7.8" fill="url(#c1_smm_nuc)" stroke="#70364D" stroke-width="1.1"/>
     <ellipse cx="76" cy="77.5" rx="8" ry="2.6" fill="#E3B3C5" opacity="0.36"/>
   </g>
+</g>
 </svg>

@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-21.587 -21.587) scale(1.27)">
   <defs>
     <radialGradient id="c1_adb_bg" cx="38%" cy="32%" r="68%">
       <stop offset="0%" stop-color="#F5DFB0"/>
@@ -44,4 +45,5 @@
     <circle cx="78" cy="80" r="14" fill="url(#c1_adb_nuc)" stroke="#633D22" stroke-width="1.15"/>
     <circle cx="74" cy="76" r="3.8" fill="#DAB49A" opacity="0.38"/>
   </g>
+</g>
 </svg>

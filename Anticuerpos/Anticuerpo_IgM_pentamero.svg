@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="512" height="512" role="img" aria-label="Anticuerpo IgM pentamérico">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Anticuerpo IgM pentamérico">
+<g transform="translate(-12.322 -14.583) scale(1.154)">
   <defs>
     <linearGradient id="igm-h" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#6FE0ED" />
@@ -98,6 +98,7 @@
   <!-- Central J-Chain -->
   <g id="j-chain">
     <circle cx="80" cy="80" r="11" fill="url(#igm-j)" stroke="#8C560A" stroke-width="1.8" />
-    <text x="80" y="83.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#6E3E05">J</text>
+    <text x="80" y="83.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#6E3E05">J</text>
   </g>
+</g>
 </svg>

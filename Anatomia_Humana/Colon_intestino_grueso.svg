@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<g transform="translate(-15.05 -24.554) scale(1.188)">
   <defs>
     <radialGradient id="c4_col_bg" cx="38%" cy="32%" r="72%">
       <stop offset="0%" stop-color="#FCE0D8"/>
@@ -28,4 +29,5 @@
   <g id="tenia_coli" fill="none" stroke="#FCEAE4" stroke-width="2.4" stroke-linecap="round" opacity="0.65">
     <path d="M 36,112 L 36,52 C 56,42 104,42 124,52 L 124,96 C 122,114 94,114 82,126"/>
   </g>
+</g>
 </svg>
