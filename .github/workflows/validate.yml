@@ -10,8 +10,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Validate SVGs and check that the catalog is up to date
         run: python3 scripts/build_catalog.py --check
+      - name: Check the house style of new or changed icons
+        run: |
+          BASE="${{ github.event.pull_request.base.sha || github.event.before }}"
+          if [ -n "$BASE" ] && git cat-file -e "$BASE" 2>/dev/null; then
+            python3 scripts/check_style.py --changed "$BASE"
+          else
+            echo "No base commit to compare; skipping style check."
+          fi

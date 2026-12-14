@@ -1,0 +1,15 @@
+{
+  "description": "Paleta oficial de SVGlab-icons. Cada familia: claro (relleno de fondo / brillo), medio (relleno principal), oscuro (contorno y detalles). Derivada de los 527 iconos originales 160×160.",
+  "tolerance_deltaE": 18,
+  "neutral": { "blanco": "#FFFFFF", "claro": "#F1F5F9", "medio": "#CBD5E1", "oscuro": "#64748B", "tinta": "#334155" },
+  "families": {
+    "azul":      { "claro": "#C6D8EC", "medio": "#88B6E4", "intenso": "#5E8DB8", "oscuro": "#1E4B7A" },
+    "anil":      { "claro": "#D6DEF4", "medio": "#7B93D6", "oscuro": "#3E61AD" },
+    "turquesa":  { "claro": "#D4EFE6", "medio": "#92CEB8", "intenso": "#5AA6B5", "oscuro": "#3E8066" },
+    "verde":     { "claro": "#D8EDD4", "medio": "#76B87A", "oscuro": "#46824A" },
+    "hueso":     { "claro": "#F6E6C8", "medio": "#E8C99B", "intenso": "#DFB76E", "oscuro": "#A8743A", "sombra": "#B89563", "gris": "#CBB799" },
+    "naranja":   { "claro": "#FCE0C8", "medio": "#F29B4B", "oscuro": "#9C5016" },
+    "rosa":      { "claro": "#F8CED4", "medio": "#F2B4BC", "oscuro": "#BA6472", "intenso": "#BA6064", "profundo": "#8F281E" },
+    "violeta":   { "claro": "#E4DCF6", "medio": "#B096E6", "intenso": "#8A76B8", "oscuro": "#6854A4" }
+  }
+}
