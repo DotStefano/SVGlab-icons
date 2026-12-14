@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 220" fill="none" width="180" height="220">
+  <defs>
+    <linearGradient id="sv2_293_strA" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#2563EB"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
+    <linearGradient id="sv2_293_strB" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#0D9488"/><stop offset="100%" stop-color="#134E4A"/></linearGradient>
+    <linearGradient id="sv2_293_strR" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#E11D48"/><stop offset="100%" stop-color="#881337"/></linearGradient>
+    <linearGradient id="sv2_293_strV" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="50%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient>
+    <radialGradient id="sv2_293_hisG" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="55%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#6D28D9"/></radialGradient>
+    <radialGradient id="sv2_293_kIon" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
+    <filter id="sv2_293_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+  </defs>
+  <line x1="26" y1="24" x2="26" y2="196" stroke="#3B82F6" stroke-width="3.5"/>
+  <line x1="154" y1="24" x2="154" y2="196" stroke="#0D9488" stroke-width="3.5"/>
+  <circle cx="26" cy="24" r="7" fill="#FEF08A" stroke="#A16207" stroke-width="1.5"/><text x="26" y="27" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="800" fill="#713F12">P</text>
+  <circle cx="154" cy="64" r="7" fill="#FEF08A" stroke="#A16207" stroke-width="1.5"/><text x="154" y="67" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="800" fill="#713F12">P</text>
+  <polygon points="26,34 35.51,40.91 31.88,52.09 20.12,52.09 16.49,40.91" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.5"/>
+  <polygon points="154,54 144.49,47.09 148.12,35.91 159.88,35.91 163.51,47.09" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="40" y="34" width="38" height="20" rx="5" fill="#2563EB" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="59" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">A</text>
+  <rect x="102" y="34" width="38" height="20" rx="5" fill="#F59E0B" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="121" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">T</text>
+  <line x1="80" y1="40" x2="100" y2="40" stroke="#475569" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <line x1="80" y1="48" x2="100" y2="48" stroke="#475569" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <circle cx="26" cy="68" r="7" fill="#FEF08A" stroke="#A16207" stroke-width="1.5"/><text x="26" y="71" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="800" fill="#713F12">P</text>
+  <circle cx="154" cy="108" r="7" fill="#FEF08A" stroke="#A16207" stroke-width="1.5"/><text x="154" y="111" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="800" fill="#713F12">P</text>
+  <polygon points="26,78 35.51,84.91 31.88,96.09 20.12,96.09 16.49,84.91" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.5"/>
+  <polygon points="154,98 144.49,91.09 148.12,79.91 159.88,79.91 163.51,91.09" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="40" y="78" width="38" height="20" rx="5" fill="#10B981" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="59" y="92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">G</text>
+  <rect x="102" y="78" width="38" height="20" rx="5" fill="#F43F5E" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="121" y="92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">C</text>
+  <line x1="80" y1="83" x2="100" y2="83" stroke="#475569" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <line x1="80" y1="88" x2="100" y2="88" stroke="#475569" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <line x1="80" y1="93" x2="100" y2="93" stroke="#475569" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <circle cx="26" cy="112" r="7" fill="#FEF08A" stroke="#A16207" stroke-width="1.5"/><text x="26" y="115" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="800" fill="#713F12">P</text>
+  <circle cx="154" cy="152" r="7" fill="#FEF08A" stroke="#A16207" stroke-width="1.5"/><text x="154" y="155" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="800" fill="#713F12">P</text>
+  <polygon points="26,122 35.51,128.91 31.88,140.09 20.12,140.09 16.49,128.91" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.5"/>
+  <polygon points="154,142 144.49,135.09 148.12,123.91 159.88,123.91 163.51,135.09" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="40" y="122" width="38" height="20" rx="5" fill="#F43F5E" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="59" y="136" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">C</text>
+  <rect x="102" y="122" width="38" height="20" rx="5" fill="#10B981" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="121" y="136" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">G</text>
+  <line x1="80" y1="127" x2="100" y2="127" stroke="#475569" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <line x1="80" y1="132" x2="100" y2="132" stroke="#475569" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <line x1="80" y1="137" x2="100" y2="137" stroke="#475569" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <circle cx="26" cy="156" r="7" fill="#FEF08A" stroke="#A16207" stroke-width="1.5"/><text x="26" y="159" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="800" fill="#713F12">P</text>
+  <circle cx="154" cy="196" r="7" fill="#FEF08A" stroke="#A16207" stroke-width="1.5"/><text x="154" y="199" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="800" fill="#713F12">P</text>
+  <polygon points="26,166 35.51,172.91 31.88,184.09 20.12,184.09 16.49,172.91" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.5"/>
+  <polygon points="154,186 144.49,179.09 148.12,167.91 159.88,167.91 163.51,179.09" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="40" y="166" width="38" height="20" rx="5" fill="#F59E0B" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="59" y="180" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">T</text>
+  <rect x="102" y="166" width="38" height="20" rx="5" fill="#2563EB" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="121" y="180" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">A</text>
+  <line x1="80" y1="172" x2="100" y2="172" stroke="#475569" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <line x1="80" y1="180" x2="100" y2="180" stroke="#475569" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="800"><text x="18" y="16" fill="#1D4ED8">5′</text><text x="18" y="212" fill="#1D4ED8">3′</text><text x="148" y="16" fill="#0F766E">3′</text><text x="148" y="212" fill="#0F766E">5′</text></g>
+
+</svg>

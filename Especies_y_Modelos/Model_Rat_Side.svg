@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 105" fill="none" width="200" height="105">
+  <defs>
+    <radialGradient id="sv2_491_bodyG" cx="40%" cy="25%" r="75%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#CBD5E1"/></radialGradient>
+    <radialGradient id="sv2_491_skinG" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FEF3E2"/><stop offset="55%" stop-color="#F5D0A9"/><stop offset="100%" stop-color="#E5AC7A"/></radialGradient>
+    <radialGradient id="sv2_491_brainG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FDF2F8"/><stop offset="55%" stop-color="#F9A8D4"/><stop offset="100%" stop-color="#DB2777"/></radialGradient>
+    <radialGradient id="sv2_491_heartG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></radialGradient>
+    <radialGradient id="sv2_491_lungG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#E11D48"/></radialGradient>
+    <radialGradient id="sv2_491_liverG" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="#FEE2E2"/><stop offset="55%" stop-color="#B91C1C"/><stop offset="100%" stop-color="#7F1D1D"/></radialGradient>
+    <radialGradient id="sv2_491_stomG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#EA580C"/></radialGradient>
+    <radialGradient id="sv2_491_kidG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FCE7F3"/><stop offset="55%" stop-color="#BE123C"/><stop offset="100%" stop-color="#881337"/></radialGradient>
+    <radialGradient id="sv2_491_intG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FBBF24"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
+    <radialGradient id="sv2_491_mouseG" cx="38%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#94A3B8"/></radialGradient>
+    <radialGradient id="sv2_491_fishG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="55%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient>
+    <radialGradient id="sv2_491_lymphG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#4ADE80"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
+    <filter id="sv2_491_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.6" stdDeviation="2.2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+  </defs>
+  <!-- Long thick rat tail -->
+  <path d="M 66 66 C 42 70 24 62 8 68" stroke="#FDA4AF" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="82" cy="84" rx="11" ry="4.5" fill="#FECDD3" stroke="#9F1239" stroke-width="1.3"/>
+  <ellipse cx="136" cy="84" rx="8.5" ry="3.8" fill="#FECDD3" stroke="#9F1239" stroke-width="1.3"/>
+  <!-- Longer arched rat torso + elongated snout -->
+  <path d="M 62 66 C 60 36 92 24 128 34 C 148 38 164 46 184 58 C 190 62 188 70 176 72 C 158 76 140 82 120 82 C 92 84 68 80 62 66 Z" fill="url(#sv2_491_mouseG)" stroke="#475569" stroke-width="2.1" filter="url(#sv2_491_sh)"/>
+  <ellipse cx="144" cy="37" rx="8.5" ry="10.5" fill="#FCE7F3" stroke="#475569" stroke-width="1.8" transform="rotate(-15 144 37)"/>
+  <circle cx="166" cy="55" r="2.8" fill="#DC2626"/>
+  <circle cx="187" cy="63" r="3" fill="#FB7185"/>
+</svg>

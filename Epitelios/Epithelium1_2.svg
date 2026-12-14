@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 64" fill="none" width="200" height="64">
+  <defs>
+    <linearGradient id="sv2_025_cellG" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FCF9F4"/><stop offset="50%" stop-color="#F5EDE0"/><stop offset="100%" stop-color="#E7D9C4"/></linearGradient>
+    <radialGradient id="sv2_025_nucG" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#E7D9C4"/><stop offset="55%" stop-color="#C8B294"/><stop offset="100%" stop-color="#8E795E"/></radialGradient>
+  </defs>
+  <rect x="4" y="52" width="192" height="5.5" rx="2.5" fill="#E7D9C4" stroke="#5C4D3B" stroke-width="1"/>
+  <rect x="6.8" y="10" width="21.9" height="41" rx="5" fill="url(#sv2_025_cellG)" stroke="#5C4D3B" stroke-width="1.2"/>
+  <ellipse cx="17.75" cy="33.78" rx="6.58" ry="9.02" fill="url(#sv2_025_nucG)" stroke="#5C4D3B" stroke-width="0.9"/>
+  <ellipse cx="15.87" cy="31.32" rx="2.12" ry="2.87" fill="#FFFFFF" opacity="0.5"/>
+  <rect x="30.3" y="10" width="21.9" height="41" rx="5" fill="url(#sv2_025_cellG)" stroke="#5C4D3B" stroke-width="1.2"/>
+  <ellipse cx="41.25" cy="33.78" rx="6.58" ry="9.02" fill="url(#sv2_025_nucG)" stroke="#5C4D3B" stroke-width="0.9"/>
+  <ellipse cx="39.37" cy="31.32" rx="2.12" ry="2.87" fill="#FFFFFF" opacity="0.5"/>
+  <rect x="53.8" y="10" width="21.9" height="41" rx="5" fill="url(#sv2_025_cellG)" stroke="#5C4D3B" stroke-width="1.2"/>
+  <ellipse cx="64.75" cy="33.78" rx="6.58" ry="9.02" fill="url(#sv2_025_nucG)" stroke="#5C4D3B" stroke-width="0.9"/>
+  <ellipse cx="62.87" cy="31.32" rx="2.12" ry="2.87" fill="#FFFFFF" opacity="0.5"/>
+  <rect x="77.3" y="10" width="21.9" height="41" rx="5" fill="url(#sv2_025_cellG)" stroke="#5C4D3B" stroke-width="1.2"/>
+  <ellipse cx="88.25" cy="33.78" rx="6.58" ry="9.02" fill="url(#sv2_025_nucG)" stroke="#5C4D3B" stroke-width="0.9"/>
+  <ellipse cx="86.37" cy="31.32" rx="2.12" ry="2.87" fill="#FFFFFF" opacity="0.5"/>
+  <rect x="100.8" y="10" width="21.9" height="41" rx="5" fill="url(#sv2_025_cellG)" stroke="#5C4D3B" stroke-width="1.2"/>
+  <ellipse cx="111.75" cy="33.78" rx="6.58" ry="9.02" fill="url(#sv2_025_nucG)" stroke="#5C4D3B" stroke-width="0.9"/>
+  <ellipse cx="109.87" cy="31.32" rx="2.12" ry="2.87" fill="#FFFFFF" opacity="0.5"/>
+  <rect x="124.3" y="10" width="21.9" height="41" rx="5" fill="url(#sv2_025_cellG)" stroke="#5C4D3B" stroke-width="1.2"/>
+  <ellipse cx="135.25" cy="33.78" rx="6.58" ry="9.02" fill="url(#sv2_025_nucG)" stroke="#5C4D3B" stroke-width="0.9"/>
+  <ellipse cx="133.37" cy="31.32" rx="2.12" ry="2.87" fill="#FFFFFF" opacity="0.5"/>
+  <rect x="147.8" y="10" width="21.9" height="41" rx="5" fill="url(#sv2_025_cellG)" stroke="#5C4D3B" stroke-width="1.2"/>
+  <ellipse cx="158.75" cy="33.78" rx="6.58" ry="9.02" fill="url(#sv2_025_nucG)" stroke="#5C4D3B" stroke-width="0.9"/>
+  <ellipse cx="156.87" cy="31.32" rx="2.12" ry="2.87" fill="#FFFFFF" opacity="0.5"/>
+  <rect x="171.3" y="10" width="21.9" height="41" rx="5" fill="url(#sv2_025_cellG)" stroke="#5C4D3B" stroke-width="1.2"/>
+  <ellipse cx="182.25" cy="33.78" rx="6.58" ry="9.02" fill="url(#sv2_025_nucG)" stroke="#5C4D3B" stroke-width="0.9"/>
+  <ellipse cx="180.37" cy="31.32" rx="2.12" ry="2.87" fill="#FFFFFF" opacity="0.5"/>
+
+</svg>

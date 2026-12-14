@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100" height="100">
+  <defs>
+    <radialGradient id="sv2_116_cg" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#F5F3FF"/><stop offset="55%" stop-color="#EDE9FE"/><stop offset="100%" stop-color="#C4B5FD"/></radialGradient>
+    <radialGradient id="sv2_116_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="55%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#6D28D9"/></radialGradient>
+    <filter id="sv2_116_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
+  </defs>
+  <path d="M 48 44 L 22 24 M 52 44 L 78 24 M 48 56 L 22 76 M 52 56 L 78 76" stroke="#4C1D95" stroke-width="3" stroke-linecap="round"/>
+  <rect x="8" y="16" width="22" height="12" rx="6" fill="url(#sv2_116_cg)" stroke="#4C1D95" stroke-width="1.8" transform="rotate(-24 19 22)"/>
+  <rect x="70" y="16" width="22" height="12" rx="6" fill="url(#sv2_116_cg)" stroke="#4C1D95" stroke-width="1.8" transform="rotate(24 81 22)"/>
+  <rect x="8" y="72" width="22" height="12" rx="6" fill="url(#sv2_116_cg)" stroke="#4C1D95" stroke-width="1.8" transform="rotate(24 19 78)"/>
+  <rect x="70" y="72" width="22" height="12" rx="6" fill="url(#sv2_116_cg)" stroke="#4C1D95" stroke-width="1.8" transform="rotate(-24 81 78)"/>
+  <circle cx="50" cy="50" r="16" fill="url(#sv2_116_cg)" stroke="#4C1D95" stroke-width="2.2" filter="url(#sv2_116_sh)"/>
+  <circle cx="50" cy="50" r="8" fill="url(#sv2_116_ng)" stroke="#4C1D95" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 130" fill="none" width="220" height="130">
+  <defs>
+    <filter id="sv2_464_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.8" flood-color="#0F172A" flood-opacity="0.1"/></filter>
+  </defs>
+  <polygon points="48,46 72,32 96,46 96,74 72,88 48,74" fill="#F5F3FF" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round" filter="url(#sv2_464_sh)"/>
+  <polygon points="96,46 124,36 140,60 124,84 96,74" fill="#F5F3FF" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round" filter="url(#sv2_464_sh)"/>
+  <line x1="48" y1="46" x2="30" y2="36" stroke="#1E293B" stroke-width="2.4"/>
+  <polyline points="124,36 148,22 172,36 196,24" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="54" y1="49" x2="72" y2="39" stroke="#7C3AED" stroke-width="2"/>
+  <line x1="90" y1="49" x2="90" y2="71" stroke="#7C3AED" stroke-width="2"/>
+  <line x1="54" y1="71" x2="72" y2="81" stroke="#7C3AED" stroke-width="2"/>
+  <line x1="122" y1="43" x2="133" y2="59" stroke="#7C3AED" stroke-width="2"/>
+  <text x="22" y="36" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#DC2626" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">HO</text>  <text x="124" y="89" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#2563EB" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">NH</text>  <text x="202" y="28" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#2563EB" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">NH₂</text>
+  <text x="110" y="118" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#5B21B6">Serotonin / 5-HT</text>
+</svg>

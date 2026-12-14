@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 90" fill="none" width="220" height="90">
+  <defs>
+    <linearGradient id="sv2_290_strA" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#2563EB"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
+    <linearGradient id="sv2_290_strB" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#0D9488"/><stop offset="100%" stop-color="#134E4A"/></linearGradient>
+    <linearGradient id="sv2_290_strR" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#E11D48"/><stop offset="100%" stop-color="#881337"/></linearGradient>
+    <linearGradient id="sv2_290_strV" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="50%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient>
+    <radialGradient id="sv2_290_hisG" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="55%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#6D28D9"/></radialGradient>
+    <radialGradient id="sv2_290_kIon" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
+    <filter id="sv2_290_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+  </defs>
+  <!-- Left intact segment -->
+  <g stroke="#64748B" stroke-width="2"><line x1="20" y1="32" x2="20" y2="58"/><line x1="32" y1="28" x2="32" y2="62"/><line x1="44" y1="32" x2="44" y2="58"/><line x1="72" y1="32" x2="72" y2="58"/><line x1="84" y1="28" x2="84" y2="62"/></g>
+  <path d="M 10 30 Q 32 16 56 45 Q 76 68 94 56" stroke="url(#sv2_290_strA)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 10 60 Q 32 74 56 45 Q 76 22 98 30" stroke="url(#sv2_290_strB)" stroke-width="5" stroke-linecap="round"/>
+  <!-- Right broken segment -->
+  <g stroke="#64748B" stroke-width="2"><line x1="136" y1="28" x2="136" y2="62"/><line x1="148" y1="32" x2="148" y2="58"/><line x1="176" y1="32" x2="176" y2="58"/><line x1="188" y1="28" x2="188" y2="62"/><line x1="200" y1="32" x2="200" y2="58"/></g>
+  <path d="M 122 56 Q 144 74 164 45 Q 186 16 210 30" stroke="url(#sv2_290_strA)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 126 30 Q 144 22 164 45 Q 186 74 210 60" stroke="url(#sv2_290_strB)" stroke-width="5" stroke-linecap="round"/>
+  <!-- DSB Lightning / Cleavage Flash -->
+  <polygon points="116,12 102,44 112,44 104,78 122,40 112,40" fill="#F59E0B" stroke="#B91C1C" stroke-width="1.6" stroke-linejoin="round" filter="url(#sv2_290_sh)"/>
+</svg>

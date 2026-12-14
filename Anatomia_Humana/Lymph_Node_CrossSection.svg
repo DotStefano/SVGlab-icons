@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 130" fill="none" width="150" height="130">
+  <defs>
+    <radialGradient id="sv2_522_bodyG" cx="40%" cy="25%" r="75%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#CBD5E1"/></radialGradient>
+    <radialGradient id="sv2_522_lymphG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#4ADE80"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
+    <radialGradient id="sv2_522_boneG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="55%" stop-color="#F5EFE0"/><stop offset="100%" stop-color="#D6CBB3"/></radialGradient>
+    <radialGradient id="sv2_522_marG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></radialGradient>
+    <radialGradient id="sv2_522_artG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#FB7185"/><stop offset="100%" stop-color="#E11D48"/></radialGradient>
+    <radialGradient id="sv2_522_veinG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DBEAFE"/><stop offset="55%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient>
+    <filter id="sv2_522_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.6" stdDeviation="2.2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+  </defs>
+  <!-- Afferent vessels (entering top/left) & Efferent vessel (exiting right hilum) -->
+  <g stroke="#16A34A" stroke-width="4.5" stroke-linecap="round">
+    <line x1="20" y1="24" x2="40" y2="36"/><line x1="12" y1="62" x2="30" y2="62"/><line x1="22" y1="102" x2="42" y2="90"/>
+    <line x1="104" y1="64" x2="140" y2="64"/>
+  </g>
+  <!-- Capsule & Cortex -->
+  <path d="M 86 16 C 46 12 22 36 22 64 C 22 92 46 116 86 112 C 104 110 112 94 102 78 C 96 70 96 58 102 50 C 112 34 104 18 86 16 Z" fill="url(#sv2_522_lymphG)" stroke="#14532D" stroke-width="2.6" filter="url(#sv2_522_sh)"/>
+  <!-- Medulla inner region -->
+  <path d="M 96 54 C 76 48 64 56 64 64 C 64 72 76 80 96 74 Z" fill="#F0FDF4" stroke="#15803D" stroke-width="1.4"/>
+  <!-- B-cell Lymphoid Follicles + Germinal Centers -->
+  <g>
+    <circle cx="54" cy="34" r="11" fill="#BBF7D0" stroke="#15803D" stroke-width="1.5"/><circle cx="54" cy="34" r="5" fill="#FEF08A" stroke="#CA8A04" stroke-width="1"/>
+    <circle cx="40" cy="64" r="11" fill="#BBF7D0" stroke="#15803D" stroke-width="1.5"/><circle cx="40" cy="64" r="5" fill="#FEF08A" stroke="#CA8A04" stroke-width="1"/>
+    <circle cx="56" cy="94" r="11" fill="#BBF7D0" stroke="#15803D" stroke-width="1.5"/><circle cx="56" cy="94" r="5" fill="#FEF08A" stroke="#CA8A04" stroke-width="1"/>
+    <circle cx="84" cy="32" r="9.5" fill="#BBF7D0" stroke="#15803D" stroke-width="1.5"/><circle cx="84" cy="32" r="4.5" fill="#FEF08A" stroke="#CA8A04" stroke-width="1"/>
+    <circle cx="84" cy="96" r="9.5" fill="#BBF7D0" stroke="#15803D" stroke-width="1.5"/><circle cx="84" cy="96" r="4.5" fill="#FEF08A" stroke="#CA8A04" stroke-width="1"/>
+  </g>
+</svg>

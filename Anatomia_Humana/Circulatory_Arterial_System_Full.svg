@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540" fill="none" width="360" height="540">
+  <defs>
+    <linearGradient id="sv2_533_skinFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E6EC"/>
+      <stop offset="18%" stop-color="#F2F4F7"/>
+      <stop offset="50%" stop-color="#F9FAFB"/>
+      <stop offset="82%" stop-color="#F2F4F7"/>
+      <stop offset="100%" stop-color="#E2E6EC"/>
+    </linearGradient>
+    <radialGradient id="sv2_533_faceFill" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#FAFBFD"/>
+      <stop offset="72%" stop-color="#F1F3F6"/>
+      <stop offset="100%" stop-color="#DFE3E9"/>
+    </radialGradient>
+    <linearGradient id="sv2_533_sideSkin" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7F8FA"/>
+      <stop offset="65%" stop-color="#EEF0F4"/>
+      <stop offset="100%" stop-color="#DDE1E8"/>
+    </linearGradient>
+    <linearGradient id="sv2_533_hairG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BFC5CE"/>
+      <stop offset="100%" stop-color="#A6AEBA"/>
+    </linearGradient>
+    <radialGradient id="sv2_533_neckSh" cx="50%" cy="28%" r="62%">
+      <stop offset="0%" stop-color="#C5CCD6" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#C5CCD6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sv2_533_mouseFur" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F3F1EF"/>
+      <stop offset="60%" stop-color="#E6E1DC"/>
+      <stop offset="100%" stop-color="#CFC6BE"/>
+    </linearGradient>
+    <linearGradient id="sv2_533_mousePink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5C6C6"/>
+      <stop offset="100%" stop-color="#D99A9A"/>
+    </linearGradient>
+    <radialGradient id="sv2_533_lungRose" cx="38%" cy="32%" r="74%">
+      <stop offset="0%" stop-color="#FAD4DA"/>
+      <stop offset="60%" stop-color="#E296A4"/>
+      <stop offset="100%" stop-color="#C46B7D"/>
+    </radialGradient>
+    <linearGradient id="sv2_533_trachBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6B82B8"/>
+      <stop offset="50%" stop-color="#9EB1DB"/>
+      <stop offset="100%" stop-color="#586FA3"/>
+    </linearGradient>
+    <radialGradient id="sv2_533_heartG" cx="38%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#FCA5A5"/>
+      <stop offset="55%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </radialGradient>
+    <radialGradient id="sv2_533_liverG" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#D98A7C"/>
+      <stop offset="55%" stop-color="#9E4A3E"/>
+      <stop offset="100%" stop-color="#6E2E26"/>
+    </radialGradient>
+    <radialGradient id="sv2_533_stomG" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#FDE2C4"/>
+      <stop offset="55%" stop-color="#E5A27B"/>
+      <stop offset="100%" stop-color="#B86B46"/>
+    </radialGradient>
+    <radialGradient id="sv2_533_salivG" cx="38%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="60%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </radialGradient>
+    <radialGradient id="sv2_533_lymphG" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#DCFCE7"/>
+      <stop offset="55%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#15803D"/>
+    </radialGradient>
+  </defs>
+<!-- Sculpted bilateral anatomical male silhouette (deltoid, bicep/forearm taper, iliac, quad, calf, 5-fingered hands, articulated feet) -->
+  <path d="
+    M 166 101
+    C 165 113, 160 120, 146 125
+    C 131 130, 118 134, 112 147
+    C 106 159, 105 174, 100 190
+    C 96 203, 90 214, 83 226
+    C 74 242, 67 258, 58 271
+    C 51 273, 41 274, 34 277
+    C 31 278, 32 282, 36 282
+    C 43 281, 49 280, 53 281
+    C 48 288, 41 297, 37 305
+    C 35 308, 38 311, 41 308
+    C 46 301, 51 293, 56 288
+    C 52 296, 46 307, 43 314
+    C 42 317, 45 319, 48 316
+    C 53 308, 58 298, 62 292
+    C 59 300, 54 309, 52 315
+    C 51 318, 55 319, 57 316
+    C 61 308, 65 299, 68 294
+    C 66 300, 63 307, 62 311
+    C 61 314, 65 315, 67 312
+    C 71 303, 75 292, 76 282
+    C 87 265, 97 248, 108 231
+    C 115 219, 120 207, 124 195
+    C 128 184, 130 175, 133 169
+    C 136 184, 138 201, 141 219
+    C 143 234, 138 249, 135 267
+    C 132 288, 132 312, 136 338
+    C 139 357, 142 373, 143 386
+    C 141 399, 139 415, 142 432
+    C 144 450, 150 466, 150 480
+    C 148 488, 142 494, 136 500
+    C 134 503, 137 506, 140 504
+    C 141 507, 144 508, 146 505
+    C 147 508, 151 509, 153 506
+    C 155 509, 159 509, 161 506
+    C 164 509, 169 508, 170 502
+    C 170 494, 166 486, 164 478
+    C 165 460, 170 442, 170 422
+    C 170 408, 166 396, 166 384
+    C 168 366, 174 342, 176 315
+    C 177 304, 178 298, 180 298
+    C 182 298, 183 304, 184 315
+    C 186 342, 192 366, 194 384
+    C 194 396, 190 408, 190 422
+    C 190 442, 195 460, 196 478
+    C 194 486, 190 494, 190 502
+    C 191 508, 196 509, 199 506
+    C 201 509, 205 509, 207 506
+    C 209 509, 213 508, 214 505
+    C 216 508, 219 507, 220 504
+    C 223 506, 226 503, 224 500
+    C 218 494, 212 488, 210 480
+    C 210 466, 216 450, 218 432
+    C 221 415, 219 399, 217 386
+    C 218 373, 221 357, 224 338
+    C 228 312, 228 288, 225 267
+    C 222 249, 217 234, 219 219
+    C 222 201, 224 184, 227 169
+    C 230 175, 232 184, 236 195
+    C 240 207, 245 219, 252 231
+    C 263 248, 273 265, 284 282
+    C 285 292, 289 303, 293 312
+    C 295 315, 299 314, 298 311
+    C 297 307, 294 300, 292 294
+    C 295 299, 299 308, 303 316
+    C 305 319, 309 318, 308 315
+    C 306 309, 301 300, 298 292
+    C 302 298, 307 308, 312 316
+    C 315 319, 318 317, 317 314
+    C 314 307, 308 296, 304 288
+    C 309 293, 314 301, 319 308
+    C 322 311, 325 308, 323 305
+    C 319 297, 312 288, 307 281
+    C 311 280, 317 281, 324 282
+    C 328 282, 329 278, 326 277
+    C 319 274, 309 273, 302 271
+    C 293 258, 286 242, 277 226
+    C 270 214, 264 203, 260 190
+    C 255 174, 254 159, 248 147
+    C 242 134, 229 130, 214 125
+    C 200 120, 195 113, 194 101
+    Z" fill="url(#sv2_533_skinFill)" stroke="#94A3B8" stroke-width="1.3" stroke-linejoin="round"/>
+  <!-- Soft BioRender volume shading along neck, torso sides & inner thighs -->
+  <path d="M 166 102 C 171 111, 189 111, 194 102 C 193 114, 187 124, 180 129 C 173 124, 167 114, 166 102 Z" fill="url(#sv2_533_neckSh)"/>
+  <path d="M 134 170 C 141 188, 144 206, 145 222 C 142 238, 138 258, 138 286 C 140 318, 144 352, 146 382 L 143 386 C 139 354, 134 316, 135 270 C 138 242, 142 222, 139 196 Z" fill="#CBD5E1" opacity="0.28"/>
+  <path d="M 226 170 C 219 188, 216 206, 215 222 C 218 238, 222 258, 222 286 C 220 318, 216 352, 214 382 L 217 386 C 221 354, 226 316, 225 270 C 222 242, 218 222, 221 196 Z" fill="#CBD5E1" opacity="0.28"/>
+  <g stroke="#B4BCC8" stroke-width="0.95" stroke-linecap="round" fill="none">
+    <path d="M 141 134 C 154 131, 167 135, 176 138"/>
+    <path d="M 219 134 C 206 131, 193 135, 184 138"/>
+    <path d="M 176 138 Q 180 141 184 138"/>
+    <path d="M 168 112 Q 173 125 177 135" opacity="0.65"/>
+    <path d="M 192 112 Q 187 125 183 135" opacity="0.65"/>
+    <path d="M 134 169 C 142 178, 158 182, 174 178" opacity="0.58"/>
+    <path d="M 226 169 C 218 178, 202 182, 186 178" opacity="0.58"/>
+    <path d="M 179 235 C 180 237, 181 237, 181 235" stroke-width="1.2" opacity="0.7"/>
+    <path d="M 146 266 Q 158 282 172 293" opacity="0.45"/>
+    <path d="M 214 266 Q 202 282 188 293" opacity="0.45"/>
+    <path d="M 148 380 Q 154 376 160 380 M 149 392 Q 154 396 159 392" opacity="0.58"/>
+    <path d="M 200 380 Q 206 376 212 380 M 201 392 Q 206 396 211 392" opacity="0.58"/>
+    <path d="M 57 281 Q 63 285 69 285 M 303 281 Q 297 285 291 285" opacity="0.55"/>
+    <path d="M 140 503 L 143 498 M 146 504 L 148 498 M 153 505 L 154 498 M 161 505 L 161 497" opacity="0.7"/>
+    <path d="M 220 503 L 217 498 M 214 504 L 212 498 M 207 505 L 206 498 M 199 505 L 199 497" opacity="0.7"/>
+  </g>
+  <!-- Ears -->
+  <path d="M 158 75 C 154 75, 153 84, 157 89 C 159 91, 161 90, 161 87" fill="#E6E9EE" stroke="#94A3B8" stroke-width="1.15"/>
+  <path d="M 202 75 C 206 75, 207 84, 203 89 C 201 91, 199 90, 199 87" fill="#E6E9EE" stroke="#94A3B8" stroke-width="1.15"/>
+  <!-- Head & Jawline -->
+  <path d="M 158 73 C 158 54, 167 46, 180 46 C 193 46, 202 54, 202 73 C 202 86, 197 96, 190 102 C 185 107, 183 108, 180 108 C 177 108, 175 107, 170 102 C 163 96, 158 86, 158 73 Z" fill="url(#sv2_533_faceFill)" stroke="#94A3B8" stroke-width="1.3"/>
+  <!-- Natural side-parted short hair (like medical reference) -->
+  <path d="M 158 73 C 155 58, 159 46, 170 43 C 179 40, 193 42, 200 49 C 205 55, 204 65, 202 73 C 201 64, 198 58, 192 55 C 184 52, 173 53, 166 57 C 162 60, 160 66, 158 73 Z" fill="url(#sv2_533_hairG)" stroke="#8B94A0" stroke-width="1.15" stroke-linejoin="round"/>
+  <!-- Facial features -->
+  <path d="M 165 70 Q 170 68 175 70 M 185 70 Q 190 68 195 70" stroke="#7B8492" stroke-width="1.45" stroke-linecap="round"/>
+  <ellipse cx="170.5" cy="75" rx="3.2" ry="1.6" fill="#FFFFFF" stroke="#8B94A0" stroke-width="0.85"/><circle cx="170.5" cy="75" r="1.35" fill="#64748B"/>
+  <ellipse cx="189.5" cy="75" rx="3.2" ry="1.6" fill="#FFFFFF" stroke="#8B94A0" stroke-width="0.85"/><circle cx="189.5" cy="75" r="1.35" fill="#64748B"/>
+  <path d="M 178 84 Q 180 86.5 182 84" stroke="#94A3B8" stroke-width="1.05" stroke-linecap="round"/>
+  <path d="M 174 93.5 Q 180 95.5 186 93.5" stroke="#8B94A0" stroke-width="1.15" stroke-linecap="round"/>
+  <!-- Complete Systemic Arterial Tree (Crimson Red Only) -->
+  <g stroke="#DC2626" stroke-linecap="round" fill="none">
+    <!-- Aortic arch & descending abdominal aorta -->
+    <path d="M 178 292 L 178 154 C 178 140, 186 138, 188 150" stroke-width="3.4"/>
+    <!-- Carotid arteries branching cleanly into head -->
+    <path d="M 176 146 Q 172 126 172 104 M 185 146 Q 188 126 188 104" stroke-width="2"/>
+    <path d="M 172 104 Q 166 84 168 62 M 188 104 Q 194 84 192 62" stroke-width="1.3" opacity="0.8"/>
+    <!-- Subclavian -> Axillary -> Brachial -> Radial & Ulnar -->
+    <path d="M 176 148 C 152 144, 132 148, 122 164 C 110 190, 98 216, 86 242 C 76 262, 68 274, 60 284" stroke-width="2.2"/>
+    <path d="M 96 222 C 88 242, 80 264, 72 284" stroke-width="1.5"/>
+    <path d="M 186 148 C 208 144, 228 148, 238 164 C 250 190, 262 216, 274 242 C 284 262, 292 274, 300 284" stroke-width="2.2"/>
+    <path d="M 264 222 C 272 242, 280 264, 288 284" stroke-width="1.5"/>
+    <!-- Renal & Mesenteric branches -->
+    <path d="M 178 228 L 160 232 M 178 228 L 196 232 M 178 248 L 166 258 M 178 248 L 190 258" stroke-width="1.6"/>
+    <!-- Common Iliac -> Femoral -> Popliteal -> Anterior/Posterior Tibial -->
+    <path d="M 178 292 C 164 304, 155 322, 152 352 C 150 384, 153 420, 156 462 L 154 494" stroke-width="2.5"/>
+    <path d="M 154 336 C 146 356, 146 382, 148 408 M 153 414 C 160 442, 162 468, 162 492" stroke-width="1.3"/>
+    <path d="M 178 292 C 196 304, 205 322, 208 352 C 210 384, 207 420, 204 462 L 206 494" stroke-width="2.5"/>
+    <path d="M 206 336 C 214 356, 214 382, 212 408 M 207 414 C 200 442, 198 468, 198 492" stroke-width="1.3"/>
+  </g>
+  <!-- Heart -->
+  <path d="M 183 166 C 174 160, 168 172, 175 184 C 181 192, 189 196, 194 190 C 200 181, 197 164, 183 166 Z" fill="url(#sv2_533_heartG)" stroke="#881337" stroke-width="1.6"/>
+</svg>

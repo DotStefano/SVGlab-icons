@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 22 130 295" fill="none" width="130" height="295">
+  <defs>
+    <linearGradient id="sv2_485_skinFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E6EC"/><stop offset="18%" stop-color="#F2F4F7"/>
+      <stop offset="50%" stop-color="#F9FAFB"/><stop offset="82%" stop-color="#F2F4F7"/><stop offset="100%" stop-color="#E2E6EC"/>
+    </linearGradient>
+    <radialGradient id="sv2_485_faceFill" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#FAFBFD"/><stop offset="72%" stop-color="#F1F3F6"/><stop offset="100%" stop-color="#DFE3E9"/>
+    </radialGradient>
+    <linearGradient id="sv2_485_sideSkin" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7F8FA"/><stop offset="65%" stop-color="#EEF0F4"/><stop offset="100%" stop-color="#DDE1E8"/>
+    </linearGradient>
+    <linearGradient id="sv2_485_hairG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BFC5CE"/><stop offset="100%" stop-color="#A6AEBA"/>
+    </linearGradient>
+    <radialGradient id="sv2_485_neckSh" cx="50%" cy="28%" r="62%">
+      <stop offset="0%" stop-color="#C5CCD6" stop-opacity="0.72"/><stop offset="100%" stop-color="#C5CCD6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sv2_485_roseG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#FB7185"/><stop offset="100%" stop-color="#BE123C"/></radialGradient>
+    <radialGradient id="sv2_485_pinkG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FDF2F8"/><stop offset="55%" stop-color="#F472B6"/><stop offset="100%" stop-color="#BE185D"/></radialGradient>
+    <radialGradient id="sv2_485_orangeG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FB923C"/><stop offset="100%" stop-color="#C2410C"/></radialGradient>
+    <radialGradient id="sv2_485_greenG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#22C55E"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
+    <radialGradient id="sv2_485_amberG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
+    <linearGradient id="sv2_485_trachBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#6B82B8"/><stop offset="50%" stop-color="#9EB1DB"/><stop offset="100%" stop-color="#586FA3"/></linearGradient>
+    <radialGradient id="sv2_485_boneG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="60%" stop-color="#F5EFE0"/><stop offset="100%" stop-color="#D6CBB3"/></radialGradient>
+    <filter id="sv2_485_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
+  </defs>
+<!-- Standing Human Lateral Profile (Facing Left, Neutral Medical Style) -->
+  <path d="
+    M 84 96
+    C 79 97, 74 96, 72 93
+    C 71 90, 72 87, 73 84
+    C 71 82, 71 79, 73 77
+    C 69 75, 67 73, 69 69
+    C 72 64, 74 59, 76 54
+    C 76 46, 80 34, 92 32
+    C 106 30, 116 42, 116 60
+    C 116 74, 110 86, 106 94
+    C 105 104, 108 114, 114 122
+    C 122 134, 126 154, 124 180
+    C 122 204, 114 224, 116 244
+    C 118 260, 128 278, 125 302
+    C 122 326, 116 350, 114 374
+    C 116 394, 122 414, 120 436
+    C 118 456, 110 474, 109 492
+    C 112 500, 112 508, 102 510
+    C 88 511, 70 510, 62 507
+    C 58 505, 60 500, 67 498
+    C 77 494, 85 488, 88 478
+    C 88 458, 86 436, 86 414
+    C 86 398, 84 386, 84 374
+    C 82 350, 76 322, 76 294
+    C 76 274, 80 256, 80 238
+    C 79 220, 74 204, 72 184
+    C 70 164, 71 144, 76 130
+    C 81 120, 86 112, 86 102 Z"
+    fill="url(#sv2_485_sideSkin)" stroke="#94A3B8" stroke-width="1.35" stroke-linejoin="round"/>
+  <!-- Hair & Ear in Profile -->
+  <path d="M 79 44 C 84 33, 96 30, 106 34 C 115 39, 118 52, 116 66 C 115 76, 110 82, 106 86 C 104 82, 104 74, 102 68 C 98 64, 94 64, 92 70 C 90 60, 88 50, 79 44 Z" fill="url(#sv2_485_hairG)" stroke="#8B94A0" stroke-width="1.1"/>
+  <path d="M 94 67 C 96 62, 100 62, 101 67 C 102 72, 99 77, 96 77" fill="#EEF0F4" stroke="#94A3B8" stroke-width="1.1"/>
+  <path d="M 77 62 L 82 62" stroke="#7B8492" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Resting Lateral Arm & Hand Overlay -->
+  <path d="
+    M 98 134
+    C 108 134, 114 146, 114 166
+    C 114 188, 111 210, 108 230
+    C 105 248, 102 268, 100 284
+    C 101 294, 101 304, 97 312
+    C 95 316, 91 316, 90 311
+    C 89 306, 88 302, 86 306
+    C 84 309, 81 308, 82 303
+    C 83 295, 86 286, 88 278
+    C 89 260, 91 242, 93 224
+    C 92 204, 90 184, 90 164
+    C 90 148, 92 138, 98 134 Z"
+    fill="url(#sv2_485_sideSkin)" stroke="#94A3B8" stroke-width="1.25" stroke-linejoin="round"/>
+  <!-- Subtle anatomical side landmarks (pectoral, knee, calf) -->
+  <path d="M 73 168 C 80 174, 88 174, 92 170 M 85 378 C 88 386, 89 394, 87 400 M 114 402 C 117 420, 116 438, 110 456" stroke="#B4BCC8" stroke-width="0.95" stroke-linecap="round" fill="none"/>
+</svg>

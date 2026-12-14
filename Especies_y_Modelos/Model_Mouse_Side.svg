@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 100" fill="none" width="180" height="100">
+  <defs>
+    <radialGradient id="sv2_490_bodyG" cx="40%" cy="25%" r="75%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#CBD5E1"/></radialGradient>
+    <radialGradient id="sv2_490_skinG" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FEF3E2"/><stop offset="55%" stop-color="#F5D0A9"/><stop offset="100%" stop-color="#E5AC7A"/></radialGradient>
+    <radialGradient id="sv2_490_brainG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FDF2F8"/><stop offset="55%" stop-color="#F9A8D4"/><stop offset="100%" stop-color="#DB2777"/></radialGradient>
+    <radialGradient id="sv2_490_heartG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></radialGradient>
+    <radialGradient id="sv2_490_lungG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#E11D48"/></radialGradient>
+    <radialGradient id="sv2_490_liverG" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="#FEE2E2"/><stop offset="55%" stop-color="#B91C1C"/><stop offset="100%" stop-color="#7F1D1D"/></radialGradient>
+    <radialGradient id="sv2_490_stomG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#EA580C"/></radialGradient>
+    <radialGradient id="sv2_490_kidG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FCE7F3"/><stop offset="55%" stop-color="#BE123C"/><stop offset="100%" stop-color="#881337"/></radialGradient>
+    <radialGradient id="sv2_490_intG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FBBF24"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
+    <radialGradient id="sv2_490_mouseG" cx="38%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#94A3B8"/></radialGradient>
+    <radialGradient id="sv2_490_fishG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="55%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient>
+    <radialGradient id="sv2_490_lymphG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#4ADE80"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
+    <filter id="sv2_490_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.6" stdDeviation="2.2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+  </defs>
+  <!-- Tail -->
+  <path d="M 54 64 C 34 66 22 52 10 58" stroke="#FDA4AF" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Hind & front paws -->
+  <ellipse cx="70" cy="78" rx="9" ry="4" fill="#FECDD3" stroke="#9F1239" stroke-width="1.2"/>
+  <ellipse cx="116" cy="78" rx="7.5" ry="3.5" fill="#FECDD3" stroke="#9F1239" stroke-width="1.2"/>
+  <!-- Body & Head -->
+  <path d="M 52 64 C 50 40 76 28 106 34 C 122 38 134 44 152 54 C 160 58 160 66 150 68 C 136 72 122 76 106 76 C 82 78 58 76 52 64 Z" fill="url(#sv2_490_mouseG)" stroke="#475569" stroke-width="2" filter="url(#sv2_490_sh)"/>
+  <!-- Round ear -->
+  <ellipse cx="122" cy="36" rx="10" ry="12" fill="#FCE7F3" stroke="#475569" stroke-width="1.8" transform="rotate(-18 122 36)"/>
+  <ellipse cx="122" cy="37" rx="6" ry="7.5" fill="#F9A8D4" opacity="0.65" transform="rotate(-18 122 37)"/>
+  <!-- Eye, nose & whiskers -->
+  <circle cx="141" cy="54" r="2.8" fill="#0F172A"/><circle cx="140" cy="53" r="0.9" fill="#FFFFFF"/>
+  <circle cx="157" cy="61" r="3" fill="#FB7185"/>
+  <g stroke="#64748B" stroke-width="1" stroke-linecap="round"><line x1="154" y1="63" x2="170" y2="59"/><line x1="154" y1="65" x2="171" y2="66"/><line x1="153" y1="67" x2="168" y2="73"/></g>
+</svg>

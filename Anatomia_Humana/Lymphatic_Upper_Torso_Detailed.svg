@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230" fill="none" width="300" height="230">
+  <defs>
+    <linearGradient id="sv2_527_skinFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E6EC"/>
+      <stop offset="18%" stop-color="#F2F4F7"/>
+      <stop offset="50%" stop-color="#F9FAFB"/>
+      <stop offset="82%" stop-color="#F2F4F7"/>
+      <stop offset="100%" stop-color="#E2E6EC"/>
+    </linearGradient>
+    <radialGradient id="sv2_527_faceFill" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#FAFBFD"/>
+      <stop offset="72%" stop-color="#F1F3F6"/>
+      <stop offset="100%" stop-color="#DFE3E9"/>
+    </radialGradient>
+    <linearGradient id="sv2_527_sideSkin" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7F8FA"/>
+      <stop offset="65%" stop-color="#EEF0F4"/>
+      <stop offset="100%" stop-color="#DDE1E8"/>
+    </linearGradient>
+    <linearGradient id="sv2_527_hairG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BFC5CE"/>
+      <stop offset="100%" stop-color="#A6AEBA"/>
+    </linearGradient>
+    <radialGradient id="sv2_527_neckSh" cx="50%" cy="28%" r="62%">
+      <stop offset="0%" stop-color="#C5CCD6" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#C5CCD6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sv2_527_mouseFur" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F3F1EF"/>
+      <stop offset="60%" stop-color="#E6E1DC"/>
+      <stop offset="100%" stop-color="#CFC6BE"/>
+    </linearGradient>
+    <linearGradient id="sv2_527_mousePink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5C6C6"/>
+      <stop offset="100%" stop-color="#D99A9A"/>
+    </linearGradient>
+    <radialGradient id="sv2_527_lungRose" cx="38%" cy="32%" r="74%">
+      <stop offset="0%" stop-color="#FAD4DA"/>
+      <stop offset="60%" stop-color="#E296A4"/>
+      <stop offset="100%" stop-color="#C46B7D"/>
+    </radialGradient>
+    <linearGradient id="sv2_527_trachBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6B82B8"/>
+      <stop offset="50%" stop-color="#9EB1DB"/>
+      <stop offset="100%" stop-color="#586FA3"/>
+    </linearGradient>
+    <radialGradient id="sv2_527_heartG" cx="38%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#FCA5A5"/>
+      <stop offset="55%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </radialGradient>
+    <radialGradient id="sv2_527_liverG" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#D98A7C"/>
+      <stop offset="55%" stop-color="#9E4A3E"/>
+      <stop offset="100%" stop-color="#6E2E26"/>
+    </radialGradient>
+    <radialGradient id="sv2_527_stomG" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#FDE2C4"/>
+      <stop offset="55%" stop-color="#E5A27B"/>
+      <stop offset="100%" stop-color="#B86B46"/>
+    </radialGradient>
+    <radialGradient id="sv2_527_salivG" cx="38%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="60%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </radialGradient>
+    <radialGradient id="sv2_527_lymphG" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#DCFCE7"/>
+      <stop offset="55%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#15803D"/>
+    </radialGradient>
+  </defs>
+  <!-- Upper Torso & Neck Bust (Chin to Mid-Chest) -->
+  <path d="
+    M 118 14 C 122 30, 134 40, 150 40 C 166 40, 178 30, 182 14
+    L 174 44 C 174 58, 182 70, 206 78 C 232 86, 250 96, 260 124 L 274 220
+    L 226 220 L 218 156 L 214 220 L 86 220 L 82 156 L 74 220 L 26 220
+    L 40 124 C 50 96, 68 86, 94 78 C 118 70, 126 58, 126 44 Z"
+    fill="url(#sv2_527_skinFill)" stroke="#94A3B8" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Chin & mouth hint -->
+  <path d="M 140 20 Q 150 23 160 20" stroke="#94A3B8" stroke-width="1.15" stroke-linecap="round"/>
+  <!-- Faint pulmonary bronchial tree behind mediastinum -->
+  <g stroke="#CBD5E1" stroke-width="5" stroke-linecap="round" opacity="0.55">
+    <line x1="150" y1="68" x2="150" y2="128"/>
+    <path d="M 150 126 L 116 148 M 116 148 L 96 142 M 116 148 L 100 172 M 116 148 L 122 178"/>
+    <path d="M 150 126 L 184 148 M 184 148 L 204 142 M 184 148 L 200 172 M 184 148 L 178 178"/>
+  </g>
+  <!-- Rich Branching Thoracic Duct & Cervical/Axillary/Brachial Lymphatic Network -->
+  <g stroke="#16A34A" stroke-linecap="round" fill="none">
+    <!-- Thoracic duct arch -->
+    <path d="M 156 218 L 156 96 C 156 80, 174 82, 180 94" stroke-width="2.6"/>
+    <!-- Right lymphatic duct -->
+    <path d="M 144 102 C 138 88, 128 84, 120 92" stroke-width="2.2"/>
+    <!-- Cervical chains -->
+    <path d="M 134 44 C 134 64, 132 78, 126 92 M 166 44 C 166 64, 168 78, 174 92" stroke-width="1.7"/>
+    <path d="M 126 50 L 124 84 M 174 50 L 176 84" stroke-width="1.3" opacity="0.8"/>
+    <!-- Axillary & Brachial branching vessels (Left & Right) -->
+    <path d="M 126 92 C 104 94, 84 104, 72 126 C 60 152, 50 184, 42 218" stroke-width="1.7"/>
+    <path d="M 118 96 C 98 106, 86 122, 80 144 C 72 170, 64 196, 56 218" stroke-width="1.4"/>
+    <path d="M 100 108 C 96 130, 102 152, 114 172" stroke-width="1.2" opacity="0.8"/>
+    <path d="M 174 92 C 196 94, 216 104, 228 126 C 240 152, 250 184, 258 218" stroke-width="1.7"/>
+    <path d="M 182 96 C 202 106, 214 122, 220 144 C 228 170, 236 196, 244 218" stroke-width="1.4"/>
+    <path d="M 200 108 C 204 130, 198 152, 186 172" stroke-width="1.2" opacity="0.8"/>
+    <!-- Mediastinal & Parasternal vessels -->
+    <path d="M 140 106 L 138 218 M 166 106 L 170 218" stroke-width="1.3" opacity="0.75"/>
+  </g>
+  <!-- Detailed Cervical, Supraclavicular, Axillary & Mediastinal Lymph Nodes -->
+  <g fill="url(#sv2_527_lymphG)" stroke="#14532D" stroke-width="1">
+    <!-- Cervical -->
+    <ellipse cx="132" cy="52" rx="3" ry="4"/><ellipse cx="131" cy="64" rx="2.8" ry="3.8"/><ellipse cx="128" cy="76" rx="3" ry="3.8"/>
+    <ellipse cx="168" cy="52" rx="3" ry="4"/><ellipse cx="169" cy="64" rx="2.8" ry="3.8"/><ellipse cx="172" cy="76" rx="3" ry="3.8"/>
+    <!-- Supraclavicular -->
+    <circle cx="114" cy="94" r="3.4"/><circle cx="122" cy="92" r="3"/><circle cx="186" cy="94" r="3.4"/><circle cx="178" cy="92" r="3"/>
+    <!-- Axillary clusters -->
+    <circle cx="88" cy="116" r="3.8"/><circle cx="79" cy="126" r="3.5"/><circle cx="92" cy="130" r="3.4"/><circle cx="84" cy="140" r="3.2"/><circle cx="98" cy="142" r="3"/>
+    <circle cx="212" cy="116" r="3.8"/><circle cx="221" cy="126" r="3.5"/><circle cx="208" cy="130" r="3.4"/><circle cx="216" cy="140" r="3.2"/><circle cx="202" cy="142" r="3"/>
+    <!-- Mediastinal -->
+    <circle cx="140" cy="132" r="3.2"/><circle cx="158" cy="136" r="3.4"/><circle cx="142" cy="158" r="3"/><circle cx="164" cy="164" r="3"/>
+  </g>
+</svg>

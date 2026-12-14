@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" fill="none" width="240" height="220">
+  <defs>
+    <linearGradient id="sv2_475_skinFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E6EC"/>
+      <stop offset="18%" stop-color="#F2F4F7"/>
+      <stop offset="50%" stop-color="#F9FAFB"/>
+      <stop offset="82%" stop-color="#F2F4F7"/>
+      <stop offset="100%" stop-color="#E2E6EC"/>
+    </linearGradient>
+    <radialGradient id="sv2_475_faceFill" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#FAFBFD"/>
+      <stop offset="72%" stop-color="#F1F3F6"/>
+      <stop offset="100%" stop-color="#DFE3E9"/>
+    </radialGradient>
+    <linearGradient id="sv2_475_sideSkin" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7F8FA"/>
+      <stop offset="65%" stop-color="#EEF0F4"/>
+      <stop offset="100%" stop-color="#DDE1E8"/>
+    </linearGradient>
+    <linearGradient id="sv2_475_hairG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BFC5CE"/>
+      <stop offset="100%" stop-color="#A6AEBA"/>
+    </linearGradient>
+    <radialGradient id="sv2_475_neckSh" cx="50%" cy="28%" r="62%">
+      <stop offset="0%" stop-color="#C5CCD6" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#C5CCD6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sv2_475_mouseFur" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F3F1EF"/>
+      <stop offset="60%" stop-color="#E6E1DC"/>
+      <stop offset="100%" stop-color="#CFC6BE"/>
+    </linearGradient>
+    <linearGradient id="sv2_475_mousePink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5C6C6"/>
+      <stop offset="100%" stop-color="#D99A9A"/>
+    </linearGradient>
+    <radialGradient id="sv2_475_lungRose" cx="38%" cy="32%" r="74%">
+      <stop offset="0%" stop-color="#FAD4DA"/>
+      <stop offset="60%" stop-color="#E296A4"/>
+      <stop offset="100%" stop-color="#C46B7D"/>
+    </radialGradient>
+    <linearGradient id="sv2_475_trachBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6B82B8"/>
+      <stop offset="50%" stop-color="#9EB1DB"/>
+      <stop offset="100%" stop-color="#586FA3"/>
+    </linearGradient>
+    <radialGradient id="sv2_475_heartG" cx="38%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#FCA5A5"/>
+      <stop offset="55%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </radialGradient>
+    <radialGradient id="sv2_475_liverG" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#D98A7C"/>
+      <stop offset="55%" stop-color="#9E4A3E"/>
+      <stop offset="100%" stop-color="#6E2E26"/>
+    </radialGradient>
+    <radialGradient id="sv2_475_stomG" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#FDE2C4"/>
+      <stop offset="55%" stop-color="#E5A27B"/>
+      <stop offset="100%" stop-color="#B86B46"/>
+    </radialGradient>
+    <radialGradient id="sv2_475_salivG" cx="38%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="60%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </radialGradient>
+    <radialGradient id="sv2_475_lymphG" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#DCFCE7"/>
+      <stop offset="55%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#15803D"/>
+    </radialGradient>
+  </defs>
+  <!-- Clean BioRender Lateral Human Head & Neck Profile -->
+  <path d="
+    M 122 204
+    C 122 188, 120 176, 114 166
+    C 104 168, 92 170, 84 166
+    C 78 163, 76 156, 78 150
+    C 75 147, 74 143, 77 140
+    C 74 137, 75 133, 79 131
+    C 74 128, 72 124, 74 120
+    C 66 116, 62 112, 66 105
+    C 71 96, 76 88, 79 79
+    C 79 68, 82 54, 90 42
+    C 103 22, 128 14, 152 16
+    C 182 19, 206 42, 208 76
+    C 210 106, 198 130, 186 146
+    C 180 156, 181 174, 192 198
+    C 172 204, 146 206, 122 204 Z"
+    fill="url(#sv2_475_sideSkin)" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Soft lateral neck & jaw shading -->
+  <path d="M 114 166 C 128 164, 140 156, 148 140 C 144 156, 134 170, 120 178 Z" fill="#CBD5E1" opacity="0.45"/>
+  <!-- Sculpted Ear -->
+  <path d="M 152 104 C 154 90, 166 86, 171 96 C 175 106, 170 124, 161 128 C 155 130, 151 125, 152 119" fill="#EEF0F4" stroke="#94A3B8" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M 157 104 C 159 96, 165 95, 167 102 C 168 109, 164 118, 159 120 M 157 110 C 161 108, 163 113, 159 116" stroke="#A6B0BD" stroke-width="1.15" stroke-linecap="round" fill="none"/>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 150" fill="none" width="160" height="150">
+  <defs>
+    <linearGradient id="sv2_496_skinFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E6EC"/><stop offset="18%" stop-color="#F2F4F7"/>
+      <stop offset="50%" stop-color="#F9FAFB"/><stop offset="82%" stop-color="#F2F4F7"/><stop offset="100%" stop-color="#E2E6EC"/>
+    </linearGradient>
+    <radialGradient id="sv2_496_faceFill" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#FAFBFD"/><stop offset="72%" stop-color="#F1F3F6"/><stop offset="100%" stop-color="#DFE3E9"/>
+    </radialGradient>
+    <linearGradient id="sv2_496_sideSkin" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7F8FA"/><stop offset="65%" stop-color="#EEF0F4"/><stop offset="100%" stop-color="#DDE1E8"/>
+    </linearGradient>
+    <linearGradient id="sv2_496_hairG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BFC5CE"/><stop offset="100%" stop-color="#A6AEBA"/>
+    </linearGradient>
+    <radialGradient id="sv2_496_neckSh" cx="50%" cy="28%" r="62%">
+      <stop offset="0%" stop-color="#C5CCD6" stop-opacity="0.72"/><stop offset="100%" stop-color="#C5CCD6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sv2_496_roseG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#FB7185"/><stop offset="100%" stop-color="#BE123C"/></radialGradient>
+    <radialGradient id="sv2_496_pinkG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FDF2F8"/><stop offset="55%" stop-color="#F472B6"/><stop offset="100%" stop-color="#BE185D"/></radialGradient>
+    <radialGradient id="sv2_496_orangeG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FB923C"/><stop offset="100%" stop-color="#C2410C"/></radialGradient>
+    <radialGradient id="sv2_496_greenG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#22C55E"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
+    <radialGradient id="sv2_496_amberG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
+    <linearGradient id="sv2_496_trachBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#6B82B8"/><stop offset="50%" stop-color="#9EB1DB"/><stop offset="100%" stop-color="#586FA3"/></linearGradient>
+    <radialGradient id="sv2_496_boneG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="60%" stop-color="#F5EFE0"/><stop offset="100%" stop-color="#D6CBB3"/></radialGradient>
+    <filter id="sv2_496_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
+  </defs>
+  <!-- Appendix tail -->
+  <path d="M 32 106 C 24 114, 24 124, 32 128" stroke="#B91C1C" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- Haustrated Colon Segments (Ascending, Transverse, Descending, Sigmoid, Rectum) -->
+  <g fill="url(#sv2_496_roseG)" stroke="#881337" stroke-width="1.8" filter="url(#sv2_496_sh)">
+    <circle cx="34" cy="96" r="13"/><circle cx="34" cy="76" r="12"/><circle cx="34" cy="56" r="12"/><circle cx="38" cy="38" r="12"/>
+    <circle cx="56" cy="34" r="12"/><circle cx="76" cy="36" r="12"/><circle cx="96" cy="34" r="12"/><circle cx="116" cy="36" r="12"/>
+    <circle cx="126" cy="54" r="12"/><circle cx="126" cy="74" r="12"/><circle cx="126" cy="94" r="12"/><circle cx="114" cy="110" r="12"/>
+    <circle cx="94" cy="112" r="12"/><rect x="72" y="106" width="18" height="32" rx="9"/>
+  </g>
+</svg>

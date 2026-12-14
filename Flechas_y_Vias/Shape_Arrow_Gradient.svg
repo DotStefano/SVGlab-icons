@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 40" fill="none" width="120" height="40">
+  <defs>
+    <linearGradient id="sv2_143_ag" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#3B82F6" stop-opacity="0.12"/><stop offset="100%" stop-color="#1D4ED8" stop-opacity="1"/></linearGradient>
+  </defs>
+  <path d="M 10 13 L 78 13 L 78 5 L 110 20 L 78 35 L 78 27 L 10 27 Z" fill="url(#sv2_143_ag)" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+</svg>

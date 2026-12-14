@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 100" fill="none" width="180" height="100">
+  <defs>
+    <linearGradient id="sv2_296_strA" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#2563EB"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
+    <linearGradient id="sv2_296_strB" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#0D9488"/><stop offset="100%" stop-color="#134E4A"/></linearGradient>
+    <linearGradient id="sv2_296_strR" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#E11D48"/><stop offset="100%" stop-color="#881337"/></linearGradient>
+    <linearGradient id="sv2_296_strV" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="50%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient>
+    <radialGradient id="sv2_296_hisG" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="55%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#6D28D9"/></radialGradient>
+    <radialGradient id="sv2_296_kIon" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
+    <filter id="sv2_296_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+  </defs>
+  <!-- Interwound supercoiled double loops -->
+  <path d="M 16 50 C 16 20 48 20 62 50 C 76 80 104 80 118 50 C 132 20 164 20 164 50 C 164 80 132 80 118 50 C 104 20 76 20 62 50 C 48 80 16 80 16 50 Z" stroke="#1E3A8A" stroke-width="8.5" stroke-linecap="round" opacity="0.22" filter="url(#sv2_296_sh)"/>
+  <path d="M 16 50 C 16 20 48 20 62 50 C 76 80 104 80 118 50 C 132 20 164 20 164 50" stroke="url(#sv2_296_strA)" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M 164 50 C 164 80 132 80 118 50 C 104 20 76 20 62 50 C 48 80 16 80 16 50" stroke="url(#sv2_296_strB)" stroke-width="5.2" stroke-linecap="round"/>
+  <!-- Inner fine helical accent -->
+  <path d="M 20 50 C 20 26 46 26 62 50 C 78 74 102 74 118 50 C 134 26 160 26 160 50" stroke="#93C5FD" stroke-width="1.6" stroke-dasharray="4 4" stroke-linecap="round"/>
+  <path d="M 160 50 C 160 74 134 74 118 50 C 102 26 78 26 62 50 C 46 74 20 74 20 50" stroke="#99F6E4" stroke-width="1.6" stroke-dasharray="4 4" stroke-linecap="round"/>
+</svg>

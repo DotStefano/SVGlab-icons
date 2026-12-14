@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 130" fill="none" width="240" height="130">
+  <defs>
+    <linearGradient id="sv2_288_strA" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#2563EB"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
+    <linearGradient id="sv2_288_strB" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#0D9488"/><stop offset="100%" stop-color="#134E4A"/></linearGradient>
+    <linearGradient id="sv2_288_strR" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#E11D48"/><stop offset="100%" stop-color="#881337"/></linearGradient>
+    <linearGradient id="sv2_288_strV" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="50%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient>
+    <radialGradient id="sv2_288_hisG" cx="36%" cy="30%" r="70%"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="55%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#6D28D9"/></radialGradient>
+    <radialGradient id="sv2_288_kIon" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
+    <filter id="sv2_288_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+  </defs>
+  <line x1="24.64" y1="65.63" x2="20.46" y2="60.97" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="20.46" y1="60.97" x2="16.27" y2="56.31" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="36.2" y1="61.4" x2="29.37" y2="53.21" stroke="#10B981" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="29.37" y1="53.21" x2="22.54" y2="45.01" stroke="#F43F5E" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="42.59" y1="32.08" x2="47.2" y2="40.73" stroke="#F43F5E" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="47.2" y1="40.73" x2="51.81" y2="49.38" stroke="#10B981" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="53.65" y1="29.18" x2="56.11" y2="36.91" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="56.11" y1="36.91" x2="58.58" y2="44.65" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="65.36" y1="39.2" x2="65.03" y2="35.12" stroke="#10B981" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="65.03" y1="35.12" x2="64.7" y2="31.04" stroke="#F43F5E" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="72.19" y1="46.34" x2="73.94" y2="35.48" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="73.94" y1="35.48" x2="75.7" y2="24.63" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="81.53" y1="41.35" x2="82.86" y2="37.97" stroke="#F43F5E" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="82.86" y1="37.97" x2="84.19" y2="34.59" stroke="#10B981" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="96.1" y1="35.16" x2="91.77" y2="42.41" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="91.77" y1="42.41" x2="87.45" y2="49.66" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="106.46" y1="40.84" x2="100.69" y2="48.47" stroke="#10B981" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="100.69" y1="48.47" x2="94.91" y2="56.1" stroke="#F43F5E" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="111.28" y1="71.64" x2="118.51" y2="63.65" stroke="#F43F5E" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="118.51" y1="63.65" x2="125.75" y2="55.67" stroke="#10B981" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="123.55" y1="76.06" x2="127.43" y2="71.68" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="127.43" y1="71.68" x2="131.3" y2="67.29" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="140.5" y1="74.01" x2="136.34" y2="79.22" stroke="#10B981" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="136.34" y1="79.22" x2="132.19" y2="84.42" stroke="#F43F5E" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="151.03" y1="76.92" x2="145.26" y2="85.73" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="145.26" y1="85.73" x2="139.48" y2="94.54" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="160.74" y1="103.66" x2="163.09" y2="93.92" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="163.09" y1="93.92" x2="165.43" y2="84.18" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="172" y1="102.78" x2="172" y2="95" stroke="#10B981" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="172" y1="95" x2="172" y2="87.22" stroke="#F43F5E" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="179.85" y1="89.5" x2="180.91" y2="93.92" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="180.91" y1="93.92" x2="181.98" y2="98.34" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="185.2" y1="80.8" x2="189.83" y2="90.75" stroke="#F43F5E" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="189.83" y1="90.75" x2="194.45" y2="100.71" stroke="#10B981" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="213.12" y1="86.06" x2="207.66" y2="79.22" stroke="#10B981" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="207.66" y1="79.22" x2="202.2" y2="72.38" stroke="#F43F5E" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="222.74" y1="78.66" x2="216.57" y2="71.68" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="216.57" y1="71.68" x2="210.4" y2="64.7" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 16 65 L 16 62.02 L 16.07 59.1 L 16.27 56.31 L 16.65 53.71 L 17.26 51.34 L 18.14 49.26 L 19.31 47.5 L 20.78 46.08 L 22.54 45.01 L 24.59 44.31 L 26.88 43.94 L 29.38 43.9 L 32.04 44.14 L 34.79 44.63 L 37.57 45.29 L 40.33 46.08 L 42.99 46.91 L 45.51 47.73 L 47.84 48.46 L 49.94 49.03 L 51.81 49.38 L 53.42 49.45 L 54.8 49.2 L 55.96 48.6 L 56.94 47.63 L 57.8 46.31 L 58.58 44.65 L 59.34 42.69 L 60.15 40.5 L 61.06 38.15 L 62.1 35.73 L 63.31 33.32 L 64.7 31.04 L 66.27 28.98 L 68 27.22 L 69.86 25.86 L 71.8 24.95 L 73.76 24.53 L 75.7 24.63 L 77.55 25.24 L 79.26 26.34 L 80.8 27.9 L 82.14 29.84 L 83.26 32.1 L 84.19 34.59 L 84.93 37.23 L 85.52 39.92 L 86.01 42.58 L 86.45 45.14 L 86.91 47.52 L 87.45 49.66 L 88.12 51.53 L 88.97 53.08 L 90.05 54.31 L 91.39 55.21 L 93.01 55.8 L 94.91 56.1 L 97.08 56.15 L 99.5 55.99 L 102.12 55.68 L 104.91 55.27 L 107.8 54.84 L 110.72 54.43 L 113.63 54.11 L 116.45 53.94 L 119.12 53.97 L 121.58 54.25 L 123.81 54.8 L 125.75 55.67 L 127.39 56.85 L 128.72 58.36 L 129.75 60.18 L 130.5 62.3 L 131 64.68 L 131.3 67.29 L 131.46 70.07 L 131.52 72.97 L 131.57 75.92 L 131.65 78.86 L 131.84 81.71 L 132.19 84.42 L 132.74 86.93 L 133.54 89.16 L 134.61 91.07 L 135.97 92.62 L 137.6 93.79 L 139.48 94.54 L 141.6 94.89 L 143.9 94.84 L 146.34 94.43 L 148.85 93.68 L 151.38 92.66 L 153.86 91.42 L 156.24 90.06 L 158.47 88.65 L 160.52 87.27 L 162.37 86.02 L 164 84.96 L 165.43 84.18 L 166.69 83.74 L 167.81 83.66 L 168.85 83.98 L 169.86 84.7 L 170.89 85.8 L 172 87.22 L 173.24 88.91 L 174.64 90.8 L 176.22 92.78 L 177.98 94.76 L 179.91 96.65 L 181.98 98.34 L 184.14 99.76 L 186.35 100.82 L 188.54 101.48 L 190.66 101.69 L 192.64 101.43 L 194.45 100.71 L 196.05 99.52 L 197.41 97.92 L 198.52 95.94 L 199.38 93.65 L 200.02 91.1 L 200.48 88.38 L 200.78 85.55 L 201 82.7 L 201.19 79.89 L 201.41 77.2 L 201.73 74.67 L 202.2 72.38 L 202.87 70.34 L 203.8 68.6 L 205 67.16 L 206.51 66.04 L 208.31 65.23 L 210.4 64.7 L 212.77 64.42 L 215.36 64.37 L 218.13 64.48 L 221.03 64.71 L 224 65" stroke="url(#sv2_288_strB)" stroke-width="4.2" stroke-linecap="round" filter="url(#sv2_288_sh)"/>
+  <path d="M 16 65 L 18.97 65.29 L 21.87 65.52 L 24.64 65.63 L 27.23 65.58 L 29.6 65.3 L 31.69 64.77 L 33.49 63.96 L 35 62.84 L 36.2 61.4 L 37.13 59.66 L 37.8 57.62 L 38.27 55.33 L 38.59 52.8 L 38.81 50.11 L 39 47.3 L 39.22 44.45 L 39.52 41.62 L 39.98 38.9 L 40.62 36.35 L 41.48 34.06 L 42.59 32.08 L 43.95 30.48 L 45.55 29.29 L 47.36 28.57 L 49.34 28.31 L 51.46 28.52 L 53.65 29.18 L 55.86 30.24 L 58.02 31.66 L 60.09 33.35 L 62.02 35.24 L 63.78 37.22 L 65.36 39.2 L 66.76 41.09 L 68 42.78 L 69.11 44.2 L 70.14 45.3 L 71.15 46.02 L 72.19 46.34 L 73.31 46.26 L 74.57 45.82 L 76 45.04 L 77.63 43.98 L 79.48 42.73 L 81.53 41.35 L 83.76 39.94 L 86.14 38.58 L 88.62 37.34 L 91.15 36.32 L 93.66 35.57 L 96.1 35.16 L 98.4 35.11 L 100.52 35.46 L 102.4 36.21 L 104.03 37.38 L 105.39 38.93 L 106.46 40.84 L 107.26 43.07 L 107.81 45.58 L 108.16 48.29 L 108.35 51.14 L 108.43 54.08 L 108.48 57.03 L 108.54 59.93 L 108.7 62.71 L 109 65.32 L 109.5 67.7 L 110.25 69.82 L 111.28 71.64 L 112.61 73.15 L 114.25 74.33 L 116.19 75.2 L 118.42 75.75 L 120.88 76.03 L 123.55 76.06 L 126.37 75.89 L 129.28 75.57 L 132.2 75.16 L 135.09 74.73 L 137.88 74.32 L 140.5 74.01 L 142.92 73.85 L 145.09 73.9 L 146.99 74.2 L 148.61 74.79 L 149.95 75.69 L 151.03 76.92 L 151.88 78.47 L 152.55 80.34 L 153.09 82.48 L 153.55 84.86 L 153.99 87.42 L 154.48 90.08 L 155.07 92.77 L 155.81 95.41 L 156.74 97.9 L 157.86 100.16 L 159.2 102.1 L 160.74 103.66 L 162.45 104.76 L 164.3 105.37 L 166.24 105.47 L 168.2 105.05 L 170.14 104.14 L 172 102.78 L 173.73 101.02 L 175.3 98.96 L 176.69 96.68 L 177.9 94.27 L 178.94 91.85 L 179.85 89.5 L 180.66 87.31 L 181.42 85.35 L 182.2 83.69 L 183.06 82.37 L 184.04 81.4 L 185.2 80.8 L 186.58 80.55 L 188.19 80.62 L 190.06 80.97 L 192.16 81.54 L 194.49 82.27 L 197.01 83.09 L 199.67 83.92 L 202.43 84.71 L 205.21 85.37 L 207.96 85.86 L 210.62 86.1 L 213.12 86.06 L 215.41 85.69 L 217.46 84.99 L 219.22 83.92 L 220.69 82.5 L 221.86 80.74 L 222.74 78.66 L 223.35 76.29 L 223.73 73.69 L 223.93 70.9 L 224 67.98 L 224 65" stroke="url(#sv2_288_strA)" stroke-width="4.4" stroke-linecap="round" filter="url(#sv2_288_sh)"/>
+
+</svg>

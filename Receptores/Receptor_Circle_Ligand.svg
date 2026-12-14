@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100" height="100">
+  <defs>
+    <radialGradient id="sv2_237_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#EEF2FF"/><stop offset="55%" stop-color="#A5B4FC"/><stop offset="100%" stop-color="#6366F1"/></radialGradient>
+    <radialGradient id="sv2_237_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#A5B4FC"/><stop offset="55%" stop-color="#6366F1"/><stop offset="100%" stop-color="#4338CA"/></radialGradient>
+    <linearGradient id="sv2_237_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#EEF2FF"/><stop offset="50%" stop-color="#A5B4FC"/><stop offset="100%" stop-color="#6366F1"/></linearGradient>
+    <filter id="sv2_237_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
+  </defs>
+  <path d="M 34 36 A 16 16 0 0 0 66 36 L 66 56 L 56 56 L 56 88 L 44 88 L 44 56 L 34 56 Z" fill="url(#sv2_237_g1)" stroke="#312E81" stroke-width="2" stroke-linejoin="round" filter="url(#sv2_237_sh)"/>
+  <circle cx="50" cy="28" r="13" fill="url(#sv2_237_g2)" stroke="#312E81" stroke-width="2" filter="url(#sv2_237_sh)"/>
+</svg>

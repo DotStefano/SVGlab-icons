@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540" fill="none" width="360" height="540">
+  <defs>
+    <linearGradient id="sv2_469_skinFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E6EC"/>
+      <stop offset="18%" stop-color="#F2F4F7"/>
+      <stop offset="50%" stop-color="#F9FAFB"/>
+      <stop offset="82%" stop-color="#F2F4F7"/>
+      <stop offset="100%" stop-color="#E2E6EC"/>
+    </linearGradient>
+    <radialGradient id="sv2_469_faceFill" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#FAFBFD"/>
+      <stop offset="72%" stop-color="#F1F3F6"/>
+      <stop offset="100%" stop-color="#DFE3E9"/>
+    </radialGradient>
+    <linearGradient id="sv2_469_hairG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BFC5CE"/>
+      <stop offset="100%" stop-color="#A6AEBA"/>
+    </linearGradient>
+    <radialGradient id="sv2_469_neckSh" cx="50%" cy="28%" r="62%">
+      <stop offset="0%" stop-color="#C5CCD6" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#C5CCD6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sv2_469_lungG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#E11D48"/></radialGradient>
+    <radialGradient id="sv2_469_heartG" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></radialGradient>
+    <radialGradient id="sv2_469_liverG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FEE2E2"/><stop offset="55%" stop-color="#B91C1C"/><stop offset="100%" stop-color="#7F1D1D"/></radialGradient>
+    <radialGradient id="sv2_469_stomG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#EA580C"/></radialGradient>
+    <radialGradient id="sv2_469_lymphG" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#4ADE80"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
+    <radialGradient id="sv2_469_boneG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="55%" stop-color="#F5EFE0"/><stop offset="100%" stop-color="#D6CBB3"/></radialGradient>
+  </defs>
+  <!-- Flowing shoulder-framing hair behind neck & shoulders -->
+  <path d="M 157 62 C 149 78, 148 102, 152 122 C 156 125, 162 123, 166 116 L 194 116 C 198 123, 204 125, 208 122 C 212 102, 211 78, 203 62 Z" fill="url(#sv2_469_hairG)" stroke="#8B94A0" stroke-width="1.2" stroke-linejoin="round"/>
+  <!-- Seamless bilateral anatomical female silhouette -->
+  <path d="
+    M 168 101
+    C 167 113, 162 120, 150 125
+    C 138 130, 127 135, 121 147
+    C 116 158, 113 174, 108 190
+    C 103 203, 97 214, 90 226
+    C 82 242, 74 258, 64 271
+    C 58 273, 48 274, 40 277
+    C 37 278, 38 282, 42 282
+    C 49 281, 55 280, 59 281
+    C 54 288, 47 297, 43 305
+    C 41 308, 44 311, 47 308
+    C 52 301, 57 293, 62 288
+    C 58 296, 52 307, 49 314
+    C 48 317, 51 319, 54 316
+    C 59 308, 64 298, 68 292
+    C 65 300, 60 309, 58 315
+    C 57 318, 61 319, 63 316
+    C 67 308, 71 299, 74 294
+    C 72 300, 69 307, 68 311
+    C 67 314, 71 315, 73 312
+    C 77 303, 81 292, 82 282
+    C 92 265, 101 248, 111 231
+    C 117 219, 122 207, 126 195
+    C 130 184, 134 175, 138 169
+    C 142 184, 146 202, 147 219
+    C 148 234, 137 250, 133 268
+    C 129 288, 132 312, 136 338
+    C 139 357, 143 373, 144 386
+    C 142 399, 141 415, 143 432
+    C 145 450, 150 466, 151 480
+    C 149 488, 143 494, 138 500
+    C 136 503, 139 506, 142 504
+    C 143 507, 146 508, 148 505
+    C 149 508, 153 509, 155 506
+    C 157 509, 161 509, 163 506
+    C 166 509, 170 508, 171 502
+    C 171 494, 167 486, 165 478
+    C 166 460, 171 442, 171 422
+    C 171 408, 167 396, 167 384
+    C 169 366, 175 342, 177 315
+    C 178 304, 179 298, 180 298
+    C 181 298, 182 304, 183 315
+    C 185 342, 191 366, 193 384
+    C 193 396, 189 408, 189 422
+    C 189 442, 194 460, 195 478
+    C 193 486, 189 494, 189 502
+    C 190 508, 194 509, 197 506
+    C 199 509, 203 509, 205 506
+    C 207 509, 211 508, 212 505
+    C 214 508, 217 507, 218 504
+    C 221 506, 224 503, 222 500
+    C 217 494, 211 488, 209 480
+    C 210 466, 215 450, 217 432
+    C 219 415, 218 399, 216 386
+    C 217 373, 221 357, 224 338
+    C 228 312, 231 288, 227 268
+    C 223 250, 212 234, 213 219
+    C 214 202, 218 184, 222 169
+    C 226 175, 230 184, 234 195
+    C 238 207, 243 219, 249 231
+    C 259 248, 268 265, 278 282
+    C 279 292, 283 303, 287 312
+    C 289 315, 293 314, 292 311
+    C 291 307, 288 300, 286 294
+    C 289 299, 293 308, 297 316
+    C 299 319, 303 318, 302 315
+    C 300 309, 295 300, 292 292
+    C 296 298, 301 308, 306 316
+    C 309 319, 312 317, 311 314
+    C 308 307, 302 296, 298 288
+    C 303 293, 308 301, 313 308
+    C 316 311, 319 308, 317 305
+    C 313 297, 306 288, 301 281
+    C 305 280, 311 281, 318 282
+    C 322 282, 323 278, 320 277
+    C 312 274, 302 273, 296 271
+    C 286 258, 278 242, 270 226
+    C 263 214, 257 203, 252 190
+    C 247 174, 244 158, 239 147
+    C 233 135, 222 130, 210 125
+    C 198 120, 193 113, 192 101
+    Z" fill="url(#sv2_469_skinFill)" stroke="#94A3B8" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M 168 102 C 173 111, 187 111, 192 102 C 191 114, 186 124, 180 129 C 174 124, 169 114, 168 102 Z" fill="url(#sv2_469_neckSh)"/>
+  <g stroke="#B4BCC8" stroke-width="0.95" stroke-linecap="round" fill="none">
+    <path d="M 146 135 C 157 132, 168 135, 176 138 M 214 135 C 203 132, 192 135, 184 138"/>
+    <path d="M 143 185 C 149 194, 165 196, 174 187 M 217 185 C 211 194, 195 196, 186 187" opacity="0.6"/>
+    <path d="M 179 236 C 180 238, 181 238, 181 236" stroke-width="1.2" opacity="0.7"/>
+    <path d="M 149 380 Q 155 376 161 380 M 150 392 Q 155 396 160 392" opacity="0.58"/>
+    <path d="M 199 380 Q 205 376 211 380 M 200 392 Q 205 396 210 392" opacity="0.58"/>
+    <path d="M 142 503 L 145 498 M 148 504 L 150 498 M 155 505 L 156 498 M 163 505 L 163 497" opacity="0.7"/>
+    <path d="M 218 503 L 215 498 M 212 504 L 210 498 M 205 505 L 204 498 M 197 505 L 197 497" opacity="0.7"/>
+  </g>
+  <!-- Face -->
+  <path d="M 160 73 C 160 54, 168 46, 180 46 C 192 46, 200 54, 200 73 C 200 86, 195 96, 189 102 C 185 106, 183 107, 180 107 C 177 107, 175 106, 171 102 C 165 96, 160 86, 160 73 Z" fill="url(#sv2_469_faceFill)" stroke="#94A3B8" stroke-width="1.3"/>
+  <!-- Soft parted front hair -->
+  <path d="M 159 74 C 157 54, 164 41, 180 41 C 196 41, 203 54, 201 74 C 197 62, 189 54, 177 52 C 168 55, 163 62, 159 74 Z" fill="url(#sv2_469_hairG)" stroke="#8B94A0" stroke-width="1.15"/>
+  <path d="M 166 70 Q 170.5 68 175 70 M 185 70 Q 189.5 68 194 70" stroke="#7B8492" stroke-width="1.25" stroke-linecap="round"/>
+  <ellipse cx="170.5" cy="75" rx="3.2" ry="1.6" fill="#FFFFFF" stroke="#8B94A0" stroke-width="0.85"/><circle cx="170.5" cy="75" r="1.35" fill="#64748B"/>
+  <ellipse cx="189.5" cy="75" rx="3.2" ry="1.6" fill="#FFFFFF" stroke="#8B94A0" stroke-width="0.85"/><circle cx="189.5" cy="75" r="1.35" fill="#64748B"/>
+  <path d="M 178 84 Q 180 86.5 182 84" stroke="#94A3B8" stroke-width="1.0" stroke-linecap="round"/>
+  <path d="M 174.5 93.5 Q 180 95.8 185.5 93.5" stroke="#8B94A0" stroke-width="1.15" stroke-linecap="round"/>
+</svg>

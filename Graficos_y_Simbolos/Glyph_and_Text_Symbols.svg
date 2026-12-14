@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160" fill="none" width="520" height="160">
+  <rect x="0" y="0" width="520" height="160" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="20" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569">GREEK &amp; MATHEMATICAL GLYPHS</text>
+  <text x="20" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#0F172A" letter-spacing="8">α β γ δ ε ζ η θ κ λ μ ν π ρ σ τ φ ω Δ Σ Ω</text>
+  <text x="20" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#1D4ED8" letter-spacing="8">→ ← ↑ ↓ ↔ ⇌ ± ≤ ≥ ≈ ∞ ° ′ ″ • ◦ × ÷</text>
+  <g transform="translate(24,122)">
+    <circle cx="12" cy="12" r="11" fill="#10B981"/><path d="M 7 12 L 11 16 L 18 8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="48" cy="12" r="11" fill="#EF4444"/><path d="M 43 7 L 53 17 M 53 7 L 43 17" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+    <polygon points="84,2 96,22 72,22" fill="#F59E0B" stroke="#92400E" stroke-width="1.4"/><text x="84" y="19" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">!</text>
+    <circle cx="122" cy="12" r="11" fill="#3B82F6"/><text x="122" y="16" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">i</text>
+    <rect x="150" y="2" width="44" height="20" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.4"/><text x="172" y="16" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1D4ED8">+ATP</text>
+    <rect x="206" y="2" width="44" height="20" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.4"/><text x="228" y="16" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#92400E">P</text>
+  </g>
+</svg>

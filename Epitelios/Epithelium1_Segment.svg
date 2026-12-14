@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 64" fill="none" width="50" height="64">
+  <defs>
+    <linearGradient id="sv2_027_cellG" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="50%" stop-color="#DBEAFE"/><stop offset="100%" stop-color="#93C5FD"/></linearGradient>
+    <radialGradient id="sv2_027_nucG" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="55%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient>
+  </defs>
+  <rect x="4" y="52" width="42" height="5.5" rx="2.5" fill="#93C5FD" stroke="#1E3A8A" stroke-width="1"/>
+  <rect x="6.8" y="10" width="36.4" height="41" rx="5" fill="url(#sv2_027_cellG)" stroke="#1E3A8A" stroke-width="1.2"/>
+  <ellipse cx="25" cy="33.78" rx="10.64" ry="9.02" fill="url(#sv2_027_nucG)" stroke="#1E3A8A" stroke-width="0.9"/>
+  <ellipse cx="21.96" cy="31.32" rx="3.42" ry="2.87" fill="#FFFFFF" opacity="0.5"/>
+
+</svg>

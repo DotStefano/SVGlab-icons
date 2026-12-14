@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100" height="100">
+  <defs>
+    <radialGradient id="sv2_252_g1" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#F43F5E"/></radialGradient>
+    <radialGradient id="sv2_252_g2" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="55%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#BE123C"/></radialGradient>
+    <linearGradient id="sv2_252_lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="50%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#F43F5E"/></linearGradient>
+    <filter id="sv2_252_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.13"/></filter>
+  </defs>
+  <path d="M 10 56 C 24 34 38 34 50 56 C 62 78 76 78 90 56" stroke="#881337" stroke-width="3.8" stroke-linecap="round"/>
+  <g stroke="#F43F5E" stroke-width="2.4" stroke-linecap="round">
+    <line x1="18" y1="45" x2="18" y2="33"/><line x1="28" y1="40" x2="28" y2="28"/><line x1="38" y1="44" x2="38" y2="32"/>
+    <line x1="58" y1="68" x2="58" y2="56"/><line x1="68" y1="73" x2="68" y2="61"/><line x1="78" y1="69" x2="78" y2="57"/>
+  </g>
+</svg>

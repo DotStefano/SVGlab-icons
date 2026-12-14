@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100" height="100">
+  <defs>
+    <radialGradient id="sv2_121_cg" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FDF4F6"/><stop offset="55%" stop-color="#F7E4EA"/><stop offset="100%" stop-color="#E5B8C6"/></radialGradient>
+    <radialGradient id="sv2_121_ng" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#E5B8C6"/><stop offset="55%" stop-color="#C06C84"/><stop offset="100%" stop-color="#873E54"/></radialGradient>
+    <filter id="sv2_121_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.12"/></filter>
+  </defs>
+  <rect x="22" y="14" width="56" height="72" rx="14" fill="url(#sv2_121_cg)" stroke="#592434" stroke-width="2.2" filter="url(#sv2_121_sh)"/>
+  <ellipse cx="50" cy="56" rx="14" ry="12" fill="url(#sv2_121_ng)" stroke="#592434" stroke-width="1.6"/>
+</svg>

@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 160" fill="none" width="260" height="160">
+  <defs>
+    <radialGradient id="sv2_303_lipH" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FCD34D"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
+    <linearGradient id="sv2_303_pBlue" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#93C5FD"/><stop offset="50%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></linearGradient>
+    <linearGradient id="sv2_303_pTeal" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="50%" stop-color="#14B8A6"/><stop offset="100%" stop-color="#0F766E"/></linearGradient>
+    <linearGradient id="sv2_303_pViol" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#DDD6FE"/><stop offset="50%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#5B21B6"/></linearGradient>
+    <linearGradient id="sv2_303_pRose" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FDA4AF"/><stop offset="50%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></linearGradient>
+    <linearGradient id="sv2_303_pAmb" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FEF08A"/><stop offset="50%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></linearGradient>
+    <linearGradient id="sv2_303_pGrn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#86EFAC"/><stop offset="50%" stop-color="#22C55E"/><stop offset="100%" stop-color="#15803D"/></linearGradient>
+    <filter id="sv2_303_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+  </defs>
+  <path d="M 8.4 67 Q 7.4 73 8.6 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 11.6 67 Q 12.6 73 11.4 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 8.4 93 Q 7.4 87 8.6 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 11.6 93 Q 12.6 87 11.4 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="10" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="10" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 18.9 67 Q 17.9 73 19.1 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 22.1 67 Q 23.1 73 21.9 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 18.9 93 Q 17.9 87 19.1 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 22.1 93 Q 23.1 87 21.9 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="20.5" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="20.5" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 29.4 67 Q 28.4 73 29.6 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 32.6 67 Q 33.6 73 32.4 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 29.4 93 Q 28.4 87 29.6 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 32.6 93 Q 33.6 87 32.4 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="31" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="31" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 39.9 67 Q 38.9 73 40.1 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 43.1 67 Q 44.1 73 42.9 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 39.9 93 Q 38.9 87 40.1 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 43.1 93 Q 44.1 87 42.9 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="41.5" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="41.5" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 50.4 67 Q 49.4 73 50.6 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 53.6 67 Q 54.6 73 53.4 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 50.4 93 Q 49.4 87 50.6 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 53.6 93 Q 54.6 87 53.4 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="52" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="52" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 60.9 67 Q 59.9 73 61.1 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 64.1 67 Q 65.1 73 63.9 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 60.9 93 Q 59.9 87 61.1 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 64.1 93 Q 65.1 87 63.9 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="62.5" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="62.5" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 71.4 67 Q 70.4 73 71.6 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 74.6 67 Q 75.6 73 74.4 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 71.4 93 Q 70.4 87 71.6 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 74.6 93 Q 75.6 87 74.4 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="73" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="73" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 81.9 67 Q 80.9 73 82.1 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 85.1 67 Q 86.1 73 84.9 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 81.9 93 Q 80.9 87 82.1 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 85.1 93 Q 86.1 87 84.9 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="83.5" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="83.5" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 92.4 67 Q 91.4 73 92.6 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 95.6 67 Q 96.6 73 95.4 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 92.4 93 Q 91.4 87 92.6 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 95.6 93 Q 96.6 87 95.4 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="94" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="94" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 102.9 67 Q 101.9 73 103.1 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 106.1 67 Q 107.1 73 105.9 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 102.9 93 Q 101.9 87 103.1 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 106.1 93 Q 107.1 87 105.9 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="104.5" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="104.5" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 113.4 67 Q 112.4 73 113.6 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 116.6 67 Q 117.6 73 116.4 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 113.4 93 Q 112.4 87 113.6 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 116.6 93 Q 117.6 87 116.4 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="115" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="115" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 123.9 67 Q 122.9 73 124.1 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 127.1 67 Q 128.1 73 126.9 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 123.9 93 Q 122.9 87 124.1 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 127.1 93 Q 128.1 87 126.9 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="125.5" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="125.5" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 134.4 67 Q 133.4 73 134.6 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 137.6 67 Q 138.6 73 137.4 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 134.4 93 Q 133.4 87 134.6 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 137.6 93 Q 138.6 87 137.4 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="136" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="136" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 144.9 67 Q 143.9 73 145.1 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 148.1 67 Q 149.1 73 147.9 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 144.9 93 Q 143.9 87 145.1 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 148.1 93 Q 149.1 87 147.9 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="146.5" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="146.5" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 155.4 67 Q 154.4 73 155.6 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 158.6 67 Q 159.6 73 158.4 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 155.4 93 Q 154.4 87 155.6 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 158.6 93 Q 159.6 87 158.4 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="157" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="157" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 165.9 67 Q 164.9 73 166.1 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 169.1 67 Q 170.1 73 168.9 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 165.9 93 Q 164.9 87 166.1 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 169.1 93 Q 170.1 87 168.9 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="167.5" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="167.5" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 176.4 67 Q 175.4 73 176.6 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 179.6 67 Q 180.6 73 179.4 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 176.4 93 Q 175.4 87 176.6 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 179.6 93 Q 180.6 87 179.4 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="178" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="178" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 186.9 67 Q 185.9 73 187.1 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 190.1 67 Q 191.1 73 189.9 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 186.9 93 Q 185.9 87 187.1 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 190.1 93 Q 191.1 87 189.9 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="188.5" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="188.5" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 197.4 67 Q 196.4 73 197.6 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 200.6 67 Q 201.6 73 200.4 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 197.4 93 Q 196.4 87 197.6 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 200.6 93 Q 201.6 87 200.4 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="199" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="199" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 207.9 67 Q 206.9 73 208.1 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 211.1 67 Q 212.1 73 210.9 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 207.9 93 Q 206.9 87 208.1 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 211.1 93 Q 212.1 87 210.9 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="209.5" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="209.5" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 218.4 67 Q 217.4 73 218.6 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 221.6 67 Q 222.6 73 221.4 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 218.4 93 Q 217.4 87 218.6 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 221.6 93 Q 222.6 87 221.4 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="220" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="220" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 228.9 67 Q 227.9 73 229.1 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 232.1 67 Q 233.1 73 231.9 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 228.9 93 Q 227.9 87 229.1 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 232.1 93 Q 233.1 87 231.9 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="230.5" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="230.5" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <path d="M 239.4 67 Q 238.4 73 239.6 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 242.6 67 Q 243.6 73 242.4 78.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 239.4 93 Q 238.4 87 239.6 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <path d="M 242.6 93 Q 243.6 87 242.4 81.5" stroke="#B45309" stroke-width="1.1" opacity="0.6"/>
+  <circle cx="241" cy="63" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+  <circle cx="241" cy="97" r="4.2" fill="url(#sv2_303_lipH)" stroke="#92400E" stroke-width="0.8"/>
+
+  <!-- 1. GPI-Anchored (Extracellular) -->
+  <line x1="56" y1="62" x2="56" y2="42" stroke="#15803D" stroke-width="2.4" stroke-dasharray="3 2"/>
+  <circle cx="56" cy="30" r="15" fill="url(#sv2_303_pGrn)" stroke="#14532D" stroke-width="1.8" filter="url(#sv2_303_sh)"/>
+  <text x="56" y="138" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#14532D">GPI-anchored</text>
+  <!-- 2. Monotopic / Lipid-Anchored (Intracellular) -->
+  <path d="M 130 98 L 130 116" stroke="#B45309" stroke-width="2.6"/>
+  <ellipse cx="130" cy="126" rx="18" ry="12" fill="url(#sv2_303_pBlue)" stroke="#1E3A8A" stroke-width="1.8" filter="url(#sv2_303_sh)"/>
+  <text x="130" y="34" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#1E3A8A">Lipid-anchored</text>
+  <!-- 3. Peripheral Surface Protein -->
+  <ellipse cx="204" cy="44" rx="20" ry="13" fill="url(#sv2_303_pViol)" stroke="#4C1D95" stroke-width="1.8" filter="url(#sv2_303_sh)"/>
+  <text x="204" y="138" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#4C1D95">Peripheral</text>
+</svg>

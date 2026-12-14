@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" fill="none" width="120" height="100">
+  <rect x="6" y="10" width="108" height="80" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Reference gene exons -->
+  <line x1="14" y1="78" x2="106" y2="78" stroke="#334155" stroke-width="2"/>
+  <rect x="16" y="72" width="22" height="12" rx="2" fill="#2563EB"/><rect x="52" y="72" width="26" height="12" rx="2" fill="#2563EB"/><rect x="88" y="72" width="16" height="12" rx="2" fill="#2563EB"/>
+  <!-- Aligned short reads pileup -->
+  <g stroke-width="3.2" stroke-linecap="round">
+    <line x1="18" y1="62" x2="36" y2="62" stroke="#14B8A6"/><line x1="16" y1="55" x2="34" y2="55" stroke="#14B8A6"/><line x1="20" y1="48" x2="38" y2="48" stroke="#F59E0B"/>
+    <line x1="52" y1="62" x2="76" y2="62" stroke="#14B8A6"/><line x1="54" y1="55" x2="78" y2="55" stroke="#F43F5E"/><line x1="50" y1="48" x2="74" y2="48" stroke="#14B8A6"/><line x1="56" y1="41" x2="76" y2="41" stroke="#F59E0B"/><line x1="54" y1="34" x2="72" y2="34" stroke="#14B8A6"/><line x1="58" y1="27" x2="74" y2="27" stroke="#3B82F6"/>
+    <line x1="88" y1="62" x2="104" y2="62" stroke="#F43F5E"/><line x1="90" y1="55" x2="104" y2="55" stroke="#14B8A6"/><line x1="88" y1="48" x2="102" y2="48" stroke="#F59E0B"/>
+  </g>
+</svg>

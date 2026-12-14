@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 120" fill="none" width="150" height="120">
+  <defs>
+    <radialGradient id="sv2_499_bodyG" cx="40%" cy="25%" r="75%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#CBD5E1"/></radialGradient>
+    <radialGradient id="sv2_499_skinG" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FEF3E2"/><stop offset="55%" stop-color="#F5D0A9"/><stop offset="100%" stop-color="#E5AC7A"/></radialGradient>
+    <radialGradient id="sv2_499_brainG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FDF2F8"/><stop offset="55%" stop-color="#F9A8D4"/><stop offset="100%" stop-color="#DB2777"/></radialGradient>
+    <radialGradient id="sv2_499_heartG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFE4E6"/><stop offset="55%" stop-color="#F43F5E"/><stop offset="100%" stop-color="#9F1239"/></radialGradient>
+    <radialGradient id="sv2_499_lungG" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="55%" stop-color="#FDA4AF"/><stop offset="100%" stop-color="#E11D48"/></radialGradient>
+    <radialGradient id="sv2_499_liverG" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="#FEE2E2"/><stop offset="55%" stop-color="#B91C1C"/><stop offset="100%" stop-color="#7F1D1D"/></radialGradient>
+    <radialGradient id="sv2_499_stomG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF7ED"/><stop offset="55%" stop-color="#FDBA74"/><stop offset="100%" stop-color="#EA580C"/></radialGradient>
+    <radialGradient id="sv2_499_kidG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FCE7F3"/><stop offset="55%" stop-color="#BE123C"/><stop offset="100%" stop-color="#881337"/></radialGradient>
+    <radialGradient id="sv2_499_intG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#FEF3C7"/><stop offset="55%" stop-color="#FBBF24"/><stop offset="100%" stop-color="#D97706"/></radialGradient>
+    <radialGradient id="sv2_499_mouseG" cx="38%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#94A3B8"/></radialGradient>
+    <radialGradient id="sv2_499_fishG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#EFF6FF"/><stop offset="55%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient>
+    <radialGradient id="sv2_499_lymphG" cx="36%" cy="30%" r="72%"><stop offset="0%" stop-color="#DCFCE7"/><stop offset="55%" stop-color="#4ADE80"/><stop offset="100%" stop-color="#15803D"/></radialGradient>
+    <filter id="sv2_499_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.6" stdDeviation="2.2" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+  </defs>
+  <!-- Optic nerve -->
+  <path d="M 110 52 L 142 48 L 142 72 L 110 68 Z" fill="#FDE68A" stroke="#92400E" stroke-width="2"/>
+  <!-- Eyeball sclera & retina -->
+  <circle cx="70" cy="60" r="44" fill="#FFFFFF" stroke="#334155" stroke-width="2.6" filter="url(#sv2_499_sh)"/>
+  <path d="M 42 26 A 39 39 0 1 1 42 94" stroke="#F59E0B" stroke-width="4.5" fill="none"/>
+  <!-- Bulging cornea -->
+  <path d="M 32 34 C 14 44 14 76 32 86" fill="#E0F2FE" fill-opacity="0.7" stroke="#0284C7" stroke-width="2.4"/>
+  <!-- Iris & Crystalline Lens -->
+  <line x1="34" y1="34" x2="34" y2="50" stroke="#2563EB" stroke-width="5" stroke-linecap="round"/>
+  <line x1="34" y1="70" x2="34" y2="86" stroke="#2563EB" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="45" cy="60" rx="7" ry="16" fill="#BAE6FD" stroke="#0369A1" stroke-width="1.8"/>
+</svg>
