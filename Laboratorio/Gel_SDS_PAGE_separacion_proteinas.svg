@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Clean polyacrylamide SDS-PAGE gel with prestained ladder">
+  <defs>
+    <linearGradient id="rf7_gel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/><stop offset="100%" stop-color="#EDF2F7"/>
+    </linearGradient>
+  </defs>
+  <g id="page_gel_notched">
+    <path d="M 16,22 L 22,22 L 22,32 L 30,32 L 30,22 L 36,22 L 36,32 L 44,32 L 44,22 L 50,22 L 50,32 L 58,32 L 58,22 L 64,22 L 64,32 L 72,32 L 72,22 L 78,22 L 78,32 L 86,32 L 86,22 L 92,22 L 92,32 L 100,32 L 100,22 L 106,22 L 106,32 L 114,32 L 114,22 L 120,22 L 120,32 L 128,32 L 128,22 L 144,22 L 144,140 L 16,140 Z" fill="url(#rf7_gel)" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+    <!-- Multicolor Prestained Ladder (Lane 1) -->
+    <rect x="22" y="46" width="9" height="3.2" rx="1.2" fill="#5282B8"/>
+    <rect x="22" y="60" width="9" height="3.5" rx="1.2" fill="#DC5060"/>
+    <rect x="22" y="78" width="9" height="3.2" rx="1.2" fill="#5282B8"/>
+    <rect x="22" y="96" width="9" height="3.2" rx="1.2" fill="#7C66B8"/>
+    <rect x="22" y="114" width="9" height="3.2" rx="1.2" fill="#5282B8"/>
+    <rect x="22" y="128" width="9" height="3.2" rx="1.2" fill="#7C66B8"/>
+    <!-- Sample protein bands -->
+    <rect x="50" y="54" width="9" height="3.2" rx="1.2" fill="#8C6EC4"/>
+    <rect x="50" y="92" width="9" height="3.2" rx="1.2" fill="#8C6EC4"/>
+    <rect x="78" y="76" width="9" height="3.4" rx="1.2" fill="#8C6EC4"/>
+    <rect x="78" y="106" width="9" height="3.2" rx="1.2" fill="#8C6EC4"/>
+    <rect x="78" y="130" width="9" height="3.2" rx="1.2" fill="#8C6EC4"/>
+    <rect x="106" y="62" width="9" height="3.5" rx="1.2" fill="#8C6EC4"/>
+    <rect x="106" y="94" width="9" height="3.5" rx="1.2" fill="#8C6EC4"/>
+    <rect x="120" y="116" width="9" height="3.2" rx="1.2" fill="#8C6EC4"/>
+  </g>
+</svg>

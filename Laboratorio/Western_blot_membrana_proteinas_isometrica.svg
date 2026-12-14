@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Isometric PVDF membrane with immobilized proteins">
+  <defs>
+    <linearGradient id="rf4_mem" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#EAEFF4"/>
+    </linearGradient>
+  </defs>
+  <g id="iso_membrane">
+    <polygon points="12,86 68,50 148,76 92,116" fill="url(#rf4_mem)" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="12,86 92,116 92,120 12,90" fill="#CBD5E1" stroke="#94A3B8" stroke-width="1.1"/>
+    <polygon points="92,116 148,76 148,80 92,120" fill="#B8C4D0" stroke="#94A3B8" stroke-width="1.1"/>
+  </g>
+  <g id="bound_proteins">
+    <!-- Green semicircle -->
+    <path d="M 36,84 A 7,7 0 0,0 50,84 Z" fill="#4E9460" stroke="#2D623C" stroke-width="1.1"/>
+    <!-- Blue chevron -->
+    <path d="M 52,92 L 58,97 L 64,90" fill="none" stroke="#5874B4" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Blue diamond -->
+    <polygon points="72,82 78,88 72,94 66,88" fill="#6C8EC8" stroke="#426296" stroke-width="1.1"/>
+    <!-- Blue square -->
+    <rect x="64" y="64" width="9" height="9" rx="2" fill="#5A82BC" stroke="#365A8E" stroke-width="1.1"/>
+    <!-- Orange triangles (target epitope) -->
+    <polygon points="86,74 91,82 81,82" fill="#E49E38" stroke="#A66B18" stroke-width="1.0"/>
+    <polygon points="98,78 103,86 93,86" fill="#E49E38" stroke="#A66B18" stroke-width="1.0"/>
+    <polygon points="110,82 115,90 105,90" fill="#E49E38" stroke="#A66B18" stroke-width="1.0"/>
+    <!-- Right proteins -->
+    <path d="M 88,100 A 6.5,6.5 0 0,0 101,100 Z" fill="#4E9460" stroke="#2D623C" stroke-width="1.1"/>
+    <polygon points="116,94 122,100 116,106 110,100" fill="#6C8EC8" stroke="#426296" stroke-width="1.1"/>
+    <rect x="122" y="80" width="9" height="9" rx="2" fill="#6C8EC8" stroke="#426296" stroke-width="1.1"/>
+  </g>
+</svg>

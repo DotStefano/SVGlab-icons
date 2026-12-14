@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Open 1.5 mL microtube with pipette dispensing droplet">
+  <defs>
+    <linearGradient id="rf11_liq" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#86D0F8"/><stop offset="100%" stop-color="#56A8E4"/>
+    </linearGradient>
+  </defs>
+  <g id="open_tube_15ml">
+    <!-- Open hinged cap tilted left -->
+    <path d="M 58,76 C 46,76 44,70 40,60 L 32,38 L 38,36 L 46,58 C 49,66 52,72 58,72" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="34" y="42" width="12" height="20" rx="2" transform="rotate(-22 40 52)" fill="#E2ECF4" stroke="#64748B" stroke-width="1.4"/>
+    <!-- Tube body -->
+    <rect x="54" y="72" width="44" height="5" rx="2" fill="#E2ECF4" stroke="#526478" stroke-width="1.5"/>
+    <path d="M 58,77 L 94,77 L 94,104 L 84,142 C 82,147 70,147 68,142 L 58,104 Z" fill="#F4F9FC" stroke="#526478" stroke-width="1.6"/>
+    <!-- Blue liquid -->
+    <path d="M 60,96 L 92,96 L 92,104 L 83,140 C 81.5,144 70.5,144 69,140 L 60,104 Z" fill="url(#rf11_liq)" opacity="0.9"/>
+    <line x1="60" y1="96" x2="92" y2="96" stroke="#3B88C4" stroke-width="1.4"/>
+  </g>
+  <g id="dispensing_tip">
+    <g transform="rotate(42 104 38)">
+      <rect x="98" y="6" width="12" height="18" rx="4" fill="#334155"/>
+      <polygon points="100,24 108,24 106,74 102,74" fill="#74C4F4" stroke="#3B82B8" stroke-width="1.3"/>
+    </g>
+    <!-- Falling blue droplet -->
+    <path d="M 76,56 C 76,56 81,64 81,67 C 81,70 78.8,72 76,72 C 73.2,72 71,70 71,67 C 71,64 76,56 76,56 Z" fill="#5CAEE8" stroke="#2D78B0" stroke-width="1.1"/>
+  </g>
+</svg>

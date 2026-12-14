@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Isometric Western blot primary and secondary antibody detection">
+  <defs>
+    <linearGradient id="rf5_mem" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#E8EEF4"/>
+    </linearGradient>
+    <radialGradient id="rf5_star" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E8B8FC"/><stop offset="100%" stop-color="#9B59C8"/>
+    </radialGradient>
+  </defs>
+  <g id="iso_membrane_detect">
+    <polygon points="12,110 68,78 148,104 92,140" fill="url(#rf5_mem)" stroke="#94A3B8" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Background proteins -->
+    <path d="M 38,108 A 5.5,5.5 0 0,0 49,108 Z" fill="#98C8A6"/>
+    <polygon points="70,106 75,111 70,116 65,111" fill="#A6BCE0"/>
+    <rect x="116" y="104" width="8" height="8" rx="1.5" fill="#A6BCE0"/>
+    <!-- Target triangles -->
+    <polygon points="78,98 83,105 73,105" fill="#E49E38" stroke="#A66B18" stroke-width="1.0"/>
+    <polygon points="90,102 95,109 85,109" fill="#E49E38" stroke="#A66B18" stroke-width="1.0"/>
+    <polygon points="102,105 107,112 97,112" fill="#E49E38" stroke="#A66B18" stroke-width="1.0"/>
+  </g>
+  <g id="primary_ab_amber">
+    <path d="M 88,78 L 88,92 M 88,92 L 78,100 M 88,92 L 98,102" fill="none" stroke="#E49C3C" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 88,78 L 88,92 M 88,92 L 78,100 M 88,92 L 98,102" fill="none" stroke="#FAD694" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g id="secondary_ab_navy">
+    <path d="M 98,42 L 98,60 M 98,60 L 86,74 M 98,60 L 110,74" fill="none" stroke="#3B5080" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 98,42 L 98,60" fill="none" stroke="#58B6DC" stroke-width="5.2" stroke-linecap="round"/>
+    <!-- Enzymatic substrate -> chemiluminescent starburst -->
+    <circle cx="80" cy="24" r="4.5" fill="#A855C8" stroke="#6E2E8C" stroke-width="1.1"/>
+    <path d="M 84,30 C 94,40 106,40 116,28" fill="none" stroke="#64748B" stroke-width="1.5" stroke-linecap="round"/>
+    <polygon points="118,12 121,18 128,16 124,22 130,26 123,28 124,35 118,30 112,35 113,28 106,26 112,22 108,16 115,18" fill="url(#rf5_star)" stroke="#6E2E8C" stroke-width="1.1"/>
+  </g>
+</svg>

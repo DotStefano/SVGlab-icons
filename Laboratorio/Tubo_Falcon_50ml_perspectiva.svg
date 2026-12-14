@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="50 mL conical Falcon tube with blue screw cap">
+  <defs>
+    <linearGradient id="rf16_cap" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4D8CC4"/><stop offset="50%" stop-color="#76B4E8"/><stop offset="100%" stop-color="#356A9E"/>
+    </linearGradient>
+  </defs>
+  <g id="falcon_50ml">
+    <!-- Wide blue ribbed screw cap -->
+    <rect x="50" y="14" width="60" height="18" rx="5" fill="url(#rf16_cap)" stroke="#244E78" stroke-width="1.6"/>
+    <line x1="60" y1="15" x2="60" y2="31" stroke="#244E78" stroke-width="1.1" opacity="0.5"/>
+    <line x1="70" y1="15" x2="70" y2="31" stroke="#244E78" stroke-width="1.1" opacity="0.5"/>
+    <line x1="80" y1="15" x2="80" y2="31" stroke="#244E78" stroke-width="1.1" opacity="0.5"/>
+    <line x1="90" y1="15" x2="90" y2="31" stroke="#244E78" stroke-width="1.1" opacity="0.5"/>
+    <line x1="100" y1="15" x2="100" y2="31" stroke="#244E78" stroke-width="1.1" opacity="0.5"/>
+    <!-- Wide 50 mL conical tube -->
+    <path d="M 55,32 L 105,32 L 105,112 L 86,142 C 84,146 76,146 74,142 L 55,112 Z" fill="#F2F8FC" stroke="#5A7690" stroke-width="1.7"/>
+    <!-- Translucent cyan-blue buffer -->
+    <path d="M 57,66 L 103,66 L 103,111 L 85,140 C 83.5,143.5 76.5,143.5 75,140 L 57,111 Z" fill="#9ED6F4" opacity="0.86"/>
+    <ellipse cx="80" cy="66" rx="23" ry="5" fill="#D0EEFC" stroke="#4D8EB8" stroke-width="1.2"/>
+    <!-- Graduation marks -->
+    <line x1="88" y1="48" x2="100" y2="48" stroke="#64748B" stroke-width="1.4"/>
+    <line x1="88" y1="64" x2="100" y2="64" stroke="#64748B" stroke-width="1.4"/>
+    <line x1="88" y1="80" x2="100" y2="80" stroke="#64748B" stroke-width="1.4"/>
+    <line x1="88" y1="96" x2="100" y2="96" stroke="#64748B" stroke-width="1.4"/>
+    <line x1="88" y1="112" x2="98" y2="112" stroke="#64748B" stroke-width="1.4"/>
+  </g>
+</svg>

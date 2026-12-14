@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Combined 15 mL and 50 mL conical Falcon tube rack">
+  <defs>
+    <linearGradient id="rf25_top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/><stop offset="100%" stop-color="#DCE6F2"/>
+    </linearGradient>
+  </defs>
+  <g id="combo_rack_base">
+    <polygon points="16,120 62,96 146,116 100,142" fill="#DCE6F2" stroke="#647D98" stroke-width="1.5" stroke-linejoin="round"/>
+    <rect x="18" y="76" width="7" height="44" rx="1.5" fill="#DCE6F2" stroke="#647D98" stroke-width="1.3"/>
+    <rect x="96" y="96" width="8" height="46" rx="1.5" fill="#B8C8DC" stroke="#647D98" stroke-width="1.3"/>
+    <rect x="137" y="72" width="7" height="44" rx="1.5" fill="#B8C8DC" stroke="#647D98" stroke-width="1.3"/>
+    <!-- Lower tube halves -->
+    <rect x="44" y="76" width="18" height="38" fill="#EBF6FD" stroke="#5A80A4" stroke-width="1.1"/>
+    <rect x="45" y="92" width="16" height="21" fill="#9ED6F4"/>
+    <rect x="74" y="84" width="18" height="38" fill="#EBF6FD" stroke="#5A80A4" stroke-width="1.1"/>
+    <rect x="75" y="100" width="16" height="21" fill="#9ED6F4"/>
+    <rect x="94" y="64" width="10" height="36" fill="#EBF6FD" stroke="#5A80A4" stroke-width="1.1"/>
+    <rect x="114" y="70" width="10" height="36" fill="#EBF6FD" stroke="#5A80A4" stroke-width="1.1"/>
+  </g>
+  <g id="combo_rack_deck">
+    <polygon points="16,76 62,52 146,72 100,98" fill="url(#rf25_top)" stroke="#647D98" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="16,76 100,98 100,104 16,82" fill="#CBD8E8" stroke="#647D98" stroke-width="1.3" stroke-linejoin="round"/>
+    <polygon points="100,98 146,72 146,78 100,104" fill="#A8BCD2" stroke="#647D98" stroke-width="1.3" stroke-linejoin="round"/>
+    <!-- Divider line between 50 mL left and 15 mL right -->
+    <line x1="68" y1="90" x2="108" y2="63" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <!-- 50 mL holes (left side) -->
+    <ellipse cx="53" cy="76" rx="10.5" ry="5.6" fill="#7A96B4" stroke="#526B88" stroke-width="1"/>
+    <ellipse cx="83" cy="84" rx="10.5" ry="5.6" fill="#7A96B4" stroke="#526B88" stroke-width="1"/>
+    <!-- 15 mL holes (right side) -->
+    <ellipse cx="99" cy="65" rx="6.4" ry="3.6" fill="#7A96B4" stroke="#526B88" stroke-width="1"/>
+    <ellipse cx="119" cy="71" rx="6.4" ry="3.6" fill="#7A96B4" stroke="#526B88" stroke-width="1"/>
+    <ellipse cx="84" cy="61" rx="6.4" ry="3.6" fill="#7A96B4" stroke="#526B88" stroke-width="1"/>
+    <ellipse cx="104" cy="77" rx="6.4" ry="3.6" fill="#7A96B4" stroke="#526B88" stroke-width="1"/>
+  </g>
+  <g id="combo_tubes_upper">
+    <!-- 15 mL tubes (back right) -->
+    <rect x="94" y="42" width="10" height="23" fill="#F2F9FE" stroke="#5A80A4" stroke-width="1.1"/>
+    <rect x="93" y="35" width="12" height="7" rx="2" fill="#F29B4B" stroke="#9C5016" stroke-width="1.1"/>
+    <rect x="114" y="48" width="10" height="23" fill="#F2F9FE" stroke="#5A80A4" stroke-width="1.1"/>
+    <rect x="113" y="41" width="12" height="7" rx="2" fill="#F29B4B" stroke="#9C5016" stroke-width="1.1"/>
+    <!-- 50 mL tubes (front left) -->
+    <rect x="44" y="50" width="18" height="26" fill="#F2F9FE" stroke="#5A80A4" stroke-width="1.1"/>
+    <rect x="42.5" y="41" width="21" height="9" rx="2.5" fill="#5A96CE" stroke="#285888" stroke-width="1.2"/>
+    <ellipse cx="53" cy="41" rx="10.5" ry="3.8" fill="#72AEE2" stroke="#285888" stroke-width="1.1"/>
+    <rect x="74" y="58" width="18" height="26" fill="#F2F9FE" stroke="#5A80A4" stroke-width="1.1"/>
+    <rect x="72.5" y="49" width="21" height="9" rx="2.5" fill="#5A96CE" stroke="#285888" stroke-width="1.2"/>
+    <ellipse cx="83" cy="49" rx="10.5" ry="3.8" fill="#72AEE2" stroke="#285888" stroke-width="1.1"/>
+  </g>
+</svg>

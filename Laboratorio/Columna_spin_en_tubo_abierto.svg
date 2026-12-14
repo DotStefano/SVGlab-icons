@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Silica spin column inside open 2 mL collection microtube">
+  <defs>
+    <linearGradient id="rf13_tube" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8F0F6"/><stop offset="50%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#D4E0EC"/>
+    </linearGradient>
+    <linearGradient id="rf13_pink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E67A84"/><stop offset="100%" stop-color="#F8C8CE"/>
+    </linearGradient>
+  </defs>
+  <g id="collection_tube_open">
+    <!-- Hinged cap open top-left -->
+    <path d="M 70,38 C 56,38 52,36 46,30" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+    <g transform="rotate(34 38 24)">
+      <rect x="22" y="18" width="32" height="5" rx="1.5" fill="#DCE6F0" stroke="#334155" stroke-width="1.4"/>
+      <rect x="27" y="8" width="22" height="10" rx="1.5" fill="#E8F0F6" stroke="#334155" stroke-width="1.4"/>
+    </g>
+    <!-- Outer collection tube -->
+    <rect x="68" y="34" width="48" height="6" rx="2" fill="#E2ECF4" stroke="#334155" stroke-width="1.6"/>
+    <path d="M 72,40 L 112,40 L 112,96 L 97,144 C 95,149 89,149 87,144 L 72,96 Z" fill="url(#rf13_tube)" stroke="#334155" stroke-width="1.7"/>
+    <!-- Flow-through liquid at bottom -->
+    <path d="M 74,104 L 110,104 L 96,143 C 94.5,147 89.5,147 88,143 Z" fill="#CBD5E1" opacity="0.82"/>
+  </g>
+  <g id="spin_column_insert">
+    <rect x="74" y="30" width="36" height="4" rx="1.5" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+    <rect x="77" y="34" width="30" height="52" fill="#FFFFFF" stroke="#334155" stroke-width="1.5" opacity="0.92"/>
+    <!-- Angled pink lysate/buffer inside spin basket -->
+    <polygon points="78,48 106,62 106,85 78,85" fill="url(#rf13_pink)"/>
+    <!-- Silica membrane filter & collar -->
+    <rect x="81" y="86" width="22" height="8" rx="1.5" fill="#F8FAFC" stroke="#334155" stroke-width="1.4"/>
+    <line x1="78" y1="84" x2="106" y2="84" stroke="#94A3B8" stroke-width="2"/>
+  </g>
+</svg>

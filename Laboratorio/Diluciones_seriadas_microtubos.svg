@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Five-step serial dilution row in microcentrifuge tubes">
+  <defs>
+    <marker id="rf14_arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0,1 L 10,5 L 0,9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <g id="serial_dilutions">
+    <g>
+      <rect x="12" y="54" width="20" height="4" rx="1.5" fill="#E6EEF4" stroke="#526478" stroke-width="1.2"/>
+      <path d="M 14,58 L 30,58 L 30,92 L 24.8,128 C 24,132 20,132 19.2,128 L 14,92 Z" fill="#F4F8FC" stroke="#526478" stroke-width="1.3"/>
+      <path d="M 15,90 L 29,90 L 24.4,126 C 23.6,129 20.4,129 19.6,126 Z" fill="#3D7B94"/>
+      <line x1="15" y1="90" x2="29" y2="90" stroke="#3D6B82" stroke-width="1.0"/>
+    </g>
+    <path d="M 24,48 C 30,28 43,28 49,46" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#rf14_arr)"/>
+    <g>
+      <rect x="41" y="54" width="20" height="4" rx="1.5" fill="#E6EEF4" stroke="#526478" stroke-width="1.2"/>
+      <path d="M 43,58 L 59,58 L 59,92 L 53.8,128 C 53,132 49,132 48.2,128 L 43,92 Z" fill="#F4F8FC" stroke="#526478" stroke-width="1.3"/>
+      <path d="M 44,90 L 58,90 L 53.4,126 C 52.6,129 49.4,129 48.6,126 Z" fill="#5CA4C4"/>
+      <line x1="44" y1="90" x2="58" y2="90" stroke="#3D6B82" stroke-width="1.0"/>
+    </g>
+    <path d="M 53,48 C 59,28 72,28 78,46" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#rf14_arr)"/>
+    <g>
+      <rect x="70" y="54" width="20" height="4" rx="1.5" fill="#E6EEF4" stroke="#526478" stroke-width="1.2"/>
+      <path d="M 72,58 L 88,58 L 88,92 L 82.8,128 C 82,132 78,132 77.2,128 L 72,92 Z" fill="#F4F8FC" stroke="#526478" stroke-width="1.3"/>
+      <path d="M 73,90 L 87,90 L 82.4,126 C 81.6,129 78.4,129 77.6,126 Z" fill="#82C2DF"/>
+      <line x1="73" y1="90" x2="87" y2="90" stroke="#3D6B82" stroke-width="1.0"/>
+    </g>
+    <path d="M 82,48 C 88,28 101,28 107,46" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#rf14_arr)"/>
+    <g>
+      <rect x="99" y="54" width="20" height="4" rx="1.5" fill="#E6EEF4" stroke="#526478" stroke-width="1.2"/>
+      <path d="M 101,58 L 117,58 L 117,92 L 111.8,128 C 111,132 107,132 106.2,128 L 101,92 Z" fill="#F4F8FC" stroke="#526478" stroke-width="1.3"/>
+      <path d="M 102,90 L 116,90 L 111.4,126 C 110.6,129 107.4,129 106.6,126 Z" fill="#A8D8EE"/>
+      <line x1="102" y1="90" x2="116" y2="90" stroke="#3D6B82" stroke-width="1.0"/>
+    </g>
+    <path d="M 111,48 C 117,28 130,28 136,46" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#rf14_arr)"/>
+    <g>
+      <rect x="128" y="54" width="20" height="4" rx="1.5" fill="#E6EEF4" stroke="#526478" stroke-width="1.2"/>
+      <path d="M 130,58 L 146,58 L 146,92 L 140.8,128 C 140,132 136,132 135.2,128 L 130,92 Z" fill="#F4F8FC" stroke="#526478" stroke-width="1.3"/>
+      <path d="M 131,90 L 145,90 L 140.4,126 C 139.6,129 136.4,129 135.6,126 Z" fill="#D2ECF8"/>
+      <line x1="131" y1="90" x2="145" y2="90" stroke="#3D6B82" stroke-width="1.0"/>
+    </g>
+  </g>
+</svg>

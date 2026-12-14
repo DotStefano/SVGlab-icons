@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Isometric 3D Western blot transfer sandwich setup">
+  <defs>
+    <linearGradient id="rf2_pad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4DCE4"/><stop offset="100%" stop-color="#AEB9C6"/>
+    </linearGradient>
+    <linearGradient id="rf2_gel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCEFFC"/><stop offset="100%" stop-color="#AED6F4"/>
+    </linearGradient>
+  </defs>
+  <g id="isometric_sandwich">
+    <!-- Bottom sponge pad -->
+    <polygon points="18,108 66,86 142,102 94,126" fill="url(#rf2_pad)" stroke="#7A8898" stroke-width="1.3" stroke-linejoin="round"/>
+    <polygon points="18,108 94,126 94,132 18,114" fill="#98A6B6" stroke="#7A8898" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="94,126 142,102 142,108 94,132" fill="#8292A4" stroke="#7A8898" stroke-width="1.2" stroke-linejoin="round"/>
+    <!-- Bottom filter paper -->
+    <polygon points="20,97 66,76 140,92 94,114" fill="#FFFFFF" stroke="#B6C4D2" stroke-width="1.2" stroke-linejoin="round"/>
+    <!-- Blue SDS-PAGE gel layer -->
+    <polygon points="22,87 66,67 138,83 94,104" fill="url(#rf2_gel)" stroke="#6EA4D4" stroke-width="1.3" stroke-linejoin="round"/>
+    <!-- Pink/White PVDF membrane -->
+    <polygon points="22,77 66,57 138,73 94,94" fill="#FDEEEF" stroke="#D898A4" stroke-width="1.3" stroke-linejoin="round"/>
+    <!-- Top filter paper -->
+    <polygon points="20,67 66,47 140,63 94,84" fill="#FFFFFF" stroke="#B6C4D2" stroke-width="1.2" stroke-linejoin="round"/>
+    <!-- Top sponge pad -->
+    <polygon points="18,54 66,32 142,48 94,72" fill="url(#rf2_pad)" stroke="#7A8898" stroke-width="1.3" stroke-linejoin="round"/>
+    <polygon points="18,54 94,72 94,78 18,60" fill="#98A6B6" stroke="#7A8898" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="94,72 142,48 142,54 94,78" fill="#8292A4" stroke="#7A8898" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+  <g id="transfer_direction_arrow">
+    <path d="M 62,110 L 62,74" stroke="#1E293B" stroke-width="5.2" stroke-linecap="round"/>
+    <polygon points="62,60 52,76 72,76" fill="#1E293B"/>
+  </g>
+</svg>
